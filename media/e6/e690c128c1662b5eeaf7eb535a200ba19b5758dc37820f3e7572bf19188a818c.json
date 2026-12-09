@@ -1,0 +1,85 @@
+{
+  "conv_path": {
+    "forceAbsolutePath": [
+      "system/"
+    ],
+    "titleOnlyDir": [
+      "manual/",
+      "state/"
+    ],
+    "titleOnlyFile": [
+      "config/command_list.psb",
+      "config/mode_opening.psb",
+      "config/mode_logo.psb",
+      "config/mode_staff",
+      "config/mode_title.psb",
+      "motion/emu_screen.psb",
+      "motion/esrb.psb",
+      "motion/face.psb",
+      "motion/logo_publisher.psb",
+      "motion/opening.psb",
+      "motion/staff_credit",
+      "motion/warning",
+      "motion/bg",
+      "savedata/icon0_replay",
+      "savedata/icon0_state",
+      "savedata/icon0_system",
+      "savedata/icon0_trial",
+      "image/icon_trial"
+    ]
+  },
+  "game_region": {
+    "id_threshold": 8,
+    "table": {
+      "EUROPE": [
+        2,
+        0,
+        "MenuItemText__REGION_EUROPE"
+      ],
+      "JAPAN": [
+        0,
+        0,
+        "MenuItemText__REGION_JAPAN"
+      ],
+      "USA": [
+        1,
+        0,
+        "MenuItemText__REGION_USA"
+      ]
+    },
+    "version": 1
+  },
+  "package_default_language": {
+    "asia": "eng",
+    "china": "tch",
+    "europe": "eng_uk",
+    "japan": "jpn",
+    "kor": "kor",
+    "usa": "eng"
+  },
+  "package_region": {
+    "default": {
+      "asia": 3,
+      "china": 5,
+      "europe": 2,
+      "japan": 0,
+      "kor": 4,
+      "usa": 1
+    }
+  },
+  "package_sample_titleID": {
+    "ps3": [
+      "NPJB01%03d",
+      "NPUB01%03d",
+      "NPEB01%03d",
+      "NPAB01%03d"
+    ],
+    "psp": [
+      "NPJH01%03d",
+      "NPUH01%03d",
+      "NPEH01%03d",
+      "NPAH01%03d"
+    ]
+  },
+  "use_purchase_record": true
+}

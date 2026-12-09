@@ -1,0 +1,27 @@
+{
+  "param": {
+    "caption": "MenuItemText__SESSION_MENU_SESSION_LIST",
+    "guideKey": "GuideBody__MENU_SELECT_SESSION_0",
+    "limit_num": 10,
+    "line_num": 10,
+    "list_column": {
+      "dispLeft": true,
+      "text_form": "MenuItemText__REGION"
+    },
+    "list_counter": {
+      "dispLeft": false,
+      "text_form": "MenuItemText__SESSION_MENU_SESSION_FOUND",
+      "text_form_plural": "MenuItemText__SESSION_MENU_SESSION_FOUND_PLURAL"
+    },
+    "list_item": {
+      "icon_max_w": 32,
+      "name_max_w": [
+        384,
+        512
+      ],
+      "no_form": "%02d : ",
+      "separater_w": 24
+    },
+    "msgKey": "MenuInfoMsg__SESSION_SELECT"
+  }
+}

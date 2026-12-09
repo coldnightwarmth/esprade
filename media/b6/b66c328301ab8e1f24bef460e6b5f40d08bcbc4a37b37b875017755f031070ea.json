@@ -1,0 +1,46 @@
+{
+  "root": {
+    "_00_setting_game": [
+      8,
+      "struct_setting_game"
+    ]
+  },
+  "struct_setting_game": {
+    "_00_settings": [
+      10,
+      64
+    ],
+    "_90_boundary": [
+      10,
+      24
+    ],
+    "_92_custom_base_setting": [
+      4
+    ],
+    "_95_custom_settings": [
+      10,
+      32
+    ],
+    "_99_preset_type": [
+      4
+    ]
+  },
+  "struct_setting_game_setting": {
+    "_00_secret_character": [
+      4
+    ],
+    "_01_quick_restart": [
+      4
+    ],
+    "_02_free_play": [
+      4
+    ],
+    "_03_neon": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  }
+}

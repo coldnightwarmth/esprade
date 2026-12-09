@@ -1,0 +1,6567 @@
+{
+  "id": "sound_archive",
+  "spec": "nx",
+  "version": 1.0199999809265137,
+  "voice": {
+    "se_back": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 148
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_back.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_back",
+      "volume": 0.7943282127380371
+    },
+    "se_decide": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 180
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_decide.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_decide",
+      "volume": 0.7943282127380371
+    },
+    "se_decrement": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 143
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_decrement.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_decrement",
+      "volume": 0.7943282127380371
+    },
+    "se_enter": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 134
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_enter.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_enter",
+      "volume": 0.7943282127380371
+    },
+    "se_esprade_ac_challenge_clear": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 240
+              },
+              "sampleCount": 319200
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_clear.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_clear",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_gameover": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 189
+              },
+              "sampleCount": 114720
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_gameover.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_gameover",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_ready1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 124
+              },
+              "sampleCount": 51840
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_ready1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_ready1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_ready2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 173
+              },
+              "sampleCount": 85920
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_ready2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_ready2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_ready3": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 182
+              },
+              "sampleCount": 96000
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_ready3.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_ready3",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_rewind_start": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 251
+              },
+              "sampleCount": 504000
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_rewind_start.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_rewind_start",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_training_success1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 207
+              },
+              "sampleCount": 92146
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_training_success1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_training_success1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_ac_challenge_training_success2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 208
+              },
+              "sampleCount": 92155
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_ac_challenge_training_success2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_ac_challenge_training_success2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_area_clear1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 248
+              },
+              "sampleCount": 293631
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_area_clear1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_area_clear1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_area_clear2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 249
+              },
+              "sampleCount": 316827
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_area_clear2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_area_clear2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_change1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 200
+              },
+              "sampleCount": 85648
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_change1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_change1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_change2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 202
+              },
+              "sampleCount": 85686
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_change2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_change2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_gacha_get1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 241
+              },
+              "sampleCount": 164506
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_gacha_get1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_gacha_xxx1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_gacha_get2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 246
+              },
+              "sampleCount": 248301
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_gacha_get2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_gacha_xxx2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_gacha_start1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 252
+              },
+              "sampleCount": 575220
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_gacha_start1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_gacha_xxx1",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_gacha_start2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 250
+              },
+              "sampleCount": 460703
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_gacha_start2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_gacha_xxx2",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_kagu_out": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 17
+              },
+              "sampleCount": 10472
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_kagu_out.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_kagu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_kagu_set1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 27
+              },
+              "sampleCount": 12474
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_kagu_set1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_kagu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_kagu_set2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 50
+              },
+              "sampleCount": 16848
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_kagu_set2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_kagu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_kagu_set3": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 42
+              },
+              "sampleCount": 15136
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_kagu_set3.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_kagu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_osyare": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 238
+              },
+              "sampleCount": 154288
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_osyare.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_osyare",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_pet_exp_up": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 204
+              },
+              "sampleCount": 90035
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_pet_exp_up.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_pet_exp_up",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_pet_mogu1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 181
+              },
+              "sampleCount": 48504
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_pet_mogu1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_pet_mogu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_pet_mogu2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 176
+              },
+              "sampleCount": 45276
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_pet_mogu2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_pet_mogu",
+      "volume": 0.17782793939113617
+    },
+    "se_esprade_room_pet_mogu3": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 140
+              },
+              "sampleCount": 29238
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_esprade_room_pet_mogu3.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_esprade_room_pet_mogu",
+      "volume": 0.17782793939113617
+    },
+    "se_increment": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 143
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_increment.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_increment",
+      "volume": 0.7943282127380371
+    },
+    "se_long_press": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 242
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_long_press.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_long_press",
+      "volume": 0.7943282127380371
+    },
+    "se_move": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 127
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_move.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_move",
+      "volume": 0.7943282127380371
+    },
+    "se_ng": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 160
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_ng.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_ng",
+      "volume": 0.7943282127380371
+    },
+    "se_open": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 166
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_open.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_open",
+      "volume": 0.7943282127380371
+    },
+    "se_search": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 215
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_search.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_search",
+      "volume": 0.7943282127380371
+    },
+    "se_tab_move": {
+      "channelList": [
+        {
+          "archData": {
+            "data": {
+              "$resource": 174
+            },
+            "ext": ".adpcm",
+            "samprate": 48000.0
+          }
+        }
+      ],
+      "device": 0,
+      "file": "se_tab_move.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 0,
+      "uniq": "se_tab_move",
+      "volume": 0.7943282127380371
+    },
+    "se_valice-a_M01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 118
+              },
+              "sampleCount": 50162
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 190
+              },
+              "sampleCount": 122185
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 219
+              },
+              "sampleCount": 219489
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M06": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 235
+              },
+              "sampleCount": 279261
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M06.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 192
+              },
+              "sampleCount": 128169
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 237
+              },
+              "sampleCount": 283187
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 205
+              },
+              "sampleCount": 176217
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 243
+              },
+              "sampleCount": 362204
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 225
+              },
+              "sampleCount": 248765
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 233
+              },
+              "sampleCount": 270712
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 222
+              },
+              "sampleCount": 235646
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 236
+              },
+              "sampleCount": 278953
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_M15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 191
+              },
+              "sampleCount": 125276
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_M15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 172
+              },
+              "sampleCount": 84137
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 107
+              },
+              "sampleCount": 46365
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 94
+              },
+              "sampleCount": 44081
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 129
+              },
+              "sampleCount": 54799
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R05": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 135
+              },
+              "sampleCount": 56023
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R05.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R06_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 59
+              },
+              "sampleCount": 35627
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R06_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R06_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 102
+              },
+              "sampleCount": 45466
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R06_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R07_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 46
+              },
+              "sampleCount": 33405
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R07_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R07_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 103
+              },
+              "sampleCount": 46868
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R07_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R08_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 149
+              },
+              "sampleCount": 64785
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R08_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R08_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 146
+              },
+              "sampleCount": 62854
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R08_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 9
+              },
+              "sampleCount": 17912
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 19
+              },
+              "sampleCount": 21163
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 113
+              },
+              "sampleCount": 48721
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 25
+              },
+              "sampleCount": 24366
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 18
+              },
+              "sampleCount": 20608
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 14
+              },
+              "sampleCount": 20309
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 60
+              },
+              "sampleCount": 35937
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R16": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 48
+              },
+              "sampleCount": 32928
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R16.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 104
+              },
+              "sampleCount": 46194
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R18": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 10
+              },
+              "sampleCount": 17554
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R18.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R19": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 101
+              },
+              "sampleCount": 45876
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R19.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R20": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 73
+              },
+              "sampleCount": 39573
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R20.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R21": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 83
+              },
+              "sampleCount": 41303
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R21.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R22": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 114
+              },
+              "sampleCount": 48513
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R22.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R23": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 158
+              },
+              "sampleCount": 72086
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R23.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R24": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 178
+              },
+              "sampleCount": 92142
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R24.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R25": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 120
+              },
+              "sampleCount": 51493
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R25.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R26": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 99
+              },
+              "sampleCount": 44355
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R26.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R27": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 8
+              },
+              "sampleCount": 15726
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R27.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R28_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 97
+              },
+              "sampleCount": 45020
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R28_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R28_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 115
+              },
+              "sampleCount": 49415
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R28_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R29": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 119
+              },
+              "sampleCount": 50677
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R29.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_R30": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 121
+              },
+              "sampleCount": 51540
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_R30.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_Z01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 40
+              },
+              "sampleCount": 29175
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_Z01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_valice-a_Z02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 145
+              },
+              "sampleCount": 63224
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_valice-a_Z02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 138
+              },
+              "sampleCount": 57858
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 179
+              },
+              "sampleCount": 91662
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 186
+              },
+              "sampleCount": 106359
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M06": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 214
+              },
+              "sampleCount": 199685
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M06.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 203
+              },
+              "sampleCount": 171085
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 220
+              },
+              "sampleCount": 223447
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 231
+              },
+              "sampleCount": 268191
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 244
+              },
+              "sampleCount": 368924
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 223
+              },
+              "sampleCount": 240201
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 197
+              },
+              "sampleCount": 147976
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 187
+              },
+              "sampleCount": 110160
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 195
+              },
+              "sampleCount": 146494
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_M15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 226
+              },
+              "sampleCount": 256138
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_M15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 171
+              },
+              "sampleCount": 82811
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 142
+              },
+              "sampleCount": 59130
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 133
+              },
+              "sampleCount": 56055
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 122
+              },
+              "sampleCount": 52540
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R05_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 44
+              },
+              "sampleCount": 31391
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R05_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R05_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 93
+              },
+              "sampleCount": 43751
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R05_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R06_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 70
+              },
+              "sampleCount": 38874
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R06_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R06_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 84
+              },
+              "sampleCount": 41880
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R06_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R07_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 56
+              },
+              "sampleCount": 34750
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R07_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R07_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 175
+              },
+              "sampleCount": 88278
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R07_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 15
+              },
+              "sampleCount": 20348
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 22
+              },
+              "sampleCount": 23622
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 36
+              },
+              "sampleCount": 27883
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 29
+              },
+              "sampleCount": 25155
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 68
+              },
+              "sampleCount": 38756
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 3
+              },
+              "sampleCount": 11037
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 6
+              },
+              "sampleCount": 14297
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R16": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 13
+              },
+              "sampleCount": 19311
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R16.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 39
+              },
+              "sampleCount": 29634
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R18": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 20
+              },
+              "sampleCount": 22052
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R18.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R19": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 78
+              },
+              "sampleCount": 39881
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R19.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R20": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 81
+              },
+              "sampleCount": 41177
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R20.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R21": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 43
+              },
+              "sampleCount": 30222
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R21.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R22": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 49
+              },
+              "sampleCount": 33085
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R22.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R23": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 109
+              },
+              "sampleCount": 47255
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R23.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R24": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 66
+              },
+              "sampleCount": 38197
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R24.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R25": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 151
+              },
+              "sampleCount": 65785
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R25.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R26": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 136
+              },
+              "sampleCount": 56263
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R26.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R27": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 62
+              },
+              "sampleCount": 38356
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R27.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R28": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 141
+              },
+              "sampleCount": 59132
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R28.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R30": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 74
+              },
+              "sampleCount": 40255
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R30.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R31": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 155
+              },
+              "sampleCount": 68916
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R31.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R32": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 92
+              },
+              "sampleCount": 44056
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R32.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_R33": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 90
+              },
+              "sampleCount": 42785
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_R33.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 61
+              },
+              "sampleCount": 38222
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 126
+              },
+              "sampleCount": 53278
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S05": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 128
+              },
+              "sampleCount": 55534
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S05.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S06": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 75
+              },
+              "sampleCount": 39708
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S06.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 147
+              },
+              "sampleCount": 62828
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 156
+              },
+              "sampleCount": 69256
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 79
+              },
+              "sampleCount": 41133
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 153
+              },
+              "sampleCount": 67367
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 77
+              },
+              "sampleCount": 39796
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 100
+              },
+              "sampleCount": 46040
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 125
+              },
+              "sampleCount": 52537
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 86
+              },
+              "sampleCount": 42267
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 130
+              },
+              "sampleCount": 55180
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S16": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 139
+              },
+              "sampleCount": 57916
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S16.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 47
+              },
+              "sampleCount": 33042
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S18": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 169
+              },
+              "sampleCount": 81986
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S18.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S19": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 67
+              },
+              "sampleCount": 38518
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S19.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S20": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 132
+              },
+              "sampleCount": 56589
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S20.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S21": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 82
+              },
+              "sampleCount": 41343
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S21.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S22": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 35
+              },
+              "sampleCount": 28775
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S22.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S23": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 54
+              },
+              "sampleCount": 34493
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S23.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S24": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 45
+              },
+              "sampleCount": 33179
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S24.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S26": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 89
+              },
+              "sampleCount": 42857
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S26.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S27": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 105
+              },
+              "sampleCount": 46477
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S27.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S28": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 96
+              },
+              "sampleCount": 43833
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S28.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S29": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 110
+              },
+              "sampleCount": 47667
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S29.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S30": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 116
+              },
+              "sampleCount": 49043
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S30.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S31": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 72
+              },
+              "sampleCount": 40088
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S31.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_S32": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 87
+              },
+              "sampleCount": 43151
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_S32.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_Z01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 108
+              },
+              "sampleCount": 47307
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_Z01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_virori_Z02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 152
+              },
+              "sampleCount": 68087
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_virori_Z02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 91
+              },
+              "sampleCount": 44029
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 183
+              },
+              "sampleCount": 99403
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 217
+              },
+              "sampleCount": 213609
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M06": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 229
+              },
+              "sampleCount": 261875
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M06.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 201
+              },
+              "sampleCount": 167930
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 232
+              },
+              "sampleCount": 269019
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 198
+              },
+              "sampleCount": 164406
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 196
+              },
+              "sampleCount": 147376
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 209
+              },
+              "sampleCount": 182381
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 230
+              },
+              "sampleCount": 262306
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 211
+              },
+              "sampleCount": 186161
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 221
+              },
+              "sampleCount": 230262
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_M15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 193
+              },
+              "sampleCount": 131900
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_M15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 63
+              },
+              "sampleCount": 37564
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 170
+              },
+              "sampleCount": 83079
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 163
+              },
+              "sampleCount": 75433
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R04_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 33
+              },
+              "sampleCount": 27212
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R04_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R04_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 51
+              },
+              "sampleCount": 33941
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R04_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R05_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 162
+              },
+              "sampleCount": 74967
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R05_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R05_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 164
+              },
+              "sampleCount": 79216
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R05_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R06_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 168
+              },
+              "sampleCount": 82410
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R06_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R06_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 167
+              },
+              "sampleCount": 81640
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R06_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 11
+              },
+              "sampleCount": 18147
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 4
+              },
+              "sampleCount": 12497
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 2
+              },
+              "sampleCount": 10812
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 28
+              },
+              "sampleCount": 25597
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 53
+              },
+              "sampleCount": 34100
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 5
+              },
+              "sampleCount": 13465
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 23
+              },
+              "sampleCount": 23861
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 76
+              },
+              "sampleCount": 39764
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 64
+              },
+              "sampleCount": 38161
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R18": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 69
+              },
+              "sampleCount": 39297
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R18.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R19": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 57
+              },
+              "sampleCount": 36443
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R19.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R20": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 71
+              },
+              "sampleCount": 38596
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R20.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R21": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 144
+              },
+              "sampleCount": 59925
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R21.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R22": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 34
+              },
+              "sampleCount": 26992
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R22.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R24": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 65
+              },
+              "sampleCount": 37694
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R24.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R25": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 106
+              },
+              "sampleCount": 46984
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R25.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R26": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 117
+              },
+              "sampleCount": 49515
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R26.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R27": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 161
+              },
+              "sampleCount": 74554
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R27.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R28_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 137
+              },
+              "sampleCount": 56958
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R28_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_R28_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 131
+              },
+              "sampleCount": 55273
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_R28_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_Z01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 55
+              },
+              "sampleCount": 35394
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_Z01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vjb_Z02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 157
+              },
+              "sampleCount": 71576
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vjb_Z02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vsys-b_M17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 247
+              },
+              "sampleCount": 557994
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vsys-b_M17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vsys-b_R01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 234
+              },
+              "sampleCount": 277215
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vsys-b_R01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vsys-b_R02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 239
+              },
+              "sampleCount": 300852
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vsys-b_R02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vsys-b_R03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 245
+              },
+              "sampleCount": 422737
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vsys-b_R03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 85
+              },
+              "sampleCount": 42704
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 184
+              },
+              "sampleCount": 102497
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M04": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 194
+              },
+              "sampleCount": 135158
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M04.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M05": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 188
+              },
+              "sampleCount": 111358
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M05.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M06": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 228
+              },
+              "sampleCount": 260339
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M06.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 206
+              },
+              "sampleCount": 177542
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 213
+              },
+              "sampleCount": 195143
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 210
+              },
+              "sampleCount": 185220
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 218
+              },
+              "sampleCount": 213249
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 216
+              },
+              "sampleCount": 208940
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 212
+              },
+              "sampleCount": 190165
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 224
+              },
+              "sampleCount": 248843
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 227
+              },
+              "sampleCount": 256940
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_M15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 199
+              },
+              "sampleCount": 165767
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_M15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 58
+              },
+              "sampleCount": 36391
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 150
+              },
+              "sampleCount": 65535
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R03": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 177
+              },
+              "sampleCount": 89425
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R03.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R04_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 32
+              },
+              "sampleCount": 26212
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R04_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R04_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 98
+              },
+              "sampleCount": 44466
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R04_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R05_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 24
+              },
+              "sampleCount": 23570
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R05_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R05_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 38
+              },
+              "sampleCount": 27880
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R05_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R06_1": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 159
+              },
+              "sampleCount": 72740
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R06_1.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R06_2": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 165
+              },
+              "sampleCount": 80022
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R06_2.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R07": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 26
+              },
+              "sampleCount": 24092
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R07.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R08": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 21
+              },
+              "sampleCount": 21331
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R08.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R09": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 1
+              },
+              "sampleCount": 11519
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R09.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R10": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 30
+              },
+              "sampleCount": 26875
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R10.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R11": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 12
+              },
+              "sampleCount": 18840
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R11.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R12": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 7
+              },
+              "sampleCount": 15404
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R12.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R13": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 0
+              },
+              "sampleCount": 10581
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R13.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R14": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 52
+              },
+              "sampleCount": 34017
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R14.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R15": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 123
+              },
+              "sampleCount": 52065
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R15.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R16": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 41
+              },
+              "sampleCount": 30105
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R16.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R17": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 154
+              },
+              "sampleCount": 67333
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R17.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R18": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 111
+              },
+              "sampleCount": 47470
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R18.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R19": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 37
+              },
+              "sampleCount": 28451
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R19.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R20": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 88
+              },
+              "sampleCount": 42748
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R20.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R21": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 16
+              },
+              "sampleCount": 20248
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R21.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R22": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 185
+              },
+              "sampleCount": 103620
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R22.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R23": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 31
+              },
+              "sampleCount": 26175
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R23.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_R24": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 112
+              },
+              "sampleCount": 47574
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_R24.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_Z01": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 80
+              },
+              "sampleCount": 41071
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_Z01.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    },
+    "se_vysk_Z02": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 95
+              },
+              "sampleCount": 43836
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "se_vysk_Z02.wav",
+      "loop": 0,
+      "loopstr": "none",
+      "priority": 1.0,
+      "quality": 1,
+      "type": 1,
+      "uniq": "se_voice",
+      "volume": 0.1258925497531891
+    }
+  }
+}

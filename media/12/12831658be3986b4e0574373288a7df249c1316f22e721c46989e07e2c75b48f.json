@@ -1,0 +1,38 @@
+{
+  "param_confirm_preview": {
+    "Cancel": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_CANCEL"
+    },
+    "Preview": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_PREVIEW"
+    },
+    "Upload": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_UPLOAD"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_CANCEL",
+    "layout": [
+      "Upload",
+      "Preview",
+      "Cancel"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_MOVIE_RECORD_COMPLETED"
+  },
+  "param_confirm_upload": {
+    "Cancel": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_CANCEL"
+    },
+    "Preview": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_REPREVIEW"
+    },
+    "Upload": {
+      "noticeKey": "NoticeMsg__REPLAY_MOVIE_SL_UPLOAD"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_CANCEL",
+    "layout": [
+      "Upload",
+      "Preview",
+      "Cancel"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_MOVIE_PREVIEW_COMPLETED"
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "layout": {
+    "keyrepeat_1": 18,
+    "keyrepeat_2": 4,
+    "list": [
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -184
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -152
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -120
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -88
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -56
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": -24
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": 8
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": 40
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": 72
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -449,
+        "y": 104
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 704,
+        "x": -200,
+        "y": -382
+      },
+      {
+        "h": 32,
+        "size": 0.8,
+        "w": 1024,
+        "x": -311,
+        "y": -341
+      },
+      {
+        "h": 24,
+        "size": 0.6000000000000001,
+        "w": 1024,
+        "x": 137,
+        "y": 150
+      }
+    ],
+    "parts": [
+      {
+        "name": "static",
+        "parts": "bg",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "misc": "picture",
+        "name": "static",
+        "parts": "picture",
+        "x": -417,
+        "y": -348
+      },
+      {
+        "name": "static",
+        "parts": "red_line",
+        "x": -311,
+        "y": -354.0
+      },
+      {
+        "name": "static",
+        "parts": "waku_list",
+        "x": -497,
+        "y": -200
+      },
+      {
+        "name": "static",
+        "parts": "waku_speana",
+        "x": -497,
+        "y": 176
+      },
+      {
+        "name": "static",
+        "parts": "ch_name_fm",
+        "x": 280,
+        "y": -344
+      },
+      {
+        "ch": 0,
+        "misc": "ch1",
+        "name": "fm1",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -328
+      },
+      {
+        "ch": 1,
+        "misc": "ch2",
+        "name": "fm2",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -290
+      },
+      {
+        "ch": 2,
+        "misc": "ch3",
+        "name": "fm3",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -248
+      },
+      {
+        "ch": 3,
+        "misc": "ch4",
+        "name": "fm4",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -208
+      },
+      {
+        "name": "static",
+        "parts": "ch_name_adpcm_a",
+        "x": 280,
+        "y": -166
+      },
+      {
+        "ch": 4,
+        "misc": "ch1",
+        "name": "pcm1",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -150
+      },
+      {
+        "ch": 5,
+        "misc": "ch2",
+        "name": "pcm2",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -110
+      },
+      {
+        "ch": 6,
+        "misc": "ch3",
+        "name": "pcm3",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -70
+      },
+      {
+        "ch": 7,
+        "misc": "ch4",
+        "name": "pcm4",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": -30
+      },
+      {
+        "ch": 8,
+        "misc": "ch5",
+        "name": "pcm5",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 10
+      },
+      {
+        "ch": 9,
+        "misc": "ch6",
+        "name": "pcm6",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 50
+      },
+      {
+        "name": "static",
+        "parts": "ch_name_adpcm_b",
+        "x": 280,
+        "y": 91
+      },
+      {
+        "ch": 10,
+        "misc": "ch1",
+        "name": "pcm7",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 107
+      },
+      {
+        "name": "static",
+        "parts": "ch_name_psg",
+        "x": 280,
+        "y": 151
+      },
+      {
+        "ch": 11,
+        "misc": "ch1",
+        "name": "psg1",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 168
+      },
+      {
+        "ch": 12,
+        "misc": "ch2",
+        "name": "psg2",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 208
+      },
+      {
+        "ch": 13,
+        "misc": "ch3",
+        "name": "psg3",
+        "parts": "ch_gauge",
+        "status1": 0,
+        "status2": 1,
+        "x": 280,
+        "y": 248
+      },
+      {
+        "ch": 16,
+        "name": "mixL",
+        "parts": "waku_vol",
+        "status1": 2,
+        "x": -152,
+        "y": 172
+      },
+      {
+        "ch": 17,
+        "name": "mixR",
+        "parts": "waku_vol",
+        "status1": 2,
+        "x": -152,
+        "y": 244
+      },
+      {
+        "ch": 0,
+        "name": "eq1",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -473,
+        "y": 185
+      },
+      {
+        "ch": 1,
+        "name": "eq2",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -453,
+        "y": 185
+      },
+      {
+        "ch": 2,
+        "name": "eq3",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -433,
+        "y": 185
+      },
+      {
+        "ch": 3,
+        "name": "eq4",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -413,
+        "y": 185
+      },
+      {
+        "ch": 4,
+        "name": "eq5",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -393,
+        "y": 185
+      },
+      {
+        "ch": 5,
+        "name": "eq6",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -373,
+        "y": 185
+      },
+      {
+        "ch": 6,
+        "name": "eq7",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -353,
+        "y": 185
+      },
+      {
+        "ch": 7,
+        "name": "eq8",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -333,
+        "y": 185
+      },
+      {
+        "ch": 8,
+        "name": "eq9",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -313,
+        "y": 185
+      },
+      {
+        "ch": 9,
+        "name": "eq10",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -293,
+        "y": 185
+      },
+      {
+        "ch": 10,
+        "name": "eq11",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -273,
+        "y": 185
+      },
+      {
+        "ch": 11,
+        "name": "eq12",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -253,
+        "y": 185
+      },
+      {
+        "ch": 12,
+        "name": "eq13",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -233,
+        "y": 185
+      },
+      {
+        "ch": 13,
+        "name": "eq14",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -213,
+        "y": 185
+      },
+      {
+        "ch": 14,
+        "name": "eq15",
+        "parts": "speana_lv",
+        "status1": 17,
+        "x": -193,
+        "y": 185
+      },
+      {
+        "name": "btn_back",
+        "parts": "button_back",
+        "status1": 32,
+        "status2": 1,
+        "x": -462,
+        "y": -264
+      },
+      {
+        "name": "btn_next",
+        "parts": "button_foward",
+        "status1": 32,
+        "status2": 2,
+        "x": -418,
+        "y": -264
+      },
+      {
+        "name": "btn_play",
+        "parts": "button_play",
+        "status1": 32,
+        "status2": 3,
+        "x": -374,
+        "y": -264
+      },
+      {
+        "name": "btn_stop",
+        "parts": "button_stop",
+        "status1": 32,
+        "status2": 4,
+        "x": -330,
+        "y": -264
+      },
+      {
+        "name": "btn_loop",
+        "parts": "button_loop",
+        "status1": 32,
+        "status2": 5,
+        "x": -151,
+        "y": -264
+      },
+      {
+        "name": "btn_rnd",
+        "parts": "button_rnd",
+        "status1": 32,
+        "status2": 6,
+        "x": -98,
+        "y": -264
+      },
+      {
+        "name": "btn_list",
+        "parts": "button_list",
+        "status1": 32,
+        "status2": 8,
+        "x": -16,
+        "y": -264
+      },
+      {
+        "name": "btn_bgm",
+        "parts": "button_mask_bgm",
+        "status1": 32,
+        "status2": 10,
+        "x": 124,
+        "y": -264
+      },
+      {
+        "name": "btn_bgm",
+        "parts": "button_mask_arr",
+        "status1": 32,
+        "status2": 12,
+        "x": 184,
+        "y": -264
+      },
+      {
+        "name": "time1",
+        "parts": "time_digit",
+        "status1": 20,
+        "status2": 0,
+        "x": -282,
+        "y": -257
+      },
+      {
+        "name": "time2",
+        "parts": "time_digit",
+        "status1": 20,
+        "status2": 1,
+        "x": -266,
+        "y": -257
+      },
+      {
+        "name": "time3",
+        "parts": "time_digit",
+        "status1": 20,
+        "status2": 2,
+        "x": -239,
+        "y": -257
+      },
+      {
+        "name": "time4",
+        "parts": "time_digit",
+        "status1": 20,
+        "status2": 3,
+        "x": -224,
+        "y": -257
+      },
+      {
+        "name": "time5",
+        "parts": "time_digit",
+        "status1": 20,
+        "status2": 4,
+        "x": -253,
+        "y": -257
+      }
+    ]
+  },
+  "param": {
+    "ButtonGameList": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_GAMELISTBTN"
+    },
+    "ButtonMyList": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_MYLISTBTN"
+    },
+    "ButtonNext": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_NEXT"
+    },
+    "ButtonPlay": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_PLAY"
+    },
+    "ButtonPrev": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_PREV"
+    },
+    "ButtonRandom": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_RANDOM"
+    },
+    "ButtonSeq": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_SEQ"
+    },
+    "ButtonStop": {
+      "guideKey": "GuideBody__SOUNDMODE_BUTTON",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_STOP"
+    },
+    "MaskARR": {
+      "guideKey": "GuideBody__SOUNDMODE_MASK",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_MASK_ARR"
+    },
+    "MaskBGM": {
+      "guideKey": "GuideBody__SOUNDMODE_MASK",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_MASK_BGM"
+    },
+    "MaskSE": {
+      "guideKey": "GuideBody__SOUNDMODE_MASK",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_MASK_SE"
+    },
+    "SoundListGameList": {
+      "guideKey": "GuideBody__SOUNDMODE_GAMELIST",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_GAMELIST"
+    },
+    "SoundListMyList": {
+      "guideKey": "GuideBody__SOUNDMODE_MYLIST",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_MYLIST"
+    },
+    "SoundListNormal": {
+      "guideKey": "GuideBody__SOUNDMODE_LIST",
+      "msgKey": "MenuInfoMsg__SOUNDMODE_LIST"
+    }
+  },
+  "param_confirm_import": {
+    "Import": {
+      "noticeKey": "NoticeMsg__SOUNDMODE_SL_IMPORT_PLAYLIST"
+    },
+    "No": {
+      "noticeKey": "NoticeMsg__COMMON_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__COMMON_SL_YES"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_CANCEL",
+    "layout": [
+      "Import",
+      "Yes",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__SOUNDMODE_MAKESAVEDATA"
+  }
+}

@@ -1,0 +1,5772 @@
+{
+  "message": {
+    "": {
+      "eng": [
+        "「ポーズメニューに戻る」"
+      ],
+      "fra": [
+        "「ポーズメニューに戻る」"
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "「ポーズメニューに戻る」"
+      ],
+      "spa": [
+        "「ポーズメニューに戻る」"
+      ]
+    },
+    "NoticeMsg__AUTO_LOADING_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータをロードしています。\n \n本体の電源を切らないでください。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_PLAYLIST": {
+      "eng": [
+        "Saving playlist data..."
+      ],
+      "fra": [
+        "Sauvegarde des données de la liste d'écoute..."
+      ],
+      "ger": [
+        "Wiedergabelistendaten werden gespeichert ..."
+      ],
+      "ita": [
+        "Salvataggio dei dati della playlist..."
+      ],
+      "jpn": [
+        "プレイリストを作成しています。"
+      ],
+      "spa": [
+        "Guardando datos de la lista de reproducción..."
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_PLAYLIST_FAILED": {
+      "eng": [
+        "The playlist could not be saved."
+      ],
+      "fra": [
+        "Impossible de sauvegarder la liste d'écoute."
+      ],
+      "ger": [
+        "Die Wiedergabeliste konnte nicht gespeichert werden."
+      ],
+      "ita": [
+        "Impossibile salvare la playlist."
+      ],
+      "jpn": [
+        "プレイリストをセーブできませんでした。"
+      ],
+      "spa": [
+        "No se ha podido guardar la lista de reproducción."
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータをセーブしています。\n \n本体の電源を切らないでください。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_SYSTEMDATA_FAILED": {
+      "eng": [
+        "The settings could not be saved.\n \nAutosave will be turned off.\nIt can be re-enabled at any time \nvia the Options menu."
+      ],
+      "fra": [
+        "Impossible de sauvegarder les paramètres.\n \nLa sauvegarde automatique va être désactivée.\nElle peut être réactivée à tout moment\ndans le menu des Options."
+      ],
+      "ger": [
+        "Die Einstellungen konnten nicht gespeichert werden.\n \nDie automatische Speicherfunktion wird deaktiviert.\nDu kannst sie jederzeit\nim Optionsmenü wieder aktivieren."
+      ],
+      "ita": [
+        "Non è stato possibile salvare le impostazioni.\n \nL'Autosalvataggio sarà disabilitato.\nPotrà essere riabilitato in ogni momento\nnel menu Opzioni."
+      ],
+      "jpn": [
+        "セーブできませんでした。\n \nオートセーブ機能をOFFにします。"
+      ],
+      "spa": [
+        "No se ha podido guardar la configuración.\n \nLa función de guardado automático se desactivará.\nPuede ser restablecida en cualquier momento\na través del menú de opciones."
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_SYTEMDATA": {
+      "eng": [
+        "Saving...\n \nDo not turn off the power..."
+      ],
+      "fra": [
+        "Sauvegarde en cours...\n\nNe pas éteindre le système PlayStation®4."
+      ],
+      "ger": [
+        "Speichern ...\n \nBitte das PlayStation®4-System nicht ausschalten."
+      ],
+      "ita": [
+        "Salvataggio in corso...\n \nNon spegnere il sistema PlayStation®4."
+      ],
+      "jpn": [
+        "セーブしています。\n \n本体の電源を切らないでください。"
+      ],
+      "spa": [
+        "Guardando...\n \nNo apagues el sistema PlayStation®4."
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_SYTEMDATA_360": {
+      "eng": [
+        "Saving...\n \nDo not turn off the power..."
+      ],
+      "fra": [
+        "Sauvegarde en cours...\n\nN'éteignez pas votre console."
+      ],
+      "ger": [
+        "Speichern ...\n \nBitte die Konsole nicht ausschalten."
+      ],
+      "ita": [
+        "Salvataggio in corso...\n \nNon spegnere la console."
+      ],
+      "jpn": [
+        "セーブしています。\n \n本体の電源を切らないでください。"
+      ],
+      "spa": [
+        "Guardando...\n \nNo apagues la consola..."
+      ]
+    },
+    "NoticeMsg__AUTO_SAVING_SYTEMDATA_SRAM": {
+      "eng": [
+        "Saving the backup memory for your adventure thus far.\n \nPlease wait a moment..."
+      ],
+      "fra": [
+        "Sauvegarde de la progression de tes aventures en cours.\n \nPatienter un moment..."
+      ],
+      "ger": [
+        "Sicherheitskopie deiner bisherigen Abenteuer wird \ngespeichert.\n \nBitte warten ..."
+      ],
+      "ita": [
+        "Salvataggio dei progressi delle tue avventure.\n \nAttendere..."
+      ],
+      "jpn": [
+        "ここまでの冒険をバックアップメモリにセーブしています。\n \nしばらくお待ちください。"
+      ],
+      "spa": [
+        "Guardando una copia de seguridad de tu aventura hasta \nahora.\n \nEspera un momento... "
+      ]
+    },
+    "NoticeMsg__CHANGE_VERSION": {
+      "eng": [
+        "Change game module version?\nChanged after reset game.\n \nAll unsaved game progress will be lost."
+      ],
+      "fra": [
+        "Change game module version?\nChanged after reset game.\n \nAll unsaved game progress will be lost."
+      ],
+      "ger": [
+        "Change game module version?\nChanged after reset game.\n \nAll unsaved game progress will be lost."
+      ],
+      "ita": [
+        "Change game module version?\nChanged after reset game.\n \nAll unsaved game progress will be lost."
+      ],
+      "jpn": [
+        "ゲームモジュールのバージョンを切り替えます。\nバージョンを切り替えた後にリセットされます。\n \nプレイした内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "Change game module version?\nChanged after reset game.\n \nAll unsaved game progress will be lost."
+      ]
+    },
+    "NoticeMsg__COMMON_SL_NO": {
+      "eng": [
+        "No"
+      ],
+      "fra": [
+        "Non"
+      ],
+      "ger": [
+        "Nein"
+      ],
+      "ita": [
+        "No"
+      ],
+      "jpn": [
+        "いいえ"
+      ],
+      "spa": [
+        "No"
+      ]
+    },
+    "NoticeMsg__COMMON_SL_YES": {
+      "eng": [
+        "Yes"
+      ],
+      "fra": [
+        "Oui"
+      ],
+      "ger": [
+        "Ja"
+      ],
+      "ita": [
+        "Sì"
+      ],
+      "jpn": [
+        "はい"
+      ],
+      "spa": [
+        "Sí"
+      ]
+    },
+    "NoticeMsg__CONFIRM_APPLY_SETTING__BY_STATEDATA": {
+      "eng": [
+        "To continue the game with this save data,\ncurrent system settings must be changed.\n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "Do you want to change the current settings and continue?"
+      ],
+      "fra": [
+        "Pour continuer la partie avec ces données sauvegardées,\nvous devez changer les paramètres système actuel. \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "Changer les paramètres actuels et continuer ?"
+      ],
+      "ger": [
+        "Um das Spiel mit diesen Speicherdaten fortsetzen zu \nkönnen, müssen die derzeitigen Systemeinstellungen \ngeändert werden.\n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "Möchtest du die Einstellungen ändern und fortfahren?"
+      ],
+      "ita": [
+        "Per continuare le partita con questi dati di salvataggio, \ndevi cambiare le impostazioni di sistema attuali.\n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "Vuoi cambiarle e continuare?"
+      ],
+      "jpn": [
+        "読み込んだゲーム中断データの内容でゲームを再開するには、\n",
+        "現在のシステム設定を変更する必要があります。\n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "現在のシステム設定を変更して、ゲームを再開しますか？"
+      ],
+      "spa": [
+        "Para continuar la partida con estos datos guardados\nhay que cambiar las opciones actuales del sistema.\n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        " \n",
+        "¿Quieres cambiar las opciones actuales y continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_APPLY_SETTING__SET_CHANGE": {
+      "eng": [
+        "Changes made."
+      ],
+      "fra": [
+        "Changements terminés."
+      ],
+      "ger": [
+        "Änderungen vorgenommen."
+      ],
+      "ita": [
+        "Cambiamenti effettuati."
+      ],
+      "jpn": [
+        "変更あり"
+      ],
+      "spa": [
+        "Cambios realizados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_APPLY_SETTING__SET_SAME": {
+      "eng": [
+        "No changes made."
+      ],
+      "fra": [
+        "Aucun changement effectué."
+      ],
+      "ger": [
+        "Keine Änderungen vorgenommen."
+      ],
+      "ita": [
+        "Nessun cambiamento effettuato."
+      ],
+      "jpn": [
+        "変更なし"
+      ],
+      "spa": [
+        "No se han realizado cambios."
+      ]
+    },
+    "NoticeMsg__CONFIRM_BROKEN_SAVE_DATA": {
+      "eng": [
+        "Load failed. \nThe save data is corrupted."
+      ],
+      "fra": [
+        "Échec du chargement. \nLes données de sauvegarde sont corrompues."
+      ],
+      "ger": [
+        "Laden fehlgeschlagen. \nDie Speicherdaten sind fehlerhaft."
+      ],
+      "ita": [
+        "Caricamento fallito. \nI dati di salvataggio sono danneggiati."
+      ],
+      "jpn": [
+        "セーブデータが壊れているため、読み込みに失敗しました。"
+      ],
+      "spa": [
+        "Los datos de juego están dañados \ny no pueden cargarse."
+      ]
+    },
+    "NoticeMsg__CONFIRM_BROKEN_SAVE_DATA_ON_LOCAL_MODE_START": {
+      "eng": [
+        "Load failed.\n  \nThe save data is corrupted. To overwrite this data,\ncreate a new save from the in-game pause menu."
+      ],
+      "fra": [
+        "Échec du chargement.\n \nLes données de sauvegarde sont corrompues. Pour\nécraser ces données, veuillez créer une nouvelle\nsauvegarde depuis le menu de pause du jeu."
+      ],
+      "ger": [
+        "Laden fehlgeschlagen.\n \nDie Speicherdaten sind fehlerhaft.\nErstelle neue Speicherdaten im Pausenmenü,\num die fehlerhaften Daten zu überschreiben."
+      ],
+      "ita": [
+        "Caricamento non riuscito.\n \nI dati di salvataggio sono corrotti.\nPer sovrascrivere i dati, creare un nuovo salvataggio\ndal menu di pausa."
+      ],
+      "jpn": [
+        "セーブデータが破損しています。\n \n新規にセーブデータを作成するか、Xbox ダッシュボードから破損ファイルを削除して下さい。"
+      ],
+      "spa": [
+        "Error al cargar.\n \nLos datos guardados están dañados. Para sobrescribirlos,\ncrea nuevos datos guardados mientras juegas\ndesde el menú de pausa. "
+      ]
+    },
+    "NoticeMsg__CONFIRM_CHANGE_3D_DISPLAY_MODE": {
+      "eng": [
+        "This game supports 3D televisions. \n \nWould you like to play in 3D mode?"
+      ],
+      "fra": [
+        "Le jeu est compatible avec les télévisions 3D. \n \nVoulez-vous jouer en mode 3D ?"
+      ],
+      "ger": [
+        "Dieses Spiel unterstützt 3D-TV. \n \nMöchtest du im 3D-Modus spielen?"
+      ],
+      "ita": [
+        "Questo gioco è compatibile con i televisori 3D. \n \nVuoi giocare in modalità 3D?"
+      ],
+      "jpn": [
+        "本タイトルは3Dテレビ表示に対応しています。 \n \n映像信号を切り替えて3D表示モードにしますか?"
+      ],
+      "spa": [
+        "Este juego es compatible con televisores 3D.\n \n¿Te gustaría jugar en modo 3D?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_CHANGE_3D_MODE": {
+      "eng": [
+        "Would you like to play in 3D Mode?"
+      ],
+      "fra": [
+        "Passer en mode 3D ?"
+      ],
+      "ger": [
+        "Möchtest du im 3D-Modus spielen?"
+      ],
+      "ita": [
+        "Vuoi passare alla modalità 3D?"
+      ],
+      "jpn": [
+        "3D表示モードに切り替えますか?"
+      ],
+      "spa": [
+        "¿Quieres jugar en modo 3D?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_CLEAR_SRAM": {
+      "eng": [
+        "Are you sure you want to reset all play data?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir réinitialiser toutes les \ndonnées de jeu ?"
+      ],
+      "ger": [
+        "Möchtest du wirklich alle Spieldaten zurücksetzen?"
+      ],
+      "ita": [
+        "Sei sicuro di voler azzerare tutti i dati di gioco?"
+      ],
+      "jpn": [
+        "本当にプレイデータをリセットしてよろしいですか?"
+      ],
+      "spa": [
+        "¿Seguro que quieres restablecer todos los datos \ndel juego?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_COMPLETE_DELETE": {
+      "eng": [
+        "Save data deleted."
+      ],
+      "fra": [
+        "Les données de sauvegarde ont été effacées."
+      ],
+      "ger": [
+        "Speicherdaten wurden gelöscht."
+      ],
+      "ita": [
+        "Dati di salvataggio cancellati"
+      ],
+      "jpn": [
+        "セーブデータを削除しました。"
+      ],
+      "spa": [
+        "Datos guardados borrados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_COMPLETE_LOAD": {
+      "eng": [
+        "Save data loaded."
+      ],
+      "fra": [
+        "Chargement des données de sauvegarde réussi."
+      ],
+      "ger": [
+        "Speicherdaten wurden geladen."
+      ],
+      "ita": [
+        "Dati di salvataggio caricati"
+      ],
+      "jpn": [
+        "セーブデータをロードしました。"
+      ],
+      "spa": [
+        "Datos guardados cargados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_COMPLETE_SAVE": {
+      "eng": [
+        "Save data created."
+      ],
+      "fra": [
+        "Création des données de sauvegarde réussie."
+      ],
+      "ger": [
+        "Speicherdaten wurden erstellt."
+      ],
+      "ita": [
+        "Dati di salvataggio creati"
+      ],
+      "jpn": [
+        "セーブデータを作成しました。"
+      ],
+      "spa": [
+        "Datos guardados creados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_CREATED_SAVEDATA": {
+      "eng": [
+        "Save data created."
+      ],
+      "fra": [
+        "Création des données de sauvegarde réussie."
+      ],
+      "ger": [
+        "Speicherdaten wurden erstellt."
+      ],
+      "ita": [
+        "Dati di salvataggio creati"
+      ],
+      "jpn": [
+        "セーブデータを作成しました。"
+      ],
+      "spa": [
+        "Datos guardados creados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_DELETE_SAVEDATA_BECAUSE_OF_BROKEN": {
+      "eng": [
+        "The data is corrupt.\n \nWould you like to delete the corrupt data and \ncreate new save data for the Playlist?"
+      ],
+      "fra": [
+        "Les données sont corrompues.\n \nVoulez-vous effacer les données corrompues et \ncontinuer en sauvegardant ?"
+      ],
+      "ger": [
+        "Die Daten sind beschädigt.\n \nMöchtest du die beschädigten Daten löschen \nund mit dem Speichern fortfahren?"
+      ],
+      "ita": [
+        "I dati sono danneggiati.\n \nVuoi cancellare i dati danneggiati e continuare \nabilitando i salvataggi?"
+      ],
+      "jpn": [
+        "書き込み先に、破損したデータを検出しました。\n \n壊れているデータを削除してセーブを続けますか?"
+      ],
+      "spa": [
+        "Los datos están dañados.\n \n¿Quieres borrar los datos dañados y continuar \nguardando?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_DELETE_SAVEDATA_BECAUSE_OF_NOSPACE": {
+      "eng": [
+        "There is not enough space to save.\n \nDelete other save data and retry saving?"
+      ],
+      "fra": [
+        "Il n'y a pas assez d'espace libre pour sauvegarder.\n \nEffacer d'autres données sauvegardées et tenter de\nsauvegarder à nouveau ?"
+      ],
+      "ger": [
+        "Ungenügend Speicherplatz.\n \nAndere Speicherdaten löschen und erneut versuchen \nzu speichern?"
+      ],
+      "ita": [
+        "Spazio libero insufficiente per salvare.\n \nEliminare dei dati di salvataggio e riprovare?"
+      ],
+      "jpn": [
+        "空き容量が不足しています。\n \nデータを削除してリトライしますか？"
+      ],
+      "spa": [
+        "No hay suficiente espacio para guardar.\n \n¿Borrar otros datos guardados \ne intentar guardar de nuevo?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_EMU_SRAM_LOAD": {
+      "eng": [
+        "この項目は未使用です"
+      ],
+      "fra": [
+        "この項目は未使用です"
+      ],
+      "ger": [
+        "この項目は未使用です"
+      ],
+      "ita": [
+        "この項目は未使用です"
+      ],
+      "jpn": [
+        "この項目は未使用です。"
+      ],
+      "spa": [
+        "この項目は未使用です"
+      ]
+    },
+    "NoticeMsg__CONFIRM_GO_TO_PLAYSTATION_STORE": {
+      "eng": [
+        "You will be taken to the PlayStation®Store.\n \nContinue?"
+      ],
+      "fra": [
+        "Vous allez être dirigé vers PlayStation®Store.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Du wirst zum PlayStation®Store geleitet.\n \nWeiter?"
+      ],
+      "ita": [
+        "Sarai trasferito a PlayStation®Store.\n \nContinuare?"
+      ],
+      "jpn": [
+        "PlayStation®Storeにジャンプします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Irás a PlayStation®Store.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_GO_TO_PLAYSTATION_STORE_360": {
+      "eng": [
+        "Search for content on Xbox LIVE Marketplace.\n \nContinue?"
+      ],
+      "fra": [
+        "Vous allez être dirigé vers le Marché Xbox LIVE \npour chercher du contenu.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Du wirst zum Xbox LIVE-Marktplatz geleitet, \num nach Inhalten zu suchen.\n \nWeiter?"
+      ],
+      "ita": [
+        "Accesso al Marketplace Xbox LIVE \nper cercare i contenuti.\n \nContinuare?"
+      ],
+      "jpn": [
+        "マーケットプレイスにジャンプします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Visitarás el Bazar Xbox LIVE para buscar contenido.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_GO_TO_PLAYSTATION_STORE_TITLE": {
+      "eng": [
+        "You will be taken to the PlayStation®Store.\n \nContinue?"
+      ],
+      "fra": [
+        "Vous allez être dirigé vers PlayStation®Store.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Du wirst zum PlayStation®Store geleitet.\n \nWeiter?"
+      ],
+      "ita": [
+        "Sarai trasferito a PlayStation®Store.\n \nContinuare?"
+      ],
+      "jpn": [
+        "PlayStation®Storeの購入ページへジャンプします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Irás a PlayStation®Store.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_GO_TO_PLAYSTATION_STORE_TITLE_360": {
+      "eng": [
+        "You will be taken to the Xbox LIVE Marketplace.\n \nContinue?"
+      ],
+      "fra": [
+        "Vous allez être dirigé vers le Marché Xbox LIVE \npour chercher du contenu.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Du wirst zum Xbox LIVE-Marktplatz geleitet.\n \nWeiter?"
+      ],
+      "ita": [
+        "Sarai trasferito a Marketplace Xbox LIVE.\n \nContinuare?"
+      ],
+      "jpn": [
+        "マーケットプレイスの購入ページへジャンプします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Irás al Bazar Xbox LIVE.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_LOAD_FAILED": {
+      "eng": [
+        "Load failed."
+      ],
+      "fra": [
+        "Échec du chargement."
+      ],
+      "ger": [
+        "Laden fehlgeschlagen."
+      ],
+      "ita": [
+        "Caricamento non riuscito."
+      ],
+      "jpn": [
+        "ロードに失敗しました。"
+      ],
+      "spa": [
+        "Error al cargar."
+      ]
+    },
+    "NoticeMsg__CONFIRM_NOSPACE_STORAGE": {
+      "eng": [
+        "The storage device does not have enough free space.\n \nIncrease free space by deleting saved files \nor select another storage device with free space."
+      ],
+      "fra": [
+        "Il n'y a pas assez d'espace libre sur le périphérique \nde stockage.\n \nLibérez de l'espace en effaçant des données \nde sauvegarde ou sélectionnez un autre périphérique \nde stockage ayant assez d'espace libre."
+      ],
+      "ger": [
+        "Auf diesem Speichergerät ist nicht genügen \nfreier Speicherplatz vorhanden.\n \nSchaffe mehr Speicherplatz, \nindem du Speicherdateien löschst oder wähle \nein anderes Speichergerät mit freiem Speicherplatz."
+      ],
+      "ita": [
+        "Spazio libero insufficiente sulla periferica di \nmemorizzazione.\n \nElimina dei dati di salvataggio per creare spazio \no seleziona una periferica di memorizzazione \ncon spazio libero disponibile."
+      ],
+      "jpn": [
+        "ストレージ デバイスの空き容量が足りません。\n保存済みのファイルを削除して空き容量を増やすか、空き容量のあるストレージ デバイスに切り替えてください。"
+      ],
+      "spa": [
+        "No hay suficiente espacio libre en el dispositivo \nde almacenamiento. \n \nLibera espacio borrando archivos guardados \no selecciona otro dispositivo de almacenamiento \ncon espacio libre."
+      ]
+    },
+    "NoticeMsg__CONFIRM_NOT_ENOUGH_SPACE_FOR_SAVE": {
+      "eng": [
+        "Insufficient space on the selected storage device."
+      ],
+      "fra": [
+        "Espace insuffisant sur le périphérique de stockage\nsélectionné."
+      ],
+      "ger": [
+        "Ungenügend freier Speicher auf dem gewählten\nSpeichergerät."
+      ],
+      "ita": [
+        "Spazio insufficiente nella periferica di memorizzazione\nselezionata."
+      ],
+      "jpn": [
+        "選択されたストレージ機器の空き容量が不足しています。"
+      ],
+      "spa": [
+        "No hay espacio suficiente en el dispositivo de\nalmacenamiento seleccionado."
+      ]
+    },
+    "NoticeMsg__CONFIRM_NO_CREATE_SAVEDATA": {
+      "eng": [
+        "Save data creation was canceled.\nThe game will start without creating save data."
+      ],
+      "fra": [
+        "La création des données de sauvegarde a été annulée.\nLa partie va commencer sans créer de données \nde sauvegarde."
+      ],
+      "ger": [
+        "Das Erstellen von Speicherdaten wurde abgebrochen.\nDas Spiel beginnt, ohne Speicherdaten zu erstellen."
+      ],
+      "ita": [
+        "La creazione dei dati di salvataggio è stata annullata.\nLa partita comincerà senza creare dati di salvataggio."
+      ],
+      "jpn": [
+        "セーブデータの作成がキャンセルされました。\nセーブデータを作成せずにゲームを開始します。"
+      ],
+      "spa": [
+        "Se ha cancelado la creación de datos guardados.\nComenzarás a jugar sin crear datos guardados."
+      ]
+    },
+    "NoticeMsg__CONFIRM_NO_SAVEDATA": {
+      "eng": [
+        "No previous save data detected."
+      ],
+      "fra": [
+        "Aucune donnée de jeu détectée."
+      ],
+      "ger": [
+        "Es wurden keine vorherigen Spieldaten gefunden."
+      ],
+      "ita": [
+        "Non sono stati trovati dati di gioco."
+      ],
+      "jpn": [
+        "セーブデータがありません。"
+      ],
+      "spa": [
+        "No se han detectado datos de juego anteriores."
+      ]
+    },
+    "NoticeMsg__CONFIRM_NO_SELECT_PROFILE": {
+      "eng": [
+        "No gamer profile was selected. \nYou will not be able to post to the \nLeaderboards or save your progress."
+      ],
+      "fra": [
+        "Aucun profil du joueur n'a été sélectionné.\nVous ne pourrez ni sauvegarder votre progression\nni vous inscrire dans les classements. "
+      ],
+      "ger": [
+        "Es wurde kein Spielerprofil gewählt.\nDu wirst dich weder in Bestenlisten eintragen \nnoch deinen Fortschritt speichern können."
+      ],
+      "ita": [
+        "Nessun profilo giocatore selezionato.\nNon sarà possibile aggiornare le classifiche \no salvare i propri progressi."
+      ],
+      "jpn": [
+        "ゲーマー プロフィールが選択されませんでした。\n以降、データセーブやランキング登録は行いません。"
+      ],
+      "spa": [
+        "No has seleccionado ningún perfil de jugador.No podrás guardar tu progreso ni enviar datos a Marcadores. "
+      ]
+    },
+    "NoticeMsg__CONFIRM_NO_SELECT_STORAGE": {
+      "eng": [
+        "A storage device for saving game data has not been \nselected. \n \nData will not be saved."
+      ],
+      "fra": [
+        "Aucun périphérique de stockage \npour sauvegarder les données de jeu n'a \nété sélectionné.\n　\nLes données ne seront pas sauvegardées."
+      ],
+      "ger": [
+        "Es wurde kein Speichergerät zum Speichern \nvon Spieldaten gewählt.\n \nDaten werden nicht gespeichert."
+      ],
+      "ita": [
+        "Non è stata selezionata alcuna periferica di \nmemorizzazione per il salvataggio dei dati di gioco.\n \nI dati non saranno salvati."
+      ],
+      "jpn": [
+        "ゲームを保存するストレージ デバイスが選択されませんでした。\nデータセーブを行いません。"
+      ],
+      "spa": [
+        "No has seleccionado ningún dispositivo de \nalmacenamiento.\n \nNo se guardarán los datos."
+      ]
+    },
+    "NoticeMsg__CONFIRM_RETURN_TO_TITLE": {
+      "eng": [
+        "Returning to the Title Screen.\n \nContinue?"
+      ],
+      "fra": [
+        "Retour à l'écran de titre.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Du kehrst nun zum Titelbildschirm zurück.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Ritorno alla schermata del titolo.\n \nContinuare?"
+      ],
+      "jpn": [
+        "タイトル画面に戻ります。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Volverás a la pantalla del título.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_SAVE_FAILED": {
+      "eng": [
+        "Save failed."
+      ],
+      "fra": [
+        "Échec de la sauvegarde."
+      ],
+      "ger": [
+        "Speichern fehlgeschlagen."
+      ],
+      "ita": [
+        "Salvataggio non riuscito."
+      ],
+      "jpn": [
+        "セーブに失敗しました。"
+      ],
+      "spa": [
+        "Error al guardar."
+      ]
+    },
+    "NoticeMsg__CONFIRM_SAVE_NEW_SYSTEMSAVEDATA_ON_BOOT": {
+      "eng": [
+        "Failed to load system settings.\n \nCreate new system settings save data?"
+      ],
+      "fra": [
+        "Échec du chargement des paramètres du système.\n \nCréer de nouvelles données des paramètres du système ?"
+      ],
+      "ger": [
+        "Laden der Systemeinstellungen fehlgeschlagen.\n \nNeue Systemeinstellungs-Speicherdaten erstellen?"
+      ],
+      "ita": [
+        "Caricamento delle impostazioni di sistema non riuscito.\n \nVuoi creare dei nuovi dati di salvataggio delle \nimpostazioni di sistema?"
+      ],
+      "jpn": [
+        "システム設定を読み込めませんでした。\n \n新規にシステム設定を保存しますか？"
+      ],
+      "spa": [
+        "No se ha podido cargar la configuración del sistema.\n \n¿Crear nuevos datos guardados para la configuración \ndel sistema?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_SAVE_SYSTEMSAVEDATA_ON_BOOT": {
+      "eng": [
+        "Changes have been made to the system settings.\n \nSave the system settings?"
+      ],
+      "fra": [
+        "Des modifications ont été apportées aux paramètres \ndu système.\n \nSauvegarder les paramètres du système ?"
+      ],
+      "ger": [
+        "Die Systemeinstellungen wurden geändert.\n \nSystemeinstellungen speichern?"
+      ],
+      "ita": [
+        "Sono stati fatti dei cambiamenti alle impostazioni \ndi sistema.\n \nVuoi salvare le impostazioni di sistema?"
+      ],
+      "jpn": [
+        "システム設定に新しい情報が追加されました。\n \nシステム設定を保存しますか？"
+      ],
+      "spa": [
+        "Se han realizado cambios en la configuración del sistema.\n \n¿Guardar la configuración del sistema?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_STORAGE_ACCESS_FAILED": {
+      "eng": [
+        "The selected storage device cannot be used."
+      ],
+      "fra": [
+        "Impossible d'utiliser le périphérique de stockage sélectionné."
+      ],
+      "ger": [
+        "Das ausgewählte Speichergerät kann nicht verwendet werden."
+      ],
+      "ita": [
+        "Impossibile utilizzare la periferica selezionata."
+      ],
+      "jpn": [
+        "選択したストレージにアクセスできません。"
+      ],
+      "spa": [
+        "El dispositivo de almacenamiento seleccionado no puede utilizarse."
+      ]
+    },
+    "NoticeMsg__CONFIRM_STORAGE_OVERWRITE": {
+      "eng": [
+        "Previous game data detected on the selected\nstorage device.\n \nOverwrite with current game data?"
+      ],
+      "fra": [
+        "Des données de jeu précédentes ont été détectées\nsur le périphérique de stockage sélectionné.\n \nÉcraser avec les données de jeu actuelles ?"
+      ],
+      "ger": [
+        "Es existieren bereits vorherige Spieldaten auf dem\nausgewählten Speichergerät.\n \nDiese Spieldaten mit den derzeitigen überschreiben?"
+      ],
+      "ita": [
+        "Dati di gioco precedenti rilevati nella periferica di\nmemorizzazione selezionata.\n \nSovrascrivere con i dati di gioco attuali?"
+      ],
+      "jpn": [
+        "選択したストレージには既にデータがあります。\n現在のデータで上書きしますか？"
+      ],
+      "spa": [
+        "Se han detectado datos de juego anteriores en el\ndispositivo seleccionado.\n \n¿Sobrescribir con los datos de juego actuales?"
+      ]
+    },
+    "NoticeMsg__CONFIRM_UNJUST_REPLAY_SAVE_DATA_BY_OTHER_PLAYER": {
+      "eng": [
+        "This save data is from another user and cannot\nbe used. Please load another save or start\na new game."
+      ],
+      "fra": [
+        "Ces données ont été créées par un autre joueur\net ne peuvent être utilisées. Veuillez charger\nd’autres données de sauvegarde ou commencer\nune nouvelle partie."
+      ],
+      "ger": [
+        "Die Daten gehören einem anderen Benutzer und\nkönnen nicht geladen werden. Bitte lade andere\nSpeicherdaten oder beginne ein neues Spiel."
+      ],
+      "ita": [
+        "Questi dati salvati appartengo ad un altro utente\ne non possono essere utilizzati. Carica un altro\nsalvataggio o inizia una nuova partita."
+      ],
+      "jpn": [
+        "このリプレイデータは他のユーザーが作成したデータのため、\n使用する事ができません。"
+      ],
+      "spa": [
+        "Estos datos pertenecen a otro usuario y no\nse pueden utilizar. Carga otros datos guardados\no empieza una nueva partida."
+      ]
+    },
+    "NoticeMsg__CONFIRM_UNJUST_SUSPEND_SAVE_DATA_BY_OTHER_PLAYER": {
+      "eng": [
+        "This save data is from another user and cannot\nbe used. Please load another save or start\na new game."
+      ],
+      "fra": [
+        "Ces données ont été créées par un autre joueur\net ne peuvent être utilisées. Veuillez charger\nd’autres données de sauvegarde ou commencer\nune nouvelle partie."
+      ],
+      "ger": [
+        "Die Daten gehören einem anderen Benutzer und\nkönnen nicht geladen werden. Bitte lade andere\nSpeicherdaten oder beginne ein neues Spiel."
+      ],
+      "ita": [
+        "Questi dati salvati appartengo ad un altro utente\ne non possono essere utilizzati. Carica un altro\nsalvataggio o inizia una nuova partita."
+      ],
+      "jpn": [
+        "この中断データは他のユーザーが作成したデータのため、\n使用する事ができません。"
+      ],
+      "spa": [
+        "Estos datos pertenecen a otro usuario y no\nse pueden utilizar. Carga otros datos guardados\no empieza una nueva partida."
+      ]
+    },
+    "NoticeMsg__CONFIRM_UNJUST_SYSTEM_SAVE_DATA_BY_OTHER_PLAYER": {
+      "eng": [
+        "This save data is from another user and cannot\nbe used. Please load another save or start\na new game."
+      ],
+      "fra": [
+        "Ces données ont été créées par un autre joueur\net ne peuvent être utilisées. Veuillez charger\nd’autres données de sauvegarde ou commencer\nune nouvelle partie."
+      ],
+      "ger": [
+        "Die Daten gehören einem anderen Benutzer und\nkönnen nicht geladen werden. Bitte lade andere\nSpeicherdaten oder beginne ein neues Spiel."
+      ],
+      "ita": [
+        "Questi dati salvati appartengo ad un altro utente\ne non possono essere utilizzati. Carica un altro\nsalvataggio o inizia una nuova partita."
+      ],
+      "jpn": [
+        "このシステムセーブデータは他のユーザーが作成したデータのため、\n使用する事ができません。\n \nロードせずにゲームを開始します。"
+      ],
+      "spa": [
+        "Estos datos pertenecen a otro usuario y no\nse pueden utilizar. Carga otros datos guardados\no empieza una nueva partida."
+      ]
+    },
+    "NoticeMsg__CONFIRM_WRONG_CONTROLLER": {
+      "eng": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ],
+      "fra": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ],
+      "ger": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ],
+      "ita": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ],
+      "jpn": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ],
+      "spa": [
+        "このままゲームを開始した場合、実績は解除されません。\n実績を解除するには、タイトル画面に戻ってから、プレイするコントローラーでスタートし直して下さい。\n \nプレイを中止して、タイトル画面に戻りますか？"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_1": {
+      "eng": [
+        "1 button"
+      ],
+      "fra": [
+        "Bouton 1"
+      ],
+      "ger": [
+        "1-Knopf"
+      ],
+      "ita": [
+        "Pulsante 1"
+      ],
+      "jpn": [
+        "1ボタン"
+      ],
+      "spa": [
+        "botón 1"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_2": {
+      "eng": [
+        "2 button"
+      ],
+      "fra": [
+        "Bouton 2"
+      ],
+      "ger": [
+        "2-Knopf"
+      ],
+      "ita": [
+        "Pulsante 2"
+      ],
+      "jpn": [
+        "2ボタン"
+      ],
+      "spa": [
+        "botón 2"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_A": {
+      "eng": [
+        "A button"
+      ],
+      "fra": [
+        "Bouton A"
+      ],
+      "ger": [
+        "A-Taste"
+      ],
+      "ita": [
+        "Pulsante A"
+      ],
+      "jpn": [
+        "Aボタン"
+      ],
+      "spa": [
+        "botón A"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_B": {
+      "eng": [
+        "B button"
+      ],
+      "fra": [
+        "Bouton B"
+      ],
+      "ger": [
+        "B-Taste"
+      ],
+      "ita": [
+        "Pulsante B"
+      ],
+      "jpn": [
+        "Bボタン"
+      ],
+      "spa": [
+        "botón B"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_C": {
+      "eng": [
+        "C button"
+      ],
+      "fra": [
+        "Bouton C"
+      ],
+      "ger": [
+        "C-Taste"
+      ],
+      "ita": [
+        "Pulsante C"
+      ],
+      "jpn": [
+        "Cボタン"
+      ],
+      "spa": [
+        "botón C"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_COIN": {
+      "eng": [
+        " ",
+        98,
+        99,
+        100,
+        " button"
+      ],
+      "fra": [
+        "Bouton de  ",
+        98,
+        99,
+        100,
+        ""
+      ],
+      "ger": [
+        " ",
+        98,
+        99,
+        100,
+        " -Taste"
+      ],
+      "ita": [
+        " ",
+        98,
+        99,
+        100,
+        " "
+      ],
+      "jpn": [
+        " ",
+        98,
+        99,
+        100,
+        " ボタン"
+      ],
+      "spa": [
+        "Botón de  ",
+        98,
+        99,
+        100,
+        " "
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_X": {
+      "eng": [
+        "X button"
+      ],
+      "fra": [
+        "Bouton X"
+      ],
+      "ger": [
+        "X-Taste"
+      ],
+      "ita": [
+        "Pulsante X"
+      ],
+      "jpn": [
+        "Xボタン"
+      ],
+      "spa": [
+        "botón X"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_Y": {
+      "eng": [
+        "Y button"
+      ],
+      "fra": [
+        "Bouton Y"
+      ],
+      "ger": [
+        "Y-Taste"
+      ],
+      "ita": [
+        "Pulsante Y"
+      ],
+      "jpn": [
+        "Yボタン"
+      ],
+      "spa": [
+        "botón Y"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_Z": {
+      "eng": [
+        "Z button"
+      ],
+      "fra": [
+        "Bouton Z"
+      ],
+      "ger": [
+        "Z-Taste"
+      ],
+      "ita": [
+        "Pulsante Z"
+      ],
+      "jpn": [
+        "Zボタン"
+      ],
+      "spa": [
+        "botón Z"
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__NOT_SET": {
+      "eng": [
+        " %s 's %s is not assigned properly."
+      ],
+      "fra": [
+        "%s de %s n'a pas été correctement attribué."
+      ],
+      "ger": [
+        "%ss %s ist nicht richtig zugewiesen."
+      ],
+      "ita": [
+        "%s di '%s' non è impostato correttamente."
+      ],
+      "jpn": [
+        "PLAYER %sの%sが設定されていません。"
+      ],
+      "spa": [
+        "%s del %s no se ha asignado adecuadamente."
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__NOT_SET_FOR_LONG_BUTTON_STRING": {
+      "eng": [
+        " %s 's %s is not assigned properly."
+      ],
+      "fra": [
+        "%s de %s n'a pas été correctement\nattribué."
+      ],
+      "ger": [
+        "%ss %s ist nicht richtig zugewiesen."
+      ],
+      "ita": [
+        "%s di '%s' non è impostato correttamente."
+      ],
+      "jpn": [
+        "PLAYER %sの%sが設定されていません。"
+      ],
+      "spa": [
+        "%s del %s no se ha asignado\nadecuadamente."
+      ]
+    },
+    "NoticeMsg__CONTROLLER_SETTING__PLAYER": {
+      "eng": [
+        "%dP"
+      ],
+      "fra": [
+        "J%d"
+      ],
+      "ger": [
+        "SP%d"
+      ],
+      "ita": [
+        "G%d"
+      ],
+      "jpn": [
+        "%dP"
+      ],
+      "spa": [
+        "J%d"
+      ]
+    },
+    "NoticeMsg__DONE_EMU_SRAM_LOAD": {
+      "eng": [
+        "この項目は未使用です"
+      ],
+      "fra": [
+        "この項目は未使用です"
+      ],
+      "ger": [
+        "この項目は未使用です"
+      ],
+      "ita": [
+        "この項目は未使用です"
+      ],
+      "jpn": [
+        "この項目は未使用です。"
+      ],
+      "spa": [
+        "この項目は未使用です"
+      ]
+    },
+    "NoticeMsg__DUMMY_STRING": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__GAME_EXIT": {
+      "eng": [
+        "Quit the game and exit to the Main Menu.\n \nAll unsaved game progress will be lost. \nContinue?"
+      ],
+      "fra": [
+        "Vous allez quitter la partie et retourner au menu principal.\n \nToute progression non sauvegardée sera perdue.\nContinuer ?"
+      ],
+      "ger": [
+        "Das Spiel beenden und zum Hauptmenü zurückkehren.\n \nUngespeicherter Fortschritt geht verloren.\nFortfahren?"
+      ],
+      "ita": [
+        "Esci dalla partita e torna al menu principale.\n \nTutti i progressi di gioco non salvati andranno perduti.\nContinuare?"
+      ],
+      "jpn": [
+        "ゲームを終了してメインメニューに戻ります。\n \nプレイした内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "Abandonar partida y volver al menú principal.\n \nEl progreso que no hayas guardado se perderá.\n¿Continuar? "
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_CREATE_IV_SESSION": {
+      "eng": [
+        "The game will end and return you to the\nMatch Create Menu.\n \nAny invited players who are waiting will be released. \nContinue?"
+      ],
+      "fra": [
+        "Vous allez quitter la partie et retourner\n au menu de création de partie.\n \n Toutes les invitations à d'autres joueurs\n seront annulées.\n Continuer ? "
+      ],
+      "ger": [
+        "Das Spiel wird beendet und du\nwirst zum Menü Spiel erstellen\nzurückgeleitet.\n \nWartende eingeladene Spieler\nwerden entlassen. Fortfahren?"
+      ],
+      "ita": [
+        "Il gioco terminerà e tornerai al menu\n crea partita.\n \nTutti gli inviti ad altri giocatori saranno annullati.\nContinuare? "
+      ],
+      "jpn": [
+        "ゲームを終了してクリエイト マッチメニューに戻ります。\n \n招待したプレイヤーの参加待ちも中止されますがよろしいですか？"
+      ],
+      "spa": [
+        "La partida acabará y volverás al menú\nde Crear partida.\nLas invitaciones a los jugadores que\nestén a la espera serán canceladas. \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_CREATE_SESSION": {
+      "eng": [
+        "Your game will end and you will be returned to\nthe Create Match menu.\nYour search for other players will also end.\nIs this OK?"
+      ],
+      "fra": [
+        "Vous allez quitter la partie et retourner au menu\nde création de partie. Votre recherche de joueurs\nse terminera aussi. Voulez-vous continuer ?"
+      ],
+      "ger": [
+        "Das Spiel wird beendet und du wirst zum\nMenü Spiel erstellen zurückgeleitet.\nDie Suche nach anderen Spielern wird ebenfalls beendet.\nFortfahren?"
+      ],
+      "ita": [
+        "La partita terminerà e tornerai al\nmenu crea partita.\nInoltre, terminerà la ricerca di altri giocatori.\nContinuare?"
+      ],
+      "jpn": [
+        "ゲームを終了してクリエイト マッチメニューに戻ります。\n \nプレイヤー募集も中止されますがよろしいですか？"
+      ],
+      "spa": [
+        "La partida acabará y volverás al menú de\nCrear partida. También terminará\ntu búsqueda de jugadores. ¿Continuar?"
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_CUSTOM_SEARCH": {
+      "eng": [
+        "Your game will end and you will be returned to\nthe Custom Match menu. \nYour session search will also end.\nIs this OK?"
+      ],
+      "fra": [
+        "Vous allez quitter la partie et retourner au menu\nde partie personnalisée. Votre recherche de session\nse terminera aussi. Voulez-vous continuer ?"
+      ],
+      "ger": [
+        "Das Spiel wird beendet und du wirst zum\nMenü Benutzerdefiniertes Spiel zurückgeleitet.\nDie Suche nach einer Sitzung wird ebenfalls beendet.\nFortfahren?"
+      ],
+      "ita": [
+        "La partita terminerà e tornerai al\nmenu della partita personalizzata.\nInoltre, la tua sessione di ricerca verrà terminata.\nContinuare?"
+      ],
+      "jpn": [
+        "ゲームを終了してカスタム マッチのメニューに戻ります。\n \nセッション検索も中止されますがよろしいですか？"
+      ],
+      "spa": [
+        "La partida acabará y volverás al menú de\nPartida personalizada. También terminará\ntu búsqueda de partidas. ¿Continuar?"
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_LEADERBOARDS": {
+      "eng": [
+        "You will lose any results since the last save\nif you stop replay and return to the Leaderboards.\nDo you want to exit the replay?"
+      ],
+      "fra": [
+        "Vous perdrez tout résultat depuis la dernière\n sauvegarde si vous interrompez la\nrépétition et retournez aux classements.\nVoulez-vous quitter la répétition?"
+      ],
+      "ger": [
+        "Wenn du die Wiederholung anhältst und zu\n den Bestenlisten zurückkehrst, gehen sämtliche\n Ergebnisse seit dem letzten Speichern verloren.\n Möchtest du die Wiederholung verlassen?"
+      ],
+      "ita": [
+        "Se interrompi il Replay e torni alle Classifiche\n perderai tutti i progressi effettuati dopo\n l'ultimo salvataggio.\nVuoi terminare il replay?"
+      ],
+      "jpn": [
+        "リプレイを終了してランキング画面に戻ります。\n \nここまでの進行内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "Perderás los resultados desde la última vez que\n guardaste si detienes la repetición y vuelves a los\n marcadores.\n¿Quieres abandonar la repetición?"
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_PLAY_REPLAY": {
+      "eng": [
+        "Are you sure you want to stop the replay\nand return to the Replay Menu?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir arrêter la répétition\npour retourner au menu des répétitions ?"
+      ],
+      "ger": [
+        "Bist du sicher, dass du die Wiederholung anhalten\nund zum Wiederholungsmenü zurückkehren möchtest?"
+      ],
+      "ita": [
+        "Sei sicuro di voler interrompere il Replay\ne tornare al menu Replay?"
+      ],
+      "jpn": [
+        "リプレイの再生を終了してリプレイメニューに戻ります。\n \nここまでの進行内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres salir de la \ncaja de música y volver al menú principal? "
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_PLAY_REPLAY_RETURN_TO_MAIN_MENU": {
+      "eng": [
+        "Are you sure you want to stop the replay\nand return to the Main Menu?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir arrêter la répétition\net retourner au menu principal ?"
+      ],
+      "ger": [
+        "Bist du sicher, dass du die Wiederholung anhalten\nund zum Hauptmenü zurückkehren möchtest?"
+      ],
+      "ita": [
+        "Sei sicuro di voler interrompere il Replay\ne tornare al menu principale?"
+      ],
+      "jpn": [
+        "リプレイの再生を終了してメインメニューに戻ります。\n \nここまでの進行内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres detener la \nrepetición y volver al menú principal? "
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_SL_NO": {
+      "eng": [
+        "Return to the game"
+      ],
+      "fra": [
+        "Retour à la partie."
+      ],
+      "ger": [
+        "Zurück zum Spiel"
+      ],
+      "ita": [
+        "Torna alla partita."
+      ],
+      "jpn": [
+        "このままゲームを続ける"
+      ],
+      "spa": [
+        "Volver a la partida."
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_SL_SAVE_REPLAYDATA": {
+      "eng": [
+        "Save the current replay data and return to Main Menu"
+      ],
+      "fra": [
+        "Sauvegarder la répétition et retourner au menu principal."
+      ],
+      "ger": [
+        "Wiederholung speichern und zurück zum Hauptmenü."
+      ],
+      "ita": [
+        "Salva i dati Replay attuali e torna al menu principale."
+      ],
+      "jpn": [
+        "　リプレイデータを保存して終了"
+      ],
+      "spa": [
+        "Guardar la repetición y volver al menú principal."
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_SL_SAVE_STATEDATA": {
+      "eng": [
+        "Save the current status and return to Main Menu"
+      ],
+      "fra": [
+        "Sauvegarder le statut et retourner au menu principal."
+      ],
+      "ger": [
+        "Status speichern und zum Hauptmenü zurückkehren."
+      ],
+      "ita": [
+        "Salva lo stato attuale e torna al menu principale."
+      ],
+      "jpn": [
+        "　ゲーム中断データを保存して終了"
+      ],
+      "spa": [
+        "Guardar la partida y volver al menú principal."
+      ]
+    },
+    "NoticeMsg__GAME_EXIT_SL_YES": {
+      "eng": [
+        "Return to Main Menu"
+      ],
+      "fra": [
+        "Retour au menu principal."
+      ],
+      "ger": [
+        "Zurück zum Hauptmenü."
+      ],
+      "ita": [
+        "Torna al menu principale."
+      ],
+      "jpn": [
+        "メインメニューに戻る"
+      ],
+      "spa": [
+        "Volver al menú principal."
+      ]
+    },
+    "NoticeMsg__GAME_RESET": {
+      "eng": [
+        "Are you sure you want to reset the game?\n \nAll unsaved game progress will be lost."
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir redémarrer le jeu ?\n \nToute progression non sauvegardée sera perdue."
+      ],
+      "ger": [
+        "Das Spiel wird zurückgesetzt.\n \nDein Spielfortschritt geht verloren. Fortfahren?"
+      ],
+      "ita": [
+        "Sei sicuro di voler riavviare il gioco?\n \nTutti i progressi non salvati andranno perduti."
+      ],
+      "jpn": [
+        "ゲームをリセットします。\n \nプレイした内容は失われますがよろしいですか？"
+      ],
+      "spa": [
+        "¿Seguro que quieres reiniciar la partida?\n \nEl progreso que no hayas guardado se perderá. "
+      ]
+    },
+    "NoticeMsg__GAME_RESET_BECAUSE_OF_SETTING_CHANGE": {
+      "eng": [
+        "Are you sure you want to reset the game?\n \nAll unsaved game progress will be lost."
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir redémarrer le jeu ?\n \nToute progression non sauvegardée sera perdue."
+      ],
+      "ger": [
+        "Das Spiel wird zurückgesetzt.\n \nDein Spielfortschritt geht verloren. Fortfahren?"
+      ],
+      "ita": [
+        "Sei sicuro di voler riavviare il gioco?\n \nTutti i progressi non salvati andranno perduti."
+      ],
+      "jpn": [
+        "設定を変更するにはゲームをリセットする必要があります。\n \nプレイした内容は失われますが、設定を変更してゲームをリセットしてよろしいですか?"
+      ],
+      "spa": [
+        "¿Seguro que quieres reiniciar la partida?\n \nEl progreso que no hayas guardado se perderá. "
+      ]
+    },
+    "NoticeMsg__LEADERBOARD_NOT_SIGN_IN": {
+      "eng": [
+        "You will need to connect to PlayStation®Network\nto view the Leaderboards."
+      ],
+      "fra": [
+        "Vous devez vous connecter à PlayStation®Network\npour consulter les classements."
+      ],
+      "ger": [
+        "Um die Bestenlisten anzusehen,\nist eine Verbindung zu PlayStation®Network nötig."
+      ],
+      "ita": [
+        "Devi collegarti a PlayStation®Network\nper vedere le Classifiche."
+      ],
+      "jpn": [
+        "ランキングにアクセスするには、\nPlayStation®Network  へのサインインが必要です。"
+      ],
+      "spa": [
+        "Debes iniciar una sesión en PlayStation®Network\npara ver los Marcadores."
+      ]
+    },
+    "NoticeMsg__LEADERBOARD_NOT_SIGN_IN_360": {
+      "eng": [
+        "To access the Leaderboards, you must first sign in to \nXbox LIVE."
+      ],
+      "fra": [
+        "Pour accéder aux classements, \nvous devez d'abord vous connecter à Xbox LIVE."
+      ],
+      "ger": [
+        "Du musst bei Xbox LIVE angemeldet sein, \num Zugriff auf die Bestenlisten zu erhalten."
+      ],
+      "ita": [
+        "Per accedere alle classifiche, \ndevi essere connesso ad un profilo giocatore Xbox LIVE."
+      ],
+      "jpn": [
+        "ランキングにアクセスするには、\nXbox LIVE に接続する必要があります。"
+      ],
+      "spa": [
+        "Tienes que iniciar sesión en Xbox LIVE\npara acceder a Marcadores."
+      ]
+    },
+    "NoticeMsg__LETS_BUY": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_2": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_3": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_4": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_5": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_6": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LETS_BUY_7": {
+      "eng": [
+        "You cannot choose this in the trial game.\n \nUnlock the action-packed full version!"
+      ],
+      "fra": [
+        "Indisponible dans la version d'essai.\n \nDéverrouillez la version complète pleine d'action !"
+      ],
+      "ger": [
+        "Die Testversion enthält diese Funktion nicht.\nSchalte die actiongeladene Vollversion frei!"
+      ],
+      "ita": [
+        "Non puoi fare questa scelta nella versione di prova.\n \nSblocca la versione completa piena d'azione!"
+      ],
+      "jpn": [
+        "この項目は、お試し版では選択できません。"
+      ],
+      "spa": [
+        "No puedes elegir esto en la versión demo.\n \n¡Desbloquea la versión completa cargada de acción!"
+      ]
+    },
+    "NoticeMsg__LOCK_NOT_DELETE_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータがロックされています。\n \n削除するにはロックを解除してください。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__LOCK_NOT_OVERWRITE_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータがロックされています。\n \n上書きするにはロックを解除してください。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__LOGOUT_RESET": {
+      "eng": [
+        "Sign-in status changed. \nReturning to the Title Screen."
+      ],
+      "fra": [
+        "Le statut du profil du joueur a changé. \nRetour à l'écran de titre."
+      ],
+      "ger": [
+        "Der Status deines Spielerprofils hat sich verändert. \nDu kehrst nun zum Titelbildschirm zurück."
+      ],
+      "ita": [
+        "Lo stato del profilo giocatore è cambiato. \nRitorno alla schermata del titolo."
+      ],
+      "jpn": [
+        "サインインの状態に変更がありました。 \nタイトル画面に戻ります。"
+      ],
+      "spa": [
+        "El estado del perfil de jugador ha cambiado. \nVolverás a la pantalla del título."
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_NOT_PRIVILEGE": {
+      "eng": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ],
+      "fra": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ],
+      "ger": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ],
+      "ita": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ],
+      "jpn": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ],
+      "spa": [
+        "使用中のアカウントではマルチプレイはできません。"
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_NOT_PRIVILEGE_360": {
+      "eng": [
+        "Privilege restrictions prevent this gamer profile\nfrom being used to access Xbox LIVE."
+      ],
+      "fra": [
+        "Vous ne disposez pas des privilèges Xbox LIVE\nnécessaires pour pouvoir accéder à cette fonction. "
+      ],
+      "ger": [
+        "Dieses Spielerprofil verfügt nicht über die nötigen\nPrivilegien, um auf diese Funktion von Xbox LIVE\nzuzugreifen."
+      ],
+      "ita": [
+        "Non disponi dei privilegi necessari per accedere\na questa funzione su Xbox LIVE."
+      ],
+      "jpn": [
+        "使用中のゲーマー プロフィールでは、Xbox LIVE 機能へアクセスできません。"
+      ],
+      "spa": [
+        "Tu perfil de jugador no tiene los privilegios de Xbox LIVE\nnecesarios para acceder a esta función."
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_NOT_SIGN_IN": {
+      "eng": [
+        "You must be signed into \nPlayStation®Network to play the Network modes."
+      ],
+      "fra": [
+        "Pour jouer en Mode Réseau, vous devez\nêtre connecté à PlayStation®Network."
+      ],
+      "ger": [
+        "Du musst beim PlayStation®Network angemeldet sein,\num im Netzwerkmodus spielen zu können."
+      ],
+      "ita": [
+        "Devi accedere al PlayStation®Network\nper giocare la Modalità in rete."
+      ],
+      "jpn": [
+        "ネットワークモードをプレイするには、\nPlayStation®Network へのサインインが必要です。"
+      ],
+      "spa": [
+        "Tienes que estar conectado a\nPlayStation®Network para jugar al modo en red. "
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_NOT_SIGN_IN_360": {
+      "eng": [
+        "You will need to connect to Xbox LIVE\nto access any Xbox LIVE gameplay features."
+      ],
+      "fra": [
+        "Vous devez vous connecter à Xbox LIVE\npour accéder aux fonctionnalités Xbox LIVE."
+      ],
+      "ger": [
+        "Um auf Xbox LIVE-Spielfunktionen zuzugreifen\nist eine Verbindung zu Xbox LIVE nötig."
+      ],
+      "ita": [
+        "Devi connetterti a Xbox LIVE\nper accedere alle funzioni di Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVE のゲームプレイ機能にアクセスするには、 \nXbox LIVE に接続する必要があります。"
+      ],
+      "spa": [
+        "Debes iniciar una sesión en Xbox LIVE\npara acceder a los modos de juego en Xbox LIVE."
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_SIGN_OUT": {
+      "eng": [
+        "You have been signed out.\n \nYou cannot access Network Mode while signed out."
+      ],
+      "fra": [
+        "Vous avez été déconnecté.\n \nVous devez vous connecter pour accéder\nau mode Réseau."
+      ],
+      "ger": [
+        "Du wurdest abgemeldet.\n \nDu kannst nicht auf den Netzwerkmodus zugreifen,\nwenn du abgemeldet bist."
+      ],
+      "ita": [
+        "Sei stato disconnesso.\n \nNon puoi accedere alla Modalità in rete\nse non esegui l’accesso."
+      ],
+      "jpn": [
+        "サインアウトが検出されました。\n \nネットワークモードを終了します。"
+      ],
+      "spa": [
+        "Se ha cerrado la sesión.\n \nNo podrás acceder al modo en red\nmientras no inicies sesión."
+      ]
+    },
+    "NoticeMsg__MULTIPLAY_NETWORK_SIGN_OUT_360": {
+      "eng": [
+        "The connection to Xbox LIVE has been lost.\n \nYou will need to connect to Xbox LIVE\nto access any Xbox LIVE gameplay features."
+      ],
+      "fra": [
+        "Vous avez été déconnecté de Xbox LIVE.\n \nVous devez vous connecter à Xbox LIVE\npour accéder aux fonctionnalités Xbox LIVE."
+      ],
+      "ger": [
+        "Die Verbindung zu Xbox LIVE wurde getrennt.\n \nUm auf Xbox LIVE-Spielfunktionen zuzugreifen\nist eine Verbindung zu Xbox LIVE nötig."
+      ],
+      "ita": [
+        "Sei stato disconnesso da Xbox LIVE.\nDevi collegarti a Xbox LIVE\nper giocare su Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVEとの接続が切断されました。\n \nXbox LIVE のゲームプレイ機能にアクセスするには、 \nXbox LIVE に接続する必要があります。"
+      ],
+      "spa": [
+        "Se ha perdido la conexión a Xbox LIVE.\nDebes iniciar una sesión en Xbox LIVE\npara acceder a los modos de juego en Xbox LIVE."
+      ]
+    },
+    "NoticeMsg__NETWORK_ACCOUNT_ERROR__CHAT_RESTRICTION": {
+      "eng": [
+        "Chat is disabled on your PlayStation®Network  \naccount due to chat restrictions."
+      ],
+      "fra": [
+        "L'option chat de votre compte PlayStation®Network \na été désactivée en accord avec les restrictions \ndu contrôle parental."
+      ],
+      "ger": [
+        "Die Chat-Funktion für dein PlayStation®Network-Konto \nwurde aufgrund von Chat-Beschränkungen deaktiviert."
+      ],
+      "ita": [
+        "La chat è disabilitata sul tuo account \nPlayStation®Network a causa delle restrizioni chat."
+      ],
+      "jpn": [
+        "あなたのPlayStation®Networkのアカウントは、チャット制限が設定されているため、チャット機能を利用できません。"
+      ],
+      "spa": [
+        "El chat está desactivado en tu cuenta de \nPlayStation®Network debido a las restricciones \nde uso del chat."
+      ]
+    },
+    "NoticeMsg__NETWORK_ACCOUNT_ERROR__CONTENT_RATING": {
+      "eng": [
+        "Online service is disabled on your PlayStation®Network \naccount due to parental control restrictions."
+      ],
+      "fra": [
+        "Le service en ligne de votre compte PlayStation®Network \na été désactivé en accord avec les restrictions du \ncontrôle parental."
+      ],
+      "ger": [
+        "Der Online-Dienst für dein PlayStation®Network-Konto \nwurde aufgrund von Beschränkungen \nder Kindersicherung deaktiviert."
+      ],
+      "ita": [
+        "Il servizio online è disabilitato sul tuo account \nPlayStation®Network a causa delle restrizioni del \ncontrollo parentale."
+      ],
+      "jpn": [
+        "あなたのPlayStation®Networkのアカウントは、パレンタルロックが設定されているため、オンラインサービスを利用できません。"
+      ],
+      "spa": [
+        "El servicio en línea está desactivado en tu cuenta de \nPlayStation®Network debido a las restricciones de \ncontrol parental."
+      ]
+    },
+    "NoticeMsg__NETWORK_SIGN_OUT": {
+      "eng": [
+        "You have been signed out.\n \nYou cannot access the leaderboards or upload scores\n while signed out."
+      ],
+      "fra": [
+        "Vous avez été déconnecté.\n \nVous ne pouvez accéder aux classements ou enregistrer\nvos scores si vous n'êtes pas connecté."
+      ],
+      "ger": [
+        "Du wurdest abgemeldet.\n \nDu kannst nicht auf die Bestenlisten zugreifen oder\nPunkte hochladen solange du nicht angemeldet bist."
+      ],
+      "ita": [
+        "Sei stato disconnesso.\n \nNon puoi accedere alle Classifiche o caricare\ni tuoi punteggi se non esegui l'accesso."
+      ],
+      "jpn": [
+        "サインアウトが検出されました。\n \nサインアウト中はランキングの確認やハイスコアの登録を行うことができません。"
+      ],
+      "spa": [
+        "Has cerrado la sesión.\n \nNo puedes acceder a los marcadores o actualizar los resultados\nsin haber iniciado sesión."
+      ]
+    },
+    "NoticeMsg__NETWORK_SIGN_OUT_2": {
+      "eng": [
+        "You have been signed out.\n \nSign into PlayStation®Network and try again."
+      ],
+      "fra": [
+        "Vous avez été déconnecté.\n \nConnectez-vous à PlayStation®Network et réessayez."
+      ],
+      "ger": [
+        "Du wurdest abgemeldet.\n \nMelde dich beim PlayStation®Network an\nund versuche es erneut."
+      ],
+      "ita": [
+        "Sei stato disconnesso.\n \nEffettua di nuovo l'accesso a PlayStation®Network\ne riprova."
+      ],
+      "jpn": [
+        "サインアウトが検出されました。\n \nPlayStation®Network へのサインイン状態を、もう一度ご確認下さい。"
+      ],
+      "spa": [
+        "Has cerrado la sesión.\n \nInicia sesión en PlayStation®Network y vuelve\na intentarlo."
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_IV_SESSION": {
+      "eng": [
+        "A session will be created with these conditions \nand the player will be invited.\n \nContinue?"
+      ],
+      "fra": [
+        "Une session va être créée avec ces critères et le joueur \nva être invité.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Eine Sitzung mit diesen Bedingungen wird erstellt \nund der Spieler wird eingeladen.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Sarà creata una sessione di gioco con queste \nimpostazioni e il giocatore sarà invitato.\n \nContinuare?"
+      ],
+      "jpn": [
+        "この条件でセッションを作成し、相手プレイヤーを招待します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Se creará una partida con estas condiciones \ny se invitará al jugador.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_NO": {
+      "eng": [
+        "No"
+      ],
+      "fra": [
+        "Non"
+      ],
+      "ger": [
+        "Nein"
+      ],
+      "ita": [
+        "No"
+      ],
+      "jpn": [
+        "いいえ"
+      ],
+      "spa": [
+        "No"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_YES": {
+      "eng": [
+        "Yes"
+      ],
+      "fra": [
+        "Oui"
+      ],
+      "ger": [
+        "Ja"
+      ],
+      "ita": [
+        "Sì"
+      ],
+      "jpn": [
+        "はい"
+      ],
+      "spa": [
+        "Sí"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_YES_AND_PLAY": {
+      "eng": [
+        "Play while searching"
+      ],
+      "fra": [
+        "Jouer pendant la recherche"
+      ],
+      "ger": [
+        "Beim Spielen suchen"
+      ],
+      "ita": [
+        "Cerca mentre giochi"
+      ],
+      "jpn": [
+        "ゲームをプレイしながら募集する"
+      ],
+      "spa": [
+        "Jugar mientras buscas"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_MANY_SESSIONS__DEBUG": {
+      "eng": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ],
+      "fra": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ],
+      "ger": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ],
+      "ita": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ],
+      "jpn": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ],
+      "spa": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成します\n \nよろしいですか？"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_SESSION": {
+      "eng": [
+        "A session will be created with these conditions \nand other players will be sought.\n \nContinue?"
+      ],
+      "fra": [
+        "Une session va être créée avec ces critères \net la recherche d'autres joueurs va commencer.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Eine Sitzung mit diesen Bedingungen wird erstellt \nund andere Spieler werden gesucht.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Sarà creata una sessione di gioco con queste \nimpostazioni e verranno cercati altri giocatori.\n \nContinuare?"
+      ],
+      "jpn": [
+        "この条件でセッションを作成し、相手プレイヤーを募集します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Se creará una partida con estas condiciones y se \nbuscarán otros jugadores.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_SESSION_SL_NO": {
+      "eng": [
+        "No"
+      ],
+      "fra": [
+        "Non"
+      ],
+      "ger": [
+        "Nein"
+      ],
+      "ita": [
+        "No"
+      ],
+      "jpn": [
+        "いいえ"
+      ],
+      "spa": [
+        "No"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_SESSION_SL_YES": {
+      "eng": [
+        "Yes"
+      ],
+      "fra": [
+        "Oui"
+      ],
+      "ger": [
+        "Ja"
+      ],
+      "ita": [
+        "Sì"
+      ],
+      "jpn": [
+        "はい"
+      ],
+      "spa": [
+        "Sí"
+      ]
+    },
+    "NoticeMsg__NET_CONF_CREATE_SESSION_SL_YES_AND_PLAY": {
+      "eng": [
+        "Play while searching"
+      ],
+      "fra": [
+        "Jouer pendant la recherche"
+      ],
+      "ger": [
+        "Beim Spielen suchen"
+      ],
+      "ita": [
+        "Cerca mentre giochi"
+      ],
+      "jpn": [
+        "ゲームをプレイしながら募集する"
+      ],
+      "spa": [
+        "Jugar mientras buscas"
+      ]
+    },
+    "NoticeMsg__NET_CONF_JOIN_SESSION": {
+      "eng": [
+        "Join this session?"
+      ],
+      "fra": [
+        "Rejoindre cette session ?"
+      ],
+      "ger": [
+        "Dieser Sitzung beitreten?"
+      ],
+      "ita": [
+        "Partecipare a questa sessione di gioco?"
+      ],
+      "jpn": [
+        "このセッションに参加しますか？"
+      ],
+      "spa": [
+        "¿Unirte a esta partida?"
+      ]
+    },
+    "NoticeMsg__NET_CONF_SEARCH_SESSION": {
+      "eng": [
+        "Search for a session with these conditions?"
+      ],
+      "fra": [
+        "Chercher une session avec ces critères ?"
+      ],
+      "ger": [
+        "Mit diesen Bedingungen nach einer Sitzung suchen?"
+      ],
+      "ita": [
+        "Vuoi cercare delle sessioni di gioco con queste \nimpostazioni?"
+      ],
+      "jpn": [
+        "この条件でセッションを検索しますか？"
+      ],
+      "spa": [
+        "¿Buscar una partida con estas condiciones?"
+      ]
+    },
+    "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_NO": {
+      "eng": [
+        "No"
+      ],
+      "fra": [
+        "Non"
+      ],
+      "ger": [
+        "Nein"
+      ],
+      "ita": [
+        "No"
+      ],
+      "jpn": [
+        "いいえ"
+      ],
+      "spa": [
+        "No"
+      ]
+    },
+    "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_YES": {
+      "eng": [
+        "Begin Search"
+      ],
+      "fra": [
+        "Commencer la recherche"
+      ],
+      "ger": [
+        "Suche starten"
+      ],
+      "ita": [
+        "Inizia Ricerca"
+      ],
+      "jpn": [
+        "検索開始"
+      ],
+      "spa": [
+        "Comenzar a buscar"
+      ]
+    },
+    "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_YES_AND_PLAY": {
+      "eng": [
+        "Play while searching"
+      ],
+      "fra": [
+        "Recherche pendant la partie"
+      ],
+      "ger": [
+        "Beim Spielen suchen"
+      ],
+      "ita": [
+        "Cerca mentre giochi"
+      ],
+      "jpn": [
+        "ゲームをプレイしながら検索する"
+      ],
+      "spa": [
+        "Buscar mientras juegas"
+      ]
+    },
+    "NoticeMsg__NET_CONF_WAITINGPLAY_BREAK": {
+      "eng": [
+        "This session will begin automatically once matched.\n \nContinue?"
+      ],
+      "fra": [
+        "Cette session commencera automatiquement\nune fois la mise en relation réussie.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Diese Sitzung beginnt automatisch, wenn ein\nSpieler gefunden wurde.\n \nWeiter?"
+      ],
+      "ita": [
+        "La sessione comincerà appena si trova\nun giocatore.\n \nContinuare?"
+      ],
+      "jpn": [
+        "このプレイはマッチング成立時に自動的に終了いたします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "La sesión comenzará automáticamente tras\nencontrar a un jugador.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__NET_CONF_WAITINGPLAY_BREAK_360": {
+      "eng": [
+        "Your play session will be automatically ended\nonce a successful match is made. Is this OK? "
+      ],
+      "fra": [
+        "Votre session de jeu prendra fin automatiquement\nlorsqu'une partie sera trouvée. OK ?"
+      ],
+      "ger": [
+        "Deine Spielsitzung wird automatisch beendet, sobald ein\nSpiel gefunden wurde. OK?"
+      ],
+      "ita": [
+        "La tua sessione terminerà automaticamente\nquando troverai una partita. Sei d'accordo? "
+      ],
+      "jpn": [
+        "このプレイはマッチメイキング成立時に自動的に終了いたします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Tu sesión de juego finalizará automáticamente\nuna vez encuentres una partida. ¿De acuerdo? "
+      ]
+    },
+    "NoticeMsg__NET_ERR_DISCONNECT": {
+      "eng": [
+        "Communication error.\n \nEnding network play."
+      ],
+      "fra": [
+        "Erreur de communication.\n \nFin du jeu en ligne."
+      ],
+      "ger": [
+        "Verbindungsfehler.\n \nNetzwerkspiel wird beendet."
+      ],
+      "ita": [
+        "Errore di comunicazione.\n \nFine della partita in rete."
+      ],
+      "jpn": [
+        "通信エラーが発生しました。\n \nネットワークプレイを終了します。"
+      ],
+      "spa": [
+        "Error de comunicación.\n \nTerminando la partida en red."
+      ]
+    },
+    "NoticeMsg__NET_ERR_DISCONNECT_360": {
+      "eng": [
+        "Communication error.\nThis game session is no longer available."
+      ],
+      "fra": [
+        "Erreur de communication.\n \nFin du jeu sur Xbox LIVE."
+      ],
+      "ger": [
+        "Verbindungsfehler.\n \nXbox LIVE-Spiel wird beendet."
+      ],
+      "ita": [
+        "Errore di comunicazione.\n \nFine della partita su Xbox LIVE."
+      ],
+      "jpn": [
+        "通信エラーが発生しました。\n \nXbox LIVE プレイを終了します。"
+      ],
+      "spa": [
+        "Error de comunicación.\n \nTerminando la partida en Xbox LIVE."
+      ]
+    },
+    "NoticeMsg__NET_ERR_DISCRIPTION_CABLE_ERROR": {
+      "eng": [
+        "Please check the LAN cable."
+      ],
+      "fra": [
+        "Veuillez vérifier le câble Ethernet."
+      ],
+      "ger": [
+        "Bitte das Ethernet-Kabel überprüfen."
+      ],
+      "ita": [
+        "Controlla il cavo Ethernet."
+      ],
+      "jpn": [
+        "LAN ケーブルを確認して下さい。"
+      ],
+      "spa": [
+        "Por favor, comprueba el Cable de conexión Ethernet."
+      ]
+    },
+    "NoticeMsg__NET_ERR_DISCRIPTION_OPONENT_DISCONNECT": {
+      "eng": [
+        "Your connection with the other player has been lost."
+      ],
+      "fra": [
+        "La connexion avec l'autre joueur a été interrompue."
+      ],
+      "ger": [
+        "Die Verbindung zu den anderen Spielern wurde \nunterbrochen."
+      ],
+      "ita": [
+        "Hai perso la connessione con l'altro giocatore."
+      ],
+      "jpn": [
+        "相手プレイヤーとのコネクションが切断されました。"
+      ],
+      "spa": [
+        "Se ha perdido la conexión con el otro jugador."
+      ]
+    },
+    "NoticeMsg__NET_ERR_NOHIT": {
+      "eng": [
+        "No players were found.\n \nSearch again?"
+      ],
+      "fra": [
+        "Aucun joueur trouvé.\n \nRelancer la recherche ?"
+      ],
+      "ger": [
+        "Es wurden keine Spieler gefunden.\n \nErneut suchen?"
+      ],
+      "ita": [
+        "Nessun giocatore trovato.\n \nRiprovare la ricerca?"
+      ],
+      "jpn": [
+        "プレイヤーが見つかりませんでした。\n \nもう一度検索しますか？"
+      ],
+      "spa": [
+        "No se han encontrado jugadores.\n \n¿Buscar de nuevo?"
+      ]
+    },
+    "NoticeMsg__NET_ERR_SESSION_JOINING": {
+      "eng": [
+        "Failed to join session."
+      ],
+      "fra": [
+        "Échec de connexion à la session."
+      ],
+      "ger": [
+        "Beitritt der Sitzung fehlgeschlagen."
+      ],
+      "ita": [
+        "Connessione alla sessione di gioco non riuscita."
+      ],
+      "jpn": [
+        "セッションに参加できませんでした。"
+      ],
+      "spa": [
+        "No te has podido unir a la partida."
+      ]
+    },
+    "NoticeMsg__NET_ERR_SESSION_SEARCHING": {
+      "eng": [
+        "No sessions matching your conditions were found."
+      ],
+      "fra": [
+        "Aucune session ne correspond à vos critères."
+      ],
+      "ger": [
+        "Es wurde keine Sitzung gefunden, die deinen \nBedingungen entspricht."
+      ],
+      "ita": [
+        "Non è stata trovata alcuna sessione con le impostazioni \nscelte."
+      ],
+      "jpn": [
+        "条件にマッチするセッションは見つかりませんでした。"
+      ],
+      "spa": [
+        "No se han encontrado partidas con tus condiciones."
+      ]
+    },
+    "NoticeMsg__NET_ERR_SESSION_SEARCHING_SL_BACK": {
+      "eng": [
+        "「検索条件を再設定する」"
+      ],
+      "fra": [
+        "「検索条件を再設定する」"
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "「検索条件を再設定する」"
+      ],
+      "spa": [
+        "「検索条件を再設定する」"
+      ]
+    },
+    "NoticeMsg__NET_ERR_SESSION_SEARCHING_SL_RETRY": {
+      "eng": [
+        "「再検索する」"
+      ],
+      "fra": [
+        "「再検索する」"
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "「再検索する」"
+      ],
+      "spa": [
+        "「再検索する」"
+      ]
+    },
+    "NoticeMsg__NET_SEQ_CONNECTION_FAILURE": {
+      "eng": [
+        "You may have been signed out of PlayStation®Network."
+      ],
+      "fra": [
+        "Vous avez été déconnecté de PlayStation®Network."
+      ],
+      "ger": [
+        "Du wurdest vom PlayStation®Network\nabgemeldet."
+      ],
+      "ita": [
+        "Potresti essere stato disconnesso da\nPlayStation®Network."
+      ],
+      "jpn": [
+        "PlayStation®Network からサインアウトしているおそれがあります。"
+      ],
+      "spa": [
+        "Puede que te hayas\ndesconectado de PlayStation®Network. "
+      ]
+    },
+    "NoticeMsg__NET_SEQ_CONNECTION_FAILURE_360": {
+      "eng": [
+        "The connection to Xbox LIVE may have been interrupted. "
+      ],
+      "fra": [
+        "La connexion à Xbox LIVE a peut-être été interrompue."
+      ],
+      "ger": [
+        "Die Verbindung zu Xbox LIVE wurde womöglich unterbrochen."
+      ],
+      "ita": [
+        "La connessione a Xbox LIVE potrebbe essere stata interrotta."
+      ],
+      "jpn": [
+        "Xbox LIVEとの接続が切断されているおそれがあります。"
+      ],
+      "spa": [
+        "La conexión a Xbox LIVE podría haberse interrumpido."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_CREATE_MANY_SESSIONS__DEBUG": {
+      "eng": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ],
+      "fra": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ],
+      "ger": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ],
+      "ita": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ],
+      "jpn": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ],
+      "spa": [
+        "デバッグ用にセッションを",
+        0,
+        "個作成しました\n \nこのダイアログを閉じると作成したセッションを終了します"
+      ]
+    },
+    "NoticeMsg__NET_SEQ_FRIEND_JOINED": {
+      "eng": [
+        "The invited player has joined.\n \nThe session will begin."
+      ],
+      "fra": [
+        "L'invité a rejoint la partie.\n \nLa session va commencer."
+      ],
+      "ger": [
+        "Der eingeladene Spieler ist beigetreten. \n \nSitzung wird gestartet."
+      ],
+      "ita": [
+        "Il giocatore invitato si è unito alla sessione.\n \nAvvio di questa sessione di gioco."
+      ],
+      "jpn": [
+        "招待したプレイヤーが参加しました。\n \nセッションを開始します。"
+      ],
+      "spa": [
+        "El jugador invitado se ha unido.\n \nLa partida comenzará."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_INVITE_MAX_OVER": {
+      "eng": [
+        "The session is no longer available."
+      ],
+      "fra": [
+        "Cette session n'est plus disponible."
+      ],
+      "ger": [
+        "Die Sitzung ist nicht mehr verfügbar."
+      ],
+      "ita": [
+        "La sessione non è più disponibile."
+      ],
+      "jpn": [
+        "このセッションには参加できません。"
+      ],
+      "spa": [
+        "Esta sesión ya no está disponible."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_INVITE_MAX_OVER_360": {
+      "eng": [
+        "This Xbox LIVE game session is full."
+      ],
+      "fra": [
+        "Cette session Xbox LIVE est pleine."
+      ],
+      "ger": [
+        "Diese Xbox LIVE-Sitzung ist voll belegt."
+      ],
+      "ita": [
+        "Questa sessione Xbox LIVE è piena."
+      ],
+      "jpn": [
+        "このゲームの Xbox LIVE 参加枠はすでにいっぱいです。"
+      ],
+      "spa": [
+        "Esta partida de Xbox LIVE está llena."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_INVITE_SEARCHED": {
+      "eng": [
+        "The invited session was found.\n \nNetwork play will begin."
+      ],
+      "fra": [
+        "La session d'invité a été trouvée.\n \nLe jeu en ligne va commencer."
+      ],
+      "ger": [
+        "Die Einladungssitzung wurde gefunden.\n \nNetzwerkspiel wird gestartet."
+      ],
+      "ita": [
+        "È stata trovata la sessione ad invito.\n \nAvvio della partita in rete."
+      ],
+      "jpn": [
+        "招待されたセッションが見つかりました。\n \nネットワークプレイを開始します。"
+      ],
+      "spa": [
+        "Se ha encontrado la partida por invitación...\n \nLa partida en red comenzará."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_INVITE_SEARCHED_360": {
+      "eng": [
+        "The invited session was found.\n \nXbox LIVE play will begin."
+      ],
+      "fra": [
+        "La session d'invité a été trouvée.\n \nLe jeu sur Xbox LIVE va commencer."
+      ],
+      "ger": [
+        "Die Einladungssitzung wurde gefunden.\n \nXbox LIVE-Spiel wird gestartet."
+      ],
+      "ita": [
+        "È stata trovata la sessione ad invito.\n \nAvvio della partita su Xbox LIVE."
+      ],
+      "jpn": [
+        "招待されたセッションが見つかりました。\n \nXbox LIVE プレイを開始します。"
+      ],
+      "spa": [
+        "Se ha encontrado la partida por invitación.\n \nLa partida en Xbox LIVE comenzará."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_INVITE_SEARCHING": {
+      "eng": [
+        "Searching for the invited session...\n \nPress ",
+        25,
+        " to cancel."
+      ],
+      "fra": [
+        "Recherche de la session d'invitation...\n \nAppuyez sur ",
+        25,
+        " pour annuler."
+      ],
+      "ger": [
+        "Nach Einladungssitzung suchen...\n \nDrücke ",
+        25,
+        ", um abzubrechen."
+      ],
+      "ita": [
+        "Ricerca sessione ad invito...\n \nPremi ",
+        25,
+        " per annullare."
+      ],
+      "jpn": [
+        "招待されたセッションを探しています……\n \n中断したい場合は",
+        25,
+        "ボタンを押してください。"
+      ],
+      "spa": [
+        "Buscando la partida por invitación...\n \nPulsa ",
+        25,
+        " para cancelar."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_MATCH_PLAY_EXIT": {
+      "eng": [
+        "Ending network play.\n \nContinue?"
+      ],
+      "fra": [
+        "Terminer le jeu en ligne.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Netzwerkspiel beenden.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Fine partita in rete.\n \nContinuare?"
+      ],
+      "jpn": [
+        "ネットワークプレイを終了します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Terminando la partida en red.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__NET_SEQ_MATCH_PLAY_EXIT_360": {
+      "eng": [
+        "Are you sure you want to\nend your Xbox LIVE session?"
+      ],
+      "fra": [
+        "Fin du jeu sur Xbox LIVE.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Xbox LIVE-Spiel beenden.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Fine partita su Xbox LIVE.\n \nContinuare?"
+      ],
+      "jpn": [
+        "Xbox LIVE プレイを終了します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Terminar la partida en Xbox LIVE.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__NET_SEQ_PARTNER_SEARCHED": {
+      "eng": [
+        "Players found.\n \nStarting network play."
+      ],
+      "fra": [
+        "Joueurs trouvés.\n \nDébut du jeu en ligne."
+      ],
+      "ger": [
+        "Spieler gefunden.\n \nNetzwerkspiel wird gestartet."
+      ],
+      "ita": [
+        "Giocatori trovati.\n \nAvvio partita in rete."
+      ],
+      "jpn": [
+        "プレイヤーが見つかりました。\n \n ネットワークプレイをスタートします。"
+      ],
+      "spa": [
+        "Se han encontrado jugadores.\n \nComenzando la partida en red."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_PARTNER_SEARCHED_360": {
+      "eng": [
+        "Players found.\n \nStarting Xbox LIVE play."
+      ],
+      "fra": [
+        "Joueurs trouvés.\n \nDébut du jeu sur Xbox LIVE."
+      ],
+      "ger": [
+        "Spieler gefunden.\n \nXbox LIVE-Spiel wird gestartet."
+      ],
+      "ita": [
+        "Giocatori trovati.\n \nAvvio partita su Xbox LIVE."
+      ],
+      "jpn": [
+        "プレイヤーが見つかりました。\n \n Xbox LIVE プレイをスタートします。"
+      ],
+      "spa": [
+        "Se han encontrado jugadores.\n \nComenzando la partida en Xbox LIVE."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_PARTNER_SEARCHING": {
+      "eng": [
+        "Searching for players.\n \nPress ",
+        25,
+        " to cancel."
+      ],
+      "fra": [
+        "Recherche de joueurs.\n \n Appuyez sur ",
+        25,
+        " pour annuler."
+      ],
+      "ger": [
+        "Nach Spielern suchen.\n \nDrücke ",
+        25,
+        " um abzubrechen."
+      ],
+      "ita": [
+        "Ricerca giocatori.\n \nPremi ",
+        25,
+        " per annullare."
+      ],
+      "jpn": [
+        "プレイヤーをサーチしています。\n \n中断する時は",
+        25,
+        "ボタンを押してください。"
+      ],
+      "spa": [
+        "Buscando jugadores.\n \nPulsa ",
+        25,
+        " para cancelar."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_PLAYER_JOINED": {
+      "eng": [
+        "Another player has joined.\n \nThe session will begin."
+      ],
+      "fra": [
+        "Un autre joueur a rejoint la partie.\n \nLa session va commencer."
+      ],
+      "ger": [
+        "Ein weiterer Spieler ist beigetreten.\n \nSitzung wird gestartet."
+      ],
+      "ita": [
+        "Si è aggiunto un altro giocatore.\n \nLa sessione di gioco avrà inizio."
+      ],
+      "jpn": [
+        "相手プレイヤーが参加しました。\n \nセッションを開始します。"
+      ],
+      "spa": [
+        "Se ha unido otro jugador.\n \nComenzará la partida."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_END": {
+      "eng": [
+        "The session has been ended."
+      ],
+      "fra": [
+        "La session a été fermée."
+      ],
+      "ger": [
+        "Die Sitzung wurde beendet."
+      ],
+      "ita": [
+        "La sessione di gioco è stata chiusa."
+      ],
+      "jpn": [
+        "セッションを終了しました。"
+      ],
+      "spa": [
+        "La partida ha finalizado."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_ENDED": {
+      "eng": [
+        "The other player has ended network play.\n \nThe session will be ended."
+      ],
+      "fra": [
+        "L'autre joueur a terminé le jeu en ligne.\n \nLa session va se fermer."
+      ],
+      "ger": [
+        "Der andere Spieler hat das Netzwerkspiel beendet.\n \nDie Sitzung wird beendet."
+      ],
+      "ita": [
+        "L'altro giocatore ha chiuso la partita in rete.\n \nLa sessione di gioco verrà chiusa."
+      ],
+      "jpn": [
+        "相手プレイヤーがネットワークプレイの終了を実行しました。\n \nセッションを終了します。"
+      ],
+      "spa": [
+        "El otro jugador ha finalizado la partida en red.\n \nLa partida finalizará."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_ENDED_360": {
+      "eng": [
+        "The other player has ended Xbox LIVE play.\n \nThe session will be ended."
+      ],
+      "fra": [
+        "L'autre joueur a terminé le jeu sur Xbox LIVE.\n \nLa session va se fermer."
+      ],
+      "ger": [
+        "Der andere Spieler hat das Xbox LIVE-Spiel beendet.\n \nDie Sitzung wird beendet."
+      ],
+      "ita": [
+        "L'altro giocatore ha terminato la partita su Xbox LIVE.\n \nLa sessione di gioco verrà chiusa."
+      ],
+      "jpn": [
+        "相手プレイヤーがXbox LIVE プレイの終了を実行しました。\n \nセッションを終了します。"
+      ],
+      "spa": [
+        "El otro jugador ha finalizado la partida en Xbox LIVE.\n \nLa partida finalizará."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_JOINING": {
+      "eng": [
+        "Joining session...\n \nPlease wait."
+      ],
+      "fra": [
+        "Connexion à la session...\n \nVeuillez patienter."
+      ],
+      "ger": [
+        "Sitzung beitreten...\n \nBitte warten."
+      ],
+      "ita": [
+        "Connessione alla sessione di gioco...\n \nAttendere..."
+      ],
+      "jpn": [
+        "セッションに参加しています……\n \nしばらくお待ちください。"
+      ],
+      "spa": [
+        "Uniéndote a la partida...\n \nEspera, por favor."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_SEARCHED": {
+      "eng": [
+        "Sessions matching your conditions were found.\n \nDisplaying Session List."
+      ],
+      "fra": [
+        "Des sessions correspondant à vos critères ont été \ntrouvées.\n \nLa liste de session va s'afficher."
+      ],
+      "ger": [
+        "Es wurden Sitzungen gefunden, die deinen \nBedingungen entsprechen.\n \nSitzungsliste wird angezeigt."
+      ],
+      "ita": [
+        "Sono state trovate delle sessioni di gioco con le \nimpostazioni scelte.\n \nVisualizzazione Lista di sessioni."
+      ],
+      "jpn": [
+        "条件にマッチするセッションが見つかりました。\n \nセッションリストに移動します。"
+      ],
+      "spa": [
+        "Se han encontrado partidas con tus condiciones.\n \nMostrando la lista de partidas."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_SESSION_SEARCHING": {
+      "eng": [
+        "Searching for a session..."
+      ],
+      "fra": [
+        "Recherche d'une session..."
+      ],
+      "ger": [
+        "Sitzung wird gesucht..."
+      ],
+      "ita": [
+        "Ricerca sessione..."
+      ],
+      "jpn": [
+        "セッションを検索しています……\n \n中断する時は",
+        25,
+        "ボタンを押してください。"
+      ],
+      "spa": [
+        "Buscando una partida..."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_WAIT_FRIEND_JOIN": {
+      "eng": [
+        "Please wait."
+      ],
+      "fra": [
+        "Veuillez patienter."
+      ],
+      "ger": [
+        "Bitte warten."
+      ],
+      "ita": [
+        "Attendere..."
+      ],
+      "jpn": [
+        "しばらくお待ちください。"
+      ],
+      "spa": [
+        "Espera, por favor."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_WAIT_FRIEND_JOIN2": {
+      "eng": [
+        "Waiting for the invited player to join...\n \nPlease wait."
+      ],
+      "fra": [
+        "Veuillez patienter pendant que l'invité rejoint la partie...\n \n"
+      ],
+      "ger": [
+        "Auf den eingeladenen Spieler warten... \n \nBitte warten."
+      ],
+      "ita": [
+        "In attesa che il giocatore invitato si unisca...\n \nAttendere..."
+      ],
+      "jpn": [
+        "招待したプレイヤーの参加を待っています……\n \nしばらくお待ちください。"
+      ],
+      "spa": [
+        "Esperando a que el jugador invitado se una...\n \nEspera, por favor."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_WAIT_FRIEND_ROOM": {
+      "eng": [
+        "Your private session is being created.\n \nPlease wait."
+      ],
+      "fra": [
+        "Votre session privée va être créée.\n \nVeuillez patienter."
+      ],
+      "ger": [
+        "Deine private Sitzung wird erstellt.\n \nBitte warten."
+      ],
+      "ita": [
+        "Creazione di una sessione privata in corso.\n \nAttendere..."
+      ],
+      "jpn": [
+        "招待用のセッション作成完了を待っています……\n \nしばらくお待ちください。"
+      ],
+      "spa": [
+        "Se está creando tu partida privada.\n \nEspera, por favor."
+      ]
+    },
+    "NoticeMsg__NET_SEQ_WAIT_PLAYER_JOIN": {
+      "eng": [
+        "Waiting for other players..."
+      ],
+      "fra": [
+        "En attente d'autres joueurs..."
+      ],
+      "ger": [
+        "Auf andere Spieler warten..."
+      ],
+      "ita": [
+        "In attesa di altri giocatori..."
+      ],
+      "jpn": [
+        "相手プレイヤーを募集中です……\n \n中断する時は",
+        25,
+        "ボタンを押してください。"
+      ],
+      "spa": [
+        "Esperando a otros jugadores."
+      ]
+    },
+    "NoticeMsg__NET_WARNING_OUTER_INVITE_AGREE": {
+      "eng": [
+        "You can only join invite sessions by \nselecting [Check Invites]."
+      ],
+      "fra": [
+        "Vous ne pouvez rejoindre les sessions d'invités \nqu'en sélectionnant [Voir invitations]."
+      ],
+      "ger": [
+        "Du kannst der Einladungssitzung nur beitreten durch \nAuswahl von [Einladungen prüfen]."
+      ],
+      "ita": [
+        "Puoi unirti alle sessioni ad invito \nselezionando [Guarda inviti]."
+      ],
+      "jpn": [
+        "[CHECK INVITES]でのみ、招待セッションに参加可能です。"
+      ],
+      "spa": [
+        "Sólo puedes unirte a partidas por invitación \nseleccionando [Ver invitaciones]."
+      ]
+    },
+    "NoticeMsg__NOSEY_NORMAL_MODE_CONFIRME": {
+      "eng": [
+        "Load the saved data?"
+      ],
+      "fra": [
+        "Charger les données sauvegardées ?"
+      ],
+      "ger": [
+        "Speicherdaten laden?"
+      ],
+      "ita": [
+        "Caricare i dati salvati?"
+      ],
+      "jpn": [
+        "ゲーム中断データを読み込んでからプレイしますか？"
+      ],
+      "spa": [
+        "¿Cargar los datos guardados?"
+      ]
+    },
+    "NoticeMsg__NOTIFY_ACCESSING_STORAGE": {
+      "eng": [
+        "Accessing storage device.\nDo not turn off the power or disconnect the storage \ndevice."
+      ],
+      "fra": [
+        "Vérification du périphérique de stockage...\nN'éteignez pas votre console et ne retirez \npas le périphérique de stockage."
+      ],
+      "ger": [
+        "Zugriff auf Speichergerät.\nBitte die Konsole nicht ausschalten und \ndas Speichergerät nicht entfernen."
+      ],
+      "ita": [
+        "Accesso alla periferica di memorizzazione.\nNon spegnere la console né disconnettere la periferica \ndi memorizzazione."
+      ],
+      "jpn": [
+        "ストレージにアクセス中です。\n本体の電源を切ったり、ストレージを抜かないでください。"
+      ],
+      "spa": [
+        "Accediendo al dispositivo de almacenamiento.\nNo apagues la consola \nni extraigas el dispositivo de almacenamiento."
+      ]
+    },
+    "NoticeMsg__NOTIFY_SAVE_WAIT": {
+      "eng": [
+        "Saving. \nDo not turn power off."
+      ],
+      "fra": [
+        "Enregistrement en cours. \nN'éteignez pas votre console."
+      ],
+      "ger": [
+        "Inhalt wird gespeichert. \nBitte schalte deine Konsole nicht aus."
+      ],
+      "ita": [
+        "Salvataggio in corso. \nNon spegnere la console."
+      ],
+      "jpn": [
+        "保存しています。\n本体の電源を切らないでください。"
+      ],
+      "spa": [
+        "Guardando contenido. \nNo apagues tu consola."
+      ]
+    },
+    "NoticeMsg__PLAY_END_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイ再生が終了しました。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__PLAY_REPLAY_RESET": {
+      "eng": [
+        "Are you sure you want \nto start the replay from the beginning?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir\ncommencer la répétition depuis le début ?"
+      ],
+      "ger": [
+        "Bist du sicher, dass du die Wiederholung \nvom Anfang an neu starten möchtest?"
+      ],
+      "ita": [
+        "Sei sicuro di voler riprodurre il replay dall'inizio?"
+      ],
+      "jpn": [
+        "リプレイを最初から再生します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres \nempezar la repetición desde el principio?"
+      ]
+    },
+    "NoticeMsg__PRESS_BUTTON_TO_START": {
+      "eng": [
+        "Press any button to start!"
+      ],
+      "fra": [
+        "Appuyer sur une touche pour commencer !"
+      ],
+      "ger": [
+        "Drücke eine beliebige Taste zum Starten!"
+      ],
+      "ita": [
+        "Premi un tasto qualsiasi per iniziare!"
+      ],
+      "jpn": [
+        "ボタンを押すとゲームをはじめます。"
+      ],
+      "spa": [
+        "¡Pulsa cualquier botón para empezar!"
+      ]
+    },
+    "NoticeMsg__QUIT_GAME": {
+      "eng": [
+        "End all games and return to the Game Library. \n \nAre you sure?"
+      ],
+      "fra": [
+        "Quitter tous les jeux et retourner vers \nBibliothèque de Jeux. \n \nÊtes-vous sûr ?"
+      ],
+      "ger": [
+        "Alle Spiele beenden und zur \nSpielbibliothek zurückkehren. \n \nBist du sicher?"
+      ],
+      "ita": [
+        "Chiudi tutti i giochi e torna al catalogo giochi. \n \nSicuro?"
+      ],
+      "jpn": [
+        "全タイトルを終了して、ゲーム ライブラリーに戻ります。 \n \nよろしいですか？"
+      ],
+      "spa": [
+        "Acabar todos los juegos y volver a la \nBiblioteca de juegos. \n \n¿Estás seguro?"
+      ]
+    },
+    "NoticeMsg__RANKING_DOWNLOAD_FAILURE": {
+      "eng": [
+        "Download failed.\nYou may have been signed out of PlayStation®Network."
+      ],
+      "fra": [
+        "Échec du téléchargement.\nVous avez été déconnecté de PlayStation®Network."
+      ],
+      "ger": [
+        "Herunterladen fehlgeschlagen.\nDu wurdest vom PlayStation®Network\nabgemeldet."
+      ],
+      "ita": [
+        "Download non riuscito.\nPotresti essere stato disconnesso da\nPlayStation®Network."
+      ],
+      "jpn": [
+        "ダウンロードできませんでした。\nPlayStation®Network からサインアウトしているおそれがあります。"
+      ],
+      "spa": [
+        "Error al descargar. Puede que te hayas\ndesconectado de PlayStation®Network. "
+      ]
+    },
+    "NoticeMsg__RANKING_DOWNLOAD_FAILURE_360": {
+      "eng": [
+        "Download failed.\nThe connection to Xbox LIVE may have been interrupted. "
+      ],
+      "fra": [
+        "Échec du téléchargement.\nLa connexion à Xbox LIVE a peut-être été interrompue."
+      ],
+      "ger": [
+        "Herunterladen fehlgeschlagen.\nDie Verbindung zu Xbox LIVE wurde womöglich\nunterbrochen."
+      ],
+      "ita": [
+        "Download non riuscito.\nLa connessione a Xbox LIVE potrebbe essere stata\ninterrotta."
+      ],
+      "jpn": [
+        "ダウンロードできませんでした。\nXbox LIVEとの接続が切断されているおそれがあります。"
+      ],
+      "spa": [
+        "Error al descargar.\nLa conexión a Xbox LIVE podría haberse interrumpido."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_DOWNLOADING_REPLAY": {
+      "eng": [
+        "Downloading replay data."
+      ],
+      "fra": [
+        "Téléchargement des données de répétition."
+      ],
+      "ger": [
+        "Wiederholungsdaten werden heruntergeladen."
+      ],
+      "ita": [
+        "Download dati di replay in corso..."
+      ],
+      "jpn": [
+        "リプレイデータをダウンロードしています。"
+      ],
+      "spa": [
+        "Descargando los datos de repetición."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_DOWNLOAD_REPLAY_FAILED": {
+      "eng": [
+        "Download failed."
+      ],
+      "fra": [
+        "Échec du téléchargement."
+      ],
+      "ger": [
+        "Herunterladen fehlgeschlagen."
+      ],
+      "ita": [
+        "Download non riuscito."
+      ],
+      "jpn": [
+        "リプレイデータをダウンロードできませんでした。"
+      ],
+      "spa": [
+        "Error al descargar."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_DOWNLOAD_REPLAY_RESTRICTED": {
+      "eng": [
+        "Replay downloads are disabled on your\nPlayStation®Network account due to chat\nrestrictions."
+      ],
+      "fra": [
+        "Le téléchargement de répétitions a été \ndésactivé de votre compte PlayStation®Network \nen accord avec les restrictions du contrôle parental."
+      ],
+      "ger": [
+        "Das Herunterladen von Wiederholungen ist\naufgrund von Chat-Beschränkungen deines\nPlayStation®Network-Kontos deaktiviert."
+      ],
+      "ita": [
+        "Il download dei replay è disabilitato sul tuo\naccount PlayStation®Network a causa delle\nrestrizioni imposte dal controllo genitori."
+      ],
+      "jpn": [
+        "あなたのPlayStation®Networkのアカウントはチャット制限が設定されているため、リプレイ再生を利用できません。"
+      ],
+      "spa": [
+        "No puedes descargar repeticiones con tu\ncuenta de PlayStation®Network debido a las\nrestricciones de control parental. "
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_DOWNLOAD_REPLAY_RESTRICTED_360": {
+      "eng": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限がかけられているため、リプレイ機能を利用することができません。"
+      ],
+      "fra": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限がかけられているため、リプレイ機能を利用することができません。"
+      ],
+      "ger": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限がかけられているため、リプレイ機能を利用することができません。"
+      ],
+      "ita": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限がかけられているため、リプレイ機能を利用することができません。"
+      ],
+      "jpn": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限が設定されているため、リプレイ機能を利用することができません。"
+      ],
+      "spa": [
+        "使用中のゲーマー プロフィールでは、ユーザー作成コンテンツの使用制限がかけられているため、リプレイ機能を利用することができません。"
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_DOWNLOAD_RESTRICTED": {
+      "eng": [
+        "Leaderboard access is disabled on your\nPlayStation®Network account due to chat restrictions."
+      ],
+      "fra": [
+        "L'accès au classement est désactivé sur votre\ncompte PlayStation®Network\nen raison des restrictions de chat."
+      ],
+      "ger": [
+        "Der Zugriff auf die Bestenlisten für dein\nPlayStation®Network-Konto wurde aufgrund\nvon Chat-Beschränkungen deaktiviert."
+      ],
+      "ita": [
+        "L'accesso alle classifiche è stato disabilitato\nsul tuo account PlayStation®Network a causa\ndelle restrizioni della chat. "
+      ],
+      "jpn": [
+        "あなたの PlayStation®Network のアカウントはチャット制限が設定されているため、ランキングにアクセスすることはできません。"
+      ],
+      "spa": [
+        "El acceso a los marcadores está desactivado\nen tu cuenta PlayStation®Network debido a\nlas restricciones del chat."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_NOT_ENTRIED": {
+      "eng": [
+        "You are not ranked for this trial."
+      ],
+      "fra": [
+        "Vous n'êtes pas classé pour cette épreuve."
+      ],
+      "ger": [
+        "Du bist nicht in den Bestenlisten dieser Herausforderung."
+      ],
+      "ita": [
+        "Non ti sei classificato per questa prova."
+      ],
+      "jpn": [
+        "あなたはこのトライアルにランクインしていません。"
+      ],
+      "spa": [
+        "No estás clasificado para este desafío."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_RESTRICTED": {
+      "eng": [
+        "Leaderboard access is disabled on your\nPlayStation®Network account due to chat restrictions."
+      ],
+      "fra": [
+        "L'accès au classement est désactivé sur votre\ncompte PlayStation®Network\nen raison des restrictions de chat."
+      ],
+      "ger": [
+        "Der Zugriff auf die Bestenlisten für dein\nPlayStation®Network-Konto wurde aufgrund\nvon Chat-Beschränkungen deaktiviert."
+      ],
+      "ita": [
+        "L'accesso alle classifiche è stato disabilitato\nsul tuo account PlayStation®Network a causa\ndelle restrizioni della chat. "
+      ],
+      "jpn": [
+        "あなたの PlayStation®Network のアカウントはチャット制限が設定されているため、ランキングにアクセスすることはできません。"
+      ],
+      "spa": [
+        "El acceso a los marcadores está desactivado\nen tu cuenta PlayStation®Network debido a\nlas restricciones del chat."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_UPLOAD_RESTRICTED": {
+      "eng": [
+        "Trial mode records are disabled on your\nPlayStation®Network account due to chat restrictions."
+      ],
+      "fra": [
+        "L'enregistrement de records pour le\nmode Épreuve est désactivé sur votre\ncompte PlayStation®Network en raison\ndes restrictions de chat."
+      ],
+      "ger": [
+        "Rekorde für den Herausforderungsmodus\nsind für dein PlayStation®Network-Konto\naufgrund von Chat-Beschränkungen deaktiviert."
+      ],
+      "ita": [
+        "I record della modalità Prove sono\nstati disabilitati sul tuo account\nPlayStation®Network a causa delle\nrestrizioni imposte dal controllo genitori."
+      ],
+      "jpn": [
+        "あなたの PlayStation®Network のアカウントはチャット制限が設定されているため、トライアルの記録は登録されません。"
+      ],
+      "spa": [
+        "Los Récords en el modo Desafíos\nestán desactivados en tu cuenta\nPlayStation®Network debido a\nlas restricciones del chat."
+      ]
+    },
+    "NoticeMsg__RANKING_LEADER_BOARD_WAIT": {
+      "eng": [
+        "Downloading Leaderboard data."
+      ],
+      "fra": [
+        "Téléchargement des données de classement."
+      ],
+      "ger": [
+        "Bestenlisten-Daten werden heruntergeladen."
+      ],
+      "ita": [
+        "Download dati Classifica in corso..."
+      ],
+      "jpn": [
+        "ランキングデータをダウンロードしています。"
+      ],
+      "spa": [
+        "Descargando los datos de los marcadores."
+      ]
+    },
+    "NoticeMsg__RANKING_NETWORK_NOT_SIGN_IN": {
+      "eng": [
+        "You must be signed into\nPlayStation®Network to play the Trial modes."
+      ],
+      "fra": [
+        "Pour jouer en Mode Épreuve, vous devez\nêtre connecté à PlayStation®Network."
+      ],
+      "ger": [
+        "Melde dich beim PlayStation®Network\nan, um die Herausforderungen zu spielen."
+      ],
+      "ita": [
+        "Devi accedere al PlayStation®Network\nper giocare la modalità Prove."
+      ],
+      "jpn": [
+        "トライアルの機能をご利用になるには、\nPlayStation®Networkへのサインインが必要です。"
+      ],
+      "spa": [
+        "Tienes que estar conectado a\nPlayStation®Network para jugar los desafíos."
+      ]
+    },
+    "NoticeMsg__RANKING_NETWORK_NOT_SIGN_IN_360": {
+      "eng": [
+        "You will need to connect to Xbox LIVE\nto play the Trials."
+      ],
+      "fra": [
+        "Vous devez vous connecter à Xbox LIVE\npour jouer aux épreuves."
+      ],
+      "ger": [
+        "Zum Spielen der Herausforderungen\nist eine Verbindung zu Xbox LIVE nötig."
+      ],
+      "ita": [
+        "Devi collegarti a Xbox LIVE\nper giocare le Prove."
+      ],
+      "jpn": [
+        "トライアルの機能をご利用になるには、\nXbox LIVE に接続する必要があります。"
+      ],
+      "spa": [
+        "Debes iniciar una sesión en Xbox LIVE\npara jugar a los Desafíos."
+      ]
+    },
+    "NoticeMsg__RANKING_NETWORK_SIGN_OUT": {
+      "eng": [
+        "You have been signed out.\n \nYou cannot access the leaderboards or upload scores\n while signed out."
+      ],
+      "fra": [
+        "Vous avez été déconnecté.\n \nVous ne pouvez accéder aux classements ou enregistrer\nvos scores si vous n'êtes pas connecté."
+      ],
+      "ger": [
+        "Du wurdest abgemeldet.\n \nDu kannst nicht auf die Bestenlisten zugreifen oder\nPunkte hochladen solange du nicht angemeldet bist."
+      ],
+      "ita": [
+        "Sei stato disconnesso.\n \nNon puoi accedere alle Classifiche o caricare\ni tuoi punteggi se non esegui l'accesso."
+      ],
+      "jpn": [
+        "サインアウトが検出されました。\n \nサインアウト中はランキングの確認やハイスコアの登録を行うことができません。"
+      ],
+      "spa": [
+        "Se ha cerrado la sesión.\n \nNo podrás acceder a los marcadores o enviar\nlos resultados mientras no inicies sesión."
+      ]
+    },
+    "NoticeMsg__RANKING_NETWORK_SIGN_OUT_360": {
+      "eng": [
+        "The connection to Xbox LIVE has been lost.\n \nPlease reconnect to Xbox LIVE to view\nthe Leaderboards and upload high scores."
+      ],
+      "fra": [
+        "Vous avez été déconnecté de Xbox LIVE.\n \nReconnectez-vous à Xbox LIVE pour consulter\nles classements et enregistrer vos scores."
+      ],
+      "ger": [
+        "Die Verbindung zu Xbox LIVE wurde getrennt.\n \nBitte melde dich erneut bei Xbox LIVE an,\num die Bestenlisten anzusehen und Rekorde hochzuladen."
+      ],
+      "ita": [
+        "Sei stato disconnesso da Xbox LIVE.\nRiconnettiti a Xbox LIVE per accedere alle\nClassifiche e caricare i tuoi punteggi migliori."
+      ],
+      "jpn": [
+        "Xbox LIVEとの接続が切断されました。\n \nランキングの確認やハイスコアを登録するには、Xbox LIVEへ接続して下さい。"
+      ],
+      "spa": [
+        "Se ha perdido la conexión a Xbox LIVE.\nPor favor vuelve a conectarte a Xbox LIVE\npara acceder a Marcadores y enviar récords."
+      ]
+    },
+    "NoticeMsg__RANKING_NOUPDATE_CONFIRM": {
+      "eng": [
+        "アタックに成功しましたが今回は%sで、\n最高記録(%s)は更新されませんでした。\n \n再アタックしますか?"
+      ],
+      "fra": [
+        "アタックに成功しましたが今回は%sで、\n最高記録(%s)は更新されませんでした。\n \n再アタックしますか?"
+      ],
+      "ger": [
+        "アタックに成功しましたが今回は%sで、\n最高記録(%s)は更新されませんでした。\n \n再アタックしますか?"
+      ],
+      "ita": [
+        "アタックに成功しましたが今回は%sで、\n最高記録(%s)は更新されませんでした。\n \n再アタックしますか?"
+      ],
+      "jpn": [
+        "トライアルには成功しましたが、今回は%sで、\n最高記録(%s)は更新できませんでした。\n \n再挑戦しますか?"
+      ],
+      "spa": [
+        "アタックに成功しましたが今回は%sで、\n最高記録(%s)は更新されませんでした。\n \n再アタックしますか?"
+      ]
+    },
+    "NoticeMsg__RANKING_PAUSE_CONFIRM": {
+      "eng": [
+        "Pause options are not available while in Trial Mode.\n \nWould you like to stop the trial and access \nthe Pause Menu?"
+      ],
+      "fra": [
+        "Les options de pause ne sont pas disponibles en \nMode Épreuve. \n \nQuitter l'épreuve et accéder au menu de pause ?"
+      ],
+      "ger": [
+        "Pausenoptionen sind im Herausforderungsmodus nicht\nverfügbar.\n \nMöchtest du die Herausforderung abbrechen\nund das Pausenmenü öffnen?"
+      ],
+      "ita": [
+        "Le opzioni del Menu di pausa non sono disponibili nella modalità Prove.\n \nVuoi interrompere la prova e accedere al\nMenu di pausa?"
+      ],
+      "jpn": [
+        "トライアル中はポーズメニューの表示はできません。\n \n今回のトライアルを中止してポーズメニューを表示しますか?"
+      ],
+      "spa": [
+        "Las opciones de pausa no están disponibles en el modo Desafíos.\n \n¿Quieres detener el desafío y acceder al menú de pausa?"
+      ]
+    },
+    "NoticeMsg__RANKING_REPLAY_SAVE_CONFIRM": {
+      "eng": [
+        "Save replay data?"
+      ],
+      "fra": [
+        "Sauvegarder les données de répétition ?"
+      ],
+      "ger": [
+        "Wiederholungsdaten speichern?"
+      ],
+      "ita": [
+        "Salvare i dati di replay?"
+      ],
+      "jpn": [
+        "リプレイデータをセーブしますか?"
+      ],
+      "spa": [
+        "¿Guardar los datos de repetición?"
+      ]
+    },
+    "NoticeMsg__RANKING_RETRY_CONFIRM": {
+      "eng": [
+        "アタックに失敗しました。\n \n再アタックしますか?"
+      ],
+      "fra": [
+        "アタックに失敗しました。\n \n再アタックしますか?"
+      ],
+      "ger": [
+        "アタックに失敗しました。\n \n再アタックしますか?"
+      ],
+      "ita": [
+        "アタックに失敗しました。\n \n再アタックしますか?"
+      ],
+      "jpn": [
+        "トライアル失敗！\n \n再挑戦しますか?"
+      ],
+      "spa": [
+        "アタックに失敗しました。\n \n再アタックしますか?"
+      ]
+    },
+    "NoticeMsg__RANKING_TIME_OVER_RETRY_CONFIRM": {
+      "eng": [
+        "Exceeded maximum time for Trial.\n \nTry again?"
+      ],
+      "fra": [
+        "Temps limite de l'épreuve écoulé.\n \nRéessayer ?"
+      ],
+      "ger": [
+        "Zeit für die Herausforderung überschritten.\n \nErneut versuchen?"
+      ],
+      "ita": [
+        "Hai superato il tempo massimo consentito per\nla Prova.\n \nVuoi riprovare?"
+      ],
+      "jpn": [
+        "リミットタイムに達したため、今回のトライアルは中止となりました。\n \n再挑戦しますか?"
+      ],
+      "spa": [
+        "Has excedido el tiempo máximo para el desafío. \n \n¿Volver a intentar?"
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOAD": {
+      "eng": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ],
+      "fra": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ],
+      "ger": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ],
+      "ita": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ],
+      "jpn": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ],
+      "spa": [
+        "最高記録(%s)を更新しました。\n今回のスコア(%s)をランキングにアップロードします。"
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOADING": {
+      "eng": [
+        "Uploading to Leaderboards..."
+      ],
+      "fra": [
+        "Envoi vers les classements..."
+      ],
+      "ger": [
+        "In Bestenlisten eintragen ..."
+      ],
+      "ita": [
+        "Invio alle Classifiche in corso..."
+      ],
+      "jpn": [
+        "ランキングに登録中です。"
+      ],
+      "spa": [
+        "Enviando a los marcadores..."
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOADING_REPLAY": {
+      "eng": [
+        "Uploading replay data to Leaderboards..."
+      ],
+      "fra": [
+        "Envoi des données de répétition vers les classements..."
+      ],
+      "ger": [
+        "Wiederholungsdaten werden in die \nBestenlisten eingetragen ..."
+      ],
+      "ita": [
+        "Invio dei dati di replay alle Classifiche in corso..."
+      ],
+      "jpn": [
+        "ランキングにリプレイデータを登録中です。"
+      ],
+      "spa": [
+        "Enviando los datos de repetición a los marcadores..."
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOAD_FAIL": {
+      "eng": [
+        "Upload failed."
+      ],
+      "fra": [
+        "Échec de l'envoi."
+      ],
+      "ger": [
+        "Eintragen fehlgeschlagen."
+      ],
+      "ita": [
+        "Invio non riuscito."
+      ],
+      "jpn": [
+        "ランキングの登録に失敗しました。"
+      ],
+      "spa": [
+        "Error al enviar."
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOAD_FAIL_CONFIRM": {
+      "eng": [
+        "Upload failed.\nTry again?"
+      ],
+      "fra": [
+        "Échec de l'envoi.\nRéessayer ?"
+      ],
+      "ger": [
+        "Eintragen fehlgeschlagen.\nNochmal versuchen?"
+      ],
+      "ita": [
+        "Invio non riuscito.\nProvare di nuovo?"
+      ],
+      "jpn": [
+        "ランキングの登録に失敗しました。\n \nもう一度登録を試みますか?"
+      ],
+      "spa": [
+        "Error al enviar.\n¿Volver a intentar?"
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOAD_FAIL_CONFIRM_360": {
+      "eng": [
+        "Upload failed.\nThe connection to Xbox LIVE may have been interrupted.\n \nTry again?"
+      ],
+      "fra": [
+        "Échec de l'envoi.\nLa connexion à Xbox LIVE a peut-être été interrompue.\nRéessayer ?"
+      ],
+      "ger": [
+        "Eintrag fehlgeschlagen.\nDie Verbindung zu Xbox LIVE wurde womöglich\nunterbrochen.\n \nNochmal versuchen?"
+      ],
+      "ita": [
+        "Invio non riuscito.\nLa connessione a Xbox LIVE potrebbe essere stata\ninterrotta.\n \nProvare di nuovo?"
+      ],
+      "jpn": [
+        "ランキングの登録に失敗しました。\nXbox LIVEとの接続が切断されているおそれがあります。\n \nもう一度登録を試みますか?"
+      ],
+      "spa": [
+        "Error al enviar.\nLa conexión a Xbox LIVE podría haberse interrumpido.\n \n¿Volver a intentar?"
+      ]
+    },
+    "NoticeMsg__RANKING_UPLOAD_SUCCESS": {
+      "eng": [
+        "Upload complete."
+      ],
+      "fra": [
+        "Envoi terminé."
+      ],
+      "ger": [
+        "Eintragen abgeschlossen."
+      ],
+      "ita": [
+        "Invio completato."
+      ],
+      "jpn": [
+        "ランキングの登録に成功しました。"
+      ],
+      "spa": [
+        "Envío completado."
+      ]
+    },
+    "NoticeMsg__REPLAY_IMAGE_CAPTURE_AND_UPLOAD_CONFIRM": {
+      "eng": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ],
+      "fra": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ],
+      "ger": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ],
+      "ita": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ],
+      "jpn": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ],
+      "spa": [
+        "このシーンを撮影してfacebookにアップロードします。\n \nよろしいですか?"
+      ]
+    },
+    "NoticeMsg__REPLAY_IMAGE_UPLOAD_CANCELED": {
+      "eng": [
+        "facebookへのアップロードをとりやめました。"
+      ],
+      "fra": [
+        "facebookへのアップロードをとりやめました。"
+      ],
+      "ger": [
+        "facebookへのアップロードをとりやめました。"
+      ],
+      "ita": [
+        "facebookへのアップロードをとりやめました。"
+      ],
+      "jpn": [
+        "facebookへのアップロードをとりやめました。"
+      ],
+      "spa": [
+        "facebookへのアップロードをとりやめました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_IMAGE_UPLOAD_COMPLETED": {
+      "eng": [
+        "facebookへのアップロードに成功しました。"
+      ],
+      "fra": [
+        "facebookへのアップロードに成功しました。"
+      ],
+      "ger": [
+        "facebookへのアップロードに成功しました。"
+      ],
+      "ita": [
+        "facebookへのアップロードに成功しました。"
+      ],
+      "jpn": [
+        "facebookへのアップロードに成功しました。"
+      ],
+      "spa": [
+        "facebookへのアップロードに成功しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_IMAGE_UPLOAD_FAILED": {
+      "eng": [
+        "facebookへのアップロードに失敗しました。"
+      ],
+      "fra": [
+        "facebookへのアップロードに失敗しました。"
+      ],
+      "ger": [
+        "facebookへのアップロードに失敗しました。"
+      ],
+      "ita": [
+        "facebookへのアップロードに失敗しました。"
+      ],
+      "jpn": [
+        "facebookへのアップロードに失敗しました。"
+      ],
+      "spa": [
+        "facebookへのアップロードに失敗しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_IMAGE_UPLOAD_START_FAILED": {
+      "eng": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ],
+      "fra": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ],
+      "ger": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ],
+      "ita": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ],
+      "jpn": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ],
+      "spa": [
+        "facebookアップロード処理の開始に失敗しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_PREVIEW_COMPLETED": {
+      "eng": [
+        "録画したリプレイのプレビューが終了しました。"
+      ],
+      "fra": [
+        "録画したリプレイのプレビューが終了しました。"
+      ],
+      "ger": [
+        "録画したリプレイのプレビューが終了しました。"
+      ],
+      "ita": [
+        "録画したリプレイのプレビューが終了しました。"
+      ],
+      "jpn": [
+        "録画したリプレイのプレビューが終了しました。"
+      ],
+      "spa": [
+        "録画したリプレイのプレビューが終了しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_PREVIEW_CONFIRM": {
+      "eng": [
+        "録画したリプレイをプレビューします。"
+      ],
+      "fra": [
+        "録画したリプレイをプレビューします。"
+      ],
+      "ger": [
+        "録画したリプレイをプレビューします。"
+      ],
+      "ita": [
+        "録画したリプレイをプレビューします。"
+      ],
+      "jpn": [
+        "録画したリプレイをプレビューします。"
+      ],
+      "spa": [
+        "録画したリプレイをプレビューします。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_RECORD_CANCELED": {
+      "eng": [
+        "リプレイ録画をとりやめました。"
+      ],
+      "fra": [
+        "リプレイ録画をとりやめました。"
+      ],
+      "ger": [
+        "リプレイ録画をとりやめました。"
+      ],
+      "ita": [
+        "リプレイ録画をとりやめました。"
+      ],
+      "jpn": [
+        "リプレイ録画をとりやめました。"
+      ],
+      "spa": [
+        "リプレイ録画をとりやめました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_RECORD_COMPLETED": {
+      "eng": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ],
+      "fra": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ],
+      "ger": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ],
+      "ita": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ],
+      "jpn": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ],
+      "spa": [
+        "リプレイ録画に成功しました。\n \nアップロードを開始します。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_RECORD_FAILED": {
+      "eng": [
+        "リプレイ録画に失敗しました。"
+      ],
+      "fra": [
+        "リプレイ録画に失敗しました。"
+      ],
+      "ger": [
+        "リプレイ録画に失敗しました。"
+      ],
+      "ita": [
+        "リプレイ録画に失敗しました。"
+      ],
+      "jpn": [
+        "リプレイ録画に失敗しました。"
+      ],
+      "spa": [
+        "リプレイ録画に失敗しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SET_ANCHOR": {
+      "eng": [
+        "録画開始時間を設定しました。"
+      ],
+      "fra": [
+        "録画開始時間を設定しました。"
+      ],
+      "ger": [
+        "録画開始時間を設定しました。"
+      ],
+      "ita": [
+        "録画開始時間を設定しました。"
+      ],
+      "jpn": [
+        "録画開始時間を設定しました。"
+      ],
+      "spa": [
+        "録画開始時間を設定しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SET_ANCHOR_CONFIRM": {
+      "eng": [
+        "録画開始時間を再設定してよろしいですか?"
+      ],
+      "fra": [
+        "録画開始時間を再設定してよろしいですか?"
+      ],
+      "ger": [
+        "録画開始時間を再設定してよろしいですか?"
+      ],
+      "ita": [
+        "録画開始時間を再設定してよろしいですか?"
+      ],
+      "jpn": [
+        "録画開始時間を再設定してよろしいですか?"
+      ],
+      "spa": [
+        "録画開始時間を再設定してよろしいですか?"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SL_CANCEL": {
+      "eng": [
+        "リプレイ再生に戻る"
+      ],
+      "fra": [
+        "リプレイ再生に戻る"
+      ],
+      "ger": [
+        "リプレイ再生に戻る"
+      ],
+      "ita": [
+        "リプレイ再生に戻る"
+      ],
+      "jpn": [
+        "リプレイ再生に戻る"
+      ],
+      "spa": [
+        "リプレイ再生に戻る"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SL_PREVIEW": {
+      "eng": [
+        "プレビューする"
+      ],
+      "fra": [
+        "プレビューする"
+      ],
+      "ger": [
+        "プレビューする"
+      ],
+      "ita": [
+        "プレビューする"
+      ],
+      "jpn": [
+        "プレビューする"
+      ],
+      "spa": [
+        "プレビューする"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SL_REPREVIEW": {
+      "eng": [
+        "もう一度プレビューする"
+      ],
+      "fra": [
+        "もう一度プレビューする"
+      ],
+      "ger": [
+        "もう一度プレビューする"
+      ],
+      "ita": [
+        "もう一度プレビューする"
+      ],
+      "jpn": [
+        "もう一度プレビューする"
+      ],
+      "spa": [
+        "もう一度プレビューする"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_SL_UPLOAD": {
+      "eng": [
+        "アップロードする"
+      ],
+      "fra": [
+        "アップロードする"
+      ],
+      "ger": [
+        "アップロードする"
+      ],
+      "ita": [
+        "アップロードする"
+      ],
+      "jpn": [
+        "アップロードする"
+      ],
+      "spa": [
+        "アップロードする"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_START_RECORD": {
+      "eng": [
+        "リプレイの録画を開始します。"
+      ],
+      "fra": [
+        "リプレイの録画を開始します。"
+      ],
+      "ger": [
+        "リプレイの録画を開始します。"
+      ],
+      "ita": [
+        "リプレイの録画を開始します。"
+      ],
+      "jpn": [
+        "リプレイの録画を開始します。"
+      ],
+      "spa": [
+        "リプレイの録画を開始します。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_START_RECORD_AND_UPLOAD_CONFIRM": {
+      "eng": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ],
+      "fra": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ],
+      "ger": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ],
+      "ita": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ],
+      "jpn": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ],
+      "spa": [
+        "録画開始時間からここまでのリプレイを録画後、アップロードを行います。\n \nよろしいですか?"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_UPLOAD_CANCELED": {
+      "eng": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ],
+      "fra": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ],
+      "ger": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ],
+      "ita": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ],
+      "jpn": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ],
+      "spa": [
+        "録画したリプレイのアップロードをとりやめました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_UPLOAD_COMPLETED": {
+      "eng": [
+        "録画したリプレイをアップロードしました。"
+      ],
+      "fra": [
+        "録画したリプレイをアップロードしました。"
+      ],
+      "ger": [
+        "録画したリプレイをアップロードしました。"
+      ],
+      "ita": [
+        "録画したリプレイをアップロードしました。"
+      ],
+      "jpn": [
+        "録画したリプレイをアップロードしました。"
+      ],
+      "spa": [
+        "録画したリプレイをアップロードしました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_MOVIE_UPLOAD_FAILED": {
+      "eng": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ],
+      "fra": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ],
+      "ger": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ],
+      "ita": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ],
+      "jpn": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ],
+      "spa": [
+        "録画したリプレイのアップロードに失敗しました。"
+      ]
+    },
+    "NoticeMsg__REPLAY_NETWORK_NOT_SIGN_IN_360": {
+      "eng": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ],
+      "fra": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ],
+      "ger": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ],
+      "ita": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ],
+      "jpn": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ],
+      "spa": [
+        "facebookへのアップロードにはXbox LIVEへの接続が必要です。"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_COMPLETE": {
+      "eng": [
+        "End of Replay"
+      ],
+      "fra": [
+        "Fin de la répétition"
+      ],
+      "ger": [
+        "Wiederholung beendet"
+      ],
+      "ita": [
+        "Fine replay"
+      ],
+      "jpn": [
+        "リプレイの再生が終わりました。"
+      ],
+      "spa": [
+        "Fin de la repetición"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_END_SL_ONCE_AGAIN": {
+      "eng": [
+        "Start Playback from the Beginning"
+      ],
+      "fra": [
+        "Recommencer depuis le début"
+      ],
+      "ger": [
+        "Wiedergabe vom Anfang starten"
+      ],
+      "ita": [
+        "Ricomincia la riproduzione dall'inizio"
+      ],
+      "jpn": [
+        "もう一度最初から再生する"
+      ],
+      "spa": [
+        "Iniciar reproducción desde el principio"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_LEADERBOARDS": {
+      "eng": [
+        "Return to Leaderboards"
+      ],
+      "fra": [
+        "Retour aux classements"
+      ],
+      "ger": [
+        "Zurück zu den Bestenlisten"
+      ],
+      "ita": [
+        "Torna alle Classifiche"
+      ],
+      "jpn": [
+        "ランキング画面に戻る"
+      ],
+      "spa": [
+        "Volver a los marcadores"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_MENU": {
+      "eng": [
+        "Return to the Replay Menu"
+      ],
+      "fra": [
+        "Retour au menu répétition"
+      ],
+      "ger": [
+        "Zurück zum Wiederholungsmenü"
+      ],
+      "ita": [
+        "Torna al menu Replay"
+      ],
+      "jpn": [
+        "リプレイメニューに戻る"
+      ],
+      "spa": [
+        "Volver al menú de Repetición"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_PLAY": {
+      "eng": [
+        "Return to Replay"
+      ],
+      "fra": [
+        "Retour à la répétition"
+      ],
+      "ger": [
+        "Zurück zur Wiederholung"
+      ],
+      "ita": [
+        "Torna al replay"
+      ],
+      "jpn": [
+        "リプレイ再生に戻る"
+      ],
+      "spa": [
+        "Volver a repetición"
+      ]
+    },
+    "NoticeMsg__REPLAY_PLAY_END_SL_SAVE_STATEDATA": {
+      "eng": [
+        "Save the Game"
+      ],
+      "fra": [
+        "Sauvegarder la partie"
+      ],
+      "ger": [
+        "Spiel speichern"
+      ],
+      "ita": [
+        "Salva gioco"
+      ],
+      "jpn": [
+        "ゲーム状態をセーブする"
+      ],
+      "spa": [
+        "Guardar juego"
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_COMPLETE": {
+      "eng": [
+        "Replay recording complete."
+      ],
+      "fra": [
+        "Enregistrement de la répétition terminé."
+      ],
+      "ger": [
+        "Aufzeichnung der Wiederholung abgeschlossen."
+      ],
+      "ita": [
+        "Registrazione del replay completata."
+      ],
+      "jpn": [
+        "リプレイの記録が終わりました。"
+      ],
+      "spa": [
+        "Grabación de la repetición completada."
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_CONTINUE_GAME": {
+      "eng": [
+        "Resume game and Replay Recording from Here"
+      ],
+      "fra": [
+        "Reprendre la partie et l'enregistrement à partir d'ici."
+      ],
+      "ger": [
+        "Spiel wiederaufnehmen und Wiederholung von hier aufzeichnen"
+      ],
+      "ita": [
+        "Riprendi la partita e la registrazione del replay da qui"
+      ],
+      "jpn": [
+        "新規にリプレイをとりながらゲームを続行する"
+      ],
+      "spa": [
+        "Reanudar juego y grabación de la repetición desde aquí."
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_TERMINATE_GAME": {
+      "eng": [
+        "Exit Game and return to the Main Menu"
+      ],
+      "fra": [
+        "Quitter la partie et retourner au menu principal."
+      ],
+      "ger": [
+        "Spiel verlassen und zum Hauptmenü zurückkehren"
+      ],
+      "ita": [
+        "Esci dalla partita e torna al menu principale."
+      ],
+      "jpn": [
+        "ゲームを終了してメインメニューに戻る"
+      ],
+      "spa": [
+        "Salir del juego y volver al menú principal."
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_END_CONTINUE_NORMAL_MODE": {
+      "eng": [
+        "Begin recording additional replay footage from here?"
+      ],
+      "fra": [
+        "Commencer à enregistrer une autre répétition \nà partir d'ici ?"
+      ],
+      "ger": [
+        "Zusätzliches Wiederholungsmaterial ab diesem \nPunkt aufzeichnen?"
+      ],
+      "ita": [
+        "Vuoi cominciare a registrare un altro filmato replay da qui?"
+      ],
+      "jpn": [
+        "リプレイの記録を、ここから追加して開始しますか？"
+      ],
+      "spa": [
+        "¿Comenzar a grabar imágenes adicionales de la \nrepetición a partir de aquí?"
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_END_NETWORK_MODE": {
+      "eng": [
+        "The replay recording time reached its limit. \nRecording was ended."
+      ],
+      "fra": [
+        "Le temps d'enregistrement de la répétition a atteint \nsa limite. \nL'enregistrement a pris fin."
+      ],
+      "ger": [
+        "Das Zeitlimit für die Aufzeichnung wurde erreicht. \nDie Aufzeichnung wurde beendet. "
+      ],
+      "ita": [
+        "Il tempo di registrazione del replay ha raggiunto il \nsuo limite. \nLa registrazione è stata interrotta."
+      ],
+      "jpn": [
+        "リプレイ記録時間が最大に達したため　記録を終了しました。"
+      ],
+      "spa": [
+        "El tiempo de grabación para repeticiones ha alcanzado \nsu límite. \nLa grabación se detendrá."
+      ]
+    },
+    "NoticeMsg__REPLAY_RECORD_SAVE_COMPLETE": {
+      "eng": [
+        "Replay data saved."
+      ],
+      "fra": [
+        "Données de répétition sauvegardées."
+      ],
+      "ger": [
+        "Wiederholungsdaten gespeichert."
+      ],
+      "ita": [
+        "Dati di replay salvati."
+      ],
+      "jpn": [
+        "リプレイ記録を保存しました。"
+      ],
+      "spa": [
+        "Datos de repetición guardados."
+      ]
+    },
+    "NoticeMsg__REPLAY_SAVERECORD_END_NORMAL_MODE": {
+      "eng": [
+        "The replay recording time has reached its limit.  \nRecording will be ended.\n \nSave the replay?"
+      ],
+      "fra": [
+        "Le temps d'enregistrement de la répétition a atteint \nsa limite. \nL'enregistrement va se terminer.\n \nSauvegarder la répétition ?"
+      ],
+      "ger": [
+        "Das Zeitlimit für die Aufzeichnung wurde erreicht. \nDie Aufzeichnung wird beendet. \n \nWiederholung speichern?"
+      ],
+      "ita": [
+        "Il tempo di registrazione del replay ha raggiunto il suo \nlimite. \nLa registrazione verrà interrotta.\n \nSalvare il replay?"
+      ],
+      "jpn": [
+        "リプレイ記録時間が最大に達したため　記録を終了します。\n \nここまでのリプレイをセーブしますか？"
+      ],
+      "spa": [
+        "El tiempo de grabación para repeticiones ha alcanzado \nsu límite. \nLa grabación se detendrá.\n \n¿Guardar la repetición?"
+      ]
+    },
+    "NoticeMsg__REPLAY_SAVE_NETWORK_MODE": {
+      "eng": [
+        "Save the replay?"
+      ],
+      "fra": [
+        "Sauvegarder la répétition ?"
+      ],
+      "ger": [
+        "Wiederholung speichern?"
+      ],
+      "ita": [
+        "Salvare il replay?"
+      ],
+      "jpn": [
+        "リプレイをセーブしますか？"
+      ],
+      "spa": [
+        "¿Guardar la repetición?"
+      ]
+    },
+    "NoticeMsg__RESULT_CLEAR_SRAM": {
+      "eng": [
+        "Play data has been reset."
+      ],
+      "fra": [
+        "Les données enregistrées ont été réinitialisées."
+      ],
+      "ger": [
+        "Daten wurden zurückgesetzt."
+      ],
+      "ita": [
+        "I dati sono stati azzerati."
+      ],
+      "jpn": [
+        "プレイデータをリセットしました。"
+      ],
+      "spa": [
+        "Datos restablecidos."
+      ]
+    },
+    "NoticeMsg__RESULT_NO_CONTROLLER_ASSIGN": {
+      "eng": [
+        "Controller assignment failed.\n \nPlease check your controller assignment settings."
+      ],
+      "fra": [
+        "Échec de l'assignation de la manette.\n \nVeuillez vérifier les paramètres d'assignation de \nla manette."
+      ],
+      "ger": [
+        "Controller-Zuweisung fehlgeschlagen.\n \nBitte überprüfe deine \nController-Zuweisungseinstellungen."
+      ],
+      "ita": [
+        "Assegnazione del controller fallita.\n \nControlla le impostazioni per l'assegnazione \ndel controller."
+      ],
+      "jpn": [
+        "コントローラの割り当てに失敗しました。\n \nもう一度コントローラ割り当ての設定を確認して下さい。"
+      ],
+      "spa": [
+        "Error al asignar el mando.\n \nPor favor, comprueba la configuración de \nla asignación de tu mando."
+      ]
+    },
+    "NoticeMsg__RESULT_NO_CONTROLLER_ASSIGN_360": {
+      "eng": [
+        "Controller assignment failed.\n \nPlease check your controller assignment settings."
+      ],
+      "fra": [
+        "Échec de l'assignation de la manette.\n \nVeuillez vérifier les paramètres d'assignation de \nla manette."
+      ],
+      "ger": [
+        "Controller-Zuweisung fehlgeschlagen.\n \nBitte überprüfe deine \nController-Zuweisungseinstellungen."
+      ],
+      "ita": [
+        "Assegnazione del controller fallita.\n \nControlla le impostazioni per l'assegnazione \ndel controller."
+      ],
+      "jpn": [
+        "コントローラーの割り当てに失敗しました。\n \nもう一度コントローラー割り当ての設定を確認して下さい。"
+      ],
+      "spa": [
+        "Error al asignar el mando.\n \nPor favor, comprueba la configuración de \nla asignación de tu mando."
+      ]
+    },
+    "NoticeMsg__RES_SETTINGS_CONTROLLER_RESET": {
+      "eng": [
+        "Controller settings have been reset to default."
+      ],
+      "fra": [
+        "Les paramètres de la manette ont été rétablis par défaut."
+      ],
+      "ger": [
+        "Controller-Einstellungen wurden auf Standard\nzurückgesetzt."
+      ],
+      "ita": [
+        "Le impostazioni predefinite del controller\nsono state ripristinate."
+      ],
+      "jpn": [
+        "コントローラ設定を初期状態に戻しました。"
+      ],
+      "spa": [
+        "Se han restaurado los valores predeterminados del mando."
+      ]
+    },
+    "NoticeMsg__RES_SETTINGS_CONTROLLER_RESET_360": {
+      "eng": [
+        "Controller settings have been reset to default."
+      ],
+      "fra": [
+        "Les paramètres de la manette ont été rétablis par défaut."
+      ],
+      "ger": [
+        "Controller-Einstellungen wurden auf Standard\nzurückgesetzt."
+      ],
+      "ita": [
+        "Le impostazioni predefinite del controller\nsono state ripristinate."
+      ],
+      "jpn": [
+        "コントローラー設定を初期状態に戻しました。"
+      ],
+      "spa": [
+        "Se han restaurado los valores predeterminados del mando."
+      ]
+    },
+    "NoticeMsg__RES_SETTINGS_RESET": {
+      "eng": [
+        "The settings were reset to default."
+      ],
+      "fra": [
+        "Les paramètres ont été rétablis par défaut."
+      ],
+      "ger": [
+        "Die Einstellungen wurden zurückgesetzt."
+      ],
+      "ita": [
+        "Le impostazioni sono di nuovo quelle predefinite."
+      ],
+      "jpn": [
+        "設定を初期化しました。"
+      ],
+      "spa": [
+        "Los ajustes han vuelto a sus valores predeterminados."
+      ]
+    },
+    "NoticeMsg__RES_SETTINGS_RESET_ALL": {
+      "eng": [
+        "All settings were reset to default."
+      ],
+      "fra": [
+        "Tous les paramètres ont été rétablis par défaut."
+      ],
+      "ger": [
+        "Alle Einstellungen wurden zurückgesetzt."
+      ],
+      "ita": [
+        "Tutte le impostazioni sono di nuovo quelle predefinite."
+      ],
+      "jpn": [
+        "すべての設定を初期化しました。"
+      ],
+      "spa": [
+        "Los ajustes han vuelto a sus valores predeterminados."
+      ]
+    },
+    "NoticeMsg__RES_SETTING_RESET": {
+      "eng": [
+        "The setting was reset to default."
+      ],
+      "fra": [
+        "Le paramètre a été rétabli par défaut."
+      ],
+      "ger": [
+        "Die Einstellung wurde zurückgesetzt."
+      ],
+      "ita": [
+        "L'impostazione è di nuovo quella predefinita."
+      ],
+      "jpn": [
+        "設定を初期化しました。"
+      ],
+      "spa": [
+        "El ajuste ha vuelto a su valor predeterminado."
+      ]
+    },
+    "NoticeMsg__SAVEDATA_VERSION_DIFFER_OR_BROKEN": {
+      "eng": [
+        "This save data cannot be used."
+      ],
+      "fra": [
+        "Impossible d'utiliser ces données de sauvegarde."
+      ],
+      "ger": [
+        "Diese Speicherdaten können nicht verwendet werden."
+      ],
+      "ita": [
+        "Questi dati di salvataggio non possono essere usati."
+      ],
+      "jpn": [
+        "このセーブデータは壊れているため、使用できません。"
+      ],
+      "spa": [
+        "Estos datos guardados no pueden usarse."
+      ]
+    },
+    "NoticeMsg__SAVEDATA_VERSION_TO_UPPER": {
+      "eng": [
+        "There was an error with this replay data."
+      ],
+      "fra": [
+        "Impossible d'utiliser ces données de sauvegarde.\n \nVous devez d'abord mettre à jour le jeu."
+      ],
+      "ger": [
+        "Diese Speicherdaten können nicht verwendet werden.\n \nDas Spiel muss aktualisiert werden."
+      ],
+      "ita": [
+        "Questi dati di salvataggio non possono essere usati.\n \nQuesto gioco deve essere aggiornato."
+      ],
+      "jpn": [
+        "このセーブデータは新しいバージョン専用です。\n \nゲームをアップデートする必要があります。"
+      ],
+      "spa": [
+        "Estos datos guardados no pueden usarse.\n \nEl juego debe actualizarse primero."
+      ]
+    },
+    "NoticeMsg__SAVE_ICON_360": {
+      "eng": [
+        "　　",
+        92,
+        " \n \nThis title utilizes an autosave feature. \nPlease do not turn off the console or \nremove the selected storage device \nwhen the autosave icon appears on the screen."
+      ],
+      "fra": [
+        "　　",
+        92,
+        " \n \nCe titre utilise une fonction de sauvegarde automatique.\nTant que l'icône de sauvegarde automatique apparait à\nl'écran, n'éteignez pas votre console et ne retirez pas\nle périphérique de stockage sélectionné."
+      ],
+      "ger": [
+        "　　",
+        92,
+        " \n \nDieses Spiel verfügt über eine Auto-Save Funktion. \nBitte schalte die Konsole nicht aus und entferne nicht \ndas ausgewählte Speichergerät, wenn das \nAuto-Save Zeichen auf dem Bildschirm erscheint."
+      ],
+      "ita": [
+        "　　",
+        92,
+        " \n \nQuesto titolo utilizza una funzione di autosalvataggio.\nNon spegnere la console e non rimuovere\nla periferica di memorizzazione selezionata\nquando l'icona di autosalvataggio appare sullo schermo."
+      ],
+      "jpn": [
+        "　　",
+        92,
+        " \n保存中はこの画像が表示されます。\n画像表示中は本体の電源を切らないでください。"
+      ],
+      "spa": [
+        "　　",
+        92,
+        " \n \nEste título usa una función de autoguardado. \nPor favor, no apagues la consola ni retires \nla Unidad de Memoria seleccionada \ncuando el icono de autoguardado aparezca en pantalla."
+      ]
+    },
+    "NoticeMsg__SELECT_TITLE_BOOT": {
+      "eng": [
+        "The game\n \n   ",
+        0,
+        " \n \nwill be launched.\n \nContinue?"
+      ],
+      "fra": [
+        "Le jeu\n \n   ",
+        0,
+        " \n \nva être lancé.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Das Spiel\n \n   ",
+        0,
+        " \n \nwird gestartet.\n \nWeiter?"
+      ],
+      "ita": [
+        "Il gioco\n \n   ",
+        0,
+        " \n \nsarà avviato.\n \nContinuare?"
+      ],
+      "jpn": [
+        "ゲームタイトルを\n \n　　「",
+        0,
+        "」\n \nに切り替えます。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "El juego\n \n   ",
+        0,
+        " \n \nse iniciará.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SELECT_TITLE_IS_PARENTAL_LOCKED": {
+      "eng": [
+        "The game\n \n   ",
+        0,
+        " \n \ncannot be purchased because of age restrictions.\n"
+      ],
+      "fra": [
+        "Impossible\n \n   ",
+        0,
+        " \n \nd'acheter ce jeu dû à des restrictions d'âge.\n"
+      ],
+      "ger": [
+        "Das Spiel\n \n   ",
+        0,
+        " \n \nkann aufgrund von Altersbeschränkungen nicht erworben werden."
+      ],
+      "ita": [
+        "Il gioco\n \n   ",
+        0,
+        " \n \nnon può essere acquistato a causa di restrizioni età."
+      ],
+      "jpn": [
+        "本ゲームタイトル\n \n　　「",
+        0,
+        "」\n \nは、年齢制限のため購入できません。\n"
+      ],
+      "spa": [
+        "El juego\n \n   ",
+        0,
+        " \n \nno puede comprarse debido a las restricciones de edad.\n"
+      ]
+    },
+    "NoticeMsg__SELECT_TITLE_IS_UNPURCHASE": {
+      "eng": [
+        "The game\n \n   ",
+        0,
+        " \n \nhas not been purchased, or it has not been installed.\n \n"
+      ],
+      "fra": [
+        "Le jeu\n \n   ",
+        0,
+        " \n \nn'a pas été acheté ou installé.\n \n"
+      ],
+      "ger": [
+        "Das Spiel\n \n   ",
+        0,
+        " \n \nwurde nicht erworben bzw. nicht installiert.\n \n"
+      ],
+      "ita": [
+        "Il gioco\n \n   ",
+        0,
+        " \n \nnon è stato acquistato o non è stato installato.\n \n"
+      ],
+      "jpn": [
+        "本ゲームタイトル\n \n　　「",
+        0,
+        "」\n \nは、未購入かもしくはインストールされてません。\n \nPlayStation®Storeの購入ページへ切り替えますか？"
+      ],
+      "spa": [
+        "El juego\n \n   ",
+        0,
+        " \n \nno ha sido comprado o no se ha instalado.\n \n"
+      ]
+    },
+    "NoticeMsg__SELECT_TITLE_IS_UNPURCHASE_360": {
+      "eng": [
+        "The game\n \n   ",
+        0,
+        " \n \nhas not been purchased, or it has not been installed.\n \nGo to the Xbox LIVE Marketplace?"
+      ],
+      "fra": [
+        "Le jeu\n \n   ",
+        0,
+        " \n \nn'a pas été acheté ou installé.\n \nAller au Marché Xbox LIVE ?"
+      ],
+      "ger": [
+        "Das Spiel\n \n   ",
+        0,
+        " \n \nwurde nicht erworben bzw. nicht installiert.\n \nZum Xbox LIVE-Marktplatz?"
+      ],
+      "ita": [
+        "Il gioco\n \n   ",
+        0,
+        " \n \nnon è stato acquistato o non è stato installato.\n \nVuoi accedere al Marketplace Xbox LIVE?"
+      ],
+      "jpn": [
+        "本ゲームタイトル\n \n　　「",
+        0,
+        "」\n \nは、インストールされてません。\n \nマーケットプレイスの購入ページへ切り替えますか？"
+      ],
+      "spa": [
+        "El juego\n \n   ",
+        0,
+        " \n \nno ha sido comprado o no se ha instalado.\n \n¿Ir al Bazar Xbox LIVE?"
+      ]
+    },
+    "NoticeMsg__SELECT_TITLE_IS_UNPURCHASE_ps3": {
+      "eng": [
+        "The game\n \n   ",
+        0,
+        " \n \nhas not been purchased, or it has not been installed.\n \nGo to the PlayStation®Store?"
+      ],
+      "fra": [
+        "Le jeu\n \n   ",
+        0,
+        " \n \nn'a pas été acheté ou installé.\n \nAller au PlayStation®Store ?"
+      ],
+      "ger": [
+        "Das Spiel\n \n   ",
+        0,
+        " \n \nwurde nicht erworben bzw. nicht installiert.\n \nZum PlayStation®Store?"
+      ],
+      "ita": [
+        "Il gioco\n \n   ",
+        0,
+        " \n \nnon è stato acquistato o non è stato installato.\n \nVuoi accedere a PlayStation®Store?"
+      ],
+      "jpn": [
+        "本ゲームタイトル\n \n　　「",
+        0,
+        "」\n \nは、未購入かもしくはインストールされてません。\n \nPlayStation®Storeの購入ページへ切り替えますか？"
+      ],
+      "spa": [
+        "El juego\n \n   ",
+        0,
+        " \n \nno ha sido comprado o no se ha instalado.\n \n¿Ir a PlayStation®Store?"
+      ]
+    },
+    "NoticeMsg__SETTINGS_CANCEL_ABORT": {
+      "eng": [
+        "Returning to Settings Menu without updating \nsettings.\n \nNo changes will be made. \nContinue?"
+      ],
+      "fra": [
+        "Retour au menu des paramètres sans modifier les \nparamètres.\n \nAucune modification ne sera apportée. \nContinuer ?"
+      ],
+      "ger": [
+        "Zum Einstellungsmenü zurückkehren, \nohne Einstellungen zu ändern.\n \nEs werden keine Änderungen vorgenommen. \nFortfahren?"
+      ],
+      "ita": [
+        "Stai tornando al menu Impostazioni senza \naggiornarne alcuna.\n \nNon verrà effettuato alcun cambiamento. \nContinuare?"
+      ],
+      "jpn": [
+        "内容は更新せずオプションメニューに戻ります。\n \n変更した内容は反映されませんがよろしいですか？"
+      ],
+      "spa": [
+        "Volviendo al menú de opciones sin actualizar \nla configuración.\n \nNo se realizarán los cambios. \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SETTINGS_CONTROLLER_RESET": {
+      "eng": [
+        "Are you sure you want to reset the controller\nsettings to default?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir rétablir les paramètres\nde la manette par défaut ?"
+      ],
+      "ger": [
+        "Möchtest du die Controller-Einstellungen wirklich\nauf Standard zurücksetzen?"
+      ],
+      "ita": [
+        "Sei sicuro di voler ripristinare le impostazioni\npredefinite del controller?"
+      ],
+      "jpn": [
+        "コントローラ設定を初期状態に戻します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Seguro que quieres restaurar los valores\npredeterminados del mando?"
+      ]
+    },
+    "NoticeMsg__SETTINGS_CONTROLLER_RESET_360": {
+      "eng": [
+        "Are you sure you want to reset the controller\nsettings to default?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir rétablir les paramètres\nde la manette par défaut ?"
+      ],
+      "ger": [
+        "Möchtest du die Controller-Einstellungen wirklich\nauf Standard zurücksetzen?"
+      ],
+      "ita": [
+        "Sei sicuro di voler ripristinare le impostazioni\npredefinite del controller?"
+      ],
+      "jpn": [
+        "コントローラー設定を初期状態に戻します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Seguro que quieres restaurar los valores\npredeterminados del mando?"
+      ]
+    },
+    "NoticeMsg__SETTINGS_RESET": {
+      "eng": [
+        "Settings will be reset to default.\n \nContinue?"
+      ],
+      "fra": [
+        "Les paramètres vont être rétablis par défaut.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Die Einstellungen werden auf Standard zurückgesetzt.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Le impostazioni torneranno ad essere quelle predefinite.\n \nContinuare?"
+      ],
+      "jpn": [
+        "設定を初期化します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Los ajustes volverán a sus valores predeterminados.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SETTINGS_RESET_ALL": {
+      "eng": [
+        "All settings will be reset to default.\n \nContinue?"
+      ],
+      "fra": [
+        "Tous les paramètres vont être rétablis par défaut.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Alle Einstellungen werden auf Standard zurückgesetzt.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Tutte le impostazioni torneranno ad essere\nquelle predefinite.\n \nContinuare?"
+      ],
+      "jpn": [
+        "すべての設定を初期化します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Todos los ajustes volverán a sus valores predeterminados.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SETTING_CANCEL_ABORT": {
+      "eng": [
+        "Returning to Settings Menu without updating \nsetting.\n \nNo changes will be made. \nContinue?"
+      ],
+      "fra": [
+        "Retour au menu des paramètres sans modifier le \nparamètre.\n \nAucune modification ne sera apportée. \nContinuer ?"
+      ],
+      "ger": [
+        "Zum Einstellungsmenü zurückkehren, \nohne Einstellung zu ändern.\n \nEs werden keine Änderungen vorgenommen. \nFortfahren?"
+      ],
+      "ita": [
+        "Stai tornando al menu Impostazioni senza \naggiornarne alcuna.\n \nNon verrà effettuato alcun cambiamento. \nContinuare?"
+      ],
+      "jpn": [
+        "内容は更新せずオプションメニューに戻ります。\n \n変更した内容は反映されませんがよろしいですか？"
+      ],
+      "spa": [
+        "Volviendo al menú de opciones sin actualizar \nla configuración.\n \nNo se realizarán los cambios. \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SETTING_RESET": {
+      "eng": [
+        "Setting will be reset to default.\n \nContinue?"
+      ],
+      "fra": [
+        "Le paramètre va être rétabli par défaut.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Die Einstellung wird auf Standard zurückgesetzt.\n \nFortfahren?"
+      ],
+      "ita": [
+        "L'impostazione tornerà quella predefinita.\n \nContinuare?"
+      ],
+      "jpn": [
+        "設定を初期化します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "La opción volverá a su valor predeterminado.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SHARED_DATA_INSTALL_FAILED__PROFILE": {
+      "eng": [
+        "Basic system data could not be saved.\n \nThe Auto Save feature will be set to OFF."
+      ],
+      "fra": [
+        "Impossible de sauvegarder les données du système.\n \nL'option de sauvegarde automatique va être désactivée."
+      ],
+      "ger": [
+        "Systemdaten konnten nicht gespeichert werden \n \nDie automatische Speicherfunktion wird DEAKTIVIERT."
+      ],
+      "ita": [
+        "Impossibile salvare i dati di sistema.\n \nLa funzione di autosalvataggio sarà disattivata."
+      ],
+      "jpn": [
+        "基本システムセーブデータを保存できませんでした。\n \nオートセーブ機能をOFFにします。"
+      ],
+      "spa": [
+        "Los datos del sistema no se han podido guardar.\n \nLa función de autoguardado se desactivará."
+      ]
+    },
+    "NoticeMsg__SHARED_DATA_INSTALL__PROFILE": {
+      "eng": [
+        "Saving options data..."
+      ],
+      "fra": [
+        "Sauvegarde des données d'options..."
+      ],
+      "ger": [
+        "Optionsdaten werden gespeichert ..."
+      ],
+      "ita": [
+        "Salvataggio dei dati delle opzioni..."
+      ],
+      "jpn": [
+        "基本システムセーブデータを保存しています。"
+      ],
+      "spa": [
+        "Guardando datos de opciones..."
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_APPEND": {
+      "eng": [
+        "Are you sure you want to add \n\"%s\" to the playlist? \n(%d/100 songs)"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir ajouter\n\"%s\" à la liste d'écoute ? \n(%d/100 chansons)"
+      ],
+      "ger": [
+        "Möchtest du wirklich\n\"%s\" zur \nWiedergabeliste hinzufügen? \n(%d/100 Titeln)"
+      ],
+      "ita": [
+        "Sei sicuro di voler aggiungere\n\"%s\" alla playlist? \n(%d/100 brani)"
+      ],
+      "jpn": [
+        "プレイリストに %s を追加します\n（%d／100曲)\n \n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres añadir\n\"%s\" a la lista? \n(%d/100 canciones)"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_COUNTOVER": {
+      "eng": [
+        "The playlist's capacity is 100 entries."
+      ],
+      "fra": [
+        "La capacité de la liste d'écoute est de 100 entrées."
+      ],
+      "ger": [
+        "Die Wiedergabeliste kann bis zu 100 Einträge enthalten."
+      ],
+      "ita": [
+        "La playlist ha una capacità massima di 100 tracce."
+      ],
+      "jpn": [
+        "プレイリストの最大登録数は100曲です。"
+      ],
+      "spa": [
+        "La lista del reproducción tiene capacidad para 100 temas."
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_EXIT": {
+      "eng": [
+        "Are you sure you want to exit the\nJukebox and return to the Extras Menu?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir quitter\nle Juke-box et retourner au menu Bonus ?"
+      ],
+      "ger": [
+        "Möchtest du die Jukebox verlassen\nund zum Extras-Menü zurückkehren?"
+      ],
+      "ita": [
+        "Sei sicuro di voler uscire dal\nJukebox e tornare al menu Extra?"
+      ],
+      "jpn": [
+        "ジュークボックスを終了してスペシャルメニューに戻ります。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres salir de la\nrocola y volver al menú de Extras?"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_EXIT_360": {
+      "eng": [
+        "Are you sure you want to exit the\nJukebox and return to the Main Menu?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir quitter\n le Juke-box et retourner au menu des options ? "
+      ],
+      "ger": [
+        "Möchtest du die Jukebox verlassen\n und zum Optionsmenü zurückkehren? "
+      ],
+      "ita": [
+        "Sei sicuro di voler uscire dal\n Jukebox e tornare al menu Opzioni? "
+      ],
+      "jpn": [
+        "ジュークボックスを終了してメインメニューに戻ります。\n \nよろしいですか？"
+      ],
+      "spa": [
+        " ¿Estás seguro de que quieres salir de la\n caja de música y volver a ayuda y opciones?"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_MAKESAVEDATA": {
+      "eng": [
+        "Save data will be created for the Playlist.\n \nContinue?"
+      ],
+      "fra": [
+        "Les données de sauvegarde vont être créées\npour la liste d'écoute.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Es werden Speicherdaten für die Wiedergabeliste erstellt.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Saranno creati dei dati di salvataggio per la playlist.\n \nContinuare?"
+      ],
+      "jpn": [
+        "プレイリストを新規に作成します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Se crearán datos guardados para la lista de reproducción.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_REMOVE": {
+      "eng": [
+        "Are you sure you want to remove\n\"%s\" from the playlist?"
+      ],
+      "fra": [
+        "Êtes-vous sûr de vouloir retirer\n\"%s\" de la liste d'écoute ?"
+      ],
+      "ger": [
+        "Möchtest du wirklich\n\"%s\"\naus der Wiedergabeliste entfernen?"
+      ],
+      "ita": [
+        "Sei sicuro di voler rimuovere\n\"%s\" dalla playlist?"
+      ],
+      "jpn": [
+        "プレイリストから %s を削除します\n \n \nよろしいですか？"
+      ],
+      "spa": [
+        "¿Estás seguro de que quieres eliminar\n\"%s\" de la lista?"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_SAVE": {
+      "eng": [
+        "The Playlist has been changed.\n \nOverwrite this save data?"
+      ],
+      "fra": [
+        "La liste d'écoute a été modifiée.\n \nÉcraser ces données de sauvegarde ?"
+      ],
+      "ger": [
+        "Die Wiedergabeliste wurde geändert.\n \nDiese Speicherdaten überschreiben?"
+      ],
+      "ita": [
+        "La playlist è stata modificata.\n \nSovrascrivere questi dati di salvataggio?"
+      ],
+      "jpn": [
+        "プレイリストに変更があります。\n \nこのセーブ データを上書きしますか?"
+      ],
+      "spa": [
+        "La lista de reproducción ha cambiado. \n \n¿Sobrescribir la lista de reproducción?"
+      ]
+    },
+    "NoticeMsg__SOUNDMODE_SL_IMPORT_PLAYLIST": {
+      "eng": [
+        "Create From Imported Data"
+      ],
+      "fra": [
+        "Créer à partir de données importées"
+      ],
+      "ger": [
+        "Aus importierten Daten erstellen"
+      ],
+      "ita": [
+        "Crea dai dati importati"
+      ],
+      "jpn": [
+        "データを引き継いで作成"
+      ],
+      "spa": [
+        "Crear a partir de datos importados"
+      ]
+    },
+    "NoticeMsg__STATE_LOAD_DONE": {
+      "eng": [
+        "Play will resume from the save point."
+      ],
+      "fra": [
+        "La partie va reprendre à partir du point de sauvegarde."
+      ],
+      "ger": [
+        "Das Spiel wird vom Speicherpunkt aus wieder \naufgenommen."
+      ],
+      "ita": [
+        "Il gioco ricomincerà dal punto di salvataggio."
+      ],
+      "jpn": [
+        "セーブポイントから再開します。"
+      ],
+      "spa": [
+        "La partida continuará desde el punto de guardado."
+      ]
+    },
+    "NoticeMsg__STATE_SAVE_DONE": {
+      "eng": [
+        "Game progress has been saved.\n \nYou can resume play from the save point \nby selecting \"Load\" from the Pause Menu."
+      ],
+      "fra": [
+        "La progression de la partie a été sauvegardée.\n \nVous pouvez reprendre la partie à partir du point \nde sauvegarde \nen sélectionnant \"Charger\" à partir du menu de pause."
+      ],
+      "ger": [
+        "Spielfortschritt wurde gespeichert.\n \nDu kannst das Spiel von diesem Speicherpunkt \nwieder aufnehmen, \nindem du im Pausenmenü \"Laden\" wählst."
+      ],
+      "ita": [
+        "I progressi di gioco sono stati salvati.\n \nPotrai ricominciare il gioco dal punto di salvataggio \nselezionando \"Carica\" dal menu di pausa."
+      ],
+      "jpn": [
+        "現在のゲーム状態をセーブしました。\n \nポーズメニューからロードを選ぶと　セーブポイントから再開します。"
+      ],
+      "spa": [
+        "Se ha guardado el progreso en la partida.\n \nPuedes seguir jugando desde el punto de guardado \nseleccionando \"Cargar\" en el menú de pausa."
+      ]
+    },
+    "NoticeMsg__VOICE_CHAT_ERR_ACCOUNT": {
+      "eng": [
+        "Voice chat is disabled on your \nPlayStation®Network account due to chat restrictions."
+      ],
+      "fra": [
+        "Le chat vocal de votre compte PlayStation®Network \na été désactivé en accord avec les restrictions du chat."
+      ],
+      "ger": [
+        "Die Sprach-Chat-Funktion für dein \nPlayStation®Network-Konto wurde aufgrund von \nChat-Beschränkungen deaktiviert."
+      ],
+      "ita": [
+        "La chat vocale è disabilitata sul tuo account \nPlayStation®Network a causa delle restrizioni chat."
+      ],
+      "jpn": [
+        "あなたのPlayStation®Networkのアカウントはチャット制限が設定されているため、ボイスチャット機能を利用できません。"
+      ],
+      "spa": [
+        "El chat de voz está desactivado en tu cuenta de \nPlayStation®Network debido a las restricciones \nde uso del chat."
+      ]
+    },
+    "NoticeMsg__VOICE_CHAT_ERR_OPONENT": {
+      "eng": [
+        "The other player cannot use the voice chat function.  \nVoice chat is not available."
+      ],
+      "fra": [
+        "L'autre joueur ne peut pas utiliser la fonction de \nchat vocal. \nLe chat vocal n'est pas disponible."
+      ],
+      "ger": [
+        "Der anderer Spieler kann die \nSprach-Chat-Funktion nicht nutzen. \nSprach-Chat ist nicht verfügbar."
+      ],
+      "ita": [
+        "L'altro giocatore non può utilizzare la funzione \nchat vocale. \nLa chat vocale non è disponibile."
+      ],
+      "jpn": [
+        "相手プレイヤーがボイスチャット機能を利用できないため、ボイスチャット機能を使用できません。"
+      ],
+      "spa": [
+        "El otro jugador no puede usar la función de \nchat de voz. \nEl chat de voz no está disponible."
+      ]
+    },
+    "NoticeMsg__YESNO_CREATE_SAVEDATA": {
+      "eng": [
+        "No save data was found.\nCreate new save data?"
+      ],
+      "fra": [
+        "Aucune donnée de sauvegarde n'a été trouvée.\nCréer de nouvelles données de sauvegarde ?"
+      ],
+      "ger": [
+        "Es wurden keine Speicherdaten gefunden.\nNeue Speicherdaten erstellen?"
+      ],
+      "ita": [
+        "Nessun dato di salvataggio trovato.\nCreare nuovi dati di salvataggio?"
+      ],
+      "jpn": [
+        "セーブファイルが見つかりませんでした。\nセーブファイルを新規作成しますか？"
+      ],
+      "spa": [
+        "No se han encontrado datos guardados.\n¿Crear nuevos datos guardados?"
+      ]
+    },
+    "NoticeMsg__YESNO_CREATE_SAVEDATA_WHEN_BROKEN": {
+      "eng": [
+        "The save data is corrupted.\nCreate new save data?"
+      ],
+      "fra": [
+        "Les données de jeu sont endommagées.\nCréer de nouvelles données de sauvegarde ?"
+      ],
+      "ger": [
+        "Die Speicherdaten sind fehlerhaft.\nNeue Speicherdaten erstellen?"
+      ],
+      "ita": [
+        "I dati di salvataggio sono danneggiati.\nCreare nuovi dati di salvataggio?"
+      ],
+      "jpn": [
+        "セーブファイルが破損しています。\nセーブファイルを新規作成しますか？"
+      ],
+      "spa": [
+        "Estos datos guardados están dañados.\n¿Crear nuevos datos guardados?"
+      ]
+    },
+    "NoticeMsg__YESNO_DELETE": {
+      "eng": [
+        "Are you sure you want to delete this file?"
+      ],
+      "fra": [
+        "Voulez-vous vraiment effacer ces données ?"
+      ],
+      "ger": [
+        "Diese Datei wirklich löschen?"
+      ],
+      "ita": [
+        "Sicuro di voler cancellare questo file?"
+      ],
+      "jpn": [
+        "ファイルを削除します。\nよろしいですか？"
+      ],
+      "spa": [
+        "¿Seguro que quieres borrar este archivo?"
+      ]
+    },
+    "NoticeMsg__YESNO_DELETE_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータを削除します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__YESNO_EMPTY_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータのリストに空きがありません。\n \nリプレイ一覧画面で登録を行いますか？。"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__YESNO_LOAD_DATA_CRITICAL": {
+      "eng": [
+        "Unsaved game progress will be lost. \n \nDo you want to load?"
+      ],
+      "fra": [
+        "Toute progression de la partie non sauvegardée \nsera perdue. \n \nVoulez-vous charger ?"
+      ],
+      "ger": [
+        "Nicht gespeicherte Spielfortschritte gehen verloren. \n \nWirklich laden?"
+      ],
+      "ita": [
+        "I progressi di gioco non salvati andranno persi. \n \nCaricare?"
+      ],
+      "jpn": [
+        "保存されていないゲームは失われます。読み込みますか?"
+      ],
+      "spa": [
+        "Se perderá todo el progreso no guardado. \n \n¿Quieres cargar?"
+      ]
+    },
+    "NoticeMsg__YESNO_LOAD_SYSTEM_DATA": {
+      "eng": [
+        "Load saved system settings.\n \nContinue?"
+      ],
+      "fra": [
+        "Charger les paramètres du système sauvegardés.\n \nContinuer ?"
+      ],
+      "ger": [
+        "Gespeicherte Systemeinstellungen laden.\n \nFortfahren?"
+      ],
+      "ita": [
+        "Carica le impostazioni salvate.\n \nContinuare?"
+      ],
+      "jpn": [
+        "セーブしたシステム設定をロードします。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "Cargar la configuración guardada.\n \n¿Continuar?"
+      ]
+    },
+    "NoticeMsg__YESNO_NOTSAVE_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータを保存しないで終了します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__YESNO_NOT_ENOUGH_SPACE_FOR_SAVE": {
+      "eng": [
+        "Insufficient space on the selected storage device.\n \nSelect another storage device now?"
+      ],
+      "fra": [
+        "Espace insuffisant sur le périphérique de stockage\nsélectionné.\n \nSélectionner un autre périphérique de stockage \nmaintenant ?"
+      ],
+      "ger": [
+        "Ungenügend freier Speicher auf dem gewählten\nSpeichergerät.\n \nAnderes Speichergerät auswählen?"
+      ],
+      "ita": [
+        "Spazio insufficiente nella periferica di memorizzazione\nselezionata.\n \nSelezionare un'altra periferica di memorizzazione?"
+      ],
+      "jpn": [
+        "選択されたストレージ機器の空き容量が不足しています。\n使用可能なストレージ デバイスを選択しますか？"
+      ],
+      "spa": [
+        "No hay espacio suficiente en el dispositivo de\nalmacenamiento seleccionado.\n \n¿Elegir otro dispositivo?"
+      ]
+    },
+    "NoticeMsg__YESNO_NO_STORAGE_DEVICE": {
+      "eng": [
+        "No storage device was chosen. \nIf no storage device is selected you will not be able to \nsave game data. \n \nSelect a storage device now?"
+      ],
+      "fra": [
+        "Aucun périphérique de stockage n'est sélectionné. \nSi aucun périphérique de stockage n'est sélectionné, \nvous ne pourrez pas sauvegarder les données de jeu. \n \nSélectionner un périphérique de stockage maintenant ?"
+      ],
+      "ger": [
+        "Du hast kein Speichergerät ausgewählt. \nEin Speichergerät muss ausgewählt sein, \num Spielstände speichern zu können. \n \nJetzt Speichergerät auswählen?"
+      ],
+      "ita": [
+        "Nessuna periferica di memorizzazione selezionata. \nSe non ne selezioni una, non potrai salvare \ni dati di gioco. \n \nSelezionare una periferica di memorizzazione ora?"
+      ],
+      "jpn": [
+        "ストレージ デバイスが選択されていないため、ゲームの保存ができません。\n \n今すぐストレージ デバイスを選択しますか?"
+      ],
+      "spa": [
+        "No has seleccionado ningún dispositivo de\nalmacenamiento. Deberás elegir uno para guardar\ntu progreso.\n \n¿Quieres elegir un dispositivo?"
+      ]
+    },
+    "NoticeMsg__YESNO_OVERWRITE_BROKEN_SAVE_DATA": {
+      "eng": [
+        "The save data is corrupted.\nOverwrite this save data?"
+      ],
+      "fra": [
+        "Les données de jeu sont endommagées.\nÉcraser ces données de sauvegarde ?"
+      ],
+      "ger": [
+        "Die Speicherdaten sind fehlerhaft.\nDiese Speicherdaten überschreiben?"
+      ],
+      "ita": [
+        "I dati di salvataggio sono danneggiati.\nSovrascrivere questi dati di salvataggio?"
+      ],
+      "jpn": [
+        "セーブファイルが破損しています。\nこのセーブ データを上書きしますか?"
+      ],
+      "spa": [
+        "Estos datos guardados están dañados.\n¿Sobrescribir estos datos de juego?"
+      ]
+    },
+    "NoticeMsg__YESNO_OVERWRITE_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "リプレイデータが既に存在しています。\n \n上書きしてもよろしいですか？"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__YESNO_OVERWRITE_SAVE_DATA": {
+      "eng": [
+        "Overwrite this save data?"
+      ],
+      "fra": [
+        "Écraser ces données de sauvegarde ?"
+      ],
+      "ger": [
+        "Diese Speicherdaten überschreiben?"
+      ],
+      "ita": [
+        "Sovrascrivere questi dati di salvataggio?"
+      ],
+      "jpn": [
+        "このセーブ データを上書きしますか?"
+      ],
+      "spa": [
+        "¿Sobrescribir estos datos de juego?"
+      ]
+    },
+    "NoticeMsg__YESNO_OVERWRITE_SYSTEM_DATA": {
+      "eng": [
+        "Your System Save Data will be overwritten.\nIs this OK?"
+      ],
+      "fra": [
+        "Les données de sauvegarde de la console seront\nécrasées.\nVoulez-vous continuer ?"
+      ],
+      "ger": [
+        "Deine gespeicherten Systemdaten werden\nüberschrieben.\nFortfahren?"
+      ],
+      "ita": [
+        "I Dati di sistema salvati verranno sovrascritti.\nContinuare?"
+      ],
+      "jpn": [
+        "システムセーブ データを上書きしますか?"
+      ],
+      "spa": [
+        "Se sobrescribirán los datos de sistema\nguardados. ¿Continuar?"
+      ]
+    },
+    "NoticeMsg__YESNO_RESELECT_STORAGE": {
+      "eng": [
+        "A useable storage device has not been selected.\nTo save data, a storage device with at least \n%sKB of free space must be selected.\n \nSearch for storage devices again?"
+      ],
+      "fra": [
+        "Aucun périphérique de stockage utilisable n'a été\nsélectionné. Pour sauvegarder les données,\nvous devez sélectionner un périphérique de stockage\navec au moins %s KB d'espace libre.\n \nRechercher de nouveau des périphériques de stockage ?"
+      ],
+      "ger": [
+        "Es wurde kein verwendbares Speichergerät gewählt.\nUm Daten zu speichern muss ein Speichergerät \nmit mindestens %sKB freiem Speicherplatz \nausgewählt werden.\n \nErneut nach Speichergeräten suchen?"
+      ],
+      "ita": [
+        "Non è stata selezionata alcuna periferica \ndi memorizzazione valida.\nÈ necessario selezionare una periferica di \nmemorizzazione con almeno %s KB di spazio \nlibero per il salvataggio dei dati.\n \nCercare periferiche di memorizzazione?"
+      ],
+      "jpn": [
+        "使用可能なストレージ デバイスが選択されませんでした。\nデータセーブを行うには、%sKB以上の空き容量がある\nストレージ デバイスを選択する必要があります。\n \nストレージ デバイスを再検索しますか？"
+      ],
+      "spa": [
+        "No has seleccionado ningún dispositivo de \nalmacenamiento  válido.\nPara guardar el progreso, deberás seleccionar \nun dispositivo con al menos %s KB de espacio libre.\n \n¿Quieres buscar un dispositivo?"
+      ]
+    },
+    "NoticeMsg__YESNO_SAVE_DOWNLOAD_REPLAYDATA": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "ダウンロードしたリプレイデータを保存しますか？\n"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "NoticeMsg__YESNO_SELECT_PROFILE": {
+      "eng": [
+        "You must be signed in to save the game. \n \nSign in now?"
+      ],
+      "fra": [
+        "Vous devez vous connecter à un \nprofil du joueur pour sauvegarder la partie. \n \nSe connecter maintenant ?"
+      ],
+      "ger": [
+        "Um Fortschritte zu speichern, \nmusst du angemeldet sein. \n \nJetzt anmelden?"
+      ],
+      "ita": [
+        "Devi essere connesso ad un profilo giocatore \nper salvare la partita. \n \nVuoi connetterti ora?"
+      ],
+      "jpn": [
+        "ゲームを保存するには、サインインする必要があります。\n \n今すぐサインインしますか?"
+      ],
+      "spa": [
+        "Debes iniciar sesión con un perfil de jugador\npara salvar la partida.\n \n¿Quieres iniciar sesión?"
+      ]
+    },
+    "NoticeMsg__YESNO_WRITE_NO_STORAGE_DEVICE": {
+      "eng": [
+        "The selected storage device has been disconnected. \n \nSelect another storage device now?"
+      ],
+      "fra": [
+        "Le périphérique de stockage sélectionné n'est plus \ndisponible. \n \nSélectionner un autre périphérique de stockage \nmaintenant ?"
+      ],
+      "ger": [
+        "Das ausgewählte Speichergerät ist nicht verfügbar. \n \nAnderes Speichergerät auswählen?"
+      ],
+      "ita": [
+        "La periferica di memorizzazione selezionata è stata \nrimossa. \n \nSelezionare un'altra periferica di memorizzazione?"
+      ],
+      "jpn": [
+        "選択したストレージ デバイスが取り外されました。\n使用可能なストレージ デバイスを選択しますか？"
+      ],
+      "spa": [
+        "El dispositivo de almacenamiento seleccionado ha \nsido extraído. \n \n¿Elegir otro dispositivo?"
+      ]
+    },
+    "NoticeMsg__hoge1": {
+      "eng": [
+        "Save data found for this game.\n \nLoad the saved data and resume the game?"
+      ],
+      "fra": [
+        "Des données de sauvegarde ont été détectées \npour ce jeu.\n \nCharger les données sauvegardées et reprendre la partie ?"
+      ],
+      "ger": [
+        "Es wurden Speicherdaten für dieses Spiel gefunden.\n \nSpeicherdaten laden und das Spiel wieder aufnehmen?"
+      ],
+      "ita": [
+        "Trovati dati di salvataggio per questo gioco.\n \nCaricare i dati di salvataggio e riprendere il gioco?"
+      ],
+      "jpn": [
+        "このタイトルのゲーム中断データが見つかりました。\n \n中断データをロードしてゲームを再開しますか？"
+      ],
+      "spa": [
+        "Se han encontrado datos guardados de este juego.\n \n¿Cargar los datos guardados y continuar la partida?"
+      ]
+    },
+    "NoticeMsg__hoge2": {
+      "eng": [
+        "Save game progress and quit."
+      ],
+      "fra": [
+        "Sauvegarder la progression de la partie et quitter."
+      ],
+      "ger": [
+        "Spielfortschritt speichern und beenden."
+      ],
+      "ita": [
+        "Salva progressi di gioco ed abbandona."
+      ],
+      "jpn": [
+        "現在のゲーム状態をセーブして終了します。"
+      ],
+      "spa": [
+        "Guardar el progreso en la partida y abandonar."
+      ]
+    },
+    "NoticeMsg__hoge3": {
+      "eng": [
+        "Save replay and quit."
+      ],
+      "fra": [
+        "Sauvegarder les répétitions et quitter."
+      ],
+      "ger": [
+        "Wiederholung speichern und beenden."
+      ],
+      "ita": [
+        "Salva il replay e abbandona."
+      ],
+      "jpn": [
+        "ここまでのリプレイをセーブして終了します。"
+      ],
+      "spa": [
+        "Guardar repetición y abandonar."
+      ]
+    },
+    "NoticeMsg__hoge4": {
+      "eng": [
+        "The session will be ended.\n \nEnd session?"
+      ],
+      "fra": [
+        "La session va se fermer.\n \nFermer la session ?"
+      ],
+      "ger": [
+        "Die Sitzung wird beendet.\n \nSitzung beenden?"
+      ],
+      "ita": [
+        "La sessione di gioco verrà chiusa.\n \nChiudere sessione?"
+      ],
+      "jpn": [
+        "セッションを終了します。\n \nよろしいですか？"
+      ],
+      "spa": [
+        "La partida finalizará.\n \n¿Finalizar la partida?"
+      ]
+    },
+    "NoticeMsg__hoge8": {
+      "eng": [
+        "The replay up to now has been saved."
+      ],
+      "fra": [
+        "La répétition jusqu'à présent a été sauvegardée."
+      ],
+      "ger": [
+        "Die Wiederholung bis zu diesem Zeitpunkt wurde \ngespeichert."
+      ],
+      "ita": [
+        "Il replay è stato salvato fino a questo momento."
+      ],
+      "jpn": [
+        "ここまでのリプレイをセーブしました。"
+      ],
+      "spa": [
+        "La repetición hasta este momento se ha guardado."
+      ]
+    },
+    "NoticeMsg__hoge9": {
+      "eng": [
+        "Stop recording the replay and continue playing the game."
+      ],
+      "fra": [
+        "Arrêter l'enregistrement de la répétition \net continuer à jouer."
+      ],
+      "ger": [
+        "Aufzeichnung der Wiederholung beenden und Spiel \nfortsetzen."
+      ],
+      "ita": [
+        "Ferma la registrazione del replay e continua la partita."
+      ],
+      "jpn": [
+        "リプレイの記録をストップして、ゲームを続けます。"
+      ],
+      "spa": [
+        "¿Dejar de grabar la repetición y seguir jugando la partida?"
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "param": {
+    "Command_Pause": {
+      "text": "PAUSE"
+    },
+    "Command_Play": {
+      "text": "PLAY"
+    },
+    "Command_Resume": {
+      "text": "RESUME"
+    },
+    "Command_SetLoopNum": {
+      "text": "SET LOOP NUM"
+    },
+    "Command_SetVolume": {
+      "text": "SET VOLUME"
+    },
+    "Command_Setup": {
+      "text": "SETUP"
+    },
+    "Command_Stop": {
+      "text": "STOP"
+    },
+    "Exit": {
+      "text": "EXIT"
+    },
+    "FadeTime": {
+      "subitem": {
+        "form": [
+          0,
+          200,
+          "%d x10[ms]"
+        ],
+        "index": 10,
+        "types": 0
+      },
+      "text": "(fade time)"
+    },
+    "LoopNum": {
+      "subitem": {
+        "form": [
+          -1,
+          255,
+          "%d"
+        ],
+        "index": -1,
+        "types": 0
+      },
+      "text": "(loop num)"
+    },
+    "SettingSound": {
+      "text": "< SOUND SETTING >"
+    },
+    "SlotChange": {
+      "subitem": {
+        "form": [
+          "SLOT 0",
+          "SLOT 1"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "slot change"
+    },
+    "Volume": {
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%d%%"
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "(volume)"
+    },
+    "caption": "BGM  TEST",
+    "layout": [
+      "SlotChange",
+      null,
+      "LoopNum",
+      "Volume",
+      "FadeTime",
+      null,
+      "Command_Setup",
+      "Command_SetLoopNum",
+      "Command_SetVolume",
+      "Command_Play",
+      "Command_Stop",
+      "Command_Pause",
+      "Command_Resume",
+      null,
+      "SettingSound",
+      null,
+      "Exit"
+    ]
+  },
+  "param_bgm_list": {
+    "caption": "SELECT  ARRANGE  BGM",
+    "line_num": 10,
+    "list_counter": {
+      "dispLeft": true,
+      "text": "ListNum :  "
+    },
+    "list_item": {
+      "text_form": "%02d : [req: 0x%02X  track: %02d]",
+      "text_form2": "%02d : %s"
+    }
+  }
+}

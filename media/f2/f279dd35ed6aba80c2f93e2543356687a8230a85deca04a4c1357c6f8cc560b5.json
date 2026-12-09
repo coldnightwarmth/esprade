@@ -1,0 +1,3392 @@
+{
+  "easing": [],
+  "id": "motion",
+  "label": "indicator",
+  "metadata": null,
+  "object": {
+    "bit": {
+      "metadata": null,
+      "motion": {
+        "in": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 8,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "color": 2442516223,
+                    "icon": "0001",
+                    "mask": 131680,
+                    "src": "tex",
+                    "zx": 1,
+                    "zy": 0.20000000298023224
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      6.0,
+                      0
+                    ],
+                    "icon": "0001",
+                    "mask": 131074,
+                    "src": "tex"
+                  },
+                  "time": 7.0,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 8,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "out": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 8,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      6.0,
+                      0
+                    ],
+                    "icon": "0001",
+                    "mask": 131074,
+                    "src": "tex"
+                  },
+                  "time": 0.0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "color": 2442516223,
+                    "icon": "0001",
+                    "mask": 131680,
+                    "src": "tex",
+                    "zx": 1,
+                    "zy": 0.20000000298023224
+                  },
+                  "time": 7,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 8,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "stand": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      6.0,
+                      0
+                    ],
+                    "icon": "0001",
+                    "mask": 131074,
+                    "src": "tex"
+                  },
+                  "time": 0.0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "stop": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "color": 2442516223,
+                    "icon": "0001",
+                    "mask": 131680,
+                    "src": "tex",
+                    "zx": 1,
+                    "zy": 0.20000000298023224
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        }
+      },
+      "type": 0
+    },
+    "indicator": {
+      "metadata": null,
+      "motion": {
+        "meter": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0002",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0003",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          16,
+                          0.0,
+                          0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "base",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "icon": "stand",
+                            "mask": 524288,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 0
+                            },
+                            "src": "slash"
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "time": 1,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "motionIndependentLayerInherit": 0,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 3
+                    }
+                  ],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "mask": 97,
+                        "ox": -16,
+                        "oy": 16,
+                        "zx": 0.5,
+                        "zy": 1
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 37750380,
+                  "joinTarget": 1,
+                  "label": "clip",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "parameterize": null,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 7
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "all",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "all": 4,
+            "base": 0,
+            "clip": 5,
+            "レイヤ1": 6,
+            "レイヤ2": 1,
+            "レイヤ3": 2,
+            "レイヤ4": 3
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "meter_in": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 8,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0002",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0003",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          16,
+                          0,
+                          0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 0,
+                    "zy": 1
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "coord": [
+                      0,
+                      2,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 7,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "base",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "icon": "stand",
+                            "mask": 524289,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 0
+                            },
+                            "ox": 0,
+                            "oy": 2,
+                            "src": "slash"
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "time": 8.0,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "motionIndependentLayerInherit": 0,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 3
+                    }
+                  ],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "mask": 97,
+                        "ox": -16,
+                        "oy": 16,
+                        "zx": 0.5,
+                        "zy": 1
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 37750380,
+                  "joinTarget": 1,
+                  "label": "clip",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "parameterize": null,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 7
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0,
+                      4,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 0,
+                    "zy": 1
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      4,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 7,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "all",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "all": 4,
+            "base": 0,
+            "clip": 5,
+            "レイヤ1": 6,
+            "レイヤ2": 1,
+            "レイヤ3": 2,
+            "レイヤ4": 3
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 8,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "select": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0002",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0003",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          16,
+                          0.0,
+                          0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 10,
+                    "zy": 1
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "base",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "icon": "stop",
+                        "mask": 524288,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "0",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          16,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "1",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          32,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          48,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          64,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          80,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          96,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "6",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          112,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "7",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          128,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "8",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          144,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "9",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0.0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "all",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "0": 5,
+            "1": 6,
+            "2": 7,
+            "3": 8,
+            "4": 9,
+            "5": 10,
+            "6": 11,
+            "7": 12,
+            "8": 13,
+            "9": 14,
+            "all": 4,
+            "base": 0,
+            "レイヤ2": 1,
+            "レイヤ3": 2,
+            "レイヤ4": 3
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                14,
+                13,
+                12,
+                11,
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "select_in": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 8,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0002",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0003",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          16,
+                          0.0,
+                          0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 10,
+                    "zy": 1
+                  },
+                  "time": 7,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "base",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "icon": "stop",
+                        "mask": 524288,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "0",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          16,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "1",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          32,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          48,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          64,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          80,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          96,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "6",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          112,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "7",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          128,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "8",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          144,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 8,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "9",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0,
+                      -4,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 0,
+                    "zy": 1
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "coord": [
+                      0,
+                      -4,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 7,
+                  "type": 2
+                },
+                {
+                  "time": 8,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "all",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "0": 5,
+            "1": 6,
+            "2": 7,
+            "3": 8,
+            "4": 9,
+            "5": 10,
+            "6": 11,
+            "7": 12,
+            "8": 13,
+            "9": 14,
+            "all": 4,
+            "base": 0,
+            "レイヤ2": 1,
+            "レイヤ3": 2,
+            "レイヤ4": 3
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                14,
+                13,
+                12,
+                11,
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 8,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "selectのコピー": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0002",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "icon": "0003",
+                        "mask": 131072,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          16,
+                          0.0,
+                          0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      2.0,
+                      0
+                    ],
+                    "mask": 98,
+                    "zx": 10,
+                    "zy": 1
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "base",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "icon": "stand",
+                        "mask": 524288,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "0",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          16,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "1",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          32,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          48,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          64,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          80,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          96,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "6",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          112,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "7",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          128,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "8",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          144,
+                          0.0,
+                          0.0
+                        ],
+                        "icon": "stop",
+                        "mask": 524290,
+                        "motion": {
+                          "mask": 0,
+                          "timeOffset": 0
+                        },
+                        "src": "bit"
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 1,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556444,
+                  "joinTarget": 1,
+                  "label": "9",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "motionIndependentLayerInherit": 0,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 3
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0.0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "all",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "0": 5,
+            "1": 6,
+            "2": 7,
+            "3": 8,
+            "4": 9,
+            "5": 10,
+            "6": 11,
+            "7": 12,
+            "8": 13,
+            "9": 14,
+            "all": 4,
+            "base": 0,
+            "レイヤ2": 1,
+            "レイヤ3": 2,
+            "レイヤ4": 3
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                14,
+                13,
+                12,
+                11,
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        }
+      },
+      "type": 0
+    },
+    "slash": {
+      "metadata": null,
+      "motion": {
+        "stand": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "icon": "0000",
+                    "mask": 131072,
+                    "src": "tex"
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        }
+      },
+      "type": 0
+    }
+  },
+  "screenSize": {
+    "height": 480,
+    "orginY": 0,
+    "originX": 0,
+    "width": 640
+  },
+  "source": {
+    "tex": {
+      "icon": {
+        "0000": {
+          "attr": 0,
+          "height": 6,
+          "left": 1.0,
+          "metadata": null,
+          "originX": 0,
+          "originY": 11,
+          "top": 13.0,
+          "width": 16
+        },
+        "0001": {
+          "attr": 0,
+          "height": 6,
+          "left": 1.0,
+          "metadata": null,
+          "originX": -1,
+          "originY": 11,
+          "top": 21.0,
+          "width": 14
+        },
+        "0002": {
+          "attr": 0,
+          "height": 10,
+          "left": 19.0,
+          "metadata": null,
+          "originX": 6,
+          "originY": 13,
+          "top": 1.0,
+          "width": 6
+        },
+        "0003": {
+          "attr": 0,
+          "height": 10,
+          "left": 1.0,
+          "metadata": null,
+          "originX": 0,
+          "originY": 13,
+          "top": 1.0,
+          "width": 16
+        },
+        "0004": {
+          "attr": 0,
+          "height": 10,
+          "left": 19.0,
+          "metadata": null,
+          "originX": 0,
+          "originY": 13,
+          "top": 13.0,
+          "width": 6
+        }
+      },
+      "metadata": null,
+      "texture": {
+        "height": 32,
+        "pixel": {
+          "$resource": 0
+        },
+        "truncated_height": 28,
+        "truncated_width": 26,
+        "type": "RGBA8",
+        "width": 32
+      },
+      "type": 0
+    }
+  },
+  "spec": "nx",
+  "stereovisionProfile": {
+    "dist_e2d": 972.0,
+    "dist_eye": 65.0,
+    "eye_angle_ltd": 1.0,
+    "f_level": 700,
+    "fov": 0.6000000238418579,
+    "len_disp": 324.0
+  },
+  "version": 3.0299999713897705
+}

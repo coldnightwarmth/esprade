@@ -1,0 +1,262 @@
+{
+  "param": {
+    "CPU_Clock": {
+      "subitem": {
+        "form": [
+          "190MHz",
+          "222MHz",
+          "266MHz",
+          "333MHz"
+        ],
+        "index": 3,
+        "types": 1,
+        "value": [
+          190,
+          222,
+          266,
+          333
+        ]
+      },
+      "text": "CPU CLOCK"
+    },
+    "DitherMode": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "DitherMode"
+    },
+    "DrawLatency": {
+      "subitem": {
+        "form": [
+          "MODE_1V",
+          "MODE_2V"
+        ],
+        "index": 0,
+        "types": 1,
+        "value": [
+          1,
+          2
+        ]
+      },
+      "text": "Draw Latency"
+    },
+    "EmulatorBrightness": {
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "Emulator Brightness"
+    },
+    "EmulatorLogging": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Emulator Logging"
+    },
+    "EmulatorLoudness": {
+      "state": 2,
+      "subitem": {
+        "form": [
+          -10000,
+          10000,
+          "%3d/100[dB]"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Emulator Ave. Loudness"
+    },
+    "EmulatorOverdrive": {
+      "subitem": {
+        "form": [
+          "(none)",
+          "+1",
+          "+2",
+          "+3",
+          "+4",
+          "+5",
+          "+6",
+          "+7",
+          "+8",
+          "+9"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Emulator Overdrive"
+    },
+    "EmulatorPreamp": {
+      "subitem": {
+        "form": [
+          -10000,
+          10000,
+          "%3d/100[dB]"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Emulator Preamp"
+    },
+    "Exit": {
+      "text": "EXIT"
+    },
+    "FPS": {
+      "subitem": {
+        "form": [
+          "10fps",
+          "12fps",
+          "15fps",
+          "20fps",
+          "30fps",
+          "60fps"
+        ],
+        "index": 5,
+        "types": 1,
+        "value": [
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "text": "FPS"
+    },
+    "Language": {
+      "subitem": {
+        "form": [
+          "jpn",
+          "eng",
+          "fra",
+          "ita",
+          "ger",
+          "spa"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Language"
+    },
+    "PackageRegion": {
+      "subitem": {
+        "form": [
+          "japan",
+          "usa",
+          "europe",
+          "asia"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Package Region"
+    },
+    "PixelFormat": {
+      "subitem": {
+        "form": [
+          "5650",
+          "5551",
+          "4444",
+          "8888"
+        ],
+        "index": 0,
+        "types": 1,
+        "value": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "text": "PixelFormat"
+    },
+    "PowerSave": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Power Save"
+    },
+    "ResourceMater": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Resource Mater"
+    },
+    "SafeScreenBounds": {
+      "subitem": {
+        "form": [
+          "(none)",
+          "16:9",
+          "4:3"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "SafeScreenBounds View"
+    },
+    "SquirrelHeap": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Squirrel Heap"
+    },
+    "ValiableFramerate": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Valiable Framerate"
+    },
+    "caption": "DEBUG  MENU",
+    "layout": [
+      "ResourceMater",
+      "SquirrelHeap",
+      "ValiableFramerate",
+      "FPS",
+      "DrawLatency",
+      "SafeScreenBounds",
+      "EmulatorOverdrive",
+      "EmulatorPreamp",
+      "EmulatorLoudness",
+      "EmulatorBrightness",
+      "EmulatorLogging",
+      "PackageRegion",
+      "Language",
+      "Exit"
+    ]
+  }
+}

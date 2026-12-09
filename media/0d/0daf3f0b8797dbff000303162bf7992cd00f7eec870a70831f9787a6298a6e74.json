@@ -1,0 +1,22 @@
+{
+  "param": {
+    "RankingAttack_01": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "kind": "rankingattack1",
+      "msgKey": "msg_rankingattack1",
+      "text": "Text 01"
+    },
+    "RankingAttack_Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "caption": "MenuItemText__RANKING_TRIAL",
+    "layout": [
+      "RankingAttack_01",
+      null,
+      "RankingAttack_Exit"
+    ],
+    "multi_bytes": false
+  }
+}

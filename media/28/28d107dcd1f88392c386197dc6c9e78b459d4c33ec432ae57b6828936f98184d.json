@@ -1,0 +1,77 @@
+{
+  "emukey_subitemList_btn": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    512,
+    32768
+  ],
+  "layername_itemList": [
+    "",
+    "circle",
+    "x",
+    "triangle",
+    "square",
+    "R1",
+    "R2",
+    null,
+    "L1",
+    "L2",
+    null,
+    "default_setting",
+    "exit"
+  ],
+  "layername_itemList_btn": [
+    "button_set_circle",
+    "button_set_x",
+    "button_set_triangle",
+    "button_set_square",
+    "button_set_r1",
+    "button_set_r2",
+    "",
+    "button_set_l1",
+    "button_set_l2",
+    ""
+  ],
+  "layername_subitemList_btn": [
+    "button_a",
+    "button_b",
+    "button_c",
+    "button_d",
+    "button_e",
+    "button_f",
+    "button_select",
+    "button_rapid"
+  ],
+  "layername_subitemList_trg": [
+    "player_1p",
+    "player_2p",
+    "player_3p",
+    "player_4p",
+    "player_5p"
+  ],
+  "motion_basename": "controller_setting_default",
+  "motion_chara": "menu_controller_setting",
+  "motion_label": "stand",
+  "motion_label_for_btn": [
+    "stand",
+    "active",
+    "on_cursol",
+    "on_cursol_active"
+  ],
+  "noticemsg_subitemList_btn": [
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_A",
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_B",
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_C",
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_D",
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_E",
+    "NoticeMsg__CONTROLLER_SETTING__BUTTON_F",
+    "",
+    ""
+  ],
+  "offset_x_action_label": 180,
+  "offset_x_rapid_label": 96
+}

@@ -1,0 +1,103 @@
+{
+  "param": {
+    "Celling": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Celling"
+    },
+    "Floor": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Barrier"
+    },
+    "Frame": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "PowerShot"
+    },
+    "Furniture": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Main"
+    },
+    "Wall": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "Size"
+    },
+    "WallFront": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "WallFront"
+    },
+    "WallSide": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          2,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "WallSide"
+    },
+    "caption": "",
+    "layout": [
+      "Furniture",
+      "Frame",
+      "Floor",
+      "Wall"
+    ],
+    "multi_bytes": false
+  }
+}

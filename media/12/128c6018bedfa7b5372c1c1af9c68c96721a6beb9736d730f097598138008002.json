@@ -1,0 +1,4790 @@
+{
+  "message": {
+    "MenuItemText__CHANGE_STORAGE_360": {
+      "eng": [
+        "Switch Storage Device"
+      ],
+      "fra": [
+        "Changer le périphérique de stockage"
+      ],
+      "ger": [
+        "Speichergerät wechseln"
+      ],
+      "ita": [
+        "Cambia periferica di memorizzazione"
+      ],
+      "jpn": [
+        "ストレージ切り替え"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cambiar el dispositivo de almacenamiento"
+      ]
+    },
+    "MenuItemText__COMMON_AUTO": {
+      "eng": [
+        "Auto"
+      ],
+      "fra": [
+        "Auto"
+      ],
+      "ger": [
+        "Automatisch"
+      ],
+      "ita": [
+        "Auto"
+      ],
+      "jpn": [
+        "自動"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Automática"
+      ]
+    },
+    "MenuItemText__COMMON_BACK": {
+      "eng": [
+        "Back"
+      ],
+      "fra": [
+        "Retour"
+      ],
+      "ger": [
+        "Zurück"
+      ],
+      "ita": [
+        "Indietro"
+      ],
+      "jpn": [
+        "戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Atrás"
+      ]
+    },
+    "MenuItemText__COMMON_MINUITES": {
+      "eng": [
+        "minute(s)"
+      ],
+      "fra": [
+        "minute(s)"
+      ],
+      "ger": [
+        "Minute(n)"
+      ],
+      "ita": [
+        "minuti"
+      ],
+      "jpn": [
+        "分"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "minuto(s)"
+      ]
+    },
+    "MenuItemText__COMMON_NO": {
+      "eng": [
+        "No"
+      ],
+      "fra": [
+        "Non"
+      ],
+      "ger": [
+        "Nein"
+      ],
+      "ita": [
+        "No"
+      ],
+      "jpn": [
+        "いいえ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "No"
+      ]
+    },
+    "MenuItemText__COMMON_NONE": {
+      "eng": [
+        "None"
+      ],
+      "fra": [
+        "Aucun"
+      ],
+      "ger": [
+        "Keine"
+      ],
+      "ita": [
+        "Nessuno"
+      ],
+      "jpn": [
+        "なし"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ninguno"
+      ]
+    },
+    "MenuItemText__COMMON_OFF": {
+      "eng": [
+        "OFF"
+      ],
+      "fra": [
+        "NON"
+      ],
+      "ger": [
+        "AUS"
+      ],
+      "ita": [
+        "NO"
+      ],
+      "jpn": [
+        "OFF"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "NO"
+      ]
+    },
+    "MenuItemText__COMMON_ON": {
+      "eng": [
+        "ON"
+      ],
+      "fra": [
+        "OUI"
+      ],
+      "ger": [
+        "EIN"
+      ],
+      "ita": [
+        "SÌ"
+      ],
+      "jpn": [
+        "ON"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "SÍ"
+      ]
+    },
+    "MenuItemText__COMMON_RESET_TO_DEFAULT": {
+      "eng": [
+        "Reset to Default"
+      ],
+      "fra": [
+        "Rétablir par défaut"
+      ],
+      "ger": [
+        "Zurücksetzen"
+      ],
+      "ita": [
+        "Ripristina predefinite"
+      ],
+      "jpn": [
+        "初期設定に戻す"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Restaurar predeterminados"
+      ]
+    },
+    "MenuItemText__COMMON_TYPE": {
+      "eng": [
+        "Type "
+      ],
+      "fra": [
+        "Type "
+      ],
+      "ger": [
+        "Typ "
+      ],
+      "ita": [
+        "Tipo "
+      ],
+      "jpn": [
+        "タイプ "
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Tipo "
+      ]
+    },
+    "MenuItemText__COMMON_YES": {
+      "eng": [
+        "Yes"
+      ],
+      "fra": [
+        "Oui"
+      ],
+      "ger": [
+        "Ja"
+      ],
+      "ita": [
+        "Sì"
+      ],
+      "jpn": [
+        "はい"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Sí"
+      ]
+    },
+    "MenuItemText__DUMMY": {
+      "eng": [
+        "Resume Game from here"
+      ],
+      "fra": [
+        "Reprendre la partie à partir d'ici"
+      ],
+      "ger": [
+        "Spiel von hier wiederaufnehmen"
+      ],
+      "ita": [
+        "Riprendi la partita da qui"
+      ],
+      "jpn": [
+        "ここからゲームを再開する"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reanudar juego desde aquí"
+      ]
+    },
+    "MenuItemText__HELPANDOPTIONS_CONTROLS": {
+      "eng": [
+        "Controls"
+      ],
+      "fra": [
+        "Commandes"
+      ],
+      "ger": [
+        "Steuerung"
+      ],
+      "ita": [
+        "Comandi"
+      ],
+      "jpn": [
+        "操作方法"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Controles"
+      ]
+    },
+    "MenuItemText__HELPANDOPTIONS_HOW2PLAY": {
+      "eng": [
+        "How to Play"
+      ],
+      "fra": [
+        "Comment jouer"
+      ],
+      "ger": [
+        "So wird gespielt"
+      ],
+      "ita": [
+        "Come giocare"
+      ],
+      "jpn": [
+        "遊び方"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cómo se juega"
+      ]
+    },
+    "MenuItemText__HELPANDOPTIONS_INSTRUCTIONS": {
+      "eng": [
+        "Instructions"
+      ],
+      "fra": [
+        "Instructions"
+      ],
+      "ger": [
+        "Anleitung"
+      ],
+      "ita": [
+        "Istruzioni"
+      ],
+      "jpn": [
+        "遊び方"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Instrucciones"
+      ]
+    },
+    "MenuItemText__HELPANDOPTIONS_MANUAL": {
+      "eng": [
+        "Controls (Manual)"
+      ],
+      "fra": [
+        "Commandes (Manuel)"
+      ],
+      "ger": [
+        "Steuerung (Handbuch)"
+      ],
+      "ita": [
+        "Comandi (manuale)"
+      ],
+      "jpn": [
+        "操作方法"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Controles (manual)"
+      ]
+    },
+    "MenuItemText__HELPANDOPTIONS_SETTINGS": {
+      "eng": [
+        "Settings"
+      ],
+      "fra": [
+        "Paramètres"
+      ],
+      "ger": [
+        "Einstellungen"
+      ],
+      "ita": [
+        "Impostazioni"
+      ],
+      "jpn": [
+        "設定"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Configuración"
+      ]
+    },
+    "MenuItemText__INFORMATION_CREDITS": {
+      "eng": [
+        "Credits"
+      ],
+      "fra": [
+        "Crédits"
+      ],
+      "ger": [
+        "Mitwirkende"
+      ],
+      "ita": [
+        "Riconoscimenti"
+      ],
+      "jpn": [
+        "クレジット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Créditos"
+      ]
+    },
+    "MenuItemText__INFORMATION_JUKEBOX": {
+      "eng": [
+        "Jukebox"
+      ],
+      "fra": [
+        "Juke-box"
+      ],
+      "ger": [
+        "Jukebox"
+      ],
+      "ita": [
+        "Jukebox"
+      ],
+      "jpn": [
+        "ジュークボックス"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Caja de música"
+      ]
+    },
+    "MenuItemText__INFORMATION_SOFTWARE_MANUAL": {
+      "eng": [
+        "Software Manual"
+      ],
+      "fra": [
+        "Manuel du logiciel"
+      ],
+      "ger": [
+        "Software-Handbuch"
+      ],
+      "ita": [
+        "Manuale del software"
+      ],
+      "jpn": [
+        "ソフトウェアマニュアル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Manual del juego"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DECIDE": {
+      "eng": [
+        "Go to list"
+      ],
+      "fra": [
+        "Aller à la liste"
+      ],
+      "ger": [
+        "Zur Liste"
+      ],
+      "ita": [
+        "Vai alla lista"
+      ],
+      "jpn": [
+        "リストへ移動"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ir a la lista"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_DOWNLOAD": {
+      "eng": [
+        "Download Replay"
+      ],
+      "fra": [
+        "Télécharger la répétition"
+      ],
+      "ger": [
+        "Wiederholung herunterladen"
+      ],
+      "ita": [
+        "Scarica replay"
+      ],
+      "jpn": [
+        "リプレイ再生"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Descargar repetición"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_GAMERCARD": {
+      "eng": [
+        "Gamer Card"
+      ],
+      "fra": [
+        "Carte du joueur"
+      ],
+      "ger": [
+        "Spielerkarte"
+      ],
+      "ita": [
+        "Scheda giocatore"
+      ],
+      "jpn": [
+        "ゲーマー カード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Tarjeta de jugador"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_PLAYER_NAME": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_PLAYER_NAME_360": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_PROFILE": {
+      "eng": [
+        "Profile"
+      ],
+      "fra": [
+        "Profil du joueur"
+      ],
+      "ger": [
+        "Profil"
+      ],
+      "ita": [
+        "Profilo"
+      ],
+      "jpn": [
+        "プロフィール"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Perfil de jugador"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_DETAIL_RECORD_DATE": {
+      "eng": [
+        "Date Registered:"
+      ],
+      "fra": [
+        "Enregistrée en :"
+      ],
+      "ger": [
+        "Registriert am:"
+      ],
+      "ita": [
+        "Registrato il:"
+      ],
+      "jpn": [
+        "登録日時"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Registrado el:"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_HAS_REPLAY_ATTACHMENT": {
+      "eng": [
+        96,
+        ""
+      ],
+      "fra": [
+        96,
+        ""
+      ],
+      "ger": [
+        96,
+        ""
+      ],
+      "ita": [
+        96,
+        ""
+      ],
+      "jpn": [
+        96,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        96,
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_ITEM_HAS_REPLAY": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_ITEM_PLAYER_NAME": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_ITEM_RANKING_NO": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_ITEM_SCORE": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_ITEM_SUB_KIND": {
+      "eng": [
+        ""
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_MODE": {
+      "eng": [
+        "Trial Type"
+      ],
+      "fra": [
+        "Épreuve"
+      ],
+      "ger": [
+        "Typ"
+      ],
+      "ita": [
+        "Tipo di Prova"
+      ],
+      "jpn": [
+        "トライアル種別"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Desafío"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PAGE": {
+      "eng": [
+        "Page : %d/%d"
+      ],
+      "fra": [
+        "Page : %d/%d"
+      ],
+      "ger": [
+        "Seite : %d/%d"
+      ],
+      "ita": [
+        "Pagina : %d/%d"
+      ],
+      "jpn": [
+        "ページ %d/%d"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Página : %d/%d"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER": {
+      "eng": [
+        "Filter"
+      ],
+      "fra": [
+        "Filtre"
+      ],
+      "ger": [
+        "Filter"
+      ],
+      "ita": [
+        "Filtro"
+      ],
+      "jpn": [
+        "プレイヤー区分"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Filtro"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_ALL": {
+      "eng": [
+        "All"
+      ],
+      "fra": [
+        "Tous"
+      ],
+      "ger": [
+        "Alle"
+      ],
+      "ita": [
+        "Tutti"
+      ],
+      "jpn": [
+        "すべて"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Todos"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_ALL_360": {
+      "eng": [
+        "All"
+      ],
+      "fra": [
+        "Tous"
+      ],
+      "ger": [
+        "Alle"
+      ],
+      "ita": [
+        "Tutti"
+      ],
+      "jpn": [
+        "全体"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Todos"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_FRIEND": {
+      "eng": [
+        "Friends"
+      ],
+      "fra": [
+        "Amis"
+      ],
+      "ger": [
+        "Freunde"
+      ],
+      "ita": [
+        "Amici"
+      ],
+      "jpn": [
+        "フレンド"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Amigos"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_MINE": {
+      "eng": [
+        "You"
+      ],
+      "fra": [
+        "Vous"
+      ],
+      "ger": [
+        "Du"
+      ],
+      "ita": [
+        "Tu"
+      ],
+      "jpn": [
+        "自分"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Tú"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_MINE_360": {
+      "eng": [
+        "My Position"
+      ],
+      "fra": [
+        "Mon rang"
+      ],
+      "ger": [
+        "Mein Platz"
+      ],
+      "ita": [
+        "Mia posiz."
+      ],
+      "jpn": [
+        "マイ スコア"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mi posición"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_PLAYER_FILTER_PARTY": {
+      "eng": [
+        "Party"
+      ],
+      "fra": [
+        "Groupe d'amis"
+      ],
+      "ger": [
+        "Party"
+      ],
+      "ita": [
+        "Party"
+      ],
+      "jpn": [
+        "パーティー"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Party"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_TIME_FILTER": {
+      "eng": [
+        "Period"
+      ],
+      "fra": [
+        "Période"
+      ],
+      "ger": [
+        "Zeitraum"
+      ],
+      "ita": [
+        "Periodo"
+      ],
+      "jpn": [
+        "集計期間"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Periodo"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_TIME_FILTER_ALL": {
+      "eng": [
+        "All-time"
+      ],
+      "fra": [
+        "Tout temps"
+      ],
+      "ger": [
+        "Rekorde"
+      ],
+      "ita": [
+        "Di sempre"
+      ],
+      "jpn": [
+        "通算"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Siempre"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_TIME_FILTER_MONTHLY": {
+      "eng": [
+        "Monthly"
+      ],
+      "fra": [
+        "Par mois"
+      ],
+      "ger": [
+        "Monatlich"
+      ],
+      "ita": [
+        "Mese"
+      ],
+      "jpn": [
+        "月間"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mensual"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_TIME_FILTER_WEEKLY": {
+      "eng": [
+        "Weekly"
+      ],
+      "fra": [
+        "Par semaine"
+      ],
+      "ger": [
+        "Wöchentlich"
+      ],
+      "ita": [
+        "Settimana"
+      ],
+      "jpn": [
+        "週間"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Semanal"
+      ]
+    },
+    "MenuItemText__LEADERBOARDS_TOTAL_ENTRIES": {
+      "eng": [
+        "Total Entries: %d"
+      ],
+      "fra": [
+        "Nombre de scores: %d"
+      ],
+      "ger": [
+        "Einträge gesamt: %d"
+      ],
+      "ita": [
+        "Numero di voci: %d"
+      ],
+      "jpn": [
+        "通算登録総数: %d 件"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Total participantes: %d"
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_DECIDE_JOIN_ID_1_360": {
+      "eng": [
+        88,
+        ""
+      ],
+      "fra": [
+        88,
+        ""
+      ],
+      "ger": [
+        88,
+        ""
+      ],
+      "ita": [
+        88,
+        ""
+      ],
+      "jpn": [
+        88,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        88,
+        ""
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_DECIDE_JOIN_ID_2_360": {
+      "eng": [
+        89,
+        ""
+      ],
+      "fra": [
+        89,
+        ""
+      ],
+      "ger": [
+        89,
+        ""
+      ],
+      "ita": [
+        89,
+        ""
+      ],
+      "jpn": [
+        89,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        89,
+        ""
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_DECIDE_JOIN_ID_3_360": {
+      "eng": [
+        90,
+        ""
+      ],
+      "fra": [
+        90,
+        ""
+      ],
+      "ger": [
+        90,
+        ""
+      ],
+      "ita": [
+        90,
+        ""
+      ],
+      "jpn": [
+        90,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        90,
+        ""
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_DECIDE_JOIN_ID_4_360": {
+      "eng": [
+        91,
+        ""
+      ],
+      "fra": [
+        91,
+        ""
+      ],
+      "ger": [
+        91,
+        ""
+      ],
+      "ita": [
+        91,
+        ""
+      ],
+      "jpn": [
+        91,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        91,
+        ""
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_DECIDE_JOIN_ID_VARIABLE": {
+      "eng": [
+        "Controller : %d"
+      ],
+      "fra": [
+        "Manette : %d"
+      ],
+      "ger": [
+        "Controller : %d"
+      ],
+      "ita": [
+        "Controller : %d"
+      ],
+      "jpn": [
+        "コントローラ : %d"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mando : %d"
+      ]
+    },
+    "MenuItemText__LOCAL_MODE_PUSH_START_TO_JOIN": {
+      "eng": [
+        "Press ",
+        93,
+        " to join."
+      ],
+      "fra": [
+        "Appuyez sur ",
+        93,
+        " pour participer."
+      ],
+      "ger": [
+        "Drücke ",
+        93,
+        ", um beizutreten."
+      ],
+      "ita": [
+        "Premi ",
+        93,
+        " per partecipare."
+      ],
+      "jpn": [
+        "Press ",
+        93,
+        " to join."
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Pulsa ",
+        93,
+        " para unirse."
+      ]
+    },
+    "MenuItemText__MAIN_ACHIEVEMENTS": {
+      "eng": [
+        "Achievements"
+      ],
+      "fra": [
+        "Succès"
+      ],
+      "ger": [
+        "Erfolge"
+      ],
+      "ita": [
+        "Obiettivi"
+      ],
+      "jpn": [
+        "実績"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Logros"
+      ]
+    },
+    "MenuItemText__MAIN_BUY_FULLGAME": {
+      "eng": [
+        "Unlock Full Games"
+      ],
+      "fra": [
+        "Déverrouiller le jeu complet"
+      ],
+      "ger": [
+        "Vollständiges Spiel freischalten"
+      ],
+      "ita": [
+        "Sblocca gioco completo"
+      ],
+      "jpn": [
+        "完全版を購入"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Desbloquear juego completo"
+      ]
+    },
+    "MenuItemText__MAIN_CHANGE_TITLE": {
+      "eng": [
+        "Switch Games"
+      ],
+      "fra": [
+        "Changer de jeu"
+      ],
+      "ger": [
+        "Spiel wechseln"
+      ],
+      "ita": [
+        "Cambia gioco"
+      ],
+      "jpn": [
+        "ゲーム切替"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cambiar juego"
+      ]
+    },
+    "MenuItemText__MAIN_GAME_PLAY": {
+      "eng": [
+        "Start Game"
+      ],
+      "fra": [
+        "Commencer la partie"
+      ],
+      "ger": [
+        "Spiel starten"
+      ],
+      "ita": [
+        "Inizia partita"
+      ],
+      "jpn": [
+        "ゲームプレイ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Empezar partida"
+      ]
+    },
+    "MenuItemText__MAIN_HELPANDOPTIONS": {
+      "eng": [
+        "Help & Options"
+      ],
+      "fra": [
+        "Aide et options"
+      ],
+      "ger": [
+        "Hilfe und Optionen"
+      ],
+      "ita": [
+        "Guida e opzioni"
+      ],
+      "jpn": [
+        "遊び方＆オプション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ayuda y opciones"
+      ]
+    },
+    "MenuItemText__MAIN_INFORMATION": {
+      "eng": [
+        "Information"
+      ],
+      "fra": [
+        "Informations"
+      ],
+      "ger": [
+        "Informationen"
+      ],
+      "ita": [
+        "Informazioni"
+      ],
+      "jpn": [
+        "インフォメーション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Información"
+      ]
+    },
+    "MenuItemText__MAIN_LOCAL_MODE": {
+      "eng": [
+        "Local Mode"
+      ],
+      "fra": [
+        "Mode local"
+      ],
+      "ger": [
+        "Lokalmodus"
+      ],
+      "ita": [
+        "Modalità Locale"
+      ],
+      "jpn": [
+        "ローカルモード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Modo Local"
+      ]
+    },
+    "MenuItemText__MAIN_LOCAL_MODE_PLUS": {
+      "eng": [
+        "Local Mode Plus"
+      ],
+      "fra": [
+        "Mode local plus"
+      ],
+      "ger": [
+        "Lokalmodus Plus"
+      ],
+      "ita": [
+        "Modalità Locale Più"
+      ],
+      "jpn": [
+        "ローカルモード プラス"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Modo Local Plus"
+      ]
+    },
+    "MenuItemText__MAIN_NETWORK_MODE": {
+      "eng": [
+        "Network Mode"
+      ],
+      "fra": [
+        "Mode réseau"
+      ],
+      "ger": [
+        "Netzwerkmodus"
+      ],
+      "ita": [
+        "Modalità in rete"
+      ],
+      "jpn": [
+        "ネットワークモード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Modo En red"
+      ]
+    },
+    "MenuItemText__MAIN_OPTIONS": {
+      "eng": [
+        "Options"
+      ],
+      "fra": [
+        "Options"
+      ],
+      "ger": [
+        "Optionen"
+      ],
+      "ita": [
+        "Opzioni"
+      ],
+      "jpn": [
+        "オプション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Opciones"
+      ]
+    },
+    "MenuItemText__MAIN_PRACTICE_MODE": {
+      "eng": [
+        "Practice Mode"
+      ],
+      "fra": [
+        "Mode entraînement"
+      ],
+      "ger": [
+        "Übungsmodus"
+      ],
+      "ita": [
+        "Modalità Allenamento"
+      ],
+      "jpn": [
+        "プラクティス モード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Modo Entrenamiento"
+      ]
+    },
+    "MenuItemText__MAIN_QUIT_GAME": {
+      "eng": [
+        "Exit Game"
+      ],
+      "fra": [
+        "Quitter le jeu"
+      ],
+      "ger": [
+        "Spiel verlassen"
+      ],
+      "ita": [
+        "Esci dal gioco"
+      ],
+      "jpn": [
+        "ゲームを終了"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Salir del juego"
+      ]
+    },
+    "MenuItemText__MAIN_RANKING": {
+      "eng": [
+        "Rankings"
+      ],
+      "fra": [
+        "Classements"
+      ],
+      "ger": [
+        "Bestenlisten"
+      ],
+      "ita": [
+        "Classifiche"
+      ],
+      "jpn": [
+        "ランキング"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Marcadores"
+      ]
+    },
+    "MenuItemText__MAIN_REPLAY": {
+      "eng": [
+        "Replay"
+      ],
+      "fra": [
+        "Répétition"
+      ],
+      "ger": [
+        "Wiederholung"
+      ],
+      "ita": [
+        "Replay"
+      ],
+      "jpn": [
+        "リプレイ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Repetición"
+      ]
+    },
+    "MenuItemText__MAIN_XBOXLIVE": {
+      "eng": [
+        "Xbox LIVE"
+      ],
+      "fra": [
+        "Xbox LIVE"
+      ],
+      "ger": [
+        "Xbox LIVE"
+      ],
+      "ita": [
+        "Xbox LIVE"
+      ],
+      "jpn": [
+        "Xbox LIVE"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Xbox LIVE"
+      ]
+    },
+    "MenuItemText__MANUAL_CONTENTS": {
+      "eng": [
+        "Contents"
+      ],
+      "fra": [
+        "Table des matières"
+      ],
+      "ger": [
+        "Inhalt"
+      ],
+      "ita": [
+        "Contenuti"
+      ],
+      "jpn": [
+        "もくじ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Índice"
+      ]
+    },
+    "MenuItemText__MANUAL_PAGES": {
+      "eng": [
+        "%d pages total"
+      ],
+      "fra": [
+        "Total de pages : %d"
+      ],
+      "ger": [
+        "%d Seiten insgesamt"
+      ],
+      "ita": [
+        "%d pagine totali"
+      ],
+      "jpn": [
+        "全%dページ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Páginas totales: %d "
+      ]
+    },
+    "MenuItemText__MEMORY_CARD_DATA": {
+      "eng": [
+        "Backup Memory"
+      ],
+      "fra": [
+        "mémoire de sauvegarde"
+      ],
+      "ger": [
+        "Backup-Speicher"
+      ],
+      "ita": [
+        "memoria di ripristino"
+      ],
+      "jpn": [
+        "バックアップメモリ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "memoria de seguridad"
+      ]
+    },
+    "MenuItemText__NETWORK_CHECK_INVITES": {
+      "eng": [
+        "Check Invites"
+      ],
+      "fra": [
+        "Voir invitations"
+      ],
+      "ger": [
+        "Einladungen prüfen"
+      ],
+      "ita": [
+        "Guarda inviti"
+      ],
+      "jpn": [
+        "招待メッセージ確認"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ver invitaciones"
+      ]
+    },
+    "MenuItemText__NETWORK_CREATE_MATCH": {
+      "eng": [
+        "Create Match"
+      ],
+      "fra": [
+        "Créer une partie"
+      ],
+      "ger": [
+        "Spiel erstellen"
+      ],
+      "ita": [
+        "Crea partita"
+      ],
+      "jpn": [
+        "クリエイト マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Crear partida"
+      ]
+    },
+    "MenuItemText__NETWORK_CUSTOM_MATCH": {
+      "eng": [
+        "Custom Match"
+      ],
+      "fra": [
+        "Partie personnalisée"
+      ],
+      "ger": [
+        "Benutzerdefiniertes Spiel"
+      ],
+      "ita": [
+        "Partita personalizzata"
+      ],
+      "jpn": [
+        "カスタム マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Partida personalizada"
+      ]
+    },
+    "MenuItemText__NETWORK_OPTIONS": {
+      "eng": [
+        "Network Options"
+      ],
+      "fra": [
+        "Options réseau"
+      ],
+      "ger": [
+        "Netzwerkoptionen"
+      ],
+      "ita": [
+        "Opzioni di rete"
+      ],
+      "jpn": [
+        "ネットワークオプション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Opciones de red"
+      ]
+    },
+    "MenuItemText__NETWORK_PLAYER_MATCH": {
+      "eng": [
+        "player match"
+      ],
+      "fra": [
+        "Matchmaking d'amis"
+      ],
+      "ger": [
+        "Mitspieler-Suche"
+      ],
+      "ita": [
+        "partita del giocatore"
+      ],
+      "jpn": [
+        "プレイヤー マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Partida de jugador"
+      ]
+    },
+    "MenuItemText__NETWORK_QUICK_MATCH": {
+      "eng": [
+        "Quick Match"
+      ],
+      "fra": [
+        "Partie rapide"
+      ],
+      "ger": [
+        "Schnelles Spiel"
+      ],
+      "ita": [
+        "Partita veloce"
+      ],
+      "jpn": [
+        "クイック マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Partida rápida"
+      ]
+    },
+    "MenuItemText__NETWORK_XBOXLIVE_OPTIONS": {
+      "eng": [
+        "Xbox LIVE Options"
+      ],
+      "fra": [
+        "Options Xbox LIVE"
+      ],
+      "ger": [
+        "Xbox LIVE-Optionen"
+      ],
+      "ita": [
+        "Opzioni Xbox LIVE"
+      ],
+      "jpn": [
+        "Xbox LIVE オプション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Opciones de Xbox LIVE"
+      ]
+    },
+    "MenuItemText__NETWORK_XBOXLIVE_PARTY": {
+      "eng": [
+        "Xbox LIVE Party"
+      ],
+      "fra": [
+        "Groupe d'amis Xbox LIVE"
+      ],
+      "ger": [
+        "Xbox LIVE Party"
+      ],
+      "ita": [
+        "Party Xbox LIVE"
+      ],
+      "jpn": [
+        "Xbox LIVE パーティー"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Xbox LIVE Party"
+      ]
+    },
+    "MenuItemText__NOSEY_NORMAL_MODE": {
+      "eng": [
+        "Save Prompt on Exit"
+      ],
+      "fra": [
+        "Options de sauvegarde à l'interruption"
+      ],
+      "ger": [
+        "Speicheraufforderung beim Verlassen"
+      ],
+      "ita": [
+        "Opzioni di Salvataggio in Uscita"
+      ],
+      "jpn": [
+        "中断ガイド"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Menú de abandonar partida"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER": {
+      "eng": [
+        "Controller"
+      ],
+      "fra": [
+        "Manette"
+      ],
+      "ger": [
+        "Controller"
+      ],
+      "ita": [
+        "Controller"
+      ],
+      "jpn": [
+        "コントローラ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Controles"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_360": {
+      "eng": [
+        "Controller"
+      ],
+      "fra": [
+        "Manette"
+      ],
+      "ger": [
+        "Controller"
+      ],
+      "ita": [
+        "Controller"
+      ],
+      "jpn": [
+        "コントローラー"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Controles"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_CHANGE_CONTROLLERS": {
+      "eng": [
+        "Change Controllers"
+      ],
+      "fra": [
+        "Réaffecter les manettes"
+      ],
+      "ger": [
+        "Controller wechseln"
+      ],
+      "ita": [
+        "Cambia controller"
+      ],
+      "jpn": [
+        "操作コントローラ変更"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cambiar mandos"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_CHANGE_CONTROLLERS_360": {
+      "eng": [
+        "Change Controllers"
+      ],
+      "fra": [
+        "Réaffecter les manettes"
+      ],
+      "ger": [
+        "Controller wechseln"
+      ],
+      "ita": [
+        "Cambia controller"
+      ],
+      "jpn": [
+        "操作コントローラー変更"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cambiar mandos"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_PAD_ID_ID": {
+      "eng": [
+        "Controller : %d"
+      ],
+      "fra": [
+        "Manette : %d"
+      ],
+      "ger": [
+        "Controller : %d"
+      ],
+      "ita": [
+        "Controller : %d"
+      ],
+      "jpn": [
+        "コントローラ : %d"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mando : %d"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_PAD_ID_ID_360": {
+      "eng": [
+        "Controller : %d"
+      ],
+      "fra": [
+        "Manette : %d"
+      ],
+      "ger": [
+        "Controller : %d"
+      ],
+      "ita": [
+        "Controller : %d"
+      ],
+      "jpn": [
+        "コントローラー : %d"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mando : %d"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_PAD_ID_PLAYER": {
+      "eng": [
+        "%dP"
+      ],
+      "fra": [
+        "J%d"
+      ],
+      "ger": [
+        "SP%d"
+      ],
+      "ita": [
+        "G%d"
+      ],
+      "jpn": [
+        "%dP"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "J%d"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_RAPID_SPEED_CAPTION": {
+      "eng": [
+        "button firing speed"
+      ],
+      "fra": [
+        "vitesse de tir"
+      ],
+      "ger": [
+        "Schusstempo"
+      ],
+      "ita": [
+        "velocità di fuoco"
+      ],
+      "jpn": [
+        "の連射速度"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "velocidad de disparo"
+      ]
+    },
+    "MenuItemText__OPTIONS_CONTROLLER_RAPID_SPEED_UNIT": {
+      "eng": [
+        "shots/second"
+      ],
+      "fra": [
+        "tirs/seconde"
+      ],
+      "ger": [
+        "mal/Sekunde"
+      ],
+      "ita": [
+        "spari/secondo"
+      ],
+      "jpn": [
+        "回/秒"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "disparos/segundo"
+      ]
+    },
+    "MenuItemText__OPTIONS_GAME": {
+      "eng": [
+        "Game"
+      ],
+      "fra": [
+        "Jeu"
+      ],
+      "ger": [
+        "Spiel"
+      ],
+      "ita": [
+        "Gioco"
+      ],
+      "jpn": [
+        "ゲーム"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Partida"
+      ]
+    },
+    "MenuItemText__OPTIONS_GAME_SETTINGS": {
+      "eng": [
+        "Game Settings"
+      ],
+      "fra": [
+        "Jeu"
+      ],
+      "ger": [
+        "Spieleinstellungen"
+      ],
+      "ita": [
+        "Impostazioni della partita"
+      ],
+      "jpn": [
+        "ゲームセッティング"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Opciones del juego"
+      ]
+    },
+    "MenuItemText__OPTIONS_NETWORK_MUTE_MIC": {
+      "eng": [
+        "Mute(Self)"
+      ],
+      "fra": [
+        "Muet (locuteur)"
+      ],
+      "ger": [
+        "Stumm (Eigene)"
+      ],
+      "ita": [
+        "Muto(tuo)"
+      ],
+      "jpn": [
+        "ミュート(自分)"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Silenciar (tú)"
+      ]
+    },
+    "MenuItemText__OPTIONS_NETWORK_MUTE_VOICE_CHAT": {
+      "eng": [
+        "Mute (Others)"
+      ],
+      "fra": [
+        "Muet (interlocuteurs)"
+      ],
+      "ger": [
+        "Stumm (Andere)"
+      ],
+      "ita": [
+        "Muto (altri)"
+      ],
+      "jpn": [
+        "ミュート(相手)"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Silenciar (los demás)"
+      ]
+    },
+    "MenuItemText__OPTIONS_NETWORK_PLAYER_INFORMATION": {
+      "eng": [
+        "Player Info"
+      ],
+      "fra": [
+        "Infos du joueur"
+      ],
+      "ger": [
+        "Spieler-Info"
+      ],
+      "ita": [
+        "Informazioni giocatore"
+      ],
+      "jpn": [
+        "プレイヤー情報"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Información de jugador"
+      ]
+    },
+    "MenuItemText__OPTIONS_NETWORK_VOLUME_VOICE_CHAT": {
+      "eng": [
+        "Voice Chat Volume"
+      ],
+      "fra": [
+        "Volume du chat"
+      ],
+      "ger": [
+        "Sprach-Chat-Lautstärke"
+      ],
+      "ita": [
+        "Volume chat vocale"
+      ],
+      "jpn": [
+        "チャット音量"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volumen de voz de la charla"
+      ]
+    },
+    "MenuItemText__OPTIONS_OTHER": {
+      "eng": [
+        "Other"
+      ],
+      "fra": [
+        "Autre"
+      ],
+      "ger": [
+        "Sonstiges"
+      ],
+      "ita": [
+        "Altro"
+      ],
+      "jpn": [
+        "その他"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Otros"
+      ]
+    },
+    "MenuItemText__OPTIONS_OTHER_ORIGINAL_BUG": {
+      "eng": [
+        "Replicate Original Bugs"
+      ],
+      "fra": [
+        "Reproduire les bugs d'origine"
+      ],
+      "ger": [
+        "Originale Bugs nachstellen"
+      ],
+      "ita": [
+        "Riproduci bug originali"
+      ],
+      "jpn": [
+        "オリジナルバグ再現"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Incluir los errores del juego original"
+      ]
+    },
+    "MenuItemText__OPTIONS_OTHER_QUICK_START": {
+      "eng": [
+        "Quick Start"
+      ],
+      "fra": [
+        "Démarrage rapide"
+      ],
+      "ger": [
+        "Schnellstart"
+      ],
+      "ita": [
+        "Avvio rapido"
+      ],
+      "jpn": [
+        "クイックスタート"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Inicio rápido"
+      ]
+    },
+    "MenuItemText__OPTIONS_OTHER_SELECT_SAVEDATA_AND_START": {
+      "eng": [
+        "Select Save Data and Start"
+      ],
+      "fra": [
+        "Sélectionner les données de sauvegarde et commencer"
+      ],
+      "ger": [
+        "Speicherdaten wählen und starten"
+      ],
+      "ita": [
+        "Seleziona dati di salvataggio e comincia"
+      ],
+      "jpn": [
+        "セーブデータ選択スタート"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Seleccionar datos guardados y empezar"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA": {
+      "eng": [
+        "Save/Load"
+      ],
+      "fra": [
+        "Sauvegarder/Charger"
+      ],
+      "ger": [
+        "Speichern/Laden"
+      ],
+      "ita": [
+        "Salva/Carica"
+      ],
+      "jpn": [
+        "セーブ・ロード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Guardar/Cargar"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_AUTOSAVE": {
+      "eng": [
+        "Autosave"
+      ],
+      "fra": [
+        "Sauvegarde automatique"
+      ],
+      "ger": [
+        "Automatisches Speichern"
+      ],
+      "ita": [
+        "Autosalvataggio"
+      ],
+      "jpn": [
+        "オートセーブ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Autoguardado"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_CLEAR_BACKUP": {
+      "eng": [
+        "Clear Backup Memory"
+      ],
+      "fra": [
+        "Effacer mémoire de sauvegarde"
+      ],
+      "ger": [
+        "Backup-Speicher leeren"
+      ],
+      "ita": [
+        "Cancella memoria di ripristino"
+      ],
+      "jpn": [
+        "バックアップメモリクリア"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Vaciar memoria de seguridad"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_CLEAR_SRAM": {
+      "eng": [
+        "Reset All"
+      ],
+      "fra": [
+        "Tout réinitialiser"
+      ],
+      "ger": [
+        "Alles zurücksetzen"
+      ],
+      "ita": [
+        "Azzera tutto"
+      ],
+      "jpn": [
+        "プレイデータリセット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Restablecer todo"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_LOAD_SETTINGS": {
+      "eng": [
+        "Load System Settings"
+      ],
+      "fra": [
+        "Charger paramètres système"
+      ],
+      "ger": [
+        "Systemeinstellungen laden"
+      ],
+      "ita": [
+        "Carica impostazioni di sistema"
+      ],
+      "jpn": [
+        "システム設定ロード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cargar configuración del sistema"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_RECORD_REPLAY": {
+      "eng": [
+        "Save Replay"
+      ],
+      "fra": [
+        "Sauvegarder répétition"
+      ],
+      "ger": [
+        "Wiederholung speichern"
+      ],
+      "ita": [
+        "Salva replay"
+      ],
+      "jpn": [
+        "リプレイの記録"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Guardar repetición"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_RECORD_TIME": {
+      "eng": [
+        "Maximum replay time"
+      ],
+      "fra": [
+        "Nombre de répétitions maximum"
+      ],
+      "ger": [
+        "Maximale Wiederholungszeit"
+      ],
+      "ita": [
+        "Lunghezza massima del replay"
+      ],
+      "jpn": [
+        "最大リプレイ記録時間"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Máximo tiempo de repetición"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_RECORD_TIME_NORECORD": {
+      "eng": [
+        "Do not register."
+      ],
+      "fra": [
+        "Ne pas s'enregistrer."
+      ],
+      "ger": [
+        "Nicht registrieren."
+      ],
+      "ita": [
+        "Non registrarti."
+      ],
+      "jpn": [
+        "記録しない"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "No registrar."
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA_SAVE_SETTINGS": {
+      "eng": [
+        "Save System Settings"
+      ],
+      "fra": [
+        "Sauvegarder paramètres système"
+      ],
+      "ger": [
+        "Systemeinstellungen speichern"
+      ],
+      "ita": [
+        "Salva impostazioni di sistema"
+      ],
+      "jpn": [
+        "システム設定セーブ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Guardar configuración del sistema"
+      ]
+    },
+    "MenuItemText__OPTIONS_SAVEDATA（元データ）": {
+      "eng": [
+        "Save Data"
+      ],
+      "fra": [
+        "Données de sauvegarde"
+      ],
+      "ger": [
+        "Speicherdaten"
+      ],
+      "ita": [
+        "Dati di salvataggio"
+      ],
+      "jpn": [
+        "セーブデータ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Datos guardados"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN": {
+      "eng": [
+        "Screen"
+      ],
+      "fra": [
+        "Écran"
+      ],
+      "ger": [
+        "Bildschirm"
+      ],
+      "ita": [
+        "Schermo"
+      ],
+      "jpn": [
+        "スクリーン"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Pantalla"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DDEPTH": {
+      "eng": [
+        "3D Display Depth"
+      ],
+      "fra": [
+        "Profondeur 3D"
+      ],
+      "ger": [
+        "3D-Anzeigentiefe"
+      ],
+      "ita": [
+        "Profondità 3D"
+      ],
+      "jpn": [
+        "3D表示の深さ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Profundidad 3D"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE": {
+      "eng": [
+        "3D Display Type"
+      ],
+      "fra": [
+        "Type d'affichage 3D"
+      ],
+      "ger": [
+        "3D-Anzeigetyp"
+      ],
+      "ita": [
+        "Tipo visualizzazione 3D"
+      ],
+      "jpn": [
+        "3D表示種別"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Visualización en 3D"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE_FRAMEPACKING": {
+      "eng": [
+        "Super 3D"
+      ],
+      "fra": [
+        "Super 3D"
+      ],
+      "ger": [
+        "Super-3D"
+      ],
+      "ita": [
+        "Super 3D"
+      ],
+      "jpn": [
+        "スーパー3D"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Súper 3D"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE_FRAMEPACKING_360": {
+      "eng": [
+        "Stereoscopic"
+      ],
+      "fra": [
+        "Stéréoscopique"
+      ],
+      "ger": [
+        "Stereoskopisch"
+      ],
+      "ita": [
+        "Stereoscopico"
+      ],
+      "jpn": [
+        "フレームパッキング方式"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Estereoscópico"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE_REDBLUE_COLOR": {
+      "eng": [
+        "Red / Blue 1"
+      ],
+      "fra": [
+        "Rouge / Bleu 1"
+      ],
+      "ger": [
+        "Rot / Blau 1"
+      ],
+      "ita": [
+        "Rosso / Blu 1"
+      ],
+      "jpn": [
+        "赤青表示１"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Rojo / Azul 1"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE_REDBLUE_GRAY": {
+      "eng": [
+        "Red / Blue 2"
+      ],
+      "fra": [
+        "Rouge / Bleu 2"
+      ],
+      "ger": [
+        "Rot / Blau 2"
+      ],
+      "ita": [
+        "Rosso / Blu 2"
+      ],
+      "jpn": [
+        "赤青表示２"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Rojo / Azul 2"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DMODE_SIDEBYSIDE": {
+      "eng": [
+        "Side-by-side"
+      ],
+      "fra": [
+        "Côte à côte"
+      ],
+      "ger": [
+        "Nebeneinander"
+      ],
+      "ita": [
+        "Fianco a fianco"
+      ],
+      "jpn": [
+        "左右分割方式"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Lado a lado"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DOFFSET": {
+      "eng": [
+        "3D Focal Point"
+      ],
+      "fra": [
+        "Perspective 3D"
+      ],
+      "ger": [
+        "3D-Brennpunkt"
+      ],
+      "ita": [
+        "Punto focale 3D"
+      ],
+      "jpn": [
+        "3Dの表示位置"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Punto de enfoque 3D"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DOFS_CONCAVE": {
+      "eng": [
+        "Far"
+      ],
+      "fra": [
+        "Éloignée"
+      ],
+      "ger": [
+        "Weit"
+      ],
+      "ita": [
+        "Lontano"
+      ],
+      "jpn": [
+        "奥"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Lejos"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DOFS_CONVEXITY": {
+      "eng": [
+        "Near"
+      ],
+      "fra": [
+        "Proche"
+      ],
+      "ger": [
+        "Nah"
+      ],
+      "ita": [
+        "Vicino"
+      ],
+      "jpn": [
+        "手前"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cerca"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_3DOFS_NORMAL": {
+      "eng": [
+        "Center"
+      ],
+      "fra": [
+        "Centrale"
+      ],
+      "ger": [
+        "Mitte"
+      ],
+      "ita": [
+        "Centrale"
+      ],
+      "jpn": [
+        "中間"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Centro"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_ASPECT": {
+      "eng": [
+        "Aspect Ratio"
+      ],
+      "fra": [
+        "Format"
+      ],
+      "ger": [
+        "Seitenverhältnis"
+      ],
+      "ita": [
+        "Rapporto d'aspetto"
+      ],
+      "jpn": [
+        "画面比率"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Relación de aspecto"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_FRAME": {
+      "eng": [
+        "Screen Frame"
+      ],
+      "fra": [
+        "Cadre de l'écran"
+      ],
+      "ger": [
+        "Rahmen"
+      ],
+      "ita": [
+        "Cornice schermata"
+      ],
+      "jpn": [
+        "画面枠"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Marco de la pantalla"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE": {
+      "eng": [
+        "Screen Mode"
+      ],
+      "fra": [
+        "Mode d'affichage"
+      ],
+      "ger": [
+        "Bildschirmmodus"
+      ],
+      "ita": [
+        "Modalità schermo"
+      ],
+      "jpn": [
+        "画面モード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Modo de visualización"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_DOTBYDOT": {
+      "eng": [
+        "Dot-by-Dot"
+      ],
+      "fra": [
+        "Point par point"
+      ],
+      "ger": [
+        "Punkt für Punkt"
+      ],
+      "ita": [
+        "Pixel a pixel"
+      ],
+      "jpn": [
+        "ドットバイドット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Píxel a píxel"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_FINE": {
+      "eng": [
+        "Fine"
+      ],
+      "fra": [
+        "Fin"
+      ],
+      "ger": [
+        "Fein"
+      ],
+      "ita": [
+        "Definita"
+      ],
+      "jpn": [
+        "ファイン"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Definida"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_FIT": {
+      "eng": [
+        "Fit"
+      ],
+      "fra": [
+        "Ajusté"
+      ],
+      "ger": [
+        "Angepasst"
+      ],
+      "ita": [
+        "Adattata"
+      ],
+      "jpn": [
+        "フィット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ajustada"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_FULL": {
+      "eng": [
+        "Full"
+      ],
+      "fra": [
+        "Plein écran"
+      ],
+      "ger": [
+        "Vollbild"
+      ],
+      "ita": [
+        "Intero"
+      ],
+      "jpn": [
+        "フル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Completa"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_MANUAL": {
+      "eng": [
+        "Manual"
+      ],
+      "fra": [
+        "Manuel"
+      ],
+      "ger": [
+        "Manuell"
+      ],
+      "ita": [
+        "Manuale"
+      ],
+      "jpn": [
+        "マニュアル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Manual"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_NORMAL": {
+      "eng": [
+        "Normal"
+      ],
+      "fra": [
+        "Normal"
+      ],
+      "ger": [
+        "Normal"
+      ],
+      "ita": [
+        "Normale"
+      ],
+      "jpn": [
+        "ノーマル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Normal"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_MODE_ORIGINAL": {
+      "eng": [
+        "Original"
+      ],
+      "fra": [
+        "Original"
+      ],
+      "ger": [
+        "Original"
+      ],
+      "ita": [
+        "Original"
+      ],
+      "jpn": [
+        "オリジナル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Original"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_POSITION": {
+      "eng": [
+        "Position"
+      ],
+      "fra": [
+        "Position"
+      ],
+      "ger": [
+        "Position"
+      ],
+      "ita": [
+        "Posizione"
+      ],
+      "jpn": [
+        "ポジション"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Posición"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE": {
+      "eng": [
+        "画面回転"
+      ],
+      "fra": [
+        "画面回転"
+      ],
+      "ger": [
+        "画面回転"
+      ],
+      "ita": [
+        "画面回転"
+      ],
+      "jpn": [
+        "画面回転"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "画面回転"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_LEFT": {
+      "eng": [
+        "左回転"
+      ],
+      "fra": [
+        "左回転"
+      ],
+      "ger": [
+        "左回転"
+      ],
+      "ita": [
+        "左回転"
+      ],
+      "jpn": [
+        "左回転"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "左回転"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_NONE": {
+      "eng": [
+        "通常"
+      ],
+      "fra": [
+        "通常"
+      ],
+      "ger": [
+        "通常"
+      ],
+      "ita": [
+        "通常"
+      ],
+      "jpn": [
+        "通常"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "通常"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_RIGHT": {
+      "eng": [
+        "右回転"
+      ],
+      "fra": [
+        "右回転"
+      ],
+      "ger": [
+        "右回転"
+      ],
+      "ita": [
+        "右回転"
+      ],
+      "jpn": [
+        "右回転"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "右回転"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_SCANLINE": {
+      "eng": [
+        "Scan Lines"
+      ],
+      "fra": [
+        "Lignes de balayage"
+      ],
+      "ger": [
+        "Scanlines"
+      ],
+      "ita": [
+        "Linee di scansione"
+      ],
+      "jpn": [
+        "スキャンライン"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Líneas de imagen"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_SIZE": {
+      "eng": [
+        "Screen Size"
+      ],
+      "fra": [
+        "Taille de l'écran"
+      ],
+      "ger": [
+        "Bildschirmgröße"
+      ],
+      "ita": [
+        "Dimensioni schermo"
+      ],
+      "jpn": [
+        "画面サイズ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Tamaño de pantalla"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_SMOOTHING": {
+      "eng": [
+        "Smoothing"
+      ],
+      "fra": [
+        "Égaliser"
+      ],
+      "ger": [
+        "Glättung"
+      ],
+      "ita": [
+        "Smoothing"
+      ],
+      "jpn": [
+        "スムージング"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Suavizado"
+      ]
+    },
+    "MenuItemText__OPTIONS_SCREEN_WALLPAPERS": {
+      "eng": [
+        "Wallpapers"
+      ],
+      "fra": [
+        "Arrière-plans"
+      ],
+      "ger": [
+        "Hintergrundbilder"
+      ],
+      "ita": [
+        "Sfondi"
+      ],
+      "jpn": [
+        "壁紙"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Fondos de pantalla"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND": {
+      "eng": [
+        "Sound"
+      ],
+      "fra": [
+        "Son"
+      ],
+      "ger": [
+        "Ton"
+      ],
+      "ita": [
+        "Audio"
+      ],
+      "jpn": [
+        "サウンド"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Sonido"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_CHANNEL": {
+      "eng": [
+        "Channel"
+      ],
+      "fra": [
+        "Chaîne"
+      ],
+      "ger": [
+        "Kanal"
+      ],
+      "ita": [
+        "Canale"
+      ],
+      "jpn": [
+        "チャンネル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Canal"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_CHANNEL_MONO": {
+      "eng": [
+        "Mono"
+      ],
+      "fra": [
+        "Mono"
+      ],
+      "ger": [
+        "Mono"
+      ],
+      "ita": [
+        "Mono"
+      ],
+      "jpn": [
+        "モノラル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Mono"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_CHANNEL_STEREO": {
+      "eng": [
+        "Stereo"
+      ],
+      "fra": [
+        "Stéréo"
+      ],
+      "ger": [
+        "Stereo"
+      ],
+      "ita": [
+        "Stereo"
+      ],
+      "jpn": [
+        "ステレオ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Estéreo"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_GAME_SOUND_VOLUME": {
+      "eng": [
+        "Game Sound Volume"
+      ],
+      "fra": [
+        "Volume effets sonores du jeu"
+      ],
+      "ger": [
+        "Spielmusiklautstärke"
+      ],
+      "ita": [
+        "Volume effetti sonori"
+      ],
+      "jpn": [
+        "ゲームサウンドボリューム"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volumen del sonido del juego"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_MENU_BGM": {
+      "eng": [
+        "Menu Music"
+      ],
+      "fra": [
+        "Menu musique"
+      ],
+      "ger": [
+        "Menümusik"
+      ],
+      "ita": [
+        "Menu musica"
+      ],
+      "jpn": [
+        "メニューBGM"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Música del menú"
+      ]
+    },
+    "MenuItemText__OPTIONS_SOUND_VOLUME": {
+      "eng": [
+        "Volume"
+      ],
+      "fra": [
+        "Volume"
+      ],
+      "ger": [
+        "Lautstärke"
+      ],
+      "ita": [
+        "Volume"
+      ],
+      "jpn": [
+        "ボリューム"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volumen"
+      ]
+    },
+    "MenuItemText__PAUSE_CHANGE_VERSION": {
+      "eng": [
+        "Change Version"
+      ],
+      "fra": [
+        "Change Version"
+      ],
+      "ger": [
+        "Change Version"
+      ],
+      "ita": [
+        "Change Version"
+      ],
+      "jpn": [
+        "バージョン切替"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Change Version"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_QUIT_GAME": {
+      "eng": [
+        "Exit Game"
+      ],
+      "fra": [
+        "Quitter le jeu"
+      ],
+      "ger": [
+        "Spiel verlassen"
+      ],
+      "ita": [
+        "Esci dal gioco"
+      ],
+      "jpn": [
+        "ゲームを終了"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Salir del juego"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RESET": {
+      "eng": [
+        "Reset"
+      ],
+      "fra": [
+        "Recommencer"
+      ],
+      "ger": [
+        "Zurücksetzen"
+      ],
+      "ita": [
+        "Riprova"
+      ],
+      "jpn": [
+        "リセット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reiniciar el juego"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RESTART": {
+      "eng": [
+        "Reset"
+      ],
+      "fra": [
+        "Recommencer"
+      ],
+      "ger": [
+        "Zurücksetzen"
+      ],
+      "ita": [
+        "Riprova"
+      ],
+      "jpn": [
+        "リスタート"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reiniciar el juego"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_CREATE_MATCH": {
+      "eng": [
+        "Return to Create Match Menu"
+      ],
+      "fra": [
+        "Retour au menu Créer une partie"
+      ],
+      "ger": [
+        "Zurück zum Menü Spiel erstellen"
+      ],
+      "ita": [
+        "Torna al menu Crea partita"
+      ],
+      "jpn": [
+        "クリエイト マッチ メニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Vuelve al menú de crear partida"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_CUSTOM_SEARCH": {
+      "eng": [
+        "Return to Custom Match Menu"
+      ],
+      "fra": [
+        "Retour au menu Partie personnalisée"
+      ],
+      "ger": [
+        "Zurück zum Menü Benutzerdefiniertes Spiel"
+      ],
+      "ita": [
+        "Torna al menu Partita personalizzata"
+      ],
+      "jpn": [
+        "カスタム マッチ メニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Vuelve al menú de partida personalizada"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_GAME": {
+      "eng": [
+        "Resume Game"
+      ],
+      "fra": [
+        "Reprendre le jeu"
+      ],
+      "ger": [
+        "Spiel fortsetzen"
+      ],
+      "ita": [
+        "Riprendi gioco"
+      ],
+      "jpn": [
+        "ゲームに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reanudar juego"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_MAIN_MENU": {
+      "eng": [
+        "Return to Main Menu"
+      ],
+      "fra": [
+        "Retour au menu principal"
+      ],
+      "ger": [
+        "Zurück zum Hauptmenü"
+      ],
+      "ita": [
+        "Torna al menu principale"
+      ],
+      "jpn": [
+        "メインメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú principal."
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_PAUSE_MENU": {
+      "eng": [
+        "Return to the Pause Menu"
+      ],
+      "fra": [
+        "Retour au menu de pause"
+      ],
+      "ger": [
+        "Zurück zum Pausenmenü"
+      ],
+      "ita": [
+        "Torna al menu di pausa"
+      ],
+      "jpn": [
+        "ポーズメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú de pausa"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_MENU": {
+      "eng": [
+        "Return to Replay Menu"
+      ],
+      "fra": [
+        "Retour au menu répétition"
+      ],
+      "ger": [
+        "Zurück zum Wiederholungsmenü"
+      ],
+      "ita": [
+        "Torna al menu Replay"
+      ],
+      "jpn": [
+        "リプレイメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú de Repetición"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_MENU_360": {
+      "eng": [
+        "Return to Main Menu"
+      ],
+      "fra": [
+        "Retour au menu principal"
+      ],
+      "ger": [
+        "Zurück zum Hauptmenü"
+      ],
+      "ita": [
+        "Torna al menu principale"
+      ],
+      "jpn": [
+        "メインメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú principal."
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_PLAY": {
+      "eng": [
+        "Return to Replay"
+      ],
+      "fra": [
+        "Retour à la répétition"
+      ],
+      "ger": [
+        "Zurück zur Wiederholung"
+      ],
+      "ita": [
+        "Torna al replay"
+      ],
+      "jpn": [
+        "リプレイ再生に戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver a repetición"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_SET_MOVIE_ANCHOR": {
+      "eng": [
+        "録画開始時間を設定"
+      ],
+      "fra": [
+        "録画開始時間を設定"
+      ],
+      "ger": [
+        "録画開始時間を設定"
+      ],
+      "ita": [
+        "録画開始時間を設定"
+      ],
+      "jpn": [
+        "録画開始時間を設定"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "録画開始時間を設定"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_UPLOAD_IMAGE": {
+      "eng": [
+        "このシーンをアップロード"
+      ],
+      "fra": [
+        "このシーンをアップロード"
+      ],
+      "ger": [
+        "このシーンをアップロード"
+      ],
+      "ita": [
+        "このシーンをアップロード"
+      ],
+      "jpn": [
+        "このシーンをアップロード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "このシーンをアップロード"
+      ]
+    },
+    "MenuItemText__PAUSE_COMMON_UPLOAD_MOVIE": {
+      "eng": [
+        "ここまでをアップロード"
+      ],
+      "fra": [
+        "ここまでをアップロード"
+      ],
+      "ger": [
+        "ここまでをアップロード"
+      ],
+      "ita": [
+        "ここまでをアップロード"
+      ],
+      "jpn": [
+        "ここまでをアップロード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "ここまでをアップロード"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_3DDepth": {
+      "eng": [
+        "3D Display Depth"
+      ],
+      "fra": [
+        "Profondeur 3D"
+      ],
+      "ger": [
+        "3D-Anzeigentiefe"
+      ],
+      "ita": [
+        "Profondità 3D"
+      ],
+      "jpn": [
+        "3D表示の深さ（未使用）"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Profundidad 3D"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_3DOffset": {
+      "eng": [
+        "3D Focal Point"
+      ],
+      "fra": [
+        "Perspective 3D"
+      ],
+      "ger": [
+        "3D-Brennpunkt"
+      ],
+      "ita": [
+        "Punto focale 3D"
+      ],
+      "jpn": [
+        "3Dの表示位置（未使用）"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Punto de enfoque 3D"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_CAPTION": {
+      "eng": [
+        "Pause Menu"
+      ],
+      "fra": [
+        "Menu de pause"
+      ],
+      "ger": [
+        "Pausenmenü"
+      ],
+      "ita": [
+        "Menu di pausa"
+      ],
+      "jpn": [
+        "ポーズメニュー"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Menú de pausa"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_LOAD": {
+      "eng": [
+        "Load Game"
+      ],
+      "fra": [
+        "Charger"
+      ],
+      "ger": [
+        "Laden"
+      ],
+      "ita": [
+        "Carica"
+      ],
+      "jpn": [
+        "ロード"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cargar"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_SAVE": {
+      "eng": [
+        "Save Game"
+      ],
+      "fra": [
+        "Sauvegarder la partie"
+      ],
+      "ger": [
+        "Spiel speichern"
+      ],
+      "ita": [
+        "Salva gioco"
+      ],
+      "jpn": [
+        "セーブ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Guardar juego"
+      ]
+    },
+    "MenuItemText__PAUSE_MAIN_SAVE_REPLAY": {
+      "eng": [
+        "Save Replay"
+      ],
+      "fra": [
+        "Sauvegarder répétition"
+      ],
+      "ger": [
+        "Wiederholung speichern"
+      ],
+      "ita": [
+        "Salva replay"
+      ],
+      "jpn": [
+        "リプレイセーブ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Guardar repetición"
+      ]
+    },
+    "MenuItemText__PAUSE_NETWORK_RETURN_TO_NETWORK_MENU": {
+      "eng": [
+        "Return to Network Menu"
+      ],
+      "fra": [
+        "Retour au menu réseau"
+      ],
+      "ger": [
+        "Zurück zum Netzwerkmenü"
+      ],
+      "ita": [
+        "Torna al menu di rete"
+      ],
+      "jpn": [
+        "ネットワークメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú de red"
+      ]
+    },
+    "MenuItemText__PAUSE_RANKING_RETURN_TO_LEADERBOARDS": {
+      "eng": [
+        "Return to Leaderboards"
+      ],
+      "fra": [
+        "Retour aux classements"
+      ],
+      "ger": [
+        "Zurück zu den Bestenlisten"
+      ],
+      "ita": [
+        "Torna alle Classifiche"
+      ],
+      "jpn": [
+        "ランキング画面に戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver a los marcadores"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_CANCEL_SLOW_PLAY": {
+      "eng": [
+        "Cancel Slow Play"
+      ],
+      "fra": [
+        "Annuler le ralenti"
+      ],
+      "ger": [
+        "Zeitlupe abbrechen"
+      ],
+      "ita": [
+        "Annulla Gioco lento"
+      ],
+      "jpn": [
+        "スロープレイ解除"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cancelar cámara lenta"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_GO_BACK_10SEC": {
+      "eng": [
+        "Go Back 10 Seconds"
+      ],
+      "fra": [
+        "Retourner en arrière de 10 secondes"
+      ],
+      "ger": [
+        "10 Sekunden zurück"
+      ],
+      "ita": [
+        "Torna indietro di 10 secondi"
+      ],
+      "jpn": [
+        "10秒前に戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Retroceder 10 segundos"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_RETRY": {
+      "eng": [
+        "Retry"
+      ],
+      "fra": [
+        "Réessayer"
+      ],
+      "ger": [
+        "Erneut versuchen"
+      ],
+      "ita": [
+        "Riprova"
+      ],
+      "jpn": [
+        "リトライ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reintentar"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_RETURN_TO_REPLAY_MENU": {
+      "eng": [
+        "Return to Replay Menu"
+      ],
+      "fra": [
+        "Retour au menu répétition"
+      ],
+      "ger": [
+        "Zurück zum Wiederholungsmenü"
+      ],
+      "ita": [
+        "Torna al menu Replay"
+      ],
+      "jpn": [
+        "リプレイメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú de Repetición"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_RETURN_TO_REPLAY_MENU_360": {
+      "eng": [
+        "Return to Main Menu"
+      ],
+      "fra": [
+        "Retour au menu principal"
+      ],
+      "ger": [
+        "Zurück zum Hauptmenü"
+      ],
+      "ita": [
+        "Torna al menu principale"
+      ],
+      "jpn": [
+        "メインメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú principal."
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_SET_SET_RETRY_POINT": {
+      "eng": [
+        "Set Retry Point"
+      ],
+      "fra": [
+        "Régler point de sauvegarde"
+      ],
+      "ger": [
+        "Speicherpunkt festlegen"
+      ],
+      "ita": [
+        "Imposta punto di salvataggio"
+      ],
+      "jpn": [
+        "リトライポイントをセット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Configurar punto de reintento"
+      ]
+    },
+    "MenuItemText__PAUSE_REPLAY_SLOW_PLAY": {
+      "eng": [
+        "Slow Play"
+      ],
+      "fra": [
+        "Ralenti"
+      ],
+      "ger": [
+        "Zeitlupe"
+      ],
+      "ita": [
+        "Gioco lento"
+      ],
+      "jpn": [
+        "スロープレイ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cámara lenta"
+      ]
+    },
+    "MenuItemText__PAUSE_XBOXLIVE_RETURN_TO_XBOXLIVE_MENU": {
+      "eng": [
+        "Return to Xbox LIVE Menu"
+      ],
+      "fra": [
+        "Retour au menu Xbox LIVE."
+      ],
+      "ger": [
+        "Zurück zum Xbox LIVE-Menü"
+      ],
+      "ita": [
+        "Torna al menu Xbox LIVE"
+      ],
+      "jpn": [
+        "Xbox LIVEメニューに戻る"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Volver al menú de Xbox LIVE"
+      ]
+    },
+    "MenuItemText__RANKING_LEADERBOARDS": {
+      "eng": [
+        "Leaderboards"
+      ],
+      "fra": [
+        "Classements"
+      ],
+      "ger": [
+        "Bestenlisten"
+      ],
+      "ita": [
+        "Classifiche"
+      ],
+      "jpn": [
+        "ランキング"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Marcadores"
+      ]
+    },
+    "MenuItemText__RANKING_SCORE_ATTACK": {
+      "eng": [
+        "Score Attack"
+      ],
+      "fra": [
+        "Chasse aux points"
+      ],
+      "ger": [
+        "Punkteangriff"
+      ],
+      "ita": [
+        "Attacco al punteggio"
+      ],
+      "jpn": [
+        "スコアアタック"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Ataque por puntos"
+      ]
+    },
+    "MenuItemText__RANKING_START_TRIAL": {
+      "eng": [
+        "Start Trial"
+      ],
+      "fra": [
+        "Commencer l'épreuve"
+      ],
+      "ger": [
+        "Herausforderung starten"
+      ],
+      "ita": [
+        "Inizia Prova"
+      ],
+      "jpn": [
+        "トライアル開始"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Empezar desafío"
+      ]
+    },
+    "MenuItemText__RANKING_TIME_ATTACK": {
+      "eng": [
+        "Time Attack"
+      ],
+      "fra": [
+        "Contre-la-montre"
+      ],
+      "ger": [
+        "Zeitangriff"
+      ],
+      "ita": [
+        "Attacco al tempo"
+      ],
+      "jpn": [
+        "タイムアタック"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Contrarreloj"
+      ]
+    },
+    "MenuItemText__RANKING_TRIAL": {
+      "eng": [
+        "Trials"
+      ],
+      "fra": [
+        "Épreuves"
+      ],
+      "ger": [
+        "Herausforderungen"
+      ],
+      "ita": [
+        "Prove"
+      ],
+      "jpn": [
+        "トライアル"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Desafíos"
+      ]
+    },
+    "MenuItemText__REGION": {
+      "eng": [
+        "Game Version"
+      ],
+      "fra": [
+        "Version du jeu"
+      ],
+      "ger": [
+        "Spielversion"
+      ],
+      "ita": [
+        "Versione del gioco"
+      ],
+      "jpn": [
+        "ゲームバージョン"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Versión del juego"
+      ]
+    },
+    "MenuItemText__REGION_EUROPE": {
+      "eng": [
+        "Europe"
+      ],
+      "fra": [
+        "Europe"
+      ],
+      "ger": [
+        "Europa"
+      ],
+      "ita": [
+        "Europa"
+      ],
+      "jpn": [
+        "欧州"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Europa"
+      ]
+    },
+    "MenuItemText__REGION_JAPAN": {
+      "eng": [
+        "Japan"
+      ],
+      "fra": [
+        "Japon"
+      ],
+      "ger": [
+        "Japan"
+      ],
+      "ita": [
+        "Giappone"
+      ],
+      "jpn": [
+        "日本"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Japón"
+      ]
+    },
+    "MenuItemText__REGION_USA": {
+      "eng": [
+        "North America"
+      ],
+      "fra": [
+        "Amérique du Nord"
+      ],
+      "ger": [
+        "Nordamerika"
+      ],
+      "ita": [
+        "Nord America"
+      ],
+      "jpn": [
+        "北米"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Norteamérica"
+      ]
+    },
+    "MenuItemText__REGION_USA_AND_JAPAN": {
+      "eng": [
+        "North America"
+      ],
+      "fra": [
+        "Amérique du Nord"
+      ],
+      "ger": [
+        "Nordamerika"
+      ],
+      "ita": [
+        "Nord America"
+      ],
+      "jpn": [
+        "日本/北米"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Norteamérica"
+      ]
+    },
+    "MenuItemText__REPLAY_DELETE": {
+      "eng": [
+        "Erase Replay"
+      ],
+      "fra": [
+        "Effacer la répétition"
+      ],
+      "ger": [
+        "Wiederholung löschen"
+      ],
+      "ita": [
+        "Elimina il Replay"
+      ],
+      "jpn": [
+        "リプレイを消す"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Borrar repetición"
+      ]
+    },
+    "MenuItemText__REPLAY_PLAY": {
+      "eng": [
+        "Start Replay"
+      ],
+      "fra": [
+        "Lancer la répétition"
+      ],
+      "ger": [
+        "Wiederholung starten"
+      ],
+      "ita": [
+        "Riproduci il replay"
+      ],
+      "jpn": [
+        "リプレイスタート"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Empezar repetición"
+      ]
+    },
+    "MenuItemText__RESET_ALL": {
+      "eng": [
+        "Reset All"
+      ],
+      "fra": [
+        "Tout réinitialiser"
+      ],
+      "ger": [
+        "Alles zurücksetzen"
+      ],
+      "ita": [
+        "Azzera tutto"
+      ],
+      "jpn": [
+        "オールリセット"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Restablecer todo"
+      ]
+    },
+    "MenuItemText__RESET_PLAY_REPLAY": {
+      "eng": [
+        "Restart Replay"
+      ],
+      "fra": [
+        "Reprendre du début"
+      ],
+      "ger": [
+        "Wiedergabe neu starten"
+      ],
+      "ita": [
+        "Riproduci dall'inizio"
+      ],
+      "jpn": [
+        "はじめから"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Reproducir desde el principio"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_ANY": {
+      "eng": [
+        "Any"
+      ],
+      "fra": [
+        "Tout"
+      ],
+      "ger": [
+        "Beliebig"
+      ],
+      "ita": [
+        "Quals."
+      ],
+      "jpn": [
+        "どれでもOK"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Cualquiera"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_CREATE_MATCH": {
+      "eng": [
+        "Create Match"
+      ],
+      "fra": [
+        "Créer une partie"
+      ],
+      "ger": [
+        "Spiel erstellen"
+      ],
+      "ita": [
+        "Crea partita"
+      ],
+      "jpn": [
+        "クリエイト マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Crear partida"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_CREATE_PARTY_SESSION": {
+      "eng": [
+        "Invite Xbox LIVE Party"
+      ],
+      "fra": [
+        "Inviter à un Groupe d'amis Xbox LIVE "
+      ],
+      "ger": [
+        "Xbox LIVE Party-Einladung"
+      ],
+      "ita": [
+        "Invita al Party Xbox LIVE"
+      ],
+      "jpn": [
+        "Xbox LIVE パーティーへの招待"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Invitar a Xbox LIVE Party"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_CREATE_SESSION": {
+      "eng": [
+        "Create Session"
+      ],
+      "fra": [
+        "Créer session"
+      ],
+      "ger": [
+        "Sitzung erstellen"
+      ],
+      "ita": [
+        "Crea sessione "
+      ],
+      "jpn": [
+        "セッションの作成"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Crear sesión"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_INVITE_FRIEND": {
+      "eng": [
+        "Invite Friends"
+      ],
+      "fra": [
+        "Inviter des amis"
+      ],
+      "ger": [
+        "Freunde einladen"
+      ],
+      "ita": [
+        "Invita amici"
+      ],
+      "jpn": [
+        "フレンドの招待"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Invitar a amigos"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_INVITE_FRIEND_360": {
+      "eng": [
+        "Create Private Session"
+      ],
+      "fra": [
+        "Créer Session Privée"
+      ],
+      "ger": [
+        "Private Sitzung Erstellen"
+      ],
+      "ita": [
+        "Crea Sessione Privata"
+      ],
+      "jpn": [
+        "プライベートセッション作成"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Crear partida privada"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_SEARCH_MATCH": {
+      "eng": [
+        "Custom Match"
+      ],
+      "fra": [
+        "Partie personnalisée"
+      ],
+      "ger": [
+        "Benutzerdefiniertes Spiel"
+      ],
+      "ita": [
+        "Partita personalizzata"
+      ],
+      "jpn": [
+        "カスタム マッチ"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Partida personalizada"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_SESSION_FOUND": {
+      "eng": [
+        "Currently, there is %d session waiting."
+      ],
+      "fra": [
+        "Il y a %d session en attente actuellement."
+      ],
+      "ger": [
+        "Momentan wartet %d Sitzung."
+      ],
+      "ita": [
+        "Al momento, ci sono %d sessione di gioco in attesa."
+      ],
+      "jpn": [
+        "現在、 %d セッションが待機中です。"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Actualmente, hay %d sesión en espera."
+      ]
+    },
+    "MenuItemText__SESSION_MENU_SESSION_FOUND_PLURAL": {
+      "eng": [
+        "Currently, there are %d sessions waiting."
+      ],
+      "fra": [
+        "Il y a %d sessions en attente actuellement."
+      ],
+      "ger": [
+        "Momentan warten %d Sitzungen."
+      ],
+      "ita": [
+        "Al momento, ci sono %d sessioni di gioco in attesa."
+      ],
+      "jpn": [
+        "現在、 %d セッションが待機中です。"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Actualmente, hay %d sesiones en espera."
+      ]
+    },
+    "MenuItemText__SESSION_MENU_SESSION_LIST": {
+      "eng": [
+        "Session List"
+      ],
+      "fra": [
+        "La liste de session"
+      ],
+      "ger": [
+        "Sitzungsliste"
+      ],
+      "ita": [
+        "Lista di sessioni"
+      ],
+      "jpn": [
+        "セッションリスト"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Lista de partidas"
+      ]
+    },
+    "MenuItemText__SESSION_MENU_START_SEARCHING": {
+      "eng": [
+        "Begin Search"
+      ],
+      "fra": [
+        "Commencer la recherche"
+      ],
+      "ger": [
+        "Suche starten"
+      ],
+      "ita": [
+        "Inizia Ricerca"
+      ],
+      "jpn": [
+        "検索開始"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Comenzar a buscar"
+      ]
+    },
+    "MenuItemText__SESSION_SETTING_PING": {
+      "eng": [
+        "Signal Strength"
+      ],
+      "fra": [
+        "Puissance du signal"
+      ],
+      "ger": [
+        "Signalstärke"
+      ],
+      "ita": [
+        "Qualità segnale"
+      ],
+      "jpn": [
+        "通信強度"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "Intensidad de señal"
+      ]
+    },
+    "MenuItemText__SESSION_SETTING_PING_ONLY_FASTEST": {
+      "eng": [
+        64,
+        ""
+      ],
+      "fra": [
+        64,
+        ""
+      ],
+      "ger": [
+        64,
+        ""
+      ],
+      "ita": [
+        64,
+        ""
+      ],
+      "jpn": [
+        64,
+        ""
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        64,
+        ""
+      ]
+    },
+    "MenuItemText__SESSION_SETTING_PLAYSIDE": {
+      "eng": [
+        "1P / 2P"
+      ],
+      "fra": [
+        "1J / 2J"
+      ],
+      "ger": [
+        "SP1 / SP2"
+      ],
+      "ita": [
+        "G1 / G2"
+      ],
+      "jpn": [
+        "1P / 2P"
+      ],
+      "kor": [
+        " "
+      ],
+      "spa": [
+        "J1 / J2"
+      ]
+    }
+  }
+}

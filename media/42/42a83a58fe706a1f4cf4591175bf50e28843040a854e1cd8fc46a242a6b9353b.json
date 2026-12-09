@@ -1,0 +1,222 @@
+{
+  "board_table": [
+    {
+      "name": "0",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 1,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 100,
+      "value": 0
+    },
+    {
+      "name": "1",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 2,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 1
+    },
+    {
+      "name": "2",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 3,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 2
+    },
+    {
+      "name": "3",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 4,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 3
+    },
+    {
+      "name": "4",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 4
+    },
+    {
+      "name": "10",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 6,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 100,
+      "value": 10
+    },
+    {
+      "name": "11",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 7,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 11
+    },
+    {
+      "name": "12",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 8,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 12
+    },
+    {
+      "name": "13",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 9,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 13
+    },
+    {
+      "name": "14",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 10,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 14
+    },
+    {
+      "name": "20",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 11,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 100,
+      "value": 20
+    },
+    {
+      "name": "21",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 12,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 21
+    },
+    {
+      "name": "22",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 13,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 22
+    },
+    {
+      "name": "23",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 14,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 23
+    },
+    {
+      "name": "24",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 15,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 24
+    },
+    {
+      "name": "30",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "persistenceSlotId": 5,
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 100,
+      "value": 30
+    },
+    {
+      "name": "31",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 31
+    },
+    {
+      "name": "32",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 32
+    },
+    {
+      "name": "33",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 33
+    },
+    {
+      "name": "34",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 10,
+      "value": 34
+    },
+    {
+      "name": "88",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 0,
+      "value": 88
+    },
+    {
+      "name": "99",
+      "orderBy": "desc",
+      "orderCalculation": "diff",
+      "timeScope": "all",
+      "updateMode": "normal",
+      "uploadable": 0,
+      "value": 99
+    }
+  ],
+  "communication_id": "NPWR17505_00",
+  "id": "Leaderboards",
+  "nx_access_key": "cfce0daf",
+  "nx_server_id": 762423040,
+  "service_label": 0
+}

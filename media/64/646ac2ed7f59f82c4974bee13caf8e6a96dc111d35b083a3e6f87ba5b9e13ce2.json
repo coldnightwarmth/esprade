@@ -1,0 +1,53 @@
+{
+  "param_confirm_open_pause_menu": {
+    "No": {
+      "noticeKey": "NoticeMsg__COMMON_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__COMMON_SL_YES"
+    },
+    "guideKey": "GuideBody__MENU_PAUSE_0",
+    "layout": [
+      "Yes",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__RANKING_PAUSE_CONFIRM"
+  },
+  "param_confirm_replay_play_complete": {
+    "OnceAgain": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_ONCE_AGAIN"
+    },
+    "ReturnToLeaderboards": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_LEADERBOARDS"
+    },
+    "ReturnToMenu": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_MENU",
+      "noticeKey_NoReplayChildMenu": "NoticeMsg__GAME_EXIT_SL_YES"
+    },
+    "ReturnToReplay": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_PLAY"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "ReturnToReplay",
+      "OnceAgain",
+      "ReturnToMenu"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_PLAY_COMPLETE"
+  },
+  "param_confirm_retry_record_score": {
+    "No": {
+      "noticeKey": "NoticeMsg__COMMON_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__COMMON_SL_YES"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "Yes",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__RANKING_UPLOAD_FAIL_CONFIRM"
+  },
+  "param_system": {}
+}

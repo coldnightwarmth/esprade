@@ -1,0 +1,165 @@
+{
+  "param": {
+    "ChangeVersion": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__CHANGE_VERSION",
+      "text": "MenuItemText__PAUSE_CHANGE_VERSION"
+    },
+    "CommandList": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__COMMAND_LIST",
+      "text": "MenuItemText__INFORMATION_COMMAND_LIST"
+    },
+    "GameMode": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "ARCADE",
+          "SUPEREASY",
+          "PREMIUM",
+          "CUSTOM"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 1
+      },
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "Manual": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__MANUAL",
+      "text": "MenuItemText__INFORMATION_SOFTWARE_MANUAL"
+    },
+    "Materials": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__LEADER_BOARD",
+      "text": "Materials"
+    },
+    "ModeSelect": {
+      "text": "ModeSelect"
+    },
+    "PlayReplay_Another": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_GAME"
+    },
+    "QuitReplay": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_MAIN_MENU"
+    },
+    "RankingViewer": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__LEADER_BOARD",
+      "text": "MenuItemText__MAIN_RANKING"
+    },
+    "RecordReplay_Save": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__SAVE_RECORD_REPLAY",
+      "text": "MenuItemText__PAUSE_MAIN_SAVE_REPLAY"
+    },
+    "ResetGame": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__RESET_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RESET"
+    },
+    "ResetPlayReplay": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__RESET_PLAY_REPLAY",
+      "text": "MenuItemText__RESET_PLAY_REPLAY"
+    },
+    "RestartGame": {
+      "motion_offset": 0,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          1,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__PAUSE_COMMON_RESTART"
+    },
+    "Resume": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_GAME"
+    },
+    "ReturnTo_MainMenu": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__RETURN_TO_MAIN_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_MAIN_MENU"
+    },
+    "ReturnTo_ReplayMenu": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__RETURN_TO_REPLAY_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_MENU"
+    },
+    "Setting": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__OPTIONS",
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "StateLoad": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          29,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__PAUSE_MAIN_LOAD"
+    },
+    "StateSave": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          29,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__PAUSE_MAIN_SAVE"
+    },
+    "bgmMode": {
+      "attrName": "x-bgm",
+      "motion_offset": 1,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "Arcade",
+          "Stereo",
+          "Stream",
+          "StreamSST"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 1
+      },
+      "text": "BGMモード"
+    },
+    "caption": "",
+    "layout": [
+      "Resume",
+      "RestartGame",
+      "Setting",
+      "StateSave",
+      "StateLoad",
+      "ResetGame",
+      "RankingViewer",
+      "Materials",
+      "ModeSelect"
+    ],
+    "motion_chara": "pause_main",
+    "motion_path": "motion/title_pause_menu.psb",
+    "motion_play": "set",
+    "multi_bytes": false
+  }
+}

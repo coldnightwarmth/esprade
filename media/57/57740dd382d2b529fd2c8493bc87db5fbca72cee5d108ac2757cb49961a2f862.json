@@ -1,0 +1,31 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "NormalMode": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "localmode",
+      "motion_layer": "normal_mode",
+      "msgKey": "MenuInfoMsg__NORMAL_MODE",
+      "text": "MenuItemText__MAIN_LOCAL_MODE"
+    },
+    "ScoreAttack": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "scoreattack",
+      "motion_layer": "scoreattack",
+      "msgKey": "MenuInfoMsg__SCORE_ATTACK",
+      "text": "MenuItemText__RANKING_TRIAL"
+    },
+    "layout": [
+      "NormalMode",
+      "ScoreAttack",
+      "Exit"
+    ],
+    "motion_chara": "menu_gameplay"
+  }
+}

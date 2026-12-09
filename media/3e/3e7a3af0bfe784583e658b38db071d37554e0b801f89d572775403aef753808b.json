@@ -1,0 +1,75 @@
+{
+  "param_confirm_game_exit_nosey": {
+    "No": {
+      "noticeKey": "NoticeMsg__GAME_EXIT_SL_NO"
+    },
+    "ReplaySave": {
+      "noticeKey": "NoticeMsg__GAME_EXIT_SL_SAVE_REPLAYDATA"
+    },
+    "StateSave": {
+      "noticeKey": "NoticeMsg__GAME_EXIT_SL_SAVE_STATEDATA"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__GAME_EXIT_SL_YES"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_BACK",
+    "layout": [
+      "Yes",
+      "StateSave",
+      "ReplaySave",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__GAME_EXIT"
+  },
+  "param_confirm_replay_play_complete": {
+    "OnceAgain": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_ONCE_AGAIN"
+    },
+    "ReturnToMenu": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_MENU",
+      "noticeKey_NoReplayChildMenu": "NoticeMsg__GAME_EXIT_SL_YES"
+    },
+    "ReturnToReplay": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_PLAY"
+    },
+    "StateSave": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_SAVE_STATEDATA"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "ReturnToReplay",
+      "OnceAgain",
+      "StateSave",
+      "ReturnToMenu"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_PLAY_COMPLETE"
+  },
+  "param_confirm_replay_record_complete": {
+    "ContinueGame": {
+      "noticeKey": "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_CONTINUE_GAME"
+    },
+    "TerminateGame": {
+      "noticeKey": "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_TERMINATE_GAME"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "ContinueGame",
+      "TerminateGame"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_RECORD_COMPLETE"
+  },
+  "param_confirm_replay_save_complete": {
+    "ContinueGame": {
+      "noticeKey": "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_CONTINUE_GAME"
+    },
+    "TerminateGame": {
+      "noticeKey": "NoticeMsg__REPLAY_RECORD_COMPLETE_SL_TERMINATE_GAME"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "ContinueGame",
+      "TerminateGame"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_RECORD_SAVE_COMPLETE"
+  }
+}

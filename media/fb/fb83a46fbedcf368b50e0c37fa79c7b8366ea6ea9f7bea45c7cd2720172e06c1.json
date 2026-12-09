@@ -1,0 +1,67 @@
+{
+  "root": {
+    "_00_header": [
+      8,
+      "struct_header"
+    ],
+    "_01_info": [
+      8,
+      "struct_info"
+    ],
+    "_02_image": [
+      10,
+      6220800
+    ]
+  },
+  "struct_header": {
+    "_00_type": [
+      10,
+      2
+    ],
+    "_01_size": [
+      4
+    ],
+    "_02_dummy": [
+      10,
+      4
+    ],
+    "_04_offset": [
+      4
+    ]
+  },
+  "struct_info": {
+    "_00_type": [
+      4
+    ],
+    "_01_width": [
+      4
+    ],
+    "_02_height": [
+      4
+    ],
+    "_03_planes": [
+      3
+    ],
+    "_04_bitCount": [
+      3
+    ],
+    "_05_compress": [
+      4
+    ],
+    "_06_imageSize": [
+      4
+    ],
+    "_07_xdpm": [
+      4
+    ],
+    "_08_ydpm": [
+      4
+    ],
+    "_09_colorUsed": [
+      4
+    ],
+    "_10_colorIm": [
+      4
+    ]
+  }
+}

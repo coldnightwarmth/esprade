@@ -1,0 +1,12 @@
+{
+  "archive": {
+    "bgm_esprade_bgm_vol_preview": null,
+    "bgm_esprade_room": null,
+    "bgm_esprade_se_vol_preview": null,
+    "bgm_esprade_staffcredit": null,
+    "se": null
+  },
+  "id": "sound",
+  "spec": "nx",
+  "version": 1.0199999809265137
+}

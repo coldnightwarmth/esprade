@@ -1,0 +1,21 @@
+{
+  "param": {
+    "IndexMode": {
+      "caption": "MenuItemText__MANUAL_CONTENTS",
+      "guideKey": "GuideBody__MENU_MANUAL_INDEX",
+      "line_num": 12,
+      "list_counter": {
+        "dispLeft": true,
+        "text_form": "MenuItemText__MANUAL_PAGES"
+      },
+      "list_item": {
+        "name_offset_x": 100,
+        "no_form": "%s : "
+      }
+    },
+    "ViewMode": {
+      "guideKey": "GuideBody__MENU_MANUAL",
+      "guideKeyLessPages": "GuideBody__MENU_MANUAL_LESS_PAGES"
+    }
+  }
+}

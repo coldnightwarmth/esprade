@@ -1,0 +1,60 @@
+{
+  "param": {
+    "BGMSet": {
+      "motion_layer": "bgm_set_text",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          3,
+          "%3d%%"
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 0
+      },
+      "text": "BGMSet"
+    },
+    "BaseSetting": {
+      "motion_layer": "base_setting_text",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          3,
+          "%3d%%"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 0
+      },
+      "text": "BaseSetting"
+    },
+    "GameMode": {
+      "motion_layer": "game_mode_text",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "GameMode"
+    },
+    "caption": " ",
+    "layout": [
+      "GameMode",
+      "BaseSetting",
+      "BGMSet"
+    ],
+    "motion_chara": "mode_setting",
+    "motion_path": "motion/title_pause_menu.psb",
+    "motion_play": "stand",
+    "multi_bytes": false
+  }
+}

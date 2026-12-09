@@ -1,0 +1,491 @@
+{
+  "root": {
+    "GuideBody__CANCEL": [
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__CLOSE": [
+      "GuideParts__OK"
+    ],
+    "GuideBody__DECIDE_BACK": [
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__Invite": [
+      "GuideParts__INVITE",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__Invite_Party": [
+      "GuideParts__INVITE_PARTY",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__LEADERBOARDS_LIST": [
+      [
+        "GuideParts__CHANGE1_PAGE",
+        "GuideParts__CHANGE10_PAGE",
+        "GuideParts__CHANGE100_PAGE"
+      ],
+      [
+        "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+        "GuideParts__GOTO_MINE",
+        "GuideParts__CHANGE_PLAYER_FILTER",
+        "GuideParts__DECIDE",
+        "GuideParts__BACK"
+      ]
+    ],
+    "GuideBody__LEADERBOARDS_LIST_USE_PLAYER_FILTER_MINE": [
+      [
+        "GuideParts__CHANGE1_PAGE",
+        "GuideParts__CHANGE10_PAGE",
+        "GuideParts__CHANGE100_PAGE"
+      ],
+      [
+        "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+        "GuideParts__SHOW_PLAYER_PROFILE",
+        "GuideParts__CHANGE_PLAYER_FILTER",
+        "GuideParts__DECIDE",
+        "GuideParts__BACK"
+      ]
+    ],
+    "GuideBody__LEADERBOARDS_TABLE": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      "GuideParts__MOVE_TO_LIST",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__LETS_BUY": [
+      "GuideParts__BUY",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__LETS_BUY_WITH_BACK_TO_MENU_AND_GAME": [
+      "GuideParts__BUY_FULLGAME",
+      "GuideParts__DECIDE_BACK_TO_MAIN_MENU",
+      "GuideParts__CLOSE"
+    ],
+    "GuideBody__LETS_BUY_WITH_QUIT_AND_BACK_TO_MENU": [
+      "GuideParts__BUY_FULLGAME",
+      "GuideParts__DECIDE_QUIT_GAME",
+      "GuideParts__CANCEL_BACK_TO_MAIN_MENU"
+    ],
+    "GuideBody__MENU_CHANGE_TITLE": [
+      "GuideParts__CHANGE_TITLE",
+      null,
+      "GuideParts__CHOICE_MENU_ITEM_HORIZONTAL",
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_COMMAND": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHANGE_PAGE_LR",
+      "GuideParts__CHANGE_COMMAND_TYPE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_GENERAL_0": [
+      "GuideParts__CHOICE_MENU_ITEM_AUTO_HV",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      null,
+      null
+    ],
+    "GuideBody__MENU_GENERAL_1": [
+      "GuideParts__CHOICE_MENU_ITEM_AUTO_HV",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_GENERAL_GRAYOUT": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_GENERAL_UDLR": [
+      "GuideParts__CHOICE_MENU_ALL",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_GENERAL_UDR": [
+      "GuideParts__CHOICE_MENU_UDR",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_MAIN_WITH_CHANGE_TITLE": [
+      "GuideParts__CHANGE_TITLE",
+      null,
+      "GuideParts__CHOICE_MENU_ITEM_AUTO_HV",
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_MANUAL": [
+      "GuideParts__CHANGE_PAGE_LR",
+      "GuideParts__CHANGE10_PAGE",
+      "GuideParts__DISP_INDEX",
+      "GuideParts__END"
+    ],
+    "GuideBody__MENU_MANUAL_INDEX": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      "GuideParts__JUMP",
+      "GuideParts__CLOSE"
+    ],
+    "GuideBody__MENU_MANUAL_LESS_PAGES": [
+      "GuideParts__CHANGE_PAGE_LR",
+      "GuideParts__DISP_INDEX",
+      "GuideParts__END"
+    ],
+    "GuideBody__MENU_PAUSE_0": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      "GuideParts__PAUSE_CANCEL"
+    ],
+    "GuideBody__MENU_PAUSE_1": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      null,
+      "GuideParts__PAUSE_CANCEL"
+    ],
+    "GuideBody__MENU_SELECT_GAME_0_0": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DETAIL_ON",
+      "GuideParts__CHANGE_FILTER",
+      "GuideParts__BOOT_GAME",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SELECT_GAME_0_1": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DETAIL_ON",
+      "GuideParts__CHANGE_FILTER",
+      "GuideParts__JUMP_STORE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SELECT_GAME_1_0": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DETAIL_OFF",
+      "GuideParts__CHANGE_FILTER",
+      "GuideParts__BOOT_GAME",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SELECT_GAME_1_1": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DETAIL_OFF",
+      "GuideParts__CHANGE_FILTER",
+      "GuideParts__JUMP_STORE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SELECT_SESSION_0": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      "GuideParts__SHOW_PLAYER_PROFILE",
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_0": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      null,
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_1": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      null,
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_2": [
+      "GuideParts__CHOICE_MENU_ALL",
+      null,
+      null,
+      "GuideParts__TOGGLE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_3": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      null,
+      "GuideParts__PAD_ASSIGN",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_4": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      "GuideParts__OPEN_SUBITEM_WINDOW",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__MENU_SETTING_5": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      null,
+      null,
+      "GuideParts__OPEN_SUBITEM_WINDOW",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__NULL_DUMMY": [
+      null
+    ],
+    "GuideBody__REPLAY_PLAY_PAUSE": [
+      [
+        "GuideParts__FRAME_STEP",
+        "GuideParts__REPLAY_SKIP_BACK",
+        "GuideParts__REPLAY_SKIP_FOWARD"
+      ],
+      [
+        "GuideParts__REPLAY_PLAY",
+        "GuideParts__CHANGE_REPLAY_BAR",
+        "GuideParts__CHANGE_REPLAY_PAD",
+        "GuideParts__BACK"
+      ]
+    ],
+    "GuideBody__REPLAY_PLAY_PLAY": [
+      [
+        "GuideParts__CHANGE_SPEED",
+        "GuideParts__REPLAY_SKIP_BACK",
+        "GuideParts__REPLAY_SKIP_FOWARD"
+      ],
+      [
+        "GuideParts__REPLAY_PAUSE",
+        "GuideParts__CHANGE_REPLAY_BAR",
+        "GuideParts__CHANGE_REPLAY_PAD",
+        "GuideParts__BACK"
+      ]
+    ],
+    "GuideBody__RETRY_CANCEL": [
+      "GuideParts__RETRY",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__SELECT_DECIDE": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DECIDE"
+    ],
+    "GuideBody__SELECT_DECIDE_BACK": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DECIDE",
+      "GuideParts__BACK"
+    ],
+    "GuideBody__SELECT_DECIDE_CANCEL": [
+      "GuideParts__CHOICE_MENU_ITEM_VERTICAL",
+      "GuideParts__DECIDE",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__SOUNDMODE_BUTTON": [
+      "GuideParts__SOUND_SELECT_LR",
+      "GuideParts__SOUND_TO_LIST",
+      "GuideParts__DECIDE"
+    ],
+    "GuideBody__SOUNDMODE_GAMELIST": [
+      "GuideParts__SOUND_SELECT_UD48",
+      "GuideParts__DECIDE",
+      "GuideParts__CANCEL"
+    ],
+    "GuideBody__SOUNDMODE_LIST": [
+      [
+        "GuideParts__SOUND_SELECT_UD",
+        "GuideParts__SOUND_ADD_LIST"
+      ],
+      [
+        "GuideParts__SOUND_PLAY",
+        "GuideParts__SOUND_STOP",
+        "GuideParts__SOUND_TO_BUTTON",
+        "GuideParts__SOUND_CLOSE"
+      ],
+      [
+        "GuideParts__SOUND_CHANGE_LIST",
+        "GuideParts__SOUND_GAME_LIST",
+        "GuideParts__SOUND_CHANGE_GAME"
+      ]
+    ],
+    "GuideBody__SOUNDMODE_MASK": [
+      "GuideParts__SOUND_SELECT_LR",
+      "GuideParts__SOUND_TO_LIST",
+      "GuideParts__TOGGLE"
+    ],
+    "GuideBody__SOUNDMODE_MYLIST": [
+      [
+        "GuideParts__SOUND_SELECT_UD",
+        "GuideParts__SOUND_DELETE_LIST"
+      ],
+      [
+        "GuideParts__SOUND_PLAY",
+        "GuideParts__SOUND_STOP",
+        "GuideParts__SOUND_TO_BUTTON",
+        "GuideParts__SOUND_CLOSE"
+      ],
+      [
+        "GuideParts__SOUND_CHANGE_LIST",
+        "GuideParts__SOUND_GAME_LIST",
+        "GuideParts__SOUND_CHANGE_GAME"
+      ]
+    ],
+    "GuideBody__STOP_BACK": [
+      "GuideParts__STOP_BACK"
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_FREE": [
+      [
+        "GuideParts__BOOST"
+      ],
+      [
+        "GuideParts__FREE_MOVE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_FREE_psp": [
+      "GuideParts__FREE_MOVE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW": [
+      [
+        "GuideParts__BOOST"
+      ],
+      [
+        "GuideParts__FREE_MOVE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW_psp": [
+      "GuideParts__FREE_MOVE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_X": [
+      [
+        "GuideParts__BOOST"
+      ],
+      [
+        "GuideParts__X_MOVE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_X_psp": [
+      "GuideParts__X_MOVE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_Y": [
+      [
+        "GuideParts__BOOST"
+      ],
+      [
+        "GuideParts__Y_MOVE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__MOVE_Y_psp": [
+      "GuideParts__Y_MOVE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__SELECT": [
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      null,
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__SELECT_psp": [
+      "GuideParts__CHOICE_MENU_SUBITEM",
+      null,
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_FREE": [
+      [
+        "GuideParts__BOOST",
+        "GuideParts__INTEGRAL_MULTIPLES"
+      ],
+      [
+        "GuideParts__FREE_SIZE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_FREE_psp": [
+      "GuideParts__FREE_SIZE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_X": [
+      [
+        "GuideParts__BOOST",
+        "GuideParts__INTEGRAL_MULTIPLES"
+      ],
+      [
+        "GuideParts__X_SIZE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_X_psp": [
+      "GuideParts__X_SIZE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_Y": [
+      [
+        "GuideParts__BOOST",
+        "GuideParts__INTEGRAL_MULTIPLES"
+      ],
+      [
+        "GuideParts__Y_SIZE",
+        "GuideParts__MODE_CHANGE",
+        "GuideParts__EXIT_SUBITEM_WINDOW"
+      ]
+    ],
+    "GuideBody__SUBITEM_WINDOW__SIZE_Y_psp": [
+      "GuideParts__Y_SIZE",
+      "GuideParts__BOOST",
+      "GuideParts__MODE_CHANGE",
+      "GuideParts__EXIT_SUBITEM_WINDOW"
+    ],
+    "GuideBody__YES_CONTINUE": [
+      "GuideParts__YES",
+      "GuideParts__CONTINUE"
+    ],
+    "GuideBody__YES_NO": {
+      "eng": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ],
+      "fra": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ],
+      "ger": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ],
+      "ita": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ],
+      "jpn": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ],
+      "spa": [
+        "GuideParts__YES",
+        "GuideParts__NO"
+      ]
+    }
+  }
+}

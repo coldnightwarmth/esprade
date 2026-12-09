@@ -1,0 +1,157 @@
+{
+  "param": {
+    "Dump": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "ダンプ表示"
+    },
+    "EditAddress": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "編集アドレス"
+    },
+    "EditAddressValue": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          4294967295,
+          "0x%08XH"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 0
+      },
+      "text": "編集アドレス現在値"
+    },
+    "EndAddress": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "ダンプ表示終了アドレス"
+    },
+    "Mode": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          "8bit",
+          "16bit",
+          "32bit"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "ビット幅"
+    },
+    "ReadPatchFromFile": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "パッチファイル読込"
+    },
+    "StartAddress": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "ダンプ表示開始アドレス"
+    },
+    "WriteValue0": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "編集アドレスへ値の書込み"
+    },
+    "WriteValue1": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "編集アドレスへ値の書込み1"
+    },
+    "WriteValue2": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "編集アドレスへ値の書込み2"
+    },
+    "WriteValue3": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "編集アドレスへ値の書込み3"
+    },
+    "caption": "RAM EDIT/DUMP",
+    "layout": [
+      "Mode",
+      "EditAddress",
+      "null",
+      "EditAddressValue",
+      "null",
+      "WriteValue0",
+      "WriteValue1",
+      "WriteValue2",
+      "WriteValue3",
+      "null",
+      "StartAddress",
+      "EndAddress",
+      "Dump",
+      "ReadPatchFromFile"
+    ],
+    "multi_bytes": false
+  }
+}

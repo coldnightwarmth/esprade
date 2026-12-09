@@ -1,0 +1,38 @@
+{
+  "root": {
+    "_00_sram_data": [
+      8,
+      "struct_sram_data"
+    ]
+  },
+  "struct_sram_data": {
+    "_00_sram_entries": [
+      16,
+      "struct_sram_entry",
+      4
+    ],
+    "_01_sram_images": [
+      10,
+      8192
+    ]
+  },
+  "struct_sram_entry": {
+    "_00_tag": [
+      10,
+      8
+    ],
+    "_01_offset": [
+      4
+    ],
+    "_02_size_enc": [
+      4
+    ],
+    "_03_size_dec": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      12
+    ]
+  }
+}

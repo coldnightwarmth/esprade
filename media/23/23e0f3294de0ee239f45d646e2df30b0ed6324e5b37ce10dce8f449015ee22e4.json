@@ -1,0 +1,132 @@
+{
+  "easing": [],
+  "id": "motion",
+  "label": "ESPrade_Cutin_BG_03_jp",
+  "metadata": null,
+  "object": {
+    "Cutin_BG_03": {
+      "metadata": null,
+      "motion": {
+        "stand": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 1,
+          "layer": [
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "icon": "0000",
+                    "mask": 0,
+                    "src": "tex"
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 1,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "tex",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "tex": 0
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 1,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        }
+      },
+      "type": 0
+    }
+  },
+  "screenSize": {
+    "height": 1080,
+    "originX": 0,
+    "originY": 0,
+    "width": 1920
+  },
+  "source": {
+    "tex": {
+      "icon": {
+        "0000": {
+          "attr": 2,
+          "height": 1080,
+          "left": 1.0,
+          "metadata": null,
+          "originX": 960,
+          "originY": 540,
+          "top": 1.0,
+          "width": 1920
+        }
+      },
+      "metadata": null,
+      "texture": {
+        "height": 2048,
+        "pixel": {
+          "$resource": 0
+        },
+        "truncated_height": 1082,
+        "truncated_width": 1922,
+        "type": "RGBA8",
+        "width": 2048
+      },
+      "type": 0
+    }
+  },
+  "spec": "nx",
+  "stereovisionProfile": {
+    "dist_e2d": 972.0,
+    "dist_eye": 65.0,
+    "eye_angle_ltd": 1.0,
+    "f_level": 700,
+    "fov": 0.6000000238418579,
+    "len_disp": 324.0
+  },
+  "version": 3.0299999713897705
+}

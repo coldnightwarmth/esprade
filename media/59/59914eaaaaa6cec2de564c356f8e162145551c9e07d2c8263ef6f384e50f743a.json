@@ -1,0 +1,22 @@
+{
+  "param": {
+    "OsaraiSelect": {
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          -1,
+          29,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "OsaraiSelect"
+    },
+    "caption": "",
+    "layout": [
+      "OsaraiSelect"
+    ],
+    "multi_bytes": false
+  }
+}

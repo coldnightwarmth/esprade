@@ -1,0 +1,22 @@
+{
+  "item": {
+    "MenuItemText__TITLE_KEY_COMBO_A": {
+      "eng": "A",
+      "fra": "A",
+      "ger": "A",
+      "ita": "A",
+      "jpn": "A",
+      "spa": "A"
+    }
+  },
+  "message": {
+    "MenuInfoMsg__PLAY_SIDE": {
+      "eng": [
+        "Choose to play as either the 1P or the 2P side."
+      ],
+      "jpn": [
+        "1P側と2P側のどちらでプレイしたいかを設定します。"
+      ]
+    }
+  }
+}

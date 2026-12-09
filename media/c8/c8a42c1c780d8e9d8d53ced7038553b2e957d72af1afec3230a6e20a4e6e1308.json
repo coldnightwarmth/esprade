@@ -1,0 +1,13 @@
+{
+  "param": {
+    "caption": "COMMAND LIST",
+    "guideKey": "GuideBody__MENU_COMMAND",
+    "list_counter": {
+      "text_form_counter": "Page(s) :  ",
+      "text_form_type": {
+        "eng": "COMMAND TYPE : ",
+        "jpn": "コマンド表示 ： "
+      }
+    }
+  }
+}

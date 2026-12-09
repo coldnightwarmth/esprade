@@ -1,0 +1,73 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "RestAllSettings": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "allreset",
+      "motion_layer": "reset_all_setting",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS_ALL",
+      "text": "MenuItemText__RESET_ALL"
+    },
+    "Setting_Controller": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "controller",
+      "motion_layer": "controller",
+      "msgKey": "MenuInfoMsg__CONTROLLER",
+      "text": "MenuItemText__OPTIONS_CONTROLLER"
+    },
+    "Setting_Etc": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "etc",
+      "motion_layer": "etc",
+      "msgKey": "MenuInfoMsg__ETC",
+      "text": "MenuItemText__OPTIONS_OTHER"
+    },
+    "Setting_GameSettings": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "gamesettings",
+      "motion_layer": "gamesettings",
+      "msgKey": "MenuInfoMsg__GAME_SETTINGS",
+      "text": "MenuItemText__OPTIONS_GAME_SETTINGS"
+    },
+    "Setting_Savedata": {
+      "disable_on_trial_version": false,
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "savedata",
+      "motion_layer": "savedata",
+      "msgKey": "MenuInfoMsg__SAVEDATA",
+      "text": "MenuItemText__OPTIONS_SAVEDATA"
+    },
+    "Setting_Screen": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "screen",
+      "motion_layer": "screen",
+      "msgKey": "MenuInfoMsg__SCREEN",
+      "text": "MenuItemText__OPTIONS_SCREEN"
+    },
+    "Setting_Sound": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "sound",
+      "motion_layer": "sound",
+      "msgKey": "MenuInfoMsg__SOUND",
+      "text": "MenuItemText__OPTIONS_SOUND"
+    },
+    "double_action": false,
+    "layout": [
+      "Setting_GameSettings",
+      "Setting_Controller",
+      "Setting_Screen",
+      "Setting_Sound",
+      "Setting_Savedata",
+      "Setting_Etc",
+      "RestAllSettings",
+      "Exit"
+    ],
+    "motion_chara": "menu_option"
+  }
+}

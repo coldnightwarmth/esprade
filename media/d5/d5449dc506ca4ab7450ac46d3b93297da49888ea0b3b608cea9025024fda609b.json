@@ -1,0 +1,1130 @@
+{
+  "root": {
+    "GuideParts__BACK": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Back",
+        "fra": "Retour",
+        "ger": "Zurück",
+        "ita": "Indietro",
+        "jpn": "戻る",
+        "spa": "Atrás"
+      }
+    },
+    "GuideParts__BOOST": {
+      "icon": [
+        5,
+        8
+      ],
+      "text": {
+        "eng": "High Speed",
+        "fra": "Grande vitesse",
+        "ger": "Hochgeschwindigkeit",
+        "ita": "Alta velocità",
+        "jpn": "高速切り替え",
+        "spa": "Velocidad alta"
+      }
+    },
+    "GuideParts__BOOT_GAME": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Start",
+        "fra": "Commencer",
+        "ger": "Start",
+        "ita": "Avvia",
+        "jpn": "起動",
+        "spa": "Empezar"
+      }
+    },
+    "GuideParts__BUY": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Unlock",
+        "fra": "Déverrouiller",
+        "ger": "Freischalten",
+        "ita": "Sblocca",
+        "jpn": "購入",
+        "spa": "Desbloquear"
+      }
+    },
+    "GuideParts__BUY_FULLGAME": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Unlock Full Games",
+        "fra": "Déverrouiller le jeu complet",
+        "ger": "Vollständiges Spiel freischalten",
+        "ita": "Sblocca gioco completo",
+        "jpn": "完全版を購入",
+        "spa": "Desbloquear juego completo"
+      }
+    },
+    "GuideParts__CANCEL": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Cancel",
+        "fra": "Annuler",
+        "ger": "Abbrechen",
+        "ita": "Annulla",
+        "jpn": "キャンセル",
+        "spa": "Cancelar"
+      }
+    },
+    "GuideParts__CANCEL_BACK": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Cancel & Return",
+        "fra": "Annuler & Revenir",
+        "ger": "Abbrechen & Zurückkehren",
+        "ita": "Annulla e Ritorna",
+        "jpn": "キャンセルして戻る",
+        "spa": "Cancelar y volver"
+      }
+    },
+    "GuideParts__CANCEL_BACK_TO_GAME": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Resume Game",
+        "fra": "Retour au jeu",
+        "ger": "Zurück zum Spiel",
+        "ita": "Torna al gioco",
+        "jpn": "ゲームに戻る",
+        "spa": "Volver al juego"
+      }
+    },
+    "GuideParts__CANCEL_BACK_TO_MAIN_MENU": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Return to Main Menu",
+        "fra": "Retour au menu principal",
+        "ger": "Zurück zum Hauptmenü",
+        "ita": "Torna al menu principale",
+        "jpn": "メインメニューに戻る",
+        "spa": "Volver al menú principal."
+      }
+    },
+    "GuideParts__CHANGE100_PAGE": {
+      "icon": [
+        6,
+        9
+      ],
+      "text": {
+        "eng": "- + 100 Pages　　",
+        "fra": "- + 100 pages　　",
+        "ger": "- + 100 Seiten　　　　",
+        "ita": "- + 100 pagine　　",
+        "jpn": "－＋100ページ　　",
+        "spa": "- + 100 Páginas　　"
+      }
+    },
+    "GuideParts__CHANGE10_PAGE": {
+      "icon": [
+        5,
+        8
+      ],
+      "text": {
+        "eng": "- + 10 Pages",
+        "fra": "- + 10 pages",
+        "ger": "- + 10 Seiten",
+        "ita": "- + 10 pagine",
+        "jpn": "－＋10ページ",
+        "spa": "- + 10 Páginas"
+      }
+    },
+    "GuideParts__CHANGE1_PAGE": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "- + 1 Page",
+        "fra": "- + 1 page",
+        "ger": "- + 1 Seite",
+        "ita": "- + 1 Pagina",
+        "jpn": "－＋1ページ",
+        "spa": "- + 1 Página"
+      }
+    },
+    "GuideParts__CHANGE_FILTER": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Display Filter",
+        "fra": "Filtre d'affichage",
+        "ger": "Filter anzeigen",
+        "ita": "Visualizza filtro",
+        "jpn": "表示フィルター",
+        "spa": "Mostrar filtro"
+      }
+    },
+    "GuideParts__CHANGE_PAGE_LR": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Turn Page",
+        "fra": "Tourner la page",
+        "ger": "Seite umblättern",
+        "ita": "Gira pagina",
+        "jpn": "ページ切り替え",
+        "spa": "Pasar página"
+      }
+    },
+    "GuideParts__CHANGE_PLAYER_FILTER": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Change Filter",
+        "fra": "Filtre",
+        "ger": "Filter ändern",
+        "ita": "Filtra",
+        "jpn": "プレイヤー区分変更",
+        "spa": "Cambiar filtro"
+      }
+    },
+    "GuideParts__CHANGE_REPLAY_BAR": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Controls",
+        "fra": "Commandes",
+        "ger": "Steuerung",
+        "ita": "Comandi",
+        "jpn": "再生バー表示",
+        "spa": "Controles"
+      }
+    },
+    "GuideParts__CHANGE_REPLAY_PAD": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Display Controller",
+        "fra": "Afficher la manette",
+        "ger": "Controller anzeigen",
+        "ita": "Visualizza controller",
+        "jpn": "操作表示",
+        "spa": "Mostrar mando"
+      }
+    },
+    "GuideParts__CHANGE_SPEED": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Change Replay Speed",
+        "fra": "Changer la vitesse",
+        "ger": "Tempo ändern",
+        "ita": "Cambia la velocità",
+        "jpn": "再生速度変更",
+        "spa": "Cambiar velocidad"
+      }
+    },
+    "GuideParts__CHANGE_TITLE": {
+      "icon": [
+        5,
+        8
+      ],
+      "text": {
+        "eng": "Switch Games",
+        "fra": "Changer de jeu",
+        "ger": "Spiel wechseln",
+        "ita": "Cambia gioco",
+        "jpn": "ゲーム切替",
+        "spa": "Cambiar juego"
+      }
+    },
+    "GuideParts__CHOICE_MENU_ALL": {
+      "icon": [
+        19
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__CHOICE_MENU_ITEM_HORIZONTAL": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__CHOICE_MENU_ITEM_VERTICAL": {
+      "icon": [
+        17
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__CHOICE_MENU_SUBITEM": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Change",
+        "fra": "Changer",
+        "ger": "Ändern",
+        "ita": "Cambia",
+        "jpn": "変更",
+        "spa": "Cambiar"
+      }
+    },
+    "GuideParts__CHOICE_MENU_UDR": {
+      "icon": [
+        87
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__CHOICE_RINGMENU_ITEM": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "",
+        "fra": "",
+        "ger": "",
+        "ita": "",
+        "jpn": "選択",
+        "spa": ""
+      }
+    },
+    "GuideParts__CHOICE_UD": {
+      "icon": [
+        17
+      ],
+      "text": {
+        "eng": "",
+        "fra": "",
+        "ger": "",
+        "ita": "",
+        "jpn": "選択",
+        "spa": ""
+      }
+    },
+    "GuideParts__CLOSE": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Close",
+        "fra": "Fermer",
+        "ger": "Schließen",
+        "ita": "Chiudi",
+        "jpn": "閉じる",
+        "spa": "Cerrar"
+      }
+    },
+    "GuideParts__CONTINUE": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Start Game",
+        "fra": "Commencer la partie",
+        "ger": "Spiel starten",
+        "ita": "Inizia partita",
+        "jpn": "このままゲームを始める",
+        "spa": "Empezar partida"
+      }
+    },
+    "GuideParts__DECIDE": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Enter",
+        "fra": "Confirmer",
+        "ger": "Eingabe",
+        "ita": "Conferma",
+        "jpn": "決定",
+        "spa": "Aceptar"
+      }
+    },
+    "GuideParts__DECIDE_BACK_TO_GAME": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Resume Game",
+        "fra": "Retour au jeu",
+        "ger": "Zurück zum Spiel",
+        "ita": "Torna al gioco",
+        "jpn": "ゲームに戻る",
+        "spa": "Volver al juego"
+      }
+    },
+    "GuideParts__DECIDE_BACK_TO_MAIN_MENU": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Return to Main Menu",
+        "fra": "Retour au menu principal",
+        "ger": "Zurück zum Hauptmenü",
+        "ita": "Torna al menu principale",
+        "jpn": "メインメニューに戻る",
+        "spa": "Volver al menú principal."
+      }
+    },
+    "GuideParts__DECIDE_QUIT_GAME": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Exit Game",
+        "fra": "Quitter le jeu",
+        "ger": "Spiel verlassen",
+        "ita": "Esci dal gioco",
+        "jpn": "ゲームを終了",
+        "spa": "Salir del juego"
+      }
+    },
+    "GuideParts__DETAIL": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Details",
+        "fra": "Détails",
+        "ger": "Details",
+        "ita": "Dettagli",
+        "jpn": "詳細",
+        "spa": "Detalles"
+      }
+    },
+    "GuideParts__DETAIL_OFF": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Details OFF",
+        "fra": "SANS détails",
+        "ger": "Details AUS",
+        "ita": "Dettagli NO",
+        "jpn": "詳細OFF",
+        "spa": "Detalles NO"
+      }
+    },
+    "GuideParts__DETAIL_ON": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Details ON",
+        "fra": "AVEC détails",
+        "ger": "Details EIN",
+        "ita": "Dettagli SÌ",
+        "jpn": "詳細ON ",
+        "spa": "Detalles SÍ"
+      }
+    },
+    "GuideParts__DISP_INDEX": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Contents",
+        "fra": "Contenus",
+        "ger": "Inhalt",
+        "ita": "Contenuti",
+        "jpn": "目次",
+        "spa": "Índice"
+      }
+    },
+    "GuideParts__END": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "End",
+        "fra": "Fin",
+        "ger": "Ende",
+        "ita": "Fine",
+        "jpn": "終了",
+        "spa": "Fin"
+      }
+    },
+    "GuideParts__EXIT_SUBITEM_WINDOW": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Back",
+        "fra": "Retour",
+        "ger": "Zurück",
+        "ita": "Indietro",
+        "jpn": "戻る",
+        "spa": "Atrás"
+      }
+    },
+    "GuideParts__FRAME_STEP": {
+      "icon": [
+        16
+      ],
+      "text": {
+        "eng": "Frame Advance",
+        "fra": "Prochaine image",
+        "ger": "Einzelbilder",
+        "ita": "Avanzamento frame",
+        "jpn": "コマ送り",
+        "spa": "Avanzar fotogramas"
+      }
+    },
+    "GuideParts__FREE_MOVE": {
+      "icon": [
+        19
+      ],
+      "text": {
+        "eng": "Move (XY)",
+        "fra": "Déplacer (XY)",
+        "ger": "Bewegen (XY) ",
+        "ita": "Muovi (XY)",
+        "jpn": "移動(XY)",
+        "spa": "Mover (XY)"
+      }
+    },
+    "GuideParts__FREE_SIZE": {
+      "icon": [
+        19
+      ],
+      "text": {
+        "eng": "Change (XY)",
+        "fra": "Changer (XY)",
+        "ger": "Ändern (XY)",
+        "ita": "Cambia (XY)",
+        "jpn": "変更(XY)",
+        "spa": "Cambiar (XY)"
+      }
+    },
+    "GuideParts__GOTO_MINE": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Go to My Ranking",
+        "fra": "Mon classement",
+        "ger": "Zu Mein Rang",
+        "ita": "Classifica personale",
+        "jpn": "自分に移動",
+        "spa": "Mi marcador"
+      }
+    },
+    "GuideParts__INTEGRAL_MULTIPLES": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Multiplier",
+        "fra": "Multiplicateur",
+        "ger": "Multiplikator",
+        "ita": "Moltiplicatore",
+        "jpn": "整数倍",
+        "spa": "Multiplicador"
+      }
+    },
+    "GuideParts__INVITE": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Invite Friends",
+        "fra": "Inviter des amis",
+        "ger": "Freunde einladen",
+        "ita": "Invita amici",
+        "jpn": "フレンドの招待",
+        "spa": "Invitar a amigos"
+      }
+    },
+    "GuideParts__INVITE_PARTY": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Invite Xbox LIVE Party",
+        "fra": "Inviter à un Groupe d'amis Xbox LIVE ",
+        "ger": "Xbox LIVE Party-Einladung",
+        "ita": "Invita al Party Xbox LIVE",
+        "jpn": "Xbox LIVE パーティーに招待",
+        "spa": "Invitar a Xbox LIVE Party"
+      }
+    },
+    "GuideParts__JUMP": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Jump",
+        "fra": "Ouvrir",
+        "ger": "Springen",
+        "ita": "Saltare",
+        "jpn": "ジャンプ",
+        "spa": "Saltar"
+      }
+    },
+    "GuideParts__JUMP_STORE": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Unlock",
+        "fra": "Déverrouiller",
+        "ger": "Freischalten",
+        "ita": "Sblocca",
+        "jpn": "購入",
+        "spa": "Desbloquear"
+      }
+    },
+    "GuideParts__MODE_CHANGE": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Change Mode",
+        "fra": "Changer de mode",
+        "ger": "Modus ändern",
+        "ita": "Cambia modalità",
+        "jpn": "モード変更",
+        "spa": "Cambiar modo"
+      }
+    },
+    "GuideParts__MOVE_TO_LIST": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Go to List",
+        "fra": "Aller à la liste",
+        "ger": "Zur Liste",
+        "ita": "Vai alla lista",
+        "jpn": "リストへ移動",
+        "spa": "Ir a lista"
+      }
+    },
+    "GuideParts__NO": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "No",
+        "fra": "Non",
+        "ger": "Nein",
+        "ita": "No",
+        "jpn": "いいえ",
+        "spa": "No"
+      }
+    },
+    "GuideParts__OK": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "OK",
+        "fra": "OK",
+        "ger": "OK",
+        "ita": "OK",
+        "jpn": "OK",
+        "spa": "OK"
+      }
+    },
+    "GuideParts__OPEN_SUBITEM_WINDOW": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Open",
+        "fra": "Ouvrir",
+        "ger": "Öffnen",
+        "ita": "Apri",
+        "jpn": "開く",
+        "spa": "Abrir"
+      }
+    },
+    "GuideParts__PAD_ASSIGN": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Assign ID",
+        "fra": "Réaffecter manettes",
+        "ger": "ID zuteilen",
+        "ita": "Assegna ID",
+        "jpn": "ID割り当て",
+        "spa": "Asignar ID"
+      }
+    },
+    "GuideParts__PAGE_BACK": {
+      "icon": [
+        15
+      ],
+      "text": {
+        "eng": "Prev. Page",
+        "fra": "Page précédente",
+        "ger": "Vorherige Seite",
+        "ita": "Pagina prec.",
+        "jpn": "前のページ",
+        "spa": "Página anterior"
+      }
+    },
+    "GuideParts__PAGE_FORWARD": {
+      "icon": [
+        16
+      ],
+      "text": {
+        "eng": "Next Page",
+        "fra": "Page suivante",
+        "ger": "Nächste Seite",
+        "ita": "Pagina succ.",
+        "jpn": "次のページ",
+        "spa": "Página siguiente"
+      }
+    },
+    "GuideParts__PAUSE_CANCEL": {
+      "icon": [
+        11,
+        2
+      ],
+      "text": {
+        "eng": "Back",
+        "fra": "Retour",
+        "ger": "Zurück",
+        "ita": "Indietro",
+        "jpn": "戻る",
+        "spa": "Atrás"
+      }
+    },
+    "GuideParts__REPLAY_PAUSE": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Pause",
+        "fra": "Pause",
+        "ger": "Pause",
+        "ita": "Pausa",
+        "jpn": "ポーズ",
+        "spa": "Pausa"
+      }
+    },
+    "GuideParts__REPLAY_PLAY": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Play",
+        "fra": "Lecture",
+        "ger": "Abspielen",
+        "ita": "Riproduci  ",
+        "jpn": "再生",
+        "spa": "Reproducir"
+      }
+    },
+    "GuideParts__REPLAY_SKIP_BACK": {
+      "icon": [
+        5
+      ],
+      "text": {
+        "eng": "Rewind",
+        "fra": "Retour rapide",
+        "ger": "Zurückspulen",
+        "ita": "Riavvolgi",
+        "jpn": "巻き戻し",
+        "spa": "Rebobinar"
+      }
+    },
+    "GuideParts__REPLAY_SKIP_FOWARD": {
+      "icon": [
+        8
+      ],
+      "text": {
+        "eng": "Fast Forward",
+        "fra": "Avance rapide",
+        "ger": "Vorspulen",
+        "ita": "Avanti",
+        "jpn": "先送り",
+        "spa": "Avanzar rápido"
+      }
+    },
+    "GuideParts__SEARCH_PARAM": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Show Search Settings",
+        "fra": "Afficher les paramètres de recherche",
+        "ger": "Sucheinstellungen anzeigen",
+        "ita": "Mostra impostazioni di ricerca",
+        "jpn": "検索条件表示",
+        "spa": "Mostrar configuración de búsqueda"
+      }
+    },
+    "GuideParts__SHOW_PLAYER_PROFILE": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Show Profile",
+        "fra": "Afficher le profil",
+        "ger": "Profil anzeigen",
+        "ita": "Mostra profilo  ",
+        "jpn": "プロフィール表示",
+        "spa": "Mostrar perfil"
+      }
+    },
+    "GuideParts__SHOW_PLAYER_PROFILE_360": {
+      "icon": [
+        4
+      ],
+      "text": {
+        "eng": "Show Gamer Card",
+        "fra": "Afficher le carte du joueur",
+        "ger": "Spielerkarte anzeigen",
+        "ita": "Mostra scheda giocatore",
+        "jpn": "ゲーマー カード表示",
+        "spa": "Mostrar tarjeta de jugador"
+      }
+    },
+    "GuideParts__SOUND_ADD_LIST": {
+      "icon": [
+        39
+      ],
+      "text": {
+        "eng": "Add to the list",
+        "fra": "Ajouter à la liste",
+        "ger": "Zur Liste hinzufügen",
+        "ita": "Aggiungi alla lista",
+        "jpn": "リストに追加",
+        "spa": "Añadir a la lista"
+      }
+    },
+    "GuideParts__SOUND_CHANGE_GAME": {
+      "icon": [
+        28,
+        31
+      ],
+      "text": {
+        "eng": "Switch Games",
+        "fra": "Changer de jeu",
+        "ger": "Spiel wechseln",
+        "ita": "Cambia gioco",
+        "jpn": "ゲーム切替",
+        "spa": "Cambiar juego"
+      }
+    },
+    "GuideParts__SOUND_CHANGE_LIST": {
+      "icon": [
+        34
+      ],
+      "text": {
+        "eng": "Switch List",
+        "fra": "Échanger les listes",
+        "ger": "Liste wechseln",
+        "ita": "Inverti liste",
+        "jpn": "リスト切替",
+        "spa": "Cambiar listas"
+      }
+    },
+    "GuideParts__SOUND_CLOSE": {
+      "icon": [
+        25
+      ],
+      "text": {
+        "eng": "Close",
+        "fra": "Fermer",
+        "ger": "Schließen",
+        "ita": "Chiudi",
+        "jpn": "閉じる",
+        "spa": "Cerrar"
+      }
+    },
+    "GuideParts__SOUND_DELETE_LIST": {
+      "icon": [
+        38
+      ],
+      "text": {
+        "eng": "Delete from the list",
+        "fra": "Supprimer de la liste.",
+        "ger": "Aus der Liste löschen.",
+        "ita": "Elimina dalla lista.",
+        "jpn": "リストから削除",
+        "spa": "Borrar de la lista de reproducción."
+      }
+    },
+    "GuideParts__SOUND_GAME_LIST": {
+      "icon": [
+        35
+      ],
+      "text": {
+        "eng": "Game List",
+        "fra": "Jeux",
+        "ger": "Spieleliste",
+        "ita": "Giochi",
+        "jpn": "ゲームリスト",
+        "spa": "Juegos"
+      }
+    },
+    "GuideParts__SOUND_PLAY": {
+      "icon": [
+        24
+      ],
+      "text": {
+        "eng": "Play Track",
+        "fra": "Écouter",
+        "ger": "Wiedergabe",
+        "ita": "Riproduci",
+        "jpn": "曲再生",
+        "spa": "Reproducir"
+      }
+    },
+    "GuideParts__SOUND_SELECT_LR": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__SOUND_SELECT_UD": {
+      "icon": [
+        40
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__SOUND_SELECT_UD48": {
+      "icon": [
+        17
+      ],
+      "text": {
+        "eng": "Select",
+        "fra": "Sélectionner",
+        "ger": "Auswählen",
+        "ita": "Seleziona",
+        "jpn": "選択",
+        "spa": "Seleccionar"
+      }
+    },
+    "GuideParts__SOUND_STOP": {
+      "icon": [
+        27
+      ],
+      "text": {
+        "eng": "Stop Track",
+        "fra": "Arrêter",
+        "ger": "Stopp",
+        "ita": "Ferma",
+        "jpn": "曲停止",
+        "spa": "Detener"
+      }
+    },
+    "GuideParts__SOUND_TO_BUTTON": {
+      "icon": [
+        26
+      ],
+      "text": {
+        "eng": "Control Panel",
+        "fra": "Tableau de configuration",
+        "ger": "Steuerung",
+        "ita": "Pannello di controllo",
+        "jpn": "操作パネル",
+        "spa": "Panel de control"
+      }
+    },
+    "GuideParts__SOUND_TO_LIST": {
+      "icon": [
+        3,
+        2,
+        17
+      ],
+      "text": {
+        "eng": "Track List",
+        "fra": "Liste des pistes",
+        "ger": "Titelliste",
+        "ita": "Lista tracce",
+        "jpn": "曲リスト",
+        "spa": "Lista de canciones"
+      }
+    },
+    "GuideParts__STOP_BACK": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Interrupt & Return",
+        "fra": "Quitter & Revenir",
+        "ger": "Unterbrechen & Zurückkehren",
+        "ita": "Interrompi e Ritorna",
+        "jpn": "中断して戻る",
+        "spa": "Interrumpir y volver"
+      }
+    },
+    "GuideParts__TOGGLE": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "ON/OFF",
+        "fra": "AVEC/SANS",
+        "ger": "EIN/AUS",
+        "ita": "SÌ/NO",
+        "jpn": "ON/OFF",
+        "spa": "SÍ/NO"
+      }
+    },
+    "GuideParts__X_MOVE": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Move (X)",
+        "fra": "Déplacer (X)",
+        "ger": "Bewegen (X) ",
+        "ita": "Muovi (X)",
+        "jpn": "移動(X)",
+        "spa": "Mover (X)"
+      }
+    },
+    "GuideParts__X_SIZE": {
+      "icon": [
+        18
+      ],
+      "text": {
+        "eng": "Change (X)",
+        "fra": "Changer (X)",
+        "ger": "Ändern (X)",
+        "ita": "Cambia (X)",
+        "jpn": "変更(X)",
+        "spa": "Cambiar (X)"
+      }
+    },
+    "GuideParts__YES": {
+      "icon": [
+        1
+      ],
+      "text": {
+        "eng": "Yes",
+        "fra": "Oui",
+        "ger": "Ja",
+        "ita": "Sì",
+        "jpn": "はい",
+        "spa": "Sí"
+      }
+    },
+    "GuideParts__Y_MOVE": {
+      "icon": [
+        17
+      ],
+      "text": {
+        "eng": "Move (Y)",
+        "fra": "Déplacer (Y)",
+        "ger": "Bewegen (Y) ",
+        "ita": "Muovi (Y)",
+        "jpn": "移動(Y)",
+        "spa": "Mover (Y)"
+      }
+    },
+    "GuideParts__Y_SIZE": {
+      "icon": [
+        17
+      ],
+      "text": {
+        "eng": "Change (Y)",
+        "fra": "Changer (Y)",
+        "ger": "Ändern (Y)",
+        "ita": "Cambia (Y)",
+        "jpn": "変更(Y)",
+        "spa": "Cambiar (Y)"
+      }
+    },
+    "GuideParts__hoge10": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Jump to Selected Time",
+        "fra": "Aller au temps sélectionné",
+        "ger": "Zu ausgewählter Zeit springen",
+        "ita": "Vai al punto selezionato",
+        "jpn": "指定時間にジャンプ",
+        "spa": "Ir al tiempo seleccionado"
+      }
+    },
+    "GuideParts__hoge3": {
+      "icon": [
+        3
+      ],
+      "text": {
+        "eng": "Account Info",
+        "fra": "Infos du compte",
+        "ger": "Account-Informationen",
+        "ita": "Informazioni account",
+        "jpn": "アカウント情報",
+        "spa": "Información de cuenta"
+      }
+    },
+    "GuideParts__hoge6": {
+      "icon": [
+        2
+      ],
+      "text": {
+        "eng": "Stop",
+        "fra": "Stop",
+        "ger": "Stopp",
+        "ita": "Stop",
+        "jpn": "停止",
+        "spa": "Detener"
+      }
+    }
+  }
+}

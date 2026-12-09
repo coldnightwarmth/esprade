@@ -1,0 +1,31 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "Leader_Board": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "leaderboard",
+      "motion_layer": "leaderboard",
+      "msgKey": "MenuInfoMsg__LEADER_BOARD",
+      "text": "MenuItemText__RANKING_LEADERBOARDS"
+    },
+    "Score_Attack": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "scoreattack",
+      "motion_layer": "scoreattack",
+      "msgKey": "MenuInfoMsg__SCORE_ATTACK",
+      "text": "MenuItemText__RANKING_START_TRIAL"
+    },
+    "layout": [
+      "Score_Attack",
+      "Leader_Board",
+      "Exit"
+    ],
+    "motion_chara": "menu_ranking"
+  }
+}

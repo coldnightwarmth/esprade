@@ -1,0 +1,95 @@
+{
+  "param": {
+    "ChangeTitle": {
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "changetitle",
+      "msgKey": "MenuInfoMsg__CHANGE_TITLE",
+      "text": "MenuItemText__MAIN_CHANGE_TITLE"
+    },
+    "Information": {
+      "child_config": "mode_misc",
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "information",
+      "motion_layer": "information",
+      "msgKey": "MenuInfoMsg__INFOMATION",
+      "text": "MenuItemText__MAIN_INFORMATION"
+    },
+    "NetworkMode": {
+      "child_config": "mode_network",
+      "disable_on_trial_version": false,
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "networkmode",
+      "motion_layer": "network_mode",
+      "msgKey": "MenuInfoMsg__NETWORK_MODE",
+      "text": "MenuItemText__MAIN_NETWORK_MODE"
+    },
+    "NormalMode": {
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "localmode",
+      "motion_layer": "normal_mode",
+      "msgKey": "MenuInfoMsg__NORMAL_MODE",
+      "text": "MenuItemText__MAIN_LOCAL_MODE"
+    },
+    "PlayOtherGames": {
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "other",
+      "motion_layer": "play_other_games",
+      "msgKey": "MenuInfoMsg__PLAY_OTHER_GAMES",
+      "text": "MenuItemText__MAIN_PLAY_OTHER_GAME"
+    },
+    "PsnStore": {
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "store",
+      "motion_layer": "playstation_store",
+      "msgKey": "MenuInfoMsg__PSN_STORE",
+      "text": "MenuItemText__MAIN_PSN_STORE"
+    },
+    "RankingMode": {
+      "child_config": "mode_ranking",
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "trial",
+      "motion_layer": "ranking_mode",
+      "msgKey": "MenuInfoMsg__RANKING_MODE",
+      "text": "MenuItemText__RANKING_TRIAL"
+    },
+    "Replay": {
+      "child_config": "mode_replay",
+      "disable_on_trial_version": false,
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "replay",
+      "motion_layer": "replay",
+      "msgKey": "MenuInfoMsg__REPLAY",
+      "text": "MenuItemText__MAIN_REPLAY"
+    },
+    "Settings": {
+      "child_config": "mode_option",
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "option",
+      "motion_layer": "settings",
+      "msgKey": "MenuInfoMsg__OPTIONS",
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "game_select": false,
+    "layout": [
+      "NormalMode",
+      "NetworkMode",
+      "RankingMode",
+      "Replay",
+      "Settings",
+      "Information"
+    ],
+    "motion_chara": "menu_top",
+    "udr_action": false
+  },
+  "param_3d": {
+    "3DMode": {
+      "guideKey": "GuideBody__MENU_GENERAL_0",
+      "motion_label": "3dmode",
+      "msgKey": "MenuInfoMsg__3D_MODE"
+    },
+    "layout": [
+      "3DMode"
+    ],
+    "motion_chara": "menu_top"
+  }
+}

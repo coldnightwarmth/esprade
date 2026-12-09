@@ -1,0 +1,25 @@
+{
+  "param": {
+    "caption": " ",
+    "layout": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "left": {
+      "index": 576,
+      "member": 32,
+      "separator": 544,
+      "text": 128
+    },
+    "string": {
+      "separator": [
+        ":"
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "all": [
+      "mode_main",
+      "NormalMode"
+    ]
+  },
+  {
+    "all": [
+      "pause_main",
+      "Resume"
+    ]
+  },
+  {
+    "all": [
+      "pause_option",
+      "Setting_Controller"
+    ]
+  },
+  {
+    "all": [
+      "_confirm_terminate__nosey",
+      "No"
+    ]
+  },
+  {
+    "all": [
+      "record_replay_complete_dialog",
+      "ContinueGame"
+    ]
+  },
+  {
+    "all": [
+      "save_replay_complete_dialog",
+      "ContinueGame"
+    ]
+  },
+  {
+    "all": [
+      "mode_ranking",
+      "Score_Attack"
+    ]
+  },
+  {
+    "all": [
+      "mode_network",
+      0
+    ]
+  },
+  {
+    "all": [
+      "session_setting",
+      0
+    ]
+  },
+  {
+    "all": [
+      "pause_match",
+      "Resume"
+    ]
+  },
+  {
+    "all": [
+      "mode_replay",
+      "Replaydata_Start"
+    ]
+  },
+  {
+    "all": [
+      "play_replay_complete_dialog",
+      "ReturnToReplay"
+    ]
+  },
+  {},
+  {
+    "all": [
+      "mode_setting_pad",
+      0
+    ]
+  },
+  {
+    "all": [
+      "setting_screen",
+      "AutoSize"
+    ]
+  },
+  {
+    "all": [
+      "setting_savedata",
+      "AutoSave"
+    ]
+  },
+  {
+    "all": [
+      "setting_etc",
+      "NoseyNormalMode"
+    ]
+  },
+  {
+    "all": [
+      "mode_misc",
+      "Manual"
+    ]
+  },
+  {
+    "all": [
+      "mode_manual",
+      0
+    ]
+  },
+  {
+    "all": [
+      "mode_command",
+      null
+    ]
+  },
+  {
+    "all": [
+      "mode_command.ipage",
+      0
+    ]
+  },
+  {
+    "all": [
+      "mode_command.itype",
+      0
+    ]
+  }
+]

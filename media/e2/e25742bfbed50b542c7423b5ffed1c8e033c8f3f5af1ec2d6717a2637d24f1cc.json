@@ -1,0 +1,81 @@
+{
+  "param": {
+    "GameRegion": {
+      "subitem": {
+        "index_0": 0,
+        "index_1": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__REGION"
+    },
+    "GameSettings": {
+      "subitem": {
+        "index_0": 0,
+        "index_1": 0,
+        "types": 2
+      },
+      "text": "MenuItemText__OPTIONS_GAME_SETTINGS"
+    },
+    "MemoryCard": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index_0": 0,
+        "index_1": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__MEMORY_CARD"
+    },
+    "MemoryCardImage": {
+      "subitem": {
+        "index_0": 0,
+        "index_1": 0,
+        "types": 2
+      },
+      "text": "MenuItemText__MEMORY_CARD_DATA"
+    },
+    "OriginalBug": {
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index_0": 0,
+        "index_1": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_OTHER_ORIGINAL_BUG"
+    },
+    "layout": [
+      null,
+      null,
+      null,
+      "GameSettings",
+      "GameRegion",
+      "MemoryCardImage",
+      "OriginalBug",
+      null
+    ],
+    "offset": {
+      "arrow": 32,
+      "index_0": 32,
+      "index_1": 32,
+      "separator": 16,
+      "text": 32
+    },
+    "string": {
+      "arrow": [
+        51
+      ],
+      "noticeKey": {
+        "differ": "NoticeMsg__CONFIRM_APPLY_SETTING__SET_CHANGE",
+        "same": "NoticeMsg__CONFIRM_APPLY_SETTING__SET_SAME"
+      },
+      "separator": [
+        ":"
+      ]
+    }
+  }
+}

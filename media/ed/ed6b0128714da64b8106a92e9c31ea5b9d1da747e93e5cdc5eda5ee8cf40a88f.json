@@ -1,0 +1,38 @@
+{
+  "id": "sound_archive",
+  "spec": "nx",
+  "version": 1.0199999809265137,
+  "voice": {
+    "bgm_esprade_room": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 1
+              },
+              "sampleCount": 10141970,
+              "skipSampleCount": 3840
+            },
+            "channelCount": 2,
+            "ext": ".opus",
+            "intro": {
+              "data": {
+                "$resource": 0
+              },
+              "sampleCount": 1404272
+            },
+            "loop": false,
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "bgm_esprade_room.wav",
+      "loop": 2,
+      "loopstr": "none",
+      "quality": 2,
+      "type": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "param": {
+    "BGMSet": {
+      "motion_variable": "mode_replay",
+      "subitem": {
+        "form": [
+          "perfect",
+          "Original",
+          "sst"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "BGMSet"
+    },
+    "PlayBGM": {
+      "motion_variable": "sound_select",
+      "subitem": {
+        "decide_btn": false,
+        "decide_btn_square": false,
+        "form": [
+          0,
+          15,
+          "%3d%%"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "PlaySE": {
+      "subitem": {
+        "decide_btn": false,
+        "decide_btn_square": false,
+        "form": [
+          0,
+          79,
+          "%3d%%"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "caption": " ",
+    "layout": [
+      null,
+      "BGMSet",
+      "PlayBGM",
+      "PlaySE"
+    ],
+    "motion_chara": "sound_gallery",
+    "motion_path": "motion/title_ui_materials.psb",
+    "motion_play": "state",
+    "multi_bytes": false
+  }
+}

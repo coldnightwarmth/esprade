@@ -1,0 +1,507 @@
+{
+  "root": {
+    "dev_id": "102",
+    "dev_name": "Esprade",
+    "package_build_version": "2019/10/18 22:20:27(JST)",
+    "region": "japan",
+    "revision": "$Rev: 000 $",
+    "series_name": {
+      "china": [
+        "M2 SHOT TRIGGERS"
+      ],
+      "europe": [
+        "M2 SHOT TRIGGERS"
+      ],
+      "japan": [
+        "M2 SHOT TRIGGERS"
+      ],
+      "kor": [
+        "M2 SHOT TRIGGERS"
+      ],
+      "usa": [
+        "M2 SHOT TRIGGERS"
+      ]
+    },
+    "store_browse_id": "",
+    "title_list": [
+      {
+        "dev_id": "1000",
+        "dev_name": "Danganfeveron",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Dangunfeveron",
+          "japan": "弾銃フィーバロン",
+          "usa": "Dangunfeveron"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DANGANFEVERON",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DANGANFEVERON",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA05337_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DANGANFEVERON",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "2000",
+        "dev_name": "Battlegaregga",
+        "disable_common_save_data": false,
+        "name": {
+          "china": "空戰之路 Rev.2016",
+          "europe": "Battle Garegga Rev.2016",
+          "japan": "バトルガレッガ Rev.2016",
+          "kor": "배틀 가레가 Rev.2016",
+          "usa": "Battle Garegga Rev.2016"
+        },
+        "ps4": {
+          "china": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_02-BATTLEGARREGA",
+            "parental_level": "1",
+            "title_id": "HP0017-CUSA13055_00",
+            "version": "01.00"
+          },
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_02-BATTLEGARREGA",
+            "parental_level": "1",
+            "title_id": "EP2652-CUSA06429_00",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_02-BATTLEGARREGA",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA05429_00",
+            "version": "01.00"
+          },
+          "kor": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_02-BATTLEGARREGA",
+            "parental_level": "1",
+            "title_id": "HP0017-CUSA10207_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_02-BATTLEGARREGA",
+            "parental_level": "1",
+            "title_id": "CJAP99999_02",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "3000",
+        "dev_name": "Mahoudaisakusen",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Sorcer Striker",
+          "japan": "魔法大作戦",
+          "usa": "Sorcer Striker"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-MAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "EP2652-CUSA06429_00",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-MAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "JP0099-CUSA99990",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-MAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "CJAP99999_02",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "4000",
+        "dev_name": "Smahoudaisakusen",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Kingdom Grandprix",
+          "japan": "疾風魔法大作戦",
+          "usa": "Kingdom Grandprix"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-SMAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "EP2652-CUSA06429_00",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-SMAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "JP0099-CUSA99991",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-SMAHOUDAISAKUSEN",
+            "parental_level": "1",
+            "title_id": "CJAP99999_02",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "5000",
+        "dev_name": "Ketsui",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Ketsui Deathtiny : Kizuna Jigoku Tachi",
+          "japan": "ケツイ Deathtiny ～絆地獄たち～",
+          "usa": "Ketsui Deathtiny : Kizuna Jigoku Tachi"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-KETSUIDEATHTINY0",
+            "parental_level": "1",
+            "title_id": "EP2652-CUSA06429_00",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "JP0092-CUSA09062_00-KETSUIDEATHTINY0",
+            "parental_level": "1",
+            "title_id": "JP0099-CUSA09062",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-KETSUIDEATHTINY0",
+            "parental_level": "1",
+            "title_id": "CJAP99999_02",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "100",
+        "dev_name": "Tatsujin",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Tatsujin",
+          "japan": "達人",
+          "usa": "Tatsujin"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-TATSUJIN",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-TATSUJIN",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA00100_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-TATSUJIN",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "101",
+        "dev_name": "Espgaluda",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Espgaluda",
+          "japan": "エスプガルーダ",
+          "usa": "Espgaluda"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-ESPGALUDA",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-ESPGALUDA",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA00100_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-ESPGALUDA",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "102",
+        "dev_name": "Esprade",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Esprade",
+          "japan": "エスプレイドΨ",
+          "usa": "Esprade"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-ESPLADE",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "JP0092-CUSA15155_00-ESPRADE000000000",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA15155",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-ESPLADE",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "103",
+        "dev_name": "Dodonpachi",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Dodonpachi",
+          "japan": "怒首領蜂",
+          "usa": "Dodonpachi"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DODONPACHI",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DODONPACHI",
+            "parental_level": "1",
+            "title_id": "JP0092-CUSA00100_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_01-DODONPACHI",
+            "parental_level": "1",
+            "title_id": "CJAP99999_01",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "95000",
+        "dev_name": "Armedpolicebatrider",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Armedpolicebatrider",
+          "japan": "アームドポリスバトライダー",
+          "usa": "Armedpolicebatrider"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-ARMEDPOLICEBATRIDER",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-ARMEDPOLICEBATRIDER",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_03-ARMEDPOLICEBATRIDER",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "96000",
+        "dev_name": "Battlebakraid",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Battlebakraid",
+          "japan": "バトルバクレイド",
+          "usa": "Battlebakraid"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_04-BATTLEBAKRAID",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_04-BATTLEBAKRAID",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_04-BATTLEBAKRAID",
+            "parental_level": "1",
+            "title_id": "CJAP99999_04",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "97000",
+        "dev_name": "Imagefight",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Imagefight",
+          "japan": "イメージファイト",
+          "usa": "Imagefight"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_05-IMAGEFIGHT",
+            "parental_level": "1",
+            "title_id": "CJAP99999_05",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_05-IMAGEFIGHT",
+            "parental_level": "1",
+            "title_id": "CJAP99999_05",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_05-IMAGEFIGHT",
+            "parental_level": "1",
+            "title_id": "CJAP99999_05",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "98000",
+        "dev_name": "Rtype",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "R-TYPE",
+          "japan": "R-TYPE",
+          "usa": "R-TYPE"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_06-RTYPE",
+            "parental_level": "1",
+            "title_id": "CJAP99999_06",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_06-RTYPE",
+            "parental_level": "1",
+            "title_id": "CJAP99999_06",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_06-RTYPE",
+            "parental_level": "1",
+            "title_id": "CJAP99999_06",
+            "version": "01.00"
+          }
+        }
+      },
+      {
+        "dev_id": "99000",
+        "dev_name": "Chimerabeast",
+        "disable_common_save_data": false,
+        "name": {
+          "europe": "Chimerabeast",
+          "japan": "キメラビースト",
+          "usa": "Chimerabeast"
+        },
+        "ps4": {
+          "europe": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_00-CHIMERABEAST",
+            "parental_level": "1",
+            "title_id": "CJAP99999_00",
+            "version": "01.00"
+          },
+          "japan": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_00-CHIMERABEAST",
+            "parental_level": "1",
+            "title_id": "CJAP99999_00",
+            "version": "01.00"
+          },
+          "usa": {
+            "app_version": "01.00",
+            "content_id": "AA9999-CJAP99999_00-CHIMERABEAST",
+            "parental_level": "1",
+            "title_id": "CJAP99999_00",
+            "version": "01.00"
+          }
+        }
+      }
+    ]
+  }
+}

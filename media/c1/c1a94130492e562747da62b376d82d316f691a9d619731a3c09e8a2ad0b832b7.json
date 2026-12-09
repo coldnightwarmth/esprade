@@ -1,0 +1,72 @@
+{
+  "param": {
+    "Controller": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "controller",
+      "msgKey": "MenuInfoMsg__CONTROLLER",
+      "text": "MenuItemText__HELPANDOPTIONS_MANUAL"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "HowToPlay": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "manual",
+      "msgKey": "MenuInfoMsg__MANUAL",
+      "text": "MenuItemText__HELPANDOPTIONS_INSTRUCTIONS"
+    },
+    "Setting_Game": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "gamesettings",
+      "msgKey": "MenuInfoMsg__GAME_SETTINGS",
+      "text": "MenuItemText__OPTIONS_GAME_SETTINGS"
+    },
+    "Setting_Others": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "etc",
+      "msgKey": "MenuInfoMsg__ETC",
+      "text": "MenuItemText__OPTIONS_OTHER"
+    },
+    "Setting_Screen": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "screen",
+      "msgKey": "MenuInfoMsg__SCREEN",
+      "text": "MenuItemText__OPTIONS_SCREEN"
+    },
+    "Settings": {
+      "child_config": "mode_option",
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "option",
+      "msgKey": "MenuInfoMsg__OPTIONS",
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "SoundPlayer": {
+      "disable_on_trial_version": false,
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "soundplayer",
+      "msgKey": "MenuInfoMsg__SOUND_PLAYER",
+      "text": "MenuItemText__INFORMATION_JUKEBOX",
+      "text_lets_buy": "NoticeMsg__LETS_BUY_7"
+    },
+    "StaffCredit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "credit",
+      "msgKey": "MenuInfoMsg__STAFF_CREDIT",
+      "text": "MenuItemText__INFORMATION_CREDITS"
+    },
+    "layout": [
+      "HowToPlay",
+      "Controller",
+      "Setting_Game",
+      "Setting_Screen",
+      "Setting_Others",
+      "SoundPlayer",
+      "StaffCredit",
+      "Exit"
+    ],
+    "motion_chara": "menu_helpandoptions"
+  }
+}

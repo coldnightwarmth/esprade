@@ -1,0 +1,194 @@
+{
+  "param": {
+    "GadgetDetails00": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "0"
+    },
+    "GadgetDetails01": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "1"
+    },
+    "GadgetDetails02": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "2"
+    },
+    "GadgetDetails03": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "3"
+    },
+    "GadgetDetails04": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "4"
+    },
+    "GadgetDetails05": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "5"
+    },
+    "GadgetDetails06": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "6"
+    },
+    "GadgetDetails07": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "7"
+    },
+    "GadgetDetails08": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "8"
+    },
+    "GadgetDetails09": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "9"
+    },
+    "GadgetDetails10": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "10"
+    },
+    "GadgetDetails11": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "11"
+    },
+    "GadgetPreset": {
+      "motion_offset": 2,
+      "subitem": {
+        "form": [
+          0,
+          7,
+          "%3d%%"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "GadgetPreset"
+    },
+    "GadgetTrigger": {
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "gadget trigger"
+    },
+    "caption": "",
+    "layout": [
+      null,
+      "GadgetTrigger",
+      "GadgetPreset",
+      "GadgetDetails00",
+      "GadgetDetails01",
+      "GadgetDetails02",
+      "GadgetDetails03",
+      "GadgetDetails04",
+      "GadgetDetails05",
+      "GadgetDetails06",
+      "GadgetDetails07",
+      "GadgetDetails08",
+      "GadgetDetails09",
+      "GadgetDetails10",
+      "GadgetDetails11"
+    ],
+    "motion_chara": "gadget",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "state"
+  }
+}

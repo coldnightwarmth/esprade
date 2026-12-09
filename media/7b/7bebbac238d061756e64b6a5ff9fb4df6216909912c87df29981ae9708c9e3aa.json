@@ -1,0 +1,2503 @@
+{
+  "easing": [],
+  "id": "motion",
+  "label": "新規プロジェクト",
+  "metadata": null,
+  "object": {
+    "M2": {
+      "metadata": null,
+      "motion": {
+        "2": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 32,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 90,
+                        "bm": 0,
+                        "coord": [
+                          -1.0,
+                          183.0,
+                          0.0
+                        ],
+                        "icon": "0004",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.983818769454956,
+                        "zy": 0.23176470398902893
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          0.0,
+                          72.0,
+                          0.0
+                        ],
+                        "icon": "0004",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "time": 0,
+                      "type": 0
+                    },
+                    {
+                      "content": {
+                        "angle": 77.70694732666016,
+                        "bm": 0,
+                        "coord": [
+                          -24.0,
+                          74.0,
+                          0.0
+                        ],
+                        "icon": "0001",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.469214528799057,
+                        "zy": 0.14423279464244843
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 59.89320373535156,
+                        "bm": 0,
+                        "coord": [
+                          -27.0,
+                          59.0,
+                          0.0
+                        ],
+                        "icon": "0001",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.6279817223548889,
+                        "zy": 0.19628988206386566
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 29.457326889038086,
+                        "bm": 0,
+                        "coord": [
+                          -49.0,
+                          56.0,
+                          0.0
+                        ],
+                        "icon": "0001",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.7867127656936646,
+                        "zy": 0.38769686222076416
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 29.457326889038086,
+                        "bm": 0,
+                        "coord": [
+                          -63.0,
+                          47.0,
+                          0.0
+                        ],
+                        "icon": "0001",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.7867127656936646,
+                        "zy": 0.49689990282058716
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          -80.0,
+                          40.0,
+                          0.0
+                        ],
+                        "icon": "0001",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 282,
+                        "bm": 0,
+                        "coord": [
+                          -1.0,
+                          -6.0,
+                          0.0
+                        ],
+                        "icon": "0003",
+                        "mask": 131570,
+                        "src": "tex",
+                        "sx": 0,
+                        "sy": -0.20000000298023224,
+                        "zx": 0.3083004057407379,
+                        "zy": 0.9728506803512573
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 298.54345703125,
+                        "bm": 0,
+                        "coord": [
+                          -2.0,
+                          -6.0,
+                          0.0
+                        ],
+                        "icon": "0003",
+                        "mask": 131570,
+                        "src": "tex",
+                        "sx": 0,
+                        "sy": -0.5,
+                        "zx": 0.37861451506614685,
+                        "zy": 0.8235294222831726
+                      },
+                      "time": 2,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 310.94378662109375,
+                        "bm": 0,
+                        "coord": [
+                          -5.0,
+                          -6.0,
+                          0.0
+                        ],
+                        "icon": "0003",
+                        "mask": 131570,
+                        "src": "tex",
+                        "sx": 0,
+                        "sy": -1,
+                        "zx": 0.559685230255127,
+                        "zy": 0.6000000238418579
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 332.7051696777344,
+                        "bm": 0,
+                        "coord": [
+                          -2.0,
+                          -1.0,
+                          0.0
+                        ],
+                        "icon": "0003",
+                        "mask": 131570,
+                        "src": "tex",
+                        "sx": 0,
+                        "sy": -1,
+                        "zx": 0.38228273391723633,
+                        "zy": 0.3858661353588104
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          0.0,
+                          -6.0,
+                          0.0
+                        ],
+                        "icon": "0003",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    1,
+                    0,
+                    3,
+                    2
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "time": 0,
+                      "type": 0
+                    },
+                    {
+                      "content": {
+                        "angle": 76.5511703491211,
+                        "bm": 0,
+                        "coord": [
+                          16.0,
+                          -72.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.21806779503822327,
+                        "zy": 0.1321089267730713
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 63.19441223144531,
+                        "bm": 0,
+                        "coord": [
+                          34.0,
+                          -55.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.38959112763404846,
+                        "zy": 0.35773640871047974
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 46.256439208984375,
+                        "bm": 0,
+                        "coord": [
+                          50.0,
+                          -53.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.4851425290107727,
+                        "zy": 0.4055348336696625
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 22.517391204833984,
+                        "bm": 0,
+                        "coord": [
+                          57.0,
+                          -54.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.5939654111862183,
+                        "zy": 0.5799990296363831
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 12.745495796203613,
+                        "bm": 0,
+                        "coord": [
+                          77.0,
+                          -48.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.5939654111862183,
+                        "zy": 0.7237440347671509
+                      },
+                      "time": 25,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          82.0,
+                          -46.0,
+                          0.0
+                        ],
+                        "icon": "0002",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ6",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 90,
+                        "bm": 0,
+                        "coord": [
+                          -1.0,
+                          -165.0,
+                          0.0
+                        ],
+                        "icon": "0005",
+                        "mask": 131186,
+                        "src": "tex",
+                        "zx": 0.9485328793525696,
+                        "zy": 0.26084011793136597
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          -13.0,
+                          -71.0,
+                          0.0
+                        ],
+                        "icon": "0005",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ7",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "mask": 0
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 31,
+                  "type": 0
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ2",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "time": 0,
+                  "type": 0
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "icon": "0006",
+                    "mask": 131072,
+                    "src": "tex"
+                  },
+                  "time": 31,
+                  "type": 2
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 6,
+            "レイヤ2": 0,
+            "レイヤ3": 1,
+            "レイヤ4": 2,
+            "レイヤ5": 3,
+            "レイヤ6": 4,
+            "レイヤ7": 5
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 32,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "M": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 32,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 78,
+                        "bm": 0,
+                        "coord": [
+                          1.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0008",
+                        "mask": 131571,
+                        "ox": -23,
+                        "oy": 108,
+                        "src": "tex",
+                        "sx": -0.20000000298023224,
+                        "sy": 0,
+                        "zx": 1,
+                        "zy": 0.2800000011920929
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          14.0,
+                          3.0,
+                          0.0
+                        ],
+                        "icon": "0008",
+                        "mask": 131075,
+                        "ox": -23,
+                        "oy": 108,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    1,
+                    0,
+                    3,
+                    2
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          227.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.09433962404727936,
+                        "zy": 0.07786884903907776
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          231.0,
+                          -23.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.14830508828163147,
+                        "zy": 0.09640905261039734
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          227.0,
+                          -52.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.3447611629962921,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          204.0,
+                          -90.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.42114537954330444,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          173.0,
+                          -131.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.5746663808822632,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          99.0,
+                          -157.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 270,
+                        "bm": 0,
+                        "coord": [
+                          445.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.12718632817268372,
+                        "zy": 1
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 275.29998779296875,
+                        "bm": 0,
+                        "coord": [
+                          445.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.1499413400888443,
+                        "zy": 1
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 283.0685119628906,
+                        "bm": 0,
+                        "coord": [
+                          450.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 293.8999938964844,
+                        "bm": 0,
+                        "coord": [
+                          416.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 306.79998779296875,
+                        "bm": 0,
+                        "coord": [
+                          367.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 313,
+                        "bm": 0,
+                        "coord": [
+                          305.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 1.0191720724105835,
+                        "zy": 1
+                      },
+                      "time": 25,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          119.0,
+                          -1.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131075,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 3
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      1,
+                      0,
+                      0
+                    ],
+                    "mask": 2
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 31,
+                  "type": 0
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ2",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 78,
+                        "bm": 0,
+                        "coord": [
+                          1.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0008",
+                        "mask": 131571,
+                        "ox": -23,
+                        "oy": 108,
+                        "src": "tex",
+                        "sx": -0.20000000298023224,
+                        "sy": 0,
+                        "zx": 1,
+                        "zy": 0.2800000011920929
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          14.0,
+                          3.0,
+                          0.0
+                        ],
+                        "icon": "0008",
+                        "mask": 131075,
+                        "ox": -23,
+                        "oy": 108,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ3",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    1,
+                    0,
+                    3,
+                    2
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          227.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.09433962404727936,
+                        "zy": 0.07786884903907776
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          231.0,
+                          -23.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.14830508828163147,
+                        "zy": 0.09640905261039734
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          227.0,
+                          -52.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.3447611629962921,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          204.0,
+                          -90.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.42114537954330444,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          173.0,
+                          -131.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131170,
+                        "src": "tex",
+                        "zx": 0.5746663808822632,
+                        "zy": 0.1152205765247345
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          99.0,
+                          -157.0,
+                          0.0
+                        ],
+                        "icon": "0009",
+                        "mask": 131074,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 2
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ4",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                },
+                {
+                  "children": [],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "angle": 270,
+                        "bm": 0,
+                        "coord": [
+                          445.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.12718632817268372,
+                        "zy": 1
+                      },
+                      "time": 0,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 275.29998779296875,
+                        "bm": 0,
+                        "coord": [
+                          445.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.1499413400888443,
+                        "zy": 1
+                      },
+                      "time": 5,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 283.0685119628906,
+                        "bm": 0,
+                        "coord": [
+                          450.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 10,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 293.8999938964844,
+                        "bm": 0,
+                        "coord": [
+                          416.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 15,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 306.79998779296875,
+                        "bm": 0,
+                        "coord": [
+                          367.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 0.18277563154697418,
+                        "zy": 1
+                      },
+                      "time": 20,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "angle": 313,
+                        "bm": 0,
+                        "coord": [
+                          305.0,
+                          -4.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131187,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex",
+                        "zx": 1.0191720724105835,
+                        "zy": 1
+                      },
+                      "time": 25,
+                      "type": 3
+                    },
+                    {
+                      "content": {
+                        "bm": 0,
+                        "coord": [
+                          119.0,
+                          -1.0,
+                          0.0
+                        ],
+                        "icon": "0010",
+                        "mask": 131075,
+                        "ox": 0.0,
+                        "oy": 105.0,
+                        "src": "tex"
+                      },
+                      "time": 30,
+                      "type": 3
+                    },
+                    {
+                      "time": 31,
+                      "type": 0
+                    },
+                    {
+                      "time": 32,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ5",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "objTriPriority": 2,
+                  "parameterize": null,
+                  "stencilType": 0,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 0
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "coord": [
+                      -1,
+                      0,
+                      0
+                    ],
+                    "fx": 1,
+                    "fy": 0,
+                    "mask": 14
+                  },
+                  "time": 0,
+                  "type": 2
+                },
+                {
+                  "time": 31,
+                  "type": 0
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ2",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            },
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -5.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.3347368538379669,
+                    "zy": 0.07747241854667664
+                  },
+                  "time": 0,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.3347368538379669,
+                    "zy": 0.11620862782001495
+                  },
+                  "time": 5,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.3347368538379669,
+                    "zy": 0.14203277230262756
+                  },
+                  "time": 10,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.3347368538379669,
+                    "zy": 0.16307465732097626
+                  },
+                  "time": 15,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.42858830094337463,
+                    "zy": 0.17065952718257904
+                  },
+                  "time": 20,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -4.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.5198760628700256,
+                    "zy": 0.16884399950504303
+                  },
+                  "time": 25,
+                  "type": 3
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      0.0,
+                      -6.0,
+                      0.0
+                    ],
+                    "icon": "0009",
+                    "mask": 131170,
+                    "src": "tex",
+                    "zx": 0.5198760628700256,
+                    "zy": 0.16884399950504303
+                  },
+                  "time": 30,
+                  "type": 3
+                },
+                {
+                  "time": 31,
+                  "type": 0
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ6",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            },
+            {
+              "children": [],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "time": 0,
+                  "type": 0
+                },
+                {
+                  "content": {
+                    "bm": 0,
+                    "coord": [
+                      1.0,
+                      -105.0,
+                      0.0
+                    ],
+                    "icon": "0007",
+                    "mask": 131074,
+                    "src": "tex"
+                  },
+                  "time": 31,
+                  "type": 2
+                },
+                {
+                  "time": 32,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ1",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "objTriPriority": 2,
+              "parameterize": null,
+              "stencilType": 0,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 0
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 9,
+            "レイヤ2": 4,
+            "レイヤ3": 5,
+            "レイヤ4": 6,
+            "レイヤ5": 7,
+            "レイヤ6": 8
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 32,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        },
+        "logo": {
+          "bounds": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "lastTime": 33,
+          "layer": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131681,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 0.009999999776482582,
+                            "zy": 1
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131681,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 2.299999952316284,
+                            "zy": 1
+                          },
+                          "time": 25,
+                          "type": 3
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "objTriPriority": 2,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 0
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "fx": 1,
+                            "fy": 0,
+                            "icon": "0000",
+                            "mask": 131693,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 0.009999999776482582,
+                            "zy": 1
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "fx": 1,
+                            "fy": 0,
+                            "icon": "0000",
+                            "mask": 131693,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 4,
+                            "zy": 1
+                          },
+                          "time": 25,
+                          "type": 3
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "objTriPriority": 2,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 0
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "angle": 270,
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131697,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 0.009999999776482582,
+                            "zy": 1
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "angle": 270,
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131697,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 1.5,
+                            "zy": 1
+                          },
+                          "time": 25,
+                          "type": 3
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "objTriPriority": 2,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 0
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "angle": 90,
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131697,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 0.009999999776482582,
+                            "zy": 1
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "angle": 90,
+                            "bm": 0,
+                            "color": [
+                              4294967040,
+                              4294967295,
+                              4294967295,
+                              4294967040
+                            ],
+                            "icon": "0000",
+                            "mask": 131697,
+                            "ox": 154.0,
+                            "oy": 0.0,
+                            "src": "tex",
+                            "zx": 2.200000047683716,
+                            "zy": 1
+                          },
+                          "time": 25,
+                          "type": 3
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ1",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "objTriPriority": 2,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 0
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "coord": [
+                              156.0,
+                              0.0,
+                              0.0
+                            ],
+                            "icon": "M",
+                            "mask": 525410,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 0
+                            },
+                            "opa": 0,
+                            "src": "M2",
+                            "zx": 1,
+                            "zy": 0.009999999776482582
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "coord": [
+                              156.0,
+                              0.0,
+                              0.0
+                            ],
+                            "icon": "M",
+                            "mask": 524290,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 31
+                            },
+                            "src": "M2"
+                          },
+                          "time": 31,
+                          "type": 2
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ3",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "motionIndependentLayerInherit": 0,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 3
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "content": {
+                            "coord": [
+                              429.0,
+                              -122.0,
+                              0.0
+                            ],
+                            "icon": "2",
+                            "mask": 525410,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 0
+                            },
+                            "opa": 0,
+                            "src": "M2",
+                            "zx": 0.009999999776482582,
+                            "zy": 1
+                          },
+                          "time": 0,
+                          "type": 3
+                        },
+                        {
+                          "content": {
+                            "coord": [
+                              429.0,
+                              -122.0,
+                              0.0
+                            ],
+                            "icon": "2",
+                            "mask": 524290,
+                            "motion": {
+                              "mask": 0,
+                              "timeOffset": 10
+                            },
+                            "src": "M2"
+                          },
+                          "time": 10,
+                          "type": 2
+                        },
+                        {
+                          "time": 32,
+                          "type": 0
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ3",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "motionIndependentLayerInherit": 0,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 3
+                    },
+                    {
+                      "children": [],
+                      "coordinate": 0,
+                      "exportSelf": 1,
+                      "frameList": [
+                        {
+                          "time": 0,
+                          "type": 0
+                        },
+                        {
+                          "content": {
+                            "bm": 0,
+                            "coord": [
+                              271.0,
+                              -111.0,
+                              0.0
+                            ],
+                            "icon": "0011",
+                            "mask": 131074,
+                            "src": "tex"
+                          },
+                          "time": 32,
+                          "type": 2
+                        },
+                        {
+                          "time": 33,
+                          "type": 0
+                        }
+                      ],
+                      "groundCorrection": 0,
+                      "inheritMask": 33556476,
+                      "joinTarget": 1,
+                      "label": "レイヤ5",
+                      "meshCombine": 0,
+                      "meshTransform": 0,
+                      "metadata": null,
+                      "objTriPriority": 2,
+                      "parameterize": null,
+                      "stencilType": 0,
+                      "transformOrder": [
+                        0,
+                        3,
+                        2,
+                        1
+                      ],
+                      "type": 0
+                    }
+                  ],
+                  "coordinate": 0,
+                  "exportSelf": 1,
+                  "frameList": [
+                    {
+                      "content": {
+                        "coord": [
+                          -270,
+                          110,
+                          0
+                        ],
+                        "mask": 2
+                      },
+                      "time": 0,
+                      "type": 2
+                    },
+                    {
+                      "time": 33,
+                      "type": 0
+                    }
+                  ],
+                  "groundCorrection": 0,
+                  "inheritMask": 33556476,
+                  "joinTarget": 1,
+                  "label": "レイヤ2",
+                  "meshCombine": 0,
+                  "meshTransform": 0,
+                  "metadata": null,
+                  "parameterize": null,
+                  "transformOrder": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ],
+                  "type": 2
+                }
+              ],
+              "coordinate": 0,
+              "exportSelf": 1,
+              "frameList": [
+                {
+                  "time": 0,
+                  "type": 0
+                },
+                {
+                  "time": 33,
+                  "type": 0
+                }
+              ],
+              "groundCorrection": 0,
+              "inheritMask": 33556476,
+              "joinTarget": 1,
+              "label": "レイヤ4",
+              "meshCombine": 0,
+              "meshTransform": 0,
+              "metadata": null,
+              "parameterize": null,
+              "transformOrder": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "type": 2
+            }
+          ],
+          "layerIndexMap": {
+            "レイヤ1": 5,
+            "レイヤ2": 1,
+            "レイヤ3": 7,
+            "レイヤ4": 0,
+            "レイヤ5": 8
+          },
+          "loopTime": -1,
+          "metadata": null,
+          "parameter": [],
+          "parameterize": null,
+          "priority": [
+            {
+              "content": [
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "time": 0,
+              "type": 1
+            },
+            {
+              "content": null,
+              "time": 33,
+              "type": 1
+            }
+          ],
+          "referenceModelFileList": [],
+          "referenceProjectFileList": [],
+          "tag": [],
+          "type": 0,
+          "variable": []
+        }
+      },
+      "type": 0
+    }
+  },
+  "screenSize": {
+    "height": 480,
+    "originX": 0,
+    "originY": 0,
+    "width": 640
+  },
+  "source": {
+    "tex": {
+      "icon": {
+        "0000": {
+          "attr": 0,
+          "height": 16,
+          "left": 1086.0,
+          "metadata": null,
+          "originX": 157,
+          "originY": 8,
+          "top": 1083.0,
+          "width": 313
+        },
+        "0001": {
+          "attr": 0,
+          "height": 105,
+          "left": 1923.0,
+          "metadata": null,
+          "originX": 28,
+          "originY": 53,
+          "top": 559.0,
+          "width": 54
+        },
+        "0002": {
+          "attr": 0,
+          "height": 93,
+          "left": 1996.0,
+          "metadata": null,
+          "originX": 26,
+          "originY": 47,
+          "top": 222.0,
+          "width": 51
+        },
+        "0003": {
+          "attr": 0,
+          "height": 72,
+          "left": 531.0,
+          "metadata": null,
+          "originX": 85,
+          "originY": 36,
+          "top": 1083.0,
+          "width": 168
+        },
+        "0004": {
+          "attr": 0,
+          "height": 45,
+          "left": 701.0,
+          "metadata": null,
+          "originX": 108,
+          "originY": 23,
+          "top": 1083.0,
+          "width": 215
+        },
+        "0005": {
+          "attr": 0,
+          "height": 43,
+          "left": 918.0,
+          "metadata": null,
+          "originX": 84,
+          "originY": 22,
+          "top": 1083.0,
+          "width": 166
+        },
+        "0006": {
+          "attr": 0,
+          "height": 187,
+          "left": 313.0,
+          "metadata": null,
+          "originX": 109,
+          "originY": 94,
+          "top": 1083.0,
+          "width": 216
+        },
+        "0007": {
+          "attr": 0,
+          "height": 219,
+          "left": 1.0,
+          "metadata": null,
+          "originX": 156,
+          "originY": 110,
+          "top": 1083.0,
+          "width": 310
+        },
+        "0008": {
+          "attr": 0,
+          "height": 219,
+          "left": 1923.0,
+          "metadata": null,
+          "originX": 40,
+          "originY": 110,
+          "top": 1.0,
+          "width": 79
+        },
+        "0009": {
+          "attr": 0,
+          "height": 116,
+          "left": 1923.0,
+          "metadata": null,
+          "originX": 48,
+          "originY": 58,
+          "top": 441.0,
+          "width": 95
+        },
+        "0010": {
+          "attr": 0,
+          "height": 217,
+          "left": 1923.0,
+          "metadata": null,
+          "originX": 36,
+          "originY": 109,
+          "top": 222.0,
+          "width": 71
+        },
+        "0011": {
+          "attr": 2,
+          "height": 1080,
+          "left": 1.0,
+          "metadata": null,
+          "originX": 960,
+          "originY": 540,
+          "top": 1.0,
+          "width": 1920
+        }
+      },
+      "metadata": null,
+      "texture": {
+        "height": 2048,
+        "pixel": {
+          "$resource": 0
+        },
+        "truncated_height": 1303,
+        "truncated_width": 2048,
+        "type": "A8L8",
+        "width": 2048
+      },
+      "type": 0
+    }
+  },
+  "spec": "nx",
+  "stereovisionProfile": {
+    "dist_e2d": 972.0,
+    "dist_eye": 65.0,
+    "eye_angle_ltd": 1.0,
+    "f_level": 700,
+    "fov": 0.6000000238418579,
+    "len_disp": 324.0
+  },
+  "version": 3.0299999713897705
+}

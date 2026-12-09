@@ -1,0 +1,192 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_NETWORK_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "ResetSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "SessionCreate": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_CREATE_SESSION",
+      "text": "MenuItemText__SESSION_MENU_CREATE_SESSION"
+    },
+    "SessionCreateInvite": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_CREATE_INVITE_SESSION",
+      "text": "MenuItemText__SESSION_MENU_INVITE_FRIEND"
+    },
+    "SessionCreateParty": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_CREATE_PARTY_SESSION",
+      "text": "MenuItemText__SESSION_MENU_CREATE_PARTY_SESSION"
+    },
+    "SessionCreatePrivateSlot": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_PRIVATE_SLOT",
+      "subitem": {
+        "form": [
+          0,
+          2,
+          "%d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "MenuItemText__SESSION_MENU_PRIVATE_SLOT"
+    },
+    "SessionSearch": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_START_SEARCHING",
+      "text": "MenuItemText__SESSION_MENU_START_SEARCHING"
+    },
+    "_Debug_CreateManySessions": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_CREATE_MANY_SESSIONS__DEBUG",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          2,
+          1000,
+          "%d nums"
+        ],
+        "index": 10,
+        "types": 0
+      },
+      "text": "(debug) Create many Sessions"
+    },
+    "_common_0": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_common_1": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_0": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_1": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_2": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_3": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_4": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "_title_5": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__dummy",
+      "text": ""
+    },
+    "caption": "MenuItemText__SESSION_MENU_SEARCH_MATCH",
+    "caption_2": "MenuItemText__SESSION_MENU_CREATE_MATCH",
+    "layout": [
+      "_common_0",
+      "_common_1",
+      null,
+      "_title_0",
+      "_title_1",
+      "_title_2",
+      "_title_3",
+      "_title_4",
+      "_title_5",
+      null,
+      "SessionCreate",
+      "SessionCreateInvite",
+      "SessionCreateParty",
+      "ResetSettings",
+      "Exit"
+    ],
+    "multi_bytes": false,
+    "strANY": "MenuItemText__SESSION_MENU_ANY"
+  },
+  "param_confirm_create": {
+    "No": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_SESSION_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_SESSION_SL_YES"
+    },
+    "Yes_and_Play": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_SESSION_SL_YES_AND_PLAY"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_BACK",
+    "layout": [
+      "Yes",
+      "Yes_and_Play",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__NET_CONF_CREATE_SESSION"
+  },
+  "param_confirm_create_invite": {
+    "No": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_YES"
+    },
+    "Yes_and_Play": {
+      "noticeKey": "NoticeMsg__NET_CONF_CREATE_IV_SESSION_SL_YES_AND_PLAY"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_BACK",
+    "layout": [
+      "Yes",
+      "Yes_and_Play",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__NET_CONF_CREATE_IV_SESSION"
+  },
+  "param_confirm_search": {
+    "No": {
+      "noticeKey": "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_NO"
+    },
+    "Yes": {
+      "noticeKey": "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_YES"
+    },
+    "Yes_and_Play": {
+      "noticeKey": "NoticeMsg__NET_CONF_SEARCH_SESSION_SL_YES_AND_PLAY"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_BACK",
+    "layout": [
+      "Yes",
+      "Yes_and_Play",
+      "No"
+    ],
+    "noticeKey": "NoticeMsg__NET_CONF_SEARCH_SESSION"
+  },
+  "param_confirm_search_retry": {
+    "Back": {
+      "noticeKey": "NoticeMsg__NET_ERR_SESSION_SEARCHING_SL_BACK"
+    },
+    "Retry": {
+      "noticeKey": "NoticeMsg__NET_ERR_SESSION_SEARCHING_SL_RETRY"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE_BACK",
+    "layout": [
+      "Retry",
+      "Back"
+    ],
+    "noticeKey": "NoticeMsg__NET_ERR_SESSION_SEARCHING"
+  }
+}

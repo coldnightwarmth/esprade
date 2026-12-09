@@ -1,0 +1,909 @@
+{
+  "a_not_use": false,
+  "josu_0_use": false,
+  "motion_bg_chara": "bg",
+  "motion_bg_play": "state",
+  "motion_chara": "battle_history",
+  "motion_data": [
+    {
+      "layer": "set03_state",
+      "layer_set": "battle_history_set_01",
+      "type": 0
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set12_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set12_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set12_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set12_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set13_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set13_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set13_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set13_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set15_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set15_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set15_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set15_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set17_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set17_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set17_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set17_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set18_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set18_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set18_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set18_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set20_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set20_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set20_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set20_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set21_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set21_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set21_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set21_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set22_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set22_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set22_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set22_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set23_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set23_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set23_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set23_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set24_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set24_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set24_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set24_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set25_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set25_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set25_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set25_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set26_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set26_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set26_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set26_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set27_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set27_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set27_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set27_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set28_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set28_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set28_state",
+      "layer_set": "battle_history_set_01",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set02_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set02_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set02_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set02_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set03_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set03_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set03_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set03_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set04_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set04_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set04_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set04_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set05_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set06_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set07_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set08_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set09_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set10_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set11_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set14_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set16_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set17_state",
+      "layer_set": "battle_history_set_02",
+      "type": 40
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 0,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 1,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 2,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 3,
+      "type": 20
+    },
+    {
+      "layer": "set19_state",
+      "layer_set": "battle_history_set_02",
+      "pos": 4,
+      "type": 20
+    },
+    {
+      "layer": "set20_state",
+      "layer_set": "battle_history_set_02",
+      "type": 30
+    }
+  ],
+  "motion_path": "motion/title_ui_materials.psb",
+  "motion_play": "state",
+  "scroll_max": 35
+}

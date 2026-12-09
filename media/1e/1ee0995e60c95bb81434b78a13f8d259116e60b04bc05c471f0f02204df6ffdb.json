@@ -1,0 +1,10 @@
+{
+  "image_num": 7,
+  "motion_bg_chara": "bg",
+  "motion_bg_play": "state",
+  "motion_chara": "visual_gallery",
+  "motion_path": "motion/title_ui_materials.psb",
+  "motion_play": "state",
+  "motion_view_mode_chara": "view_mode",
+  "motion_view_mode_play": "state"
+}

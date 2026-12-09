@@ -1,0 +1,664 @@
+{
+  "param": {
+    "3DDepth": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__OPTIONS_SCREEN_3DDEPTH",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          1,
+          8,
+          "%2d"
+        ],
+        "index": 5,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_3DDEPTH"
+    },
+    "3DMode": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__OPTIONS_SCREEN_3DMODE",
+      "secretOpened": true,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          {
+            "string": "MenuItemText__COMMON_OFF",
+            "value": 0
+          },
+          {
+            "string": "MenuItemText__OPTIONS_SCREEN_3DMODE_FRAMEPACKING",
+            "value": 4
+          },
+          {
+            "string": "MenuItemText__OPTIONS_SCREEN_3DMODE_SIDEBYSIDE",
+            "value": 3
+          },
+          {
+            "string": "MenuItemText__OPTIONS_SCREEN_3DMODE_REDBLUE_COLOR",
+            "value": 2
+          },
+          {
+            "string": "MenuItemText__OPTIONS_SCREEN_3DMODE_REDBLUE_GRAY",
+            "value": 1
+          }
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_3DMODE"
+    },
+    "3DOffset": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__OPTIONS_SCREEN_3DOFFSET",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "MenuItemText__OPTIONS_SCREEN_3DOFS_CONCAVE",
+          "MenuItemText__OPTIONS_SCREEN_3DOFS_NORMAL",
+          "MenuItemText__OPTIONS_SCREEN_3DOFS_CONVEXITY"
+        ],
+        "index": 1,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_3DOFFSET"
+    },
+    "AspectRatio": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__ASPECT_RATIO",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "MenuItemText__COMMON_AUTO",
+          "4 : 3",
+          "16 : 9",
+          "16 : 10"
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_ASPECT"
+    },
+    "AutoSize": {
+      "motion_offset": 32,
+      "motion_var": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        33,
+        34
+      ],
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          {
+            "enable": true,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_ORIGINAL",
+            "value": 0
+          },
+          {
+            "enable": true,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_NORMAL",
+            "value": 1
+          },
+          {
+            "enable": true,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_FINE",
+            "value": 2
+          },
+          {
+            "enable": false,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_FIT",
+            "value": 3
+          },
+          {
+            "enable": true,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_FULL",
+            "value": 4
+          },
+          {
+            "enable": false,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_DOTBYDOT",
+            "value": 5
+          },
+          {
+            "enable": false,
+            "string": "MenuItemText__OPTIONS_SCREEN_MODE_MANUAL",
+            "value": 6
+          }
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_MODE"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "PosX": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__POSITION_X",
+      "subitem": {
+        "form": [
+          -64,
+          64,
+          "%d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "POSITION : X"
+    },
+    "PosXY": {
+      "guideKey": "GuideBody__MENU_SETTING_5",
+      "msgKey": "MenuInfoMsg__SCREEN_POSITION",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "X : %4d  Y : %4d"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 257
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_POSITION"
+    },
+    "PosY": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__POSITION_Y",
+      "subitem": {
+        "form": [
+          -64,
+          64,
+          "%d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "POSITION : Y"
+    },
+    "Preset": {
+      "motion_offset": 62,
+      "motion_var": [
+        64,
+        59,
+        83,
+        60,
+        62,
+        61,
+        63
+      ],
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "CUSTOM",
+          "0",
+          "1",
+          "2",
+          "10",
+          "11",
+          "12"
+        ],
+        "index": 2,
+        "types": 1
+      },
+      "text": "preset"
+    },
+    "ResetSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "RotateMode": {
+      "motion_offset": 27,
+      "motion_var": [
+        27,
+        28,
+        30
+      ],
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_NONE",
+          "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_LEFT",
+          "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE_RIGHT"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_ROTATE_MODE"
+    },
+    "Scanline": {
+      "motion_offset": 11,
+      "motion_var": [
+        11,
+        71,
+        72,
+        73,
+        74
+      ],
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON",
+          "2",
+          "3",
+          "4"
+        ],
+        "index": 0,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_SCANLINE"
+    },
+    "SizeX": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__SIZE_X",
+      "subitem": {
+        "form": [
+          100,
+          600,
+          "%d%%"
+        ],
+        "index": 200,
+        "types": 0
+      },
+      "text": "SIZE : X"
+    },
+    "SizeXY": {
+      "motion_offset": 11,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "X : %3d%%  Y : %3d%%"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 257
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_SIZE"
+    },
+    "SizeY": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__SIZE_Y",
+      "subitem": {
+        "form": [
+          100,
+          400,
+          "%d%%"
+        ],
+        "index": 200,
+        "types": 0
+      },
+      "text": "SIZE : Y"
+    },
+    "Smoothing": {
+      "motion_offset": 11,
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_SMOOTHING"
+    },
+    "ViewType": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "msgKey": "MenuInfoMsg__OPTIONS_SCREEN_VIEW_TYPE",
+      "subitem": {
+        "form": [
+          "MenuItemText__OPTIONS_SCREEN_VIEW_TYPE_NORMAL",
+          "MenuItemText__OPTIONS_SCREEN_VIEW_TYPE_CRT"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_VIEW_TYPE"
+    },
+    "Wallpaper": {
+      "guideKey": "GuideBody__MENU_SETTING_4",
+      "motion_offset": 11,
+      "motion_var": [
+        11,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "msgKey": "MenuInfoMsg__WALLPAPER",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          "MenuItemText__COMMON_NONE",
+          "MenuItemText__COMMON_TYPE"
+        ],
+        "form_format": "MenuItemText__COMMON_TYPE",
+        "index": 1,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SCREEN_WALLPAPERS"
+    },
+    "WallpaperONOFF": {
+      "motion_offset": 11,
+      "motion_var": [
+        12,
+        11
+      ],
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          {
+            "enable": false,
+            "string": "OFF",
+            "value": 1
+          },
+          {
+            "enable": false,
+            "string": "ON",
+            "value": 0
+          }
+        ],
+        "form_format": "MenuItemText__COMMON_TYPE",
+        "index": 1,
+        "move_lock": true,
+        "types": 1
+      },
+      "text": "WALLPAPER_ONOFF"
+    },
+    "caption": " ",
+    "layout": [
+      null,
+      "RotateMode",
+      "Preset",
+      "AutoSize",
+      "SizeXY",
+      "Smoothing",
+      "Scanline"
+    ],
+    "motion_chara": "screen",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "state",
+    "multi_bytes": false
+  },
+  "param_subitem_window__3DDepth": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Wallpaper": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "3DDepth"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__3DMode": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Wallpaper": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "3DMode"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__3DOffset": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Wallpaper": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "3DOffset"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__AspectRatio": {
+    "AspectRatio": {
+      "x_anchor": 0
+    },
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "SizeXY": {
+      "x_anchor": -1
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "AspectRatio",
+      "SizeXY"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__AutoSize": {
+    "AutoSize": {
+      "x_anchor": 0
+    },
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "SizeXY": {
+      "x_anchor": -1
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "AutoSize",
+      "SizeXY"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__PosXY": {
+    "MoveFree": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_FREE"
+    },
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "MoveX": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_X"
+    },
+    "MoveY": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_Y"
+    },
+    "PosXY": {
+      "x_anchor": -1
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "PosXY"
+    ],
+    "operation": [
+      "MoveFree",
+      "MoveX",
+      "MoveY",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__RotateMode": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Wallpaper": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "RotateMode"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__Scanline": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Scanline": {
+      "x_anchor": 0
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "Scanline"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__SizeXY": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "SizeFree": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SIZE_FREE"
+    },
+    "SizeX": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SIZE_X"
+    },
+    "SizeXY": {
+      "x_anchor": -1
+    },
+    "SizeY": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SIZE_Y"
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "SizeXY"
+    ],
+    "operation": [
+      "SizeFree",
+      "SizeX",
+      "SizeY",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__Smoothing": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Smoothing": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "Smoothing"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  },
+  "param_subitem_window__Wallpaper": {
+    "MoveWindow": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__MOVE_WINDOW"
+    },
+    "Select": {
+      "guideKey": "GuideBody__SUBITEM_WINDOW__SELECT"
+    },
+    "Wallpaper": {
+      "x_anchor": 0
+    },
+    "coord": {
+      "x": 9999,
+      "y": -9999
+    },
+    "layout": [
+      "Wallpaper"
+    ],
+    "operation": [
+      "Select",
+      "MoveWindow"
+    ]
+  }
+}

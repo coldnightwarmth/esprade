@@ -1,0 +1,218 @@
+{
+  "replaydata_comment": {
+    "eng": [
+      0,
+      " Replay Data"
+    ],
+    "fra": [
+      0,
+      " Données de répétition"
+    ],
+    "ger": [
+      0,
+      " Wiederholungsdaten"
+    ],
+    "ita": [
+      0,
+      " Dati Replay"
+    ],
+    "jpn": [
+      0,
+      " リプレイデータ"
+    ],
+    "spa": [
+      0,
+      " Datos de repetición"
+    ]
+  },
+  "replaydata_detail": {
+    "eng": [
+      "Replay Data"
+    ],
+    "fra": [
+      "Données de répétition"
+    ],
+    "ger": [
+      "Wiederholungsdaten"
+    ],
+    "ita": [
+      "Dati Replay"
+    ],
+    "jpn": [
+      "リプレイデータ"
+    ],
+    "spa": [
+      "Datos de repetición"
+    ]
+  },
+  "replaydata_detail_additional_form": {
+    "eng": [
+      2,
+      "Recording Time: %3d min., %02d sec.",
+      2,
+      "%s: %s"
+    ],
+    "fra": [
+      2,
+      "Temps d'enregistrement : %3d min., %02d sec.",
+      2,
+      "%s: %s"
+    ],
+    "ger": [
+      2,
+      "Zeit: %3d Min., %02d Sek.",
+      2,
+      "%s: %s"
+    ],
+    "ita": [
+      2,
+      "Tempo registrazione: %3d min., %02d sec.",
+      2,
+      "%s: %s"
+    ],
+    "jpn": [
+      2,
+      "記録時間 %3d分%02d秒",
+      2,
+      "%s %s"
+    ],
+    "spa": [
+      2,
+      "Tiempo de grabación: %3d min., %02d seg.",
+      2,
+      "%s: %s"
+    ]
+  },
+  "sound_play_list_comment": {
+    "eng": [
+      "Sound Playlist"
+    ],
+    "fra": [
+      "Liste d'écoute"
+    ],
+    "ger": [
+      "Sound-Wiedergabeliste"
+    ],
+    "ita": [
+      "Playlist audio"
+    ],
+    "jpn": [
+      "プレイリスト"
+    ],
+    "spa": [
+      "Lista de reproducción"
+    ]
+  },
+  "statedata_comment": {
+    "eng": [
+      0,
+      " Save Data"
+    ],
+    "fra": [
+      0,
+      " Données de jeu"
+    ],
+    "ger": [
+      0,
+      " Spieldaten"
+    ],
+    "ita": [
+      0,
+      " Dati di gioco"
+    ],
+    "jpn": [
+      0,
+      " ゲーム中断データ"
+    ],
+    "spa": [
+      0,
+      " Datos de juego"
+    ]
+  },
+  "statedata_detail": {
+    "eng": [
+      "Save Data"
+    ],
+    "fra": [
+      "Données de jeu"
+    ],
+    "ger": [
+      "Spieldaten"
+    ],
+    "ita": [
+      "Dati di gioco"
+    ],
+    "jpn": [
+      "ゲーム中断データ"
+    ],
+    "spa": [
+      "Datos de juego"
+    ]
+  },
+  "statedata_detail_additional_form": {
+    "eng": [
+      2,
+      "Game version: %s"
+    ],
+    "fra": [
+      2,
+      "Version du jeu: %s"
+    ],
+    "ger": [
+      2,
+      "Spielversion: %s"
+    ],
+    "ita": [
+      2,
+      "Versione del gioco: %s"
+    ],
+    "jpn": [
+      2,
+      "ゲームバージョン %s"
+    ],
+    "spa": [
+      2,
+      "Versión del juego: %s"
+    ]
+  },
+  "system_savedata_comment": {
+    "eng": [
+      "Common System Data"
+    ],
+    "fra": [
+      "Données communes du système"
+    ],
+    "ger": [
+      "Gemeinsame Systemdaten"
+    ],
+    "ita": [
+      "Dati di sistema comuni"
+    ],
+    "jpn": [
+      "基本システムセーブデータ"
+    ],
+    "spa": [
+      "Datos de sistema comunes"
+    ]
+  },
+  "title_savedata_comment": {
+    "eng": [
+      "System Data"
+    ],
+    "fra": [
+      "Données du système"
+    ],
+    "ger": [
+      "Systemdaten"
+    ],
+    "ita": [
+      "Dati di sistema"
+    ],
+    "jpn": [
+      "システムセーブデータ"
+    ],
+    "spa": [
+      "Datos de sistema"
+    ]
+  }
+}

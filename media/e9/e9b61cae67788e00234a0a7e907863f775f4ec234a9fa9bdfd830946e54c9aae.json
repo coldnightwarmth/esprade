@@ -1,0 +1,114 @@
+{
+  "param": {
+    "Request_GameRegion": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_REGION",
+      "subitem": {
+        "index": 0,
+        "prior": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__REGION"
+    },
+    "Request_Ping": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__SESSION_MENU_NETWORK_RESPONSE",
+      "subitem": {
+        "form": [
+          null,
+          [
+            60,
+            " - ",
+            64
+          ],
+          [
+            61,
+            " - ",
+            64
+          ],
+          [
+            62,
+            " - ",
+            64
+          ],
+          [
+            63,
+            " - ",
+            64
+          ],
+          [
+            "MenuItemText__SESSION_SETTING_PING_ONLY_FASTEST"
+          ]
+        ],
+        "index": 0,
+        "prior": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__SESSION_SETTING_PING"
+    },
+    "_resurve_2": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__dummy",
+      "subitem": {
+        "form": [
+          null,
+          "1"
+        ],
+        "index": 0,
+        "prior": 0,
+        "types": 1
+      },
+      "text": "(_resurve_2)"
+    },
+    "_resurve_3": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__dummy",
+      "subitem": {
+        "form": [
+          null,
+          "1"
+        ],
+        "index": 0,
+        "prior": 0,
+        "types": 1
+      },
+      "text": "(_resurve_3)"
+    },
+    "layout": [
+      "Request_Ping",
+      "Request_GameRegion"
+    ],
+    "ping_icon": [
+      [
+        59
+      ],
+      [
+        60
+      ],
+      [
+        61
+      ],
+      [
+        62
+      ],
+      [
+        63
+      ],
+      [
+        64
+      ],
+      [
+        97
+      ]
+    ],
+    "ping_threshold": [
+      183,
+      133,
+      100,
+      66,
+      33,
+      0
+    ],
+    "strANY": "MenuItemText__SESSION_MENU_ANY"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "root": {
+    "_00_header": [
+      8,
+      "struct_header"
+    ],
+    "_01_added_value": [
+      8,
+      "struct_added_value"
+    ],
+    "_02_data": [
+      10,
+      65536
+    ]
+  },
+  "struct_added_value": {
+    "_00_title_id": [
+      6,
+      15
+    ],
+    "_01_tick_HI": [
+      4
+    ],
+    "_02_tick_LW": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      72
+    ]
+  },
+  "struct_header": {
+    "_00_version": [
+      4
+    ],
+    "_01_data_version": [
+      4
+    ],
+    "_02_data_size": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      36
+    ]
+  }
+}

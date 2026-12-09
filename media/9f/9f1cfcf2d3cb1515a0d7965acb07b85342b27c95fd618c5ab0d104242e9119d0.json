@@ -1,0 +1,615 @@
+{
+  "root": {
+    "common": [
+      8,
+      "struct_systemdata"
+    ],
+    "titles": [
+      16,
+      "struct_systemdata",
+      3
+    ]
+  },
+  "struct_backup_flags": {
+    "_00_last_play_mode": [
+      4
+    ],
+    "_01_last_dev_id": [
+      4
+    ],
+    "_02_last_file_id_state": [
+      4
+    ],
+    "_03_last_file_id_replay": [
+      4
+    ],
+    "_04_title_bit_flag": [
+      4
+    ],
+    "_40_boundary": [
+      10,
+      44
+    ],
+    "_50_state_save": [
+      16,
+      "struct_state_save",
+      120
+    ],
+    "_90_boundary": [
+      10,
+      64
+    ]
+  },
+  "struct_battle_history": {
+    "_00_data": [
+      12,
+      256
+    ],
+    "_01_boot_time": [
+      4
+    ],
+    "_02_play_time": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      56
+    ]
+  },
+  "struct_gadget_data": {
+    "_00_type": [
+      4
+    ],
+    "_01_pos": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      8
+    ]
+  },
+  "struct_gadget_set": {
+    "_00_gadget_data": [
+      16,
+      "struct_gadget_data",
+      64
+    ]
+  },
+  "struct_header": {
+    "_00_version": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      60
+    ]
+  },
+  "struct_local_ranking": {
+    "_00_score": [
+      4
+    ],
+    "_01_stage": [
+      4
+    ],
+    "_02_mode": [
+      4
+    ],
+    "_03_chara": [
+      4
+    ],
+    "_04_replay": [
+      4
+    ],
+    "_05_extra": [
+      4
+    ],
+    "_06_boundary": [
+      10,
+      3
+    ],
+    "_06_date": [
+      6,
+      16
+    ],
+    "_07_soldier": [
+      4
+    ],
+    "_10_stg1": [
+      12,
+      4
+    ],
+    "_11_stg2": [
+      12,
+      4
+    ],
+    "_12_stg3": [
+      12,
+      4
+    ],
+    "_13_stg4": [
+      12,
+      4
+    ],
+    "_14_stg5": [
+      12,
+      4
+    ],
+    "_15_tatk": [
+      12,
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  },
+  "struct_medal_system": {
+    "_00_backup_work": [
+      10,
+      256
+    ],
+    "_10_common_work": [
+      10,
+      256
+    ]
+  },
+  "struct_pad": {
+    "_00_emu_key": [
+      12,
+      16
+    ],
+    "_01_rapid_speed": [
+      11,
+      16
+    ],
+    "_20_preset": [
+      4
+    ]
+  },
+  "struct_setting_etc": {
+    "_00_menu_bypass": [
+      4
+    ],
+    "_01_org_bug_emulate": [
+      4
+    ],
+    "_02_game_regionTag": [
+      6,
+      15
+    ],
+    "_03_nosey_normal_mode": [
+      4
+    ],
+    "_10_dialog_ranking_2pstart": [
+      4
+    ],
+    "_11_dialog_ranking_2ponly": [
+      4
+    ],
+    "_12_dialog_ranking_continue": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      24
+    ]
+  },
+  "struct_setting_gadget": {
+    "_00_trigger": [
+      4
+    ],
+    "_01_preset": [
+      4
+    ],
+    "_02_custom": [
+      4
+    ],
+    "_10_details": [
+      12,
+      64
+    ],
+    "_30_boundary": [
+      10,
+      244
+    ],
+    "_50_gadget_set": [
+      16,
+      "struct_gadget_set",
+      50
+    ]
+  },
+  "struct_setting_game": {
+    "_00_settings": [
+      10,
+      64
+    ],
+    "_90_boundary": [
+      10,
+      24
+    ],
+    "_92_custom_base_setting": [
+      4
+    ],
+    "_95_custom_settings": [
+      10,
+      32
+    ],
+    "_99_preset_type": [
+      4
+    ]
+  },
+  "struct_setting_game_setting": {
+    "_00_secret_character": [
+      4
+    ],
+    "_01_quick_restart": [
+      4
+    ],
+    "_02_free_play": [
+      4
+    ],
+    "_03_neon": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  },
+  "struct_setting_network": {
+    "_00_vc_spkr_mute": [
+      4
+    ],
+    "_01_vc_spkr_volume": [
+      4
+    ],
+    "_02_vc_mic_mute": [
+      4
+    ],
+    "_03_member_display": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  },
+  "struct_setting_pad": {
+    "_00_pads": [
+      16,
+      "struct_pad",
+      8
+    ],
+    "_01_IDs": [
+      11,
+      8
+    ],
+    "_02_ex_data": [
+      12,
+      8
+    ],
+    "_90_boundary": [
+      10,
+      176
+    ]
+  },
+  "struct_setting_savedata": {
+    "_00_autosave": [
+      4
+    ],
+    "_01_emu_buram": [
+      4
+    ],
+    "_02_replay_record_time": [
+      4
+    ],
+    "_03_record_replay": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  },
+  "struct_setting_screen": {
+    "_00_size_auto": [
+      4
+    ],
+    "_01_size_x": [
+      4
+    ],
+    "_02_size_y": [
+      4
+    ],
+    "_03_pos_x": [
+      4
+    ],
+    "_04_pos_y": [
+      4
+    ],
+    "_05_ratio": [
+      3
+    ],
+    "_05_rot_mode": [
+      3
+    ],
+    "_06_scanline": [
+      4
+    ],
+    "_07_smoothing": [
+      4
+    ],
+    "_08_wallpaper": [
+      4
+    ],
+    "_09_manual_size_x": [
+      4
+    ],
+    "_10_manual_size_y": [
+      4
+    ],
+    "_11_wallpaper_secret_opened": [
+      4
+    ],
+    "_3d_depth": [
+      4
+    ],
+    "_3d_mode": [
+      4
+    ],
+    "_3d_offset": [
+      4
+    ],
+    "_3d_secret_opened": [
+      4
+    ],
+    "_50_preset_no": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      60
+    ]
+  },
+  "struct_setting_sound": {
+    "_00_volume_master": [
+      4
+    ],
+    "_01_channel": [
+      4
+    ],
+    "_02_arrange_bgm": [
+      4
+    ],
+    "_10_preset": [
+      4
+    ],
+    "_30_volume_bgm": [
+      4
+    ],
+    "_31_volume_se": [
+      4
+    ],
+    "_40_eq_12k": [
+      4
+    ],
+    "_41_eq_3k": [
+      4
+    ],
+    "_42_eq_750": [
+      4
+    ],
+    "_43_eq_188": [
+      4
+    ],
+    "_44_eq_47": [
+      4
+    ],
+    "_50_bgm_set_mode": [
+      11,
+      4
+    ],
+    "_90_boundary": [
+      10,
+      12
+    ]
+  },
+  "struct_setting_system_setting": {
+    "_00_ranking_auto": [
+      4
+    ],
+    "_01_replay_auto": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      56
+    ]
+  },
+  "struct_sram_data": {
+    "_00_sram_entries": [
+      16,
+      "struct_sram_entry",
+      4
+    ],
+    "_01_sram_images": [
+      10,
+      8192
+    ]
+  },
+  "struct_sram_entry": {
+    "_00_tag": [
+      10,
+      8
+    ],
+    "_01_offset": [
+      4
+    ],
+    "_02_size_enc": [
+      4
+    ],
+    "_03_size_dec": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      12
+    ]
+  },
+  "struct_state_save": {
+    "_00_clock": [
+      4
+    ],
+    "_10_round": [
+      4
+    ],
+    "_20_type": [
+      4
+    ],
+    "_30_score": [
+      4
+    ]
+  },
+  "struct_systemdata": {
+    "_00_header": [
+      8,
+      "struct_header"
+    ],
+    "_01_setting_pad": [
+      8,
+      "struct_setting_pad"
+    ],
+    "_02_setting_screen": [
+      8,
+      "struct_setting_screen"
+    ],
+    "_03_setting_sound": [
+      8,
+      "struct_setting_sound"
+    ],
+    "_04_setting_savedata": [
+      8,
+      "struct_setting_savedata"
+    ],
+    "_05_setting_etc": [
+      8,
+      "struct_setting_etc"
+    ],
+    "_06_backup_flags": [
+      8,
+      "struct_backup_flags"
+    ],
+    "_07_window_info": [
+      8,
+      "struct_window_info"
+    ],
+    "_09_purchase_record": [
+      10,
+      256
+    ],
+    "_10_dummy": [
+      10,
+      64
+    ],
+    "_10_setting_network": [
+      8,
+      "struct_setting_network"
+    ],
+    "_11_medal_system": [
+      8,
+      "struct_medal_system"
+    ],
+    "_12_setting_system_setting": [
+      8,
+      "struct_setting_system_setting"
+    ],
+    "_20_setting_game": [
+      16,
+      "struct_setting_game",
+      8
+    ],
+    "_21_setting_game_setting": [
+      8,
+      "struct_setting_game_setting"
+    ],
+    "_23_setting_gadget": [
+      8,
+      "struct_setting_gadget"
+    ],
+    "_24_battle_history": [
+      8,
+      "struct_battle_history"
+    ],
+    "_25_local_ranking": [
+      16,
+      "struct_local_ranking",
+      320
+    ],
+    "_90_boundary": [
+      10,
+      11200
+    ],
+    "_92_sram_datas": [
+      16,
+      "struct_sram_data",
+      8
+    ]
+  },
+  "struct_window_info": {
+    "_00_size_auto": [
+      8,
+      "template_window_info"
+    ],
+    "_01_size_xy": [
+      8,
+      "template_window_info"
+    ],
+    "_03_pos_xy": [
+      8,
+      "template_window_info"
+    ],
+    "_05_ratio": [
+      8,
+      "template_window_info"
+    ],
+    "_06_scanline": [
+      8,
+      "template_window_info"
+    ],
+    "_07_smoothing": [
+      8,
+      "template_window_info"
+    ],
+    "_08_wallpaper": [
+      8,
+      "template_window_info"
+    ],
+    "_3d_depth": [
+      8,
+      "template_window_info"
+    ],
+    "_3d_mode": [
+      8,
+      "template_window_info"
+    ],
+    "_3d_offset": [
+      8,
+      "template_window_info"
+    ],
+    "_90_boundary": [
+      10,
+      68
+    ]
+  },
+  "template_window_info": {
+    "_00_x": [
+      3
+    ],
+    "_01_y": [
+      3
+    ],
+    "_02_bit_flag": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "communication_id": "NPWR11294_00",
+  "id": "MedalSystem",
+  "medal_table": [
+    {
+      "name": "MEDAL_PLATINUM",
+      "value": 0
+    },
+    {
+      "name": "MEDAL_CLEAR_SUPER_EASY",
+      "value": 1
+    },
+    {
+      "name": "MEDAL_CLEAR_ARCADE_PLUS",
+      "value": 2
+    },
+    {
+      "name": "MEDAL_CLEAR_ARCADE",
+      "value": 3
+    },
+    {
+      "name": "MEDAL_CLEAR_BY_YUUSUKE",
+      "value": 4
+    },
+    {
+      "name": "MEDAL_CLEAR_BY_JB",
+      "value": 5
+    },
+    {
+      "name": "MEDAL_CLEAR_BY_IRORI",
+      "value": 6
+    },
+    {
+      "name": "MEDAL_CLEAR_BY_ALICE",
+      "value": 7
+    },
+    {
+      "name": "MEDAL_GRADUATE",
+      "value": 8
+    },
+    {
+      "name": "MEDAL_DEFEAT_AKEBONO",
+      "value": 9
+    },
+    {
+      "name": "MEDAL_DEFEAT_PLEIADES",
+      "value": 10
+    },
+    {
+      "name": "MEDAL_DEFEAT_MENTOR",
+      "value": 11
+    },
+    {
+      "name": "MEDAL_DEFEAT_ARES",
+      "value": 12
+    },
+    {
+      "name": "MEDAL_ENDING_COOP",
+      "value": 13
+    },
+    {
+      "name": "MEDAL_ENDING_THROUGH",
+      "value": 14
+    },
+    {
+      "name": "MEDAL_EXTEND_SCORE",
+      "value": 15
+    },
+    {
+      "name": "MEDAL_LIFE_UP_SUCCESS",
+      "value": 16
+    },
+    {
+      "name": "MEDAL_LIFE_UP_FAILED",
+      "value": 17
+    },
+    {
+      "name": "MEDAL_2P_BARRIER",
+      "value": 18
+    },
+    {
+      "name": "MEDAL_RATE_COUNTER",
+      "value": 19
+    },
+    {
+      "name": "MEDAL_BARRIER_ITEM",
+      "value": 20
+    },
+    {
+      "name": "MEDAL_BARRIER_MAX",
+      "value": 21
+    },
+    {
+      "name": "MEDAL_BARRIER_ABSORB",
+      "value": 22
+    },
+    {
+      "name": "MEDAL_16TIMES",
+      "value": 23
+    },
+    {
+      "name": "MEDAL_NICE_BARRIER_FAILED",
+      "value": 24
+    },
+    {
+      "name": "MEDAL_QUICK_LOAD",
+      "value": 25
+    },
+    {
+      "name": "MEDAL_ESPER_RAISE_START",
+      "value": 26
+    },
+    {
+      "name": "MEDAL_ESPER_RAISE_MASTER",
+      "value": 27
+    },
+    {
+      "name": "MEDAL_IRORI_ROOM_START",
+      "value": 28
+    },
+    {
+      "name": "MEDAL_IRORI_ROOM_ALL_AREA",
+      "value": 29
+    },
+    {
+      "name": "MEDAL_IRORI_ROOM_MEMBER2",
+      "value": 30
+    },
+    {
+      "name": "MEDAL_IRORI_ROOM_ALL_MEMBER",
+      "value": 31
+    },
+    {
+      "name": "MEDAL_PET_LEVEL_UP",
+      "value": 32
+    },
+    {
+      "name": "MEDAL_PET_MASTER",
+      "value": 33
+    },
+    {
+      "name": "MEDAL_DRESS_UP",
+      "value": 34
+    },
+    {
+      "name": "MEDAL_MAKEOVER",
+      "value": 35
+    },
+    {
+      "name": "MEDAL_DEFEAT_BOSS_ALICE",
+      "value": 36
+    },
+    {
+      "name": "MEDAL_YEN_75",
+      "value": 37
+    },
+    {
+      "name": "MEDAL_START_ARCADE",
+      "value": 38
+    },
+    {
+      "name": "MEDAL_START_SUPER_EASY",
+      "value": 39
+    },
+    {
+      "name": "MEDAL_START_ARCADE_PLUS",
+      "value": 40
+    },
+    {
+      "name": "MEDAL_START_CUSTOM",
+      "value": 41
+    },
+    {
+      "name": "MEDAL_MENTOR_SERIOUS",
+      "value": 42
+    },
+    {
+      "name": "MEDAL_HERICOPTER_ALL_PARTS",
+      "value": 43
+    },
+    {
+      "name": "MEDAL_IZUNA_ALL_PARTS",
+      "value": 44
+    },
+    {
+      "name": "MEDAL_RUSH_16TIMES",
+      "value": 45
+    },
+    {
+      "name": "MEDAL_CAR",
+      "value": 46
+    },
+    {
+      "name": "MEDAL_DEFEAT_SATORU",
+      "value": 47
+    },
+    {
+      "name": "MEDAL_DEFEAT_IZUNA",
+      "value": 48
+    },
+    {
+      "name": "MEDAL_DEFEAT_HELICOPTER",
+      "value": 49
+    },
+    {
+      "name": "MEDAL_START_AC_CHALLENGE",
+      "value": 50
+    }
+  ]
+}

@@ -1,0 +1,3760 @@
+{
+  "message": {
+    "MenuInfoMsg__3DDepth": {
+      "eng": [
+        "3D Display Depth"
+      ],
+      "fra": [
+        "Profondeur d'affichage 3D"
+      ],
+      "ger": [
+        "3D-Anzeigentiefe"
+      ],
+      "ita": [
+        "Profondità visualizzazione 3D"
+      ],
+      "jpn": [
+        "３Ｄ表示の深さ設定（未使用）"
+      ],
+      "spa": [
+        "Profundidad de visualización 3D"
+      ]
+    },
+    "MenuInfoMsg__3DOffset": {
+      "eng": [
+        "3D Focal Point"
+      ],
+      "fra": [
+        "Perspective 3D"
+      ],
+      "ger": [
+        "3D-Brennpunkt"
+      ],
+      "ita": [
+        "Punto focale 3D"
+      ],
+      "jpn": [
+        "３Ｄ表示の表示位置設定（未使用）"
+      ],
+      "spa": [
+        "Punto de enfoque 3D"
+      ]
+    },
+    "MenuInfoMsg__ACHIEVEMENTS": {
+      "eng": [
+        "View your Achievements for this game.\n#{color,FFFF00FF}Achievements can only be unlocked in Local Mode.#{color,clear}"
+      ],
+      "fra": [
+        "Voir les succès de ce jeu.\n#{color,FFFF00FF}Les succès ne se déverrouillent qu'en mode local.#{color,clear}"
+      ],
+      "ger": [
+        "Erfolge für dieses Spiel ansehen. \n#{color,FFFF00FF}Erfolge lassen sich nur im Lokalmodus freischalten.#{color,clear}"
+      ],
+      "ita": [
+        "Guarda gli obiettivi di questo gioco.\n#{color,FFFF00FF}Puoi sbloccare gli obiettivi solo in modalità locale.#{color,clear}"
+      ],
+      "jpn": [
+        "実績を表示します。\n#{color,FFFF00FF}実績のアンロックはローカルモードでのみおこなえます。#{color,clear}"
+      ],
+      "spa": [
+        "Ver tus logros en este juego.\n#{color,FFFF00FF}Los logros solo pueden desbloquearse en modo local.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__ARRANGE_BGM": {
+      "eng": [
+        "Set to play remixed game music."
+      ],
+      "fra": [
+        "Jouer les remixes de la musique de jeu."
+      ],
+      "ger": [
+        "Wiedergabe eines Remixes der Spielmusik einstellen."
+      ],
+      "ita": [
+        "Riproduci canzoni remixate."
+      ],
+      "jpn": [
+        "ゲームＢＧＭをアレンジバージョンにするかどうかを設定します。"
+      ],
+      "spa": [
+        "Reproducir música del juego remezclada."
+      ]
+    },
+    "MenuInfoMsg__ASPECT_RATIO": {
+      "eng": [
+        "Set the game screen's aspect ratio."
+      ],
+      "fra": [
+        "Régler le format d'image de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe das Seitenverhältnis des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta il rapporto d'aspetto della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの縦横での比率を設定します。"
+      ],
+      "spa": [
+        "Configura la relación de aspecto de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__AUTO_SAVE": {
+      "eng": [
+        "Turn the autosave function ON/OFF."
+      ],
+      "fra": [
+        "Activer/désactiver la fonction de sauvegarde automatique."
+      ],
+      "ger": [
+        "Automatische Speicherfunktion EIN/AUS."
+      ],
+      "ita": [
+        "Attiva/disattiva l'Autosalvataggio."
+      ],
+      "jpn": [
+        "オートセーブ機能を使うかどうかを設定します。"
+      ],
+      "spa": [
+        "Activar/Desactivar la función de autoguardado."
+      ]
+    },
+    "MenuInfoMsg__BUTTON_SET": {
+      "eng": [
+        "Use ",
+        41,
+        " to choose an in-game button, then press ",
+        24,
+        " to assign it.\nMultiple game buttons can be assigned together for simultaneous button presses."
+      ],
+      "fra": [
+        "Utiliser ",
+        41,
+        " pour choisir une touche de jeu, puis appuyer sur ",
+        24,
+        " pour lui \nattribuer une fonction. Plusieurs touches peuvent être configurées\nsimultanément pour les actions spéciales."
+      ],
+      "ger": [
+        "Verwende ",
+        41,
+        " um eine Taste auszuwählen und drücke ",
+        24,
+        ", zum, Zuweisen.\nMehrere Tasten können gemeinsam zugewiesen und gedrückt werden."
+      ],
+      "ita": [
+        "Muovi, ",
+        41,
+        " per scegliere la funzione del tasto, quindi \npremi, ",
+        24,
+        " per assegnarla.\nPuoi assegnare ad un singolo tasto una combinazione di più tasti."
+      ],
+      "jpn": [
+        41,
+        "でゲーム上でのボタンを選び",
+        24,
+        "ボタンを押して割り当てて下さい。\n 複数のゲームボタンを割り当てることで同時押しも設定できます。"
+      ],
+      "spa": [
+        "Usa ",
+        41,
+        " para elegir un botón de juego, luego pulsa ",
+        24,
+        " para asignarlo.\nSe pueden asignar varios botones de juego juntos para \npulsar varios botones simultáneamente."
+      ]
+    },
+    "MenuInfoMsg__BUTTON_SET_360": {
+      "eng": [
+        "Use ",
+        41,
+        " to choose an in-game button, then press ",
+        24,
+        " to assign it.\nMultiple game buttons can be assigned together for simultaneous button presses."
+      ],
+      "fra": [
+        "Utiliser ",
+        41,
+        " pour choisir une touche de jeu, puis appuyer sur ",
+        24,
+        "  pour lui\nattribuer une fonction. Plusieurs touches peuvent être configurées\nsimultanément pour les actions spéciales."
+      ],
+      "ger": [
+        "Verwende ",
+        41,
+        " um eine Taste auszuwählen und drücke ",
+        24,
+        " zum\nZuweisen. Mehrere Tasten können gemeinsam zugewiesen und gedrückt werden."
+      ],
+      "ita": [
+        "Muovi ",
+        41,
+        " per scegliere la funzione del pulsante, quindi \npremi ",
+        24,
+        " per assegnarla.\nPuoi assegnare ad un singolo pulsante una combinazione di pulsanti."
+      ],
+      "jpn": [
+        41,
+        "でゲーム上でのボタンを選び",
+        24,
+        "ボタンを押して割り当てて下さい。\n 複数のゲームボタンを割り当てることで同時押しも設定できます。"
+      ],
+      "spa": [
+        "Usa ",
+        41,
+        " para elegir un botón de juego, luego pulsa ",
+        24,
+        " para asignarlo.\n Se pueden asignar varios\nbotones de juego juntos para pulsar varios botones simultáneamente."
+      ]
+    },
+    "MenuInfoMsg__BUY_FULLGAME": {
+      "eng": [
+        "Unlock the full game."
+      ],
+      "fra": [
+        "Déverrouiller le jeu complet."
+      ],
+      "ger": [
+        "Vollständiges Spiel freischalten."
+      ],
+      "ita": [
+        "Sblocca il gioco completo."
+      ],
+      "jpn": [
+        "完全版を購入します。"
+      ],
+      "spa": [
+        "Desbloquear juego completo."
+      ]
+    },
+    "MenuInfoMsg__CHANGE_TARGET_SET": {
+      "eng": [
+        "Use ",
+        41,
+        " to choose a controller to configure."
+      ],
+      "fra": [
+        "Utiliser ",
+        41,
+        " pour choisir une manette à configurer."
+      ],
+      "ger": [
+        "Wähle einen Controller mit ",
+        41,
+        " um ihn zu ändern."
+      ],
+      "ita": [
+        "Muovi ",
+        41,
+        " per selezionare un controller da configurare."
+      ],
+      "jpn": [
+        41,
+        "で設定したいコントローラを選んでください。"
+      ],
+      "spa": [
+        "Usa ",
+        41,
+        " para elegir el mando a configurar."
+      ]
+    },
+    "MenuInfoMsg__CHANGE_TARGET_SET_360": {
+      "eng": [
+        "Use ",
+        41,
+        " to choose a controller to configure."
+      ],
+      "fra": [
+        "Utiliser ",
+        41,
+        " pour choisir une manette à configurer."
+      ],
+      "ger": [
+        "Wähle einen Controller mit ",
+        41,
+        " um ihn zu ändern."
+      ],
+      "ita": [
+        "Muovi ",
+        41,
+        " per selezionare un controller da configurare."
+      ],
+      "jpn": [
+        41,
+        "で設定したいコントローラーを選んでください。"
+      ],
+      "spa": [
+        "Usa ",
+        41,
+        " para elegir el mando a configurar."
+      ]
+    },
+    "MenuInfoMsg__CHANGE_TITLE": {
+      "eng": [
+        "Change the game you are playing."
+      ],
+      "fra": [
+        "Changer le jeu en cours."
+      ],
+      "ger": [
+        "Spiele ein anderes Spiel."
+      ],
+      "ita": [
+        "Cambia il gioco che stai giocando."
+      ],
+      "jpn": [
+        "プレイするゲームを変更します。"
+      ],
+      "spa": [
+        "Seleccionar juego."
+      ]
+    },
+    "MenuInfoMsg__CHANGE_VERSION": {
+      "eng": [
+        "Change version is game module."
+      ],
+      "fra": [
+        "Change version is game module."
+      ],
+      "ger": [
+        "Change version is game module."
+      ],
+      "ita": [
+        "Change version is game module."
+      ],
+      "jpn": [
+        "ゲームモジュールのバージョンを切り替えます。"
+      ],
+      "spa": [
+        "Change version is game module."
+      ]
+    },
+    "MenuInfoMsg__CHANNEL": {
+      "eng": [
+        "Set the sound output format."
+      ],
+      "fra": [
+        "Régler le format sonore."
+      ],
+      "ger": [
+        "Tonausgabeformat einstellen."
+      ],
+      "ita": [
+        "Imposta il formato di uscita audio."
+      ],
+      "jpn": [
+        "サウンド出力方法を設定します。"
+      ],
+      "spa": [
+        "Regula el formato de salida de audio."
+      ]
+    },
+    "MenuInfoMsg__CLEAR_SRAM": {
+      "eng": [
+        "Reset all play data such as high scores, etc."
+      ],
+      "fra": [
+        "Réinitialiser toutes les données enregistrées. (meilleurs scores, etc.)"
+      ],
+      "ger": [
+        "Alle Daten wie Höchstpunkte etc. zurücksetzen."
+      ],
+      "ita": [
+        "Azzera tutti i dati (punteggi record, ecc.)."
+      ],
+      "jpn": [
+        "ハイスコアなどのプレイデータを初期化します。"
+      ],
+      "spa": [
+        "Restablecer todos los datos (mejores puntuaciones, etc.)"
+      ]
+    },
+    "MenuInfoMsg__COMMAND_LIST": {
+      "eng": [
+        "View the Command List."
+      ],
+      "fra": [
+        "Voir la liste des commandes."
+      ],
+      "ger": [
+        "Liste der Befehle ansehen."
+      ],
+      "ita": [
+        "Visualizza la lista di comandi."
+      ],
+      "jpn": [
+        "コマンドリストを表示します。"
+      ],
+      "spa": [
+        "Ver la lista de comandos."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER": {
+      "eng": [
+        "Change the controller settings."
+      ],
+      "fra": [
+        "Modifier les paramètres de la manette."
+      ],
+      "ger": [
+        "Controllereinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni del controller."
+      ],
+      "jpn": [
+        "コントローラ設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar configuración de controles."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_360": {
+      "eng": [
+        "Change the controller settings."
+      ],
+      "fra": [
+        "Modifier les paramètres de la manette."
+      ],
+      "ger": [
+        "Controllereinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni del controller."
+      ],
+      "jpn": [
+        "コントローラー設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar configuración de controles."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_360_CHECK": {
+      "eng": [
+        "Check the controller settings."
+      ],
+      "fra": [
+        "Vérifier les paramètres de la manette."
+      ],
+      "ger": [
+        "Controllereinstellungen ansehen."
+      ],
+      "ita": [
+        "Controlla le impostazioni del controller."
+      ],
+      "jpn": [
+        "コントローラー設定を確認します。"
+      ],
+      "spa": [
+        "Ver la configuración de controles."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_ASIGNMENT": {
+      "eng": [
+        "Change controllers."
+      ],
+      "fra": [
+        "Réaffecter les manettes."
+      ],
+      "ger": [
+        "Controller tauschen."
+      ],
+      "ita": [
+        "Cambia controller."
+      ],
+      "jpn": [
+        "コントローラIDの割り当てを変更します。"
+      ],
+      "spa": [
+        "Cambiar mandos."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_ASIGNMENT_360": {
+      "eng": [
+        "Change controllers."
+      ],
+      "fra": [
+        "Réaffecter les manettes."
+      ],
+      "ger": [
+        "Controller tauschen."
+      ],
+      "ita": [
+        "Cambia controller."
+      ],
+      "jpn": [
+        "コントローラーIDの割り当てを変更します。"
+      ],
+      "spa": [
+        "Cambiar mandos."
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_ID_SET": {
+      "eng": [
+        "Choose the controller, and then press ",
+        24,
+        " to assign it."
+      ],
+      "fra": [
+        "Choisir la manette puis appuyer sur ",
+        24,
+        " pour la réaffecter."
+      ],
+      "ger": [
+        "Wähle einen Controller und weise ihn mit ",
+        24,
+        " zu."
+      ],
+      "ita": [
+        "Scegli il controller e premi ",
+        24,
+        " per assegnarlo."
+      ],
+      "jpn": [
+        "コントローラIDを選んで",
+        24,
+        "ボタンを押し　割り当てを設定します。"
+      ],
+      "spa": [
+        "Elige el mando y luego pulsa ",
+        24,
+        " para asignarlo. "
+      ]
+    },
+    "MenuInfoMsg__CONTROLLER_ID_SET_360": {
+      "eng": [
+        "Choose the controller, and then press ",
+        24,
+        " to assign it."
+      ],
+      "fra": [
+        "Choisir la manette puis appuyer sur ",
+        24,
+        " pour la réaffecter."
+      ],
+      "ger": [
+        "Wähle einen Controller und weise ihn mit ",
+        24,
+        " zu."
+      ],
+      "ita": [
+        "Scegli il controller e premi ",
+        24,
+        " per assegnarlo."
+      ],
+      "jpn": [
+        "コントローラーIDを選んで",
+        24,
+        "ボタンを押し　割り当てを設定します。"
+      ],
+      "spa": [
+        "Elige el mando y luego pulsa ",
+        24,
+        " para asignarlo. "
+      ]
+    },
+    "MenuInfoMsg__CREATE_MATCH": {
+      "eng": [
+        "Create a session and seek other players."
+      ],
+      "fra": [
+        "Créer une session et rechercher d'autres joueurs."
+      ],
+      "ger": [
+        "Sitzung erstellen und Spieler suchen."
+      ],
+      "ita": [
+        "Crea una partita e cerca altri giocatori."
+      ],
+      "jpn": [
+        "ゲームセッションを作成します。"
+      ],
+      "spa": [
+        "Crea una sesión y busca a otros jugadores."
+      ]
+    },
+    "MenuInfoMsg__CUSTOM_SEARCH": {
+      "eng": [
+        "Perform player matching based on conditions such as difficulty."
+      ],
+      "fra": [
+        "Commencer le matchmaking de joueur selon des critère tels que la difficulté."
+      ],
+      "ger": [
+        "Starte eine Mitspieler-Suche mit Bedingungen, wie der Schwierigkeit."
+      ],
+      "ita": [
+        "Inizia una partita personalizzata in rete."
+      ],
+      "jpn": [
+        "難易度等の条件を指定してマッチングをおこないます。"
+      ],
+      "spa": [
+        "Empieza una partida con Matchmaking con condiciones, como, por ejemplo, la dificultad."
+      ]
+    },
+    "MenuInfoMsg__CUSTOM_SEARCH_360": {
+      "eng": [
+        "Start a Xbox LIVE custom match search."
+      ],
+      "fra": [
+        "Commencer une partie personnalisée sur Xbox LIVE."
+      ],
+      "ger": [
+        "Starte ein benutzerdefiniertes Spiel über Xbox LIVE."
+      ],
+      "ita": [
+        "Inizia una partita personalizzata su Xbox LIVE."
+      ],
+      "jpn": [
+        "難易度等の条件を指定して Xbox LIVE プレイ をおこないます。"
+      ],
+      "spa": [
+        "Empieza una partida personalizada en Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__ETC": {
+      "eng": [
+        "Change various other settings."
+      ],
+      "fra": [
+        "Modifier d'autres paramètres."
+      ],
+      "ger": [
+        "Weitere Einstellungen ändern."
+      ],
+      "ita": [
+        "Cambia varie impostazioni."
+      ],
+      "jpn": [
+        "その他各種設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar otras opciones."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_GAME": {
+      "eng": [
+        "Return to the game."
+      ],
+      "fra": [
+        "Retour au jeu."
+      ],
+      "ger": [
+        "Zurück zum Spiel."
+      ],
+      "ita": [
+        "Riprendi gioco."
+      ],
+      "jpn": [
+        "ゲームスクリーンに戻ります。"
+      ],
+      "spa": [
+        "Reanudar juego."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_MAIN_MENU": {
+      "eng": [
+        "Return to the Main Menu."
+      ],
+      "fra": [
+        "Retour au menu principal."
+      ],
+      "ger": [
+        "Zurück zum Hauptmenü."
+      ],
+      "ita": [
+        "Torna al menu principale."
+      ],
+      "jpn": [
+        "メインメニューに戻ります。"
+      ],
+      "spa": [
+        "Volver al menú principal."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_NETWORK_MENU": {
+      "eng": [
+        "Return to the Network Mode Menu."
+      ],
+      "fra": [
+        "Retour au menu réseau."
+      ],
+      "ger": [
+        "Zurück zum Netzwerkmodusmenü."
+      ],
+      "ita": [
+        "Torna al menu Modalità in rete."
+      ],
+      "jpn": [
+        "ネットワークメニューに戻ります。"
+      ],
+      "spa": [
+        "Volver al menú del modo en red."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_NETWORK_MENU_360": {
+      "eng": [
+        "Return to the Xbox LIVE Menu."
+      ],
+      "fra": [
+        "Retour au menu Xbox LIVE."
+      ],
+      "ger": [
+        "Zurück zum Xbox LIVE-Menü."
+      ],
+      "ita": [
+        "Torna al menu Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVEのメニューに戻ります。"
+      ],
+      "spa": [
+        "Volver al menú de Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_OPTION_MENU": {
+      "eng": [
+        "Return to the Options Menu."
+      ],
+      "fra": [
+        "Retour au menu des options."
+      ],
+      "ger": [
+        "Zurück zum Optionsmenü."
+      ],
+      "ita": [
+        "Torna al menu Opzioni."
+      ],
+      "jpn": [
+        "オプションメニューに戻ります。"
+      ],
+      "spa": [
+        "Volver al menú de opciones."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_PAUSE_MENU": {
+      "eng": [
+        "Return to the Pause Menu."
+      ],
+      "fra": [
+        "Retour au menu de pause."
+      ],
+      "ger": [
+        "Zurück zum Pausenmenü."
+      ],
+      "ita": [
+        "Torna al menu Pausa."
+      ],
+      "jpn": [
+        "ポーズメニューに戻ります。"
+      ],
+      "spa": [
+        "Volver al menú de pausa."
+      ]
+    },
+    "MenuInfoMsg__EXIT__GOTO_TITLE": {
+      "eng": [
+        "Return to the Title Screen."
+      ],
+      "fra": [
+        "Retour au menu de titre."
+      ],
+      "ger": [
+        "Zurück zum Titelbildschirm."
+      ],
+      "ita": [
+        "Torna alla schermata del titolo."
+      ],
+      "jpn": [
+        "タイトルスクリーンに戻ります。"
+      ],
+      "spa": [
+        "Volver a la pantalla del título"
+      ]
+    },
+    "MenuInfoMsg__FRIEND_MATCH_PLAY": {
+      "eng": [
+        "View game invite messages."
+      ],
+      "fra": [
+        "Voir les invitations à des parties."
+      ],
+      "ger": [
+        "Sieh dir Spieleinladungen an."
+      ],
+      "ita": [
+        "Guarda i messaggi d'invito."
+      ],
+      "jpn": [
+        "招待メッセージをたしかめます。"
+      ],
+      "spa": [
+        "Ver los mensajes de invitación de partidas."
+      ]
+    },
+    "MenuInfoMsg__GAME_PLAY": {
+      "eng": [
+        "Start a normal game.\nYou can play a normal game in Local Mode or try for a Trials record."
+      ],
+      "fra": [
+        "Commencer une partie normale.\nVous pouvez faire une partie normale en Mode Local \nou tenter un record en mode Épreuve."
+      ],
+      "ger": [
+        "Ein normales Spiel beginnen.\nDu kannst ein normales Spiel im Lokalmodus starten oder \nversuchen einen Rekord im Herausforderungsmodus aufzustellen."
+      ],
+      "ita": [
+        "Avvia una partita normale.\nPuoi giocare una partita \nin Modalità locale o tentare un record nella modalità Prove."
+      ],
+      "jpn": [
+        "ノーマルゲームをはじめます。\n通常のゲームプレイと、記録を競うトライアルを楽しめます。"
+      ],
+      "spa": [
+        "Empieza una partida normal.\nPuedes jugar una partida normal \nen Modo Local o intentar un Récord en Desafíos."
+      ]
+    },
+    "MenuInfoMsg__GAME_REGION": {
+      "eng": [
+        "Choose the version of the game you want to play."
+      ],
+      "fra": [
+        "Choisir la version du jeu à laquelle jouer."
+      ],
+      "ger": [
+        "Wähle die Spielversion, die du spielen möchtest."
+      ],
+      "ita": [
+        "Scegli con quale versione del gioco vuoi giocare."
+      ],
+      "jpn": [
+        "プレイするゲームのバージョンを設定します。"
+      ],
+      "spa": [
+        "Elige la versión del juego a la que quieres jugar."
+      ]
+    },
+    "MenuInfoMsg__GAME_SETTINGS": {
+      "eng": [
+        "Change the game's difficulty and other settings."
+      ],
+      "fra": [
+        "Changer la difficulté et divers paramètres du jeu."
+      ],
+      "ger": [
+        "Ändere die Spielschwierigkeit und andere Einstellungen."
+      ],
+      "ita": [
+        "Cambia il livello di difficoltà del gioco e altre impostazioni."
+      ],
+      "jpn": [
+        "ゲームの難易度や、各種パラメータを変更します。"
+      ],
+      "spa": [
+        "Cambiar dificultad del juego y otras opciones."
+      ]
+    },
+    "MenuInfoMsg__HELPANDOPTIONS": {
+      "eng": [
+        "Learn how to play and configure game settings."
+      ],
+      "fra": [
+        "Apprendre à jouer et paramétrer le jeu."
+      ],
+      "ger": [
+        "Lerne das Spiel und passe Einstellungen an."
+      ],
+      "ita": [
+        "Impara a giocare e configurare le impostazioni."
+      ],
+      "jpn": [
+        "遊び方とオプションメニューを開きます。"
+      ],
+      "spa": [
+        "Aprender a jugar y cambiar configuración."
+      ]
+    },
+    "MenuInfoMsg__INFOMATION": {
+      "eng": [
+        "View the Software Manual and bonus content\nsuch as the Jukebox."
+      ],
+      "fra": [
+        "Voir le manuel du logiciel et\nle contenu bonus comme le Juke-box."
+      ],
+      "ger": [
+        "Sieh dir das Software-Handbuch und\nBonusinhalte an, wie die Jukebox."
+      ],
+      "ita": [
+        "Guarda il manuale del software\ne i contenuti extra come il Jukebox."
+      ],
+      "jpn": [
+        "ソフトウェアマニュアルやジュークボックス等の\nスペシャルコンテンツを鑑賞します。"
+      ],
+      "spa": [
+        "Ver el manual del juego y contenido extra,\ncomo la caja de musica."
+      ]
+    },
+    "MenuInfoMsg__INFOMATION_360": {
+      "eng": [
+        "View the Software Manual and adjust various settings."
+      ],
+      "fra": [
+        "Voir le manuel du logiciel et modifier divers paramètres."
+      ],
+      "ger": [
+        "Sieh dir das Software-Handbuch an und passe Einstellungen an."
+      ],
+      "ita": [
+        "Guarda il manuale del software e modifica le impostazioni."
+      ],
+      "jpn": [
+        "ソフトウェアマニュアルの閲覧や　各種設定の変更をおこないます。"
+      ],
+      "spa": [
+        "Ver el manual del juego y regula diversas opciones."
+      ]
+    },
+    "MenuInfoMsg__LEADER_BOARD": {
+      "eng": [
+        "View Trial Leaderboards."
+      ],
+      "fra": [
+        "Voir les classements des épreuves."
+      ],
+      "ger": [
+        "Bestenlisten für Herausforderungen ansehen."
+      ],
+      "ita": [
+        "Guarda le classifiche delle Prove."
+      ],
+      "jpn": [
+        "ランキングを確認します。"
+      ],
+      "spa": [
+        "Ver marcadores de Desafíos."
+      ]
+    },
+    "MenuInfoMsg__LEADER_BOARD_NO_ENTRY": {
+      "eng": [
+        "No corresponding data."
+      ],
+      "fra": [
+        "Aucune donnée correspondante."
+      ],
+      "ger": [
+        "Keine entsprechenden Daten."
+      ],
+      "ita": [
+        "Nessun dato corrispondente."
+      ],
+      "jpn": [
+        "該当するデータはありません。"
+      ],
+      "spa": [
+        "No hay datos que correspondan."
+      ]
+    },
+    "MenuInfoMsg__MANUAL": {
+      "eng": [
+        "View the Software Manual."
+      ],
+      "fra": [
+        "Voir le manuel du logiciel."
+      ],
+      "ger": [
+        "Software-Handbuch ansehen."
+      ],
+      "ita": [
+        "Visualizza il manuale del software."
+      ],
+      "jpn": [
+        "ソフトウェアマニュアルを表示します。"
+      ],
+      "spa": [
+        "Ver el manual del juego."
+      ]
+    },
+    "MenuInfoMsg__MASTER_VOLUME": {
+      "eng": [
+        "Set the overall sound volume."
+      ],
+      "fra": [
+        "Régler le volume sonore général."
+      ],
+      "ger": [
+        "Gesamtlautstärke einstellen."
+      ],
+      "ita": [
+        "Imposta il volume generale."
+      ],
+      "jpn": [
+        "ゲーム全体のサウンドボリュームを設定します。"
+      ],
+      "spa": [
+        "Regula el volumen general de sonido."
+      ]
+    },
+    "MenuInfoMsg__MENU_BYPASS": {
+      "eng": [
+        "Set the game to skip the Main Menu upon launch\nand begin play right away."
+      ],
+      "fra": [
+        "Passer l'écran de titre au démarrage et commencer\nà jouer directement."
+      ],
+      "ger": [
+        "Stelle ein, ob der Titelbildschirm beim Start übersprungen \nund das Spiel direkt gestartet wird."
+      ],
+      "ita": [
+        "Imposta il gioco per saltare il menu principale all'avvio\ndel titolo e iniziare a giocare immediatamente."
+      ],
+      "jpn": [
+        "起動時にメインメニューをスキップして\nゲームをすぐに起動するかどうかを設定します。"
+      ],
+      "spa": [
+        "Configura el juego para saltarte el menú principal al iniciarse\ny empezar a jugar inmediatamente."
+      ]
+    },
+    "MenuInfoMsg__NEOGEO_MEMORY_CARD": {
+      "eng": [
+        "This heading is not needed."
+      ],
+      "fra": [
+        "Cette option n'est pas nécessaire."
+      ],
+      "ger": [
+        "Diese Option wird nicht verwendet."
+      ],
+      "ita": [
+        "This heading is not needed."
+      ],
+      "jpn": [
+        "この項目は必要無いため、外字の登録スペースとして利用します。：♂♀〒∀§〓─│┌┐┘└├┬┤┴┼━┃┏┓┛┗┣┳┫┻╋┠┯┨┷┿┝┰┥┸╂"
+      ],
+      "spa": [
+        "Esta opción no se usa."
+      ]
+    },
+    "MenuInfoMsg__NETWORK_MODE": {
+      "eng": [
+        "Play online with people around the world!\n#{color,FFFF00FF}You must be signed in to PlayStation®Network to access Network Mode.#{color,clear}"
+      ],
+      "fra": [
+        "Jouez en ligne avec des gens du monde entier!\n#{color,FFFF00FF}Vous devrez vous connecter à PlayStation®Network.#{color,clear}"
+      ],
+      "ger": [
+        "Tritt gegen Spieler aus der ganzen Welt an!\n#{color,FFFF00FF}Bitte melde dich beim PlayStation®Network an.#{color,clear}"
+      ],
+      "ita": [
+        "Gioca online con giocatori di tutto il mondo!\n#{color,FFFF00FF}Accedi a PlayStation®Network.#{color,clear}"
+      ],
+      "jpn": [
+        "全世界のオンラインプレイヤーとゲームが楽しめます。\n#{color,FFFF00FF}PlayStation®Networkにサインインして下さい。#{color,clear}"
+      ],
+      "spa": [
+        "¡Juega en línea con gente de todo el mundo!\n#{color,FFFF00FF}Inicia sesión en PlayStation®Network.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__NETWORK_MODE_360": {
+      "eng": [
+        "Start network play using Xbox LIVE.\nPlay online with people around the world."
+      ],
+      "fra": [
+        "Commencer une partie en ligne grâce à Xbox LIVE.\nJouez en ligne avec des gens du monde entier."
+      ],
+      "ger": [
+        "Starte ein Spiel über Xbox LIVE.\nTritt gegen Spieler aus der ganzen Welt an."
+      ],
+      "ita": [
+        "Avvia una partita su Xbox LIVE.\nGioca online con giocatori di tutto il mondo."
+      ],
+      "jpn": [
+        "Xbox LIVE機能を使った通信プレイをはじめます。\n全世界のオンラインプレイヤーとゲームが楽しめます。"
+      ],
+      "spa": [
+        "Empieza a jugar en red con Xbox LIVE.\nJuega en línea con la gente de todo el mundo."
+      ]
+    },
+    "MenuInfoMsg__NETWORK_OPTION": {
+      "eng": [
+        "Change the network game settings."
+      ],
+      "fra": [
+        "Modifier les paramètres de jeux en ligne."
+      ],
+      "ger": [
+        "Netwerkspieleinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni delle partite in rete."
+      ],
+      "jpn": [
+        "ネットワークゲーム用の設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar opciones del juego en red."
+      ]
+    },
+    "MenuInfoMsg__NETWORK_OPTION_360": {
+      "eng": [
+        "Change the Xbox LIVE game settings."
+      ],
+      "fra": [
+        "Modifier les paramètres de jeux Xbox LIVE."
+      ],
+      "ger": [
+        "Xbox LIVE-Spieleinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni delle partite su Xbox LIVE."
+      ],
+      "jpn": [
+        " Xbox LIVE プレイ での設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar opciones de Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__NETWORK_XBOXLIVE_PARTY": {
+      "eng": [
+        "Begin an Xbox LIVE Party."
+      ],
+      "fra": [
+        "Créer un Groupe d'amis Xbox LIVE."
+      ],
+      "ger": [
+        "Beginne eine Xbox LIVE Party."
+      ],
+      "ita": [
+        "Crea un Party Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVE パーティーをはじめます。"
+      ],
+      "spa": [
+        "Comenzar una Xbox LIVE Party."
+      ]
+    },
+    "MenuInfoMsg__NORMAL_MODE": {
+      "eng": [
+        "Start a normal game.\nDuring gameplay, press ",
+        34,
+        " to\npause the game and open the Pause Menu."
+      ],
+      "fra": [
+        "Commencer une partie normale.\nEn cours de partie, appuyez sur ",
+        34,
+        " pour\nmettre la partie en pause et ouvrir le menu de pause."
+      ],
+      "ger": [
+        "Ein normales Spiel beginnen.\nDrücke im Spiel ",
+        34,
+        "um das Spiel zu unterbrechen und das \nPausenmenü aufzurufen."
+      ],
+      "ita": [
+        "Avvia una partita normale.\nDurante la partita, premi ",
+        34,
+        " per\nmettere il gioco in pausa e accedere al Menu di pausa."
+      ],
+      "jpn": [
+        "ノーマルゲームをはじめます。\nプレイ中　",
+        34,
+        " を押すとゲームはポーズされ、専用のメニューを表示します。"
+      ],
+      "spa": [
+        "Empieza una partida normal.\nDurante el juego pulsa ",
+        34,
+        " para poner el juego en pausa\ny acceder al menú de pausa."
+      ]
+    },
+    "MenuInfoMsg__NORMAL_MODE_360": {
+      "eng": [
+        "Play offline. \nDuring gameplay, press ",
+        34,
+        " to\npause the game and open the Pause Menu."
+      ],
+      "fra": [
+        "Jouez hors ligne. \nEn cours de partie, appuyez sur ",
+        34,
+        " pour\nmettre la partie en pause et ouvrir le menu de pause."
+      ],
+      "ger": [
+        "Spiele offline. \nDrücke im Spiel ",
+        34,
+        "um das Spiel zu unterbrechen und das \nPausenmenü aufzurufen."
+      ],
+      "ita": [
+        "Gioca offline. \nDurante la partita, premi ",
+        34,
+        " per\nmettere il gioco in pausa e accedere al Menu di pausa."
+      ],
+      "jpn": [
+        "ローカルモードでゲームをはじめます。\nプレイ中　",
+        34,
+        " を押すとゲームはポーズされ、専用のメニューを表示します。"
+      ],
+      "spa": [
+        "Juega en el modo sin conexión. \nDurante el juego pulsa ",
+        34,
+        " para poner el juego en pausa\ny acceder al menú de pausa."
+      ]
+    },
+    "MenuInfoMsg__NOSEY_NORMAL_MODE": {
+      "eng": [
+        "Set and check how the game\nsaves and loads data during\nsuspension and resumption."
+      ],
+      "fra": [
+        "Régler et vérifier comment le jeu\nsauvegarde et charge les données\ndurant l'interruption et la reprise."
+      ],
+      "ger": [
+        "Lege fest, wie das Spiel beim\nAnhalten und Wiederaufnehmen\nDaten speichert und lädt."
+      ],
+      "ita": [
+        "Imposta e controlla come il gioco\nsalva e carica i dati durante\nla pausa e la ripresa della partita."
+      ],
+      "jpn": [
+        "ゲームプレイ開始時の中断データ読み込み確認と、\nメインメニューに戻る際の各種保存確認の有無を設定します。"
+      ],
+      "spa": [
+        "Ajusta y comprueba cómo el juego\nguarda y carga datos durante\nla suspensión y reanudación."
+      ]
+    },
+    "MenuInfoMsg__OPTIONS": {
+      "eng": [
+        "Make changes to control and display settings here.\n#{color,FFFF00FF}These settings will affect all game modes.#{color,clear}"
+      ],
+      "fra": [
+        "Effectuer les changements de paramètres des commandes\net d'affichage ici.\n#{color,FFFF00FF}Ces paramètres affecteront tous les modes du jeu.#{color,clear}"
+      ],
+      "ger": [
+        "Nimm hier Änderungen zu Steuerung- und Anzeigeeinstellungen vor.\n#{color,FFFF00FF}Diese Einstellungen beeinflussen alle Spielmodi.#{color,clear}"
+      ],
+      "ita": [
+        "Modifica le impostazioni dei comandi e della visualizzazione.\n#{color,FFFF00FF}Queste impostazioni saranno applicate a tutte le modalità di gioco.#{color,clear}"
+      ],
+      "jpn": [
+        "操作方法やスクリーンなどの各種設定をおこないます。\n#{color,FFFF00FF}この設定は、各種プレイ全てに適用されます。#{color,clear}"
+      ],
+      "spa": [
+        "Configura aquí las opciones de controles y visualización.\n#{color,FFFF00FF}Estas opciones afectarán a todos los modos de juego.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__OPTIONS_360": {
+      "eng": [
+        "Adjust controls, screen modes, and other settings.\n#{color,FFFF00FF}The same settings are applied for both normal and Xbox LIVE play.#{color,clear}"
+      ],
+      "fra": [
+        "Régler les commandes, le mode d'affichage et d'autres paramètres.\n#{color,FFFF00FF}Les mêmes paramètres s'appliquent au jeu normal et sur Xbox LIVE.#{color,clear}"
+      ],
+      "ger": [
+        "Passe Steuerung, Bildschirmmodus und weitere Einstellungen an.\n#{color,FFFF00FF}Die Einstellungen werden auf normale und Spiele über Xbox LIVE angewandt.#{color,clear}"
+      ],
+      "ita": [
+        "Modifica i comandi, le modalità dello schermo e altre impostazioni.\n#{color,FFFF00FF}Le stesse impostazioni saranno applicate per le partite normali e su Xbox LIVE.#{color,clear}"
+      ],
+      "jpn": [
+        "操作方法やスクリーンなどの各種設定をおこないます。\n#{color,FFFF00FF}ノーマル・Xbox LIVEの各プレイで同じ設定をつかいます。#{color,clear}"
+      ],
+      "spa": [
+        "Regula los controles, modos de pantalla y otras opciones.\n#{color,FFFF00FF}las mismas opciones se aplican tanto al juego en modo normal como en Xbox LIVE.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__OPTIONS_SCREEN_3DDEPTH": {
+      "eng": [
+        "Sets the depth of 3D objects.\nSet according to your play enviroment."
+      ],
+      "fra": [
+        "Règle la profondeur des objets 3D.\nÀ régler selon votre environnement de jeu."
+      ],
+      "ger": [
+        "Legt die Tiefe der 3D-Objekte fest.\nAbhängig von der Spielumgebung."
+      ],
+      "ita": [
+        "Imposta la profondità degli oggetti 3D.\nImposta a seconda del tuo ambiente di gioco."
+      ],
+      "jpn": [
+        "３Ｄ映像の深度を設定します。 \nご覧いただく環境にあわせて調節して下さい。"
+      ],
+      "spa": [
+        "Regula la profundidad de los objetos en 3D.\nRegular según el entorno de tu juego."
+      ]
+    },
+    "MenuInfoMsg__OPTIONS_SCREEN_3DMODE": {
+      "eng": [
+        "Sets the 3D rendering method."
+      ],
+      "fra": [
+        "Règle la méthode de rendu 3D."
+      ],
+      "ger": [
+        "Lege die 3D-Wiedergabe fest."
+      ],
+      "ita": [
+        "Imposta la modalità rendering 3D."
+      ],
+      "jpn": [
+        "３Ｄ映像の表示方式を設定します。"
+      ],
+      "spa": [
+        "Elegir modo 3D"
+      ]
+    },
+    "MenuInfoMsg__OPTIONS_SCREEN_3DOFFSET": {
+      "eng": [
+        "Sets the 3D focal point.\nSet according to your play enviroment."
+      ],
+      "fra": [
+        "Règle la perspective 3D.\nÀ régler selon votre environnement de jeu."
+      ],
+      "ger": [
+        "Legt den 3D-Brennpunkt fest.\nAbhängig von der Spielumgebung."
+      ],
+      "ita": [
+        "Imposta il punto focale 3D.\nImposta a seconda del tuo ambiente di gioco."
+      ],
+      "jpn": [
+        "３Ｄ映像の基準点を設定します。\nご覧いただく環境にあわせて調節して下さい。"
+      ],
+      "spa": [
+        "Establece el punto de enfoque 3D.\nRegúlalo según el entorno de tu juego."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_": {
+      "eng": [
+        "Resume the game from the set retry point."
+      ],
+      "fra": [
+        "Recommencer la partie à partir du point de sauvegarde."
+      ],
+      "ger": [
+        "Spiele das Spiel ab dem festgelegten Speicherpunkt weiter."
+      ],
+      "ita": [
+        "Riprendi a giocare dall'ultimo punto di salvataggio."
+      ],
+      "jpn": [
+        "「リトライポイントをセット」で設定したゲーム状態から再開します。"
+      ],
+      "spa": [
+        "Reanudar juego desde el punto de reintento establecido."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_PLAYING_MEMBER_DISPLAY": {
+      "eng": [
+        "Sets whether or not player information is displayed."
+      ],
+      "fra": [
+        "Afficher ou non les informations du joueur."
+      ],
+      "ger": [
+        "Legt fest, ob Spieler-Infos angezeigt werden."
+      ],
+      "ita": [
+        "Decidi se visualizzare le informazioni sul giocatore."
+      ],
+      "jpn": [
+        "プレイヤー情報を表示するかどうかを設定します。"
+      ],
+      "spa": [
+        "Decide si se muestra la información del\njugador o no."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_MIC_MUTE": {
+      "eng": [
+        "Turn ON to mute your own microphone."
+      ],
+      "fra": [
+        "Activer pour couper le son du micro."
+      ],
+      "ger": [
+        "Auf EIN stellen, um dein eigenes Mikrofon stummzuschalten."
+      ],
+      "ita": [
+        "Imposta su SÌ per disattivare l'audio del tuo microfono."
+      ],
+      "jpn": [
+        "ONにすると、自分のマイクをミュートします。"
+      ],
+      "spa": [
+        "Activa (SÍ) para silenciar el micrófono."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_MIC_VOLUME": {
+      "eng": [
+        "Adjust your own microphone volume."
+      ],
+      "fra": [
+        "Régler le volume du micro."
+      ],
+      "ger": [
+        "Mikrofonlautstärke einstellen."
+      ],
+      "ita": [
+        "Regola il volume del tuo microfono."
+      ],
+      "jpn": [
+        "自分のマイク音量を調整します。"
+      ],
+      "spa": [
+        "Regular el volumen del micrófono."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_SPK_MUTE": {
+      "eng": [
+        "Turn ON to mute the voice chat of others."
+      ],
+      "fra": [
+        "Activer pour couper le son des interlocuteurs de chat."
+      ],
+      "ger": [
+        "Stelle auf EIN, um den Sprach-Chat der anderen stummzuschalten."
+      ],
+      "ita": [
+        "Imposta su SÌ per disattivare l'audio della chat degli altri giocatori."
+      ],
+      "jpn": [
+        "ONにすると、相手のボイスチャットをミュートします。"
+      ],
+      "spa": [
+        "Activa para quitar el sonido de la charla de voz de otros."
+      ]
+    },
+    "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_SPK_VOLUME": {
+      "eng": [
+        "Adjust the voice chat volume of others."
+      ],
+      "fra": [
+        "Régler le volume des interlocuteurs de chat."
+      ],
+      "ger": [
+        "Die Sprach-Chat-Lautstärke der anderen einstellen."
+      ],
+      "ita": [
+        "Regola il volume della chat degli altri giocatori."
+      ],
+      "jpn": [
+        "相手のボイスチャットの音量を調整します。"
+      ],
+      "spa": [
+        "Regular el volumen de la charla de voz de los demás."
+      ]
+    },
+    "MenuInfoMsg__ORIGINAL_BUG_EMULATION": {
+      "eng": [
+        "Do you want glitches in the original game faithfully\nreproduced? This only affects the Play Mode."
+      ],
+      "fra": [
+        "Voulez-vous reproduire les bugs du jeu original\navec fidélité ? Cela n'affecte que le mode Jeu."
+      ],
+      "ger": [
+        "Möchtest du die originalen Bugs des Spiels nachstellen?\nDies beeinflusst nur den Spielmodus."
+      ],
+      "ita": [
+        "Vuoi che i difetti del gioco originale siano riprodotti\nfedelmente? Saranno presenti solo nella modalità Gioca."
+      ],
+      "jpn": [
+        "オリジナルゲームのバグを再現するかどうかを設定します。 \n （ゲームプレイ専用）"
+      ],
+      "spa": [
+        "¿Quieres que aparezcan fielmente los fallos del\njuego original? Sólo afectará al modo juego."
+      ]
+    },
+    "MenuInfoMsg__ORIGINAL_BUG_EMULATION_360": {
+      "eng": [
+        "Set to replicate the original game's bugs.\n(Local mode only)"
+      ],
+      "fra": [
+        "Reproduire les bugs du jeu original.\n(Mode local uniquement)"
+      ],
+      "ger": [
+        "Stelle ein, ob die Bugs des Originalspiels angezeigt werden.\n(Nur Lokalmodus)"
+      ],
+      "ita": [
+        "Imposta la funzione per riprodurre i bug del gioco originale.\n(Solo in modalità Locale)"
+      ],
+      "jpn": [
+        "オリジナルゲームのバグを再現するかどうかを設定します。 \n（ローカルモード専用）"
+      ],
+      "spa": [
+        "Repetir los bugs originales del juego.\n(solo modo Local)"
+      ]
+    },
+    "MenuInfoMsg__PAUSE_COMMON_SET_MOVIE_ANCHOR": {
+      "eng": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ],
+      "fra": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ],
+      "ger": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ],
+      "ita": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ],
+      "jpn": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ],
+      "spa": [
+        "録画開始位置を現在の再生時間に設定します。"
+      ]
+    },
+    "MenuInfoMsg__PAUSE_COMMON_UPLOAD_MOVIE": {
+      "eng": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ],
+      "fra": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ],
+      "ger": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ],
+      "ita": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ],
+      "jpn": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ],
+      "spa": [
+        "現在の再生時間までの録画をYouTubeにアップロードします。"
+      ]
+    },
+    "MenuInfoMsg__PLAY_OTHER_GAMES": {
+      "eng": [
+        "Display all playable SEGA Vintage Collection 3 titles."
+      ],
+      "fra": [
+        "Afficher tous les jeux SEGA Vintage Collection 3 disponibles."
+      ],
+      "ger": [
+        "Alle spielbaren SEGA Vintage Collection-Titel anzeigen."
+      ],
+      "ita": [
+        "Visualizza tutti i titoli giocabili di SEGA Vintage Collection 3."
+      ],
+      "jpn": [
+        "インストールしたタイトルも含めて現在のＳＶＣタイトルを全て表示します。"
+      ],
+      "spa": [
+        "Mostrar todos los títulos jugables de SEGA Vintage Collection 3."
+      ]
+    },
+    "MenuInfoMsg__POSITION_AUTO": {
+      "eng": [
+        "Set the game screen's display position."
+      ],
+      "fra": [
+        "Régler la position d'affichage de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die Anzeigeposition des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta la posizione della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの表示位置を設定します。"
+      ],
+      "spa": [
+        "Configura la posición de visualización de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__POSITION_X": {
+      "eng": [
+        "Set the game screen's horizontal position."
+      ],
+      "fra": [
+        "Régler la position horizontale de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die horizontale Position des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta la posizione orizzontale della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの左右位置を設定します。"
+      ],
+      "spa": [
+        "Configura la posición horizontal de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__POSITION_Y": {
+      "eng": [
+        "Set the game screen's vertical position."
+      ],
+      "fra": [
+        "Régler la position verticale de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die vertikale Position des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta la posizione verticale della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの上下位置を設定します。"
+      ],
+      "spa": [
+        "Configura la posición vertical de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__PSN_STORE": {
+      "eng": [
+        "Jump to the PlayStation®Store."
+      ],
+      "fra": [
+        "Aller à PlayStation®Store."
+      ],
+      "ger": [
+        "Gehe zum PlayStation®Store."
+      ],
+      "ita": [
+        "Accedi a PlayStation®Store."
+      ],
+      "jpn": [
+        "PlayStation®Storeにジャンプします。"
+      ],
+      "spa": [
+        "Ir a PlayStation®Store."
+      ]
+    },
+    "MenuInfoMsg__PSN_STORE_360": {
+      "eng": [
+        "Search for content on Xbox LIVE Marketplace."
+      ],
+      "fra": [
+        "Recherche de contenu sur le Marché Xbox LIVE."
+      ],
+      "ger": [
+        "Suche nach Inhalten auf dem Xbox LIVE-Marktplatz."
+      ],
+      "ita": [
+        "Ricerca contenuti nel Marketplace Xbox LIVE."
+      ],
+      "jpn": [
+        "マーケットプレイスにジャンプします。"
+      ],
+      "spa": [
+        "Ir al Bazar Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__QUICK_MATCH_PLAY": {
+      "eng": [
+        "Start a network game with unconditional player matching."
+      ],
+      "fra": [
+        "Commencer une partie en ligne avec un matchmaking d'amis sans critère."
+      ],
+      "ger": [
+        "Starte ein Netzwerkspiel ohne Bedingungen für die Spielersuche."
+      ],
+      "ita": [
+        "Inizia una partita veloce in rete."
+      ],
+      "jpn": [
+        "条件を指定せずマッチングをおこないます。"
+      ],
+      "spa": [
+        "Empezar una partida en red con Matchmaking sin condiciones."
+      ]
+    },
+    "MenuInfoMsg__QUICK_MATCH_PLAY_360": {
+      "eng": [
+        "Start a Xbox LIVE quick match game."
+      ],
+      "fra": [
+        "Commencer une partie rapide sur Xbox LIVE."
+      ],
+      "ger": [
+        "Starte ein Schnelles Spiel über Xbox LIVE."
+      ],
+      "ita": [
+        "Inizia una partita veloce su Xbox LIVE."
+      ],
+      "jpn": [
+        "条件を指定せずに Xbox LIVE プレイをおこないます。"
+      ],
+      "spa": [
+        "Empieza una partida rápida en Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__QUIT_GAME": {
+      "eng": [
+        "End all games and return to the Game Library."
+      ],
+      "fra": [
+        "Quitter tous les jeux et retourner vers \nBibliothèque de Jeux."
+      ],
+      "ger": [
+        "Alle Spiele beenden und zur Spielebibliothek zurückkehren."
+      ],
+      "ita": [
+        "Chiudi tutti i giochi e torna al catalogo giochi."
+      ],
+      "jpn": [
+        "全タイトルを終了して、ゲーム ライブラリーに戻ります。"
+      ],
+      "spa": [
+        "Acabar todos los juegos y volver a la \nBiblioteca de juegos. "
+      ]
+    },
+    "MenuInfoMsg__RANKING": {
+      "eng": [
+        "View Trial Leaderboards."
+      ],
+      "fra": [
+        "Voir les classements des épreuves."
+      ],
+      "ger": [
+        "Bestenlisten für Herausforderungen ansehen."
+      ],
+      "ita": [
+        "Guarda le classifiche delle Prove."
+      ],
+      "jpn": [
+        "ランキングを確認します。"
+      ],
+      "spa": [
+        "Ver marcadores de Desafíos."
+      ]
+    },
+    "MenuInfoMsg__RANKING_MODE": {
+      "eng": [
+        "Challenge yourself in Trial Mode!\nCompete for a spot on the Leaderboard!\n#{color,FFFF00FF}You must be signed in to PlayStation®Network to access Trial Mode.#{color,clear}"
+      ],
+      "fra": [
+        "Se frotter au mode Épreuve.\nEntrer dans la compétition et viser une place dans les classements.\n#{color,FFFF00FF}Vous devrez vous connecter à PlayStation®Network.#{color,clear}"
+      ],
+      "ger": [
+        "Beweise dich im Herausforderungsmodus!\nTritt um einen Platz in den Bestenlisten an!\n#{color,FFFF00FF}Bitte melde dich beim PlayStation®Network an.#{color,clear}"
+      ],
+      "ita": [
+        "Sfida te stesso nella modalità Prove! \nCompeti per un posto nella Classifica!\n#{color,FFFF00FF}Accedi a PlayStation®Network.#{color,clear}"
+      ],
+      "jpn": [
+        "トライアルプレイをおこないます。\n熱いプレイはランキングに登録されます。 \n#{color,FFFF00FF}PlayStation®Networkにサインインして下さい。#{color,clear}"
+      ],
+      "spa": [
+        "¡Ponte a prueba con los desafíos!\n¡Compite por un lugar en el marcador!\n#{color,FFFF00FF}Inicia sesión en PlayStation®Network.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__RAPID_SPEED": {
+      "eng": [
+        "Adjust the rapid-fire speed."
+      ],
+      "fra": [
+        "Régler la vitesse du tir automatique."
+      ],
+      "ger": [
+        "Schnellfeuergeschwindigkeit einstellen."
+      ],
+      "ita": [
+        "Regola la velocità del fuoco rapido."
+      ],
+      "jpn": [
+        "連射の速度を調節します。"
+      ],
+      "spa": [
+        "Regula la velocidad del fuego rápido."
+      ]
+    },
+    "MenuInfoMsg__RECORD_REPLAY": {
+      "eng": [
+        "Set whether or not replay data is\nrecorded automatically while playing."
+      ],
+      "fra": [
+        "Régler la sauvegarde\ndes données de répétition."
+      ],
+      "ger": [
+        "Zeichne alle Wiederholungen\nwährend des Spielens auf."
+      ],
+      "ita": [
+        "Imposta se registrare\ni dati Replay durante il gioco."
+      ],
+      "jpn": [
+        "ゲームプレイ時に、リプレイを記録するかどうかを設定します。"
+      ],
+      "spa": [
+        "Elige si los datos de repetición se guardan\nmientras juegas."
+      ]
+    },
+    "MenuInfoMsg__REPLAY": {
+      "eng": [
+        "View game replays and manage replay data."
+      ],
+      "fra": [
+        "Voir les répétitions et gérer les données\nde répétition."
+      ],
+      "ger": [
+        "Sieh dir Wiederholungen an und verwalte\nWiederholungsdaten."
+      ],
+      "ita": [
+        "Guarda i replay di gioco e gestisci i dati di replay."
+      ],
+      "jpn": [
+        "リプレイの鑑賞と管理をおこないます。"
+      ],
+      "spa": [
+        "Ver repeticiones del juego y gestionar los datos de repeticion."
+      ]
+    },
+    "MenuInfoMsg__REPLAYDATA_DELETE": {
+      "eng": [
+        "Delete replay data."
+      ],
+      "fra": [
+        "Effacer les données de répétition."
+      ],
+      "ger": [
+        "Wiederholungsdaten löschen."
+      ],
+      "ita": [
+        "Elimina i dati di replay."
+      ],
+      "jpn": [
+        "リプレイデータを消去します。"
+      ],
+      "spa": [
+        "Borrar datos de repetición."
+      ]
+    },
+    "MenuInfoMsg__REPLAYDATA_START": {
+      "eng": [
+        "View replay data."
+      ],
+      "fra": [
+        "Voir les données de répétition."
+      ],
+      "ger": [
+        "Wiederholungsdaten ansehen."
+      ],
+      "ita": [
+        "Guarda i dati di replay."
+      ],
+      "jpn": [
+        "リプレイを鑑賞します。"
+      ],
+      "spa": [
+        "Ver datos de repetición."
+      ]
+    },
+    "MenuInfoMsg__REPLAY_RECORD_TIME": {
+      "eng": [
+        "Set the maximum replay recording time."
+      ],
+      "fra": [
+        "Régler le temps d'enregistrement maximum."
+      ],
+      "ger": [
+        "Maximale Aufnahmezeit für Wiederholung speichern."
+      ],
+      "ita": [
+        "Imposta il tempo massimo di registrazione del replay."
+      ],
+      "jpn": [
+        "リプレイの最大記録時間を設定します。"
+      ],
+      "spa": [
+        "Configura el tiempo máximo de grabación de la repetición."
+      ]
+    },
+    "MenuInfoMsg__RESET_GAME": {
+      "eng": [
+        "Reset the game."
+      ],
+      "fra": [
+        "Recommencer la partie."
+      ],
+      "ger": [
+        "Spiel zurücksetzen."
+      ],
+      "ita": [
+        "Ricomincia la partita."
+      ],
+      "jpn": [
+        "ゲームをリセットします。"
+      ],
+      "spa": [
+        "Reiniciar el juego."
+      ]
+    },
+    "MenuInfoMsg__RESET_PLAY_REPLAY": {
+      "eng": [
+        "Start playback from the beginning."
+      ],
+      "fra": [
+        "Lancer la répétition depuis le début."
+      ],
+      "ger": [
+        "Wiedergabe vom Anfang neu starten."
+      ],
+      "ita": [
+        "Ricomincia la riproduzione dall'inizio."
+      ],
+      "jpn": [
+        "リプレイを最初から再生し直します。"
+      ],
+      "spa": [
+        "Empezar repetición desde el principio."
+      ]
+    },
+    "MenuInfoMsg__RESET_SETTING": {
+      "eng": [
+        "Reset to default setting."
+      ],
+      "fra": [
+        "Rétablir les paramètres par défaut."
+      ],
+      "ger": [
+        "Standardeinstellungen wiederherstellen."
+      ],
+      "ita": [
+        "Ripristina impostazioni predefinite."
+      ],
+      "jpn": [
+        "設定を初期状態に戻します。"
+      ],
+      "spa": [
+        "Restaurar configuración a sus valores predeterminados."
+      ]
+    },
+    "MenuInfoMsg__RESET_SETTINGS": {
+      "eng": [
+        "Reset to default settings."
+      ],
+      "fra": [
+        "Rétablir les paramètres par défaut."
+      ],
+      "ger": [
+        "Standardeinstellungen wiederherstellen."
+      ],
+      "ita": [
+        "Ripristina le impostazioni predefinite."
+      ],
+      "jpn": [
+        "設定を初期状態に戻します。"
+      ],
+      "spa": [
+        "Restaurar opciones a su valor predeterminado."
+      ]
+    },
+    "MenuInfoMsg__RESET_SETTINGS_ALL": {
+      "eng": [
+        "Reset all settings to default."
+      ],
+      "fra": [
+        "Rétablir tous les paramètres par défaut."
+      ],
+      "ger": [
+        "Alle Einstellungen zurücksetzen."
+      ],
+      "ita": [
+        "Ripristina tutte le impostazioni predefinite."
+      ],
+      "jpn": [
+        "すべての設定を初期状態に戻します。"
+      ],
+      "spa": [
+        "Restaurar todas las opciones a su valor predeterminado."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CONTROLLER_SETTINGS": {
+      "eng": [
+        "Return to Controller Settings."
+      ],
+      "fra": [
+        "Retourner aux paramètres de la manette."
+      ],
+      "ger": [
+        "Zurück zu Controller-Einstellungen."
+      ],
+      "ita": [
+        "Torna alle impostazioni del controller."
+      ],
+      "jpn": [
+        "コントローラ設定に戻ります。"
+      ],
+      "spa": [
+        "Volver a la configuración del mando."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CONTROLLER_SETTINGS_360": {
+      "eng": [
+        "Return to Controller Settings."
+      ],
+      "fra": [
+        "Retourner aux paramètres de la manette."
+      ],
+      "ger": [
+        "Zurück zu Controller-Einstellungen."
+      ],
+      "ita": [
+        "Torna alle impostazioni del controller."
+      ],
+      "jpn": [
+        "コントローラー設定に戻ります。"
+      ],
+      "spa": [
+        "Volver a la configuración del mando."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CREATE_MATCH_MENU_matchplay": {
+      "eng": [
+        "Quit network play and return to the Matching Create Menu."
+      ],
+      "fra": [
+        "Quitter la partie en ligne et retourner au menu Matchmaking."
+      ],
+      "ger": [
+        "Netzwerkspiel verlassen und zum Spielersuche-Menü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita in rete e torna al menu Matchmaking."
+      ],
+      "jpn": [
+        "ネットワークプレイを終了してクリエイト マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Abandonar juego en red y volver al menú de Matchmaking."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CREATE_MATCH_MENU_matchplay_360": {
+      "eng": [
+        "Quit Xbox LIVE play and return to the Match Search Menu. "
+      ],
+      "fra": [
+        "Quitter la partie Xbox LIVE et retourner au menu de création de partie."
+      ],
+      "ger": [
+        "Xbox LIVE-Spiel verlassen und zum Menü Spiel erstellen zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita su Xbox LIVE e torna al menu Crea partita."
+      ],
+      "jpn": [
+        "Xbox LIVE プレイを終了してXbox LIVE クリエイト マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir de la partida en Xbox LIVE y volver al menú de Crear partida."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CREATE_MATCH_MENU_standby": {
+      "eng": [
+        "Quit the game and return to the Match Create Menu."
+      ],
+      "fra": [
+        "Quitter la partie et retourner au menu de création de partie. "
+      ],
+      "ger": [
+        "Spiel verlassen und zum Menü Spiel erstellen zurückkehren. "
+      ],
+      "ita": [
+        "Abbandona la partita e torna al menu crea partita. "
+      ],
+      "jpn": [
+        "プレイを終了してクリエイト マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir del juego y volver al menú de Crear partida. "
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CREATE_MATCH_MENU_standby_360": {
+      "eng": [
+        "End your game and return to\nthe Create Match menu."
+      ],
+      "fra": [
+        "Terminer la partie et retourner au\nmenu de création de partie."
+      ],
+      "ger": [
+        "Beende das Spiel und kehre zum\nMenü Spiel erstellen zurück."
+      ],
+      "ita": [
+        "Interrompi la partita e torna\nal menu Crea partita."
+      ],
+      "jpn": [
+        "ゲームを終了してXbox LIVE クリエイト マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Finalizar la partida y volver al\nmenú de crear partida."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CUSTOM_SEARCH_MENU_matchplay": {
+      "eng": [
+        "Quit network play and return to the Matching Search Menu."
+      ],
+      "fra": [
+        "Quitter la partie en ligne et retourner au menu Matchmaking."
+      ],
+      "ger": [
+        "Netzwerkspiel verlassen und zum Spielersuche-Menü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita in rete e torna al menu Matchmaking."
+      ],
+      "jpn": [
+        "ネットワークプレイを終了してカスタム マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Abandonar juego en red y volver al menú de Matchmaking."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CUSTOM_SEARCH_MENU_matchplay_360": {
+      "eng": [
+        "Quit Xbox LIVE play and return to the Match Search Menu. "
+      ],
+      "fra": [
+        "Quitter la partie Xbox LIVE et retourner au menu de partie personnalisée."
+      ],
+      "ger": [
+        "Xbox LIVE-Spiel verlassen und zum Menü Benutzerdefiniertes Spiel zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita su Xbox LIVE e torna al menu Partita personalizzata."
+      ],
+      "jpn": [
+        "Xbox LIVE プレイを終了してXbox LIVE カスタム マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir de la partida en Xbox LIVE y volver\nal menú de Partida personalizada."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CUSTOM_SEARCH_MENU_standby": {
+      "eng": [
+        "Quit the game and return to the Match Search Menu."
+      ],
+      "fra": [
+        "Quitter la partie et retourner au menu de partie personnalisée. "
+      ],
+      "ger": [
+        "Spiel verlassen und zum Menü Benutzerdefiniertes Spiel zurückkehren. "
+      ],
+      "ita": [
+        "Abbandona la partita e torna al menu di partita personalizzata. "
+      ],
+      "jpn": [
+        "プレイを終了してカスタム マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir del juego y volver al menú de Partida personalizada. "
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_CUSTOM_SEARCH_MENU_standby_360": {
+      "eng": [
+        "End your game and return to\nthe Custom Match menu."
+      ],
+      "fra": [
+        "Terminer la partie et retourner au\nmenu de partie personnalisée."
+      ],
+      "ger": [
+        "Beende das Spiel und kehre zum\nMenü Benutzerdefiniertes Spiel zurück."
+      ],
+      "ita": [
+        "Interrompi la partita e torna\nal menu Partita personalizzata."
+      ],
+      "jpn": [
+        "ゲームを終了してXbox LIVE カスタム マッチメニューに戻ります。"
+      ],
+      "spa": [
+        "Finalizar la partida y volver al\nmenú de partida personalizada."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_LEADERBOARDS": {
+      "eng": [
+        "Stop replay and return to the Leaderboards."
+      ],
+      "fra": [
+        "Arrêter la répétition et retourner aux classements."
+      ],
+      "ger": [
+        "Wiederholung anhalten und zu den Bestenlisten zurückkehren."
+      ],
+      "ita": [
+        "Interrompi il replay e torna alle Classifiche."
+      ],
+      "jpn": [
+        "リプレイの再生を終了して、ランキング画面に戻ります。"
+      ],
+      "spa": [
+        "Detener repetición y volver a los marcadores."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_MAIN_MENU": {
+      "eng": [
+        "Quit the game and return to the Main Menu."
+      ],
+      "fra": [
+        "Quitter la partie et retourner au menu principal."
+      ],
+      "ger": [
+        "Spiel verlassen und zum Hauptmenü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita e torna al menu principale."
+      ],
+      "jpn": [
+        "プレイを終了してメインメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir del juego y volver al menú principal."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_MAIN_MENU_matchplay": {
+      "eng": [
+        "Quit network play and return to the Main Menu."
+      ],
+      "fra": [
+        "Quitter la partie en ligne et retourner au menu principal."
+      ],
+      "ger": [
+        "Netzwerkspiel verlassen und zum Hauptmenü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita in rete e torna al menu principale."
+      ],
+      "jpn": [
+        "ネットワークプレイを終了してメインメニューに戻ります。"
+      ],
+      "spa": [
+        "Abandonar juego en red y volver al menú principal."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_MAIN_MENU_matchplay_360": {
+      "eng": [
+        "Quit Xbox LIVE play and return to the Main Menu."
+      ],
+      "fra": [
+        "Quitter la partie Xbox LIVE et retourner au menu principal."
+      ],
+      "ger": [
+        "Xbox LIVE-Spiel verlassen und zum Hauptmenü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita su Xbox LIVE e torna al menu principale."
+      ],
+      "jpn": [
+        "Xbox LIVE プレイを終了して、メインメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir de Xbox LIVE y volver al menú principal."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_NETWORK_MENU_matchplay": {
+      "eng": [
+        "Quit network play and return to the Network Menu."
+      ],
+      "fra": [
+        "Quitter la partie en ligne et retourner au menu réseau."
+      ],
+      "ger": [
+        "Netzwerkspiel verlassen und zum Netzwerkmenü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita in rete e torna al menu di rete."
+      ],
+      "jpn": [
+        "ネットワークプレイを終了してネットワークメニューに戻ります。"
+      ],
+      "spa": [
+        "Salir del juego en red y volver al menú del juego en red."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_NETWORK_MENU_matchplay_360": {
+      "eng": [
+        "Quit Xbox LIVE play and return to the Xbox LIVE Menu."
+      ],
+      "fra": [
+        "Quitter la partie Xbox LIVE et retourner au menu Xbox LIVE."
+      ],
+      "ger": [
+        "Xbox LIVE-Spiel verlassen und zum Xbox LIVE-Menü zurückkehren."
+      ],
+      "ita": [
+        "Abbandona la partita su Xbox LIVE e torna al menu Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVE プレイを終了して Xbox LIVE メニューに戻ります。"
+      ],
+      "spa": [
+        "Salir de la partida en Xbox LIVE y volver al menú de Xbox LIVE."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_REPLAY_MENU": {
+      "eng": [
+        "Stop replay and return to the Replay Menu."
+      ],
+      "fra": [
+        "Arrêter la répétition et retourner au menu principal."
+      ],
+      "ger": [
+        "Wiederholung anhalten und zum Wiederholungsmenü zurückkehren."
+      ],
+      "ita": [
+        "Interrompi il replay e torna al menu Replay."
+      ],
+      "jpn": [
+        "リプレイの再生を終了して、リプレイメニューに戻ります。"
+      ],
+      "spa": [
+        "Detener repetición y volver al menú de repetición."
+      ]
+    },
+    "MenuInfoMsg__RETURN_TO_REPLAY_MENU_360": {
+      "eng": [
+        "Stop replay and return to the Main Menu."
+      ],
+      "fra": [
+        "Arrêter la répétition et retourner au menu principal."
+      ],
+      "ger": [
+        "Wiederholung anhalten und zum Hauptmenü zurückkehren."
+      ],
+      "ita": [
+        "Interrompi il replay e torna al menu principale."
+      ],
+      "jpn": [
+        "リプレイの再生を終了して、メインメニューに戻ります。"
+      ],
+      "spa": [
+        "Detener repetición y volver al menú principal."
+      ]
+    },
+    "MenuInfoMsg__SAVEDATA": {
+      "eng": [
+        "Change the save/load settings."
+      ],
+      "fra": [
+        "Modifier les paramètres de sauvegarde/chargement."
+      ],
+      "ger": [
+        "Einstellungen zum Speichern/Laden ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni di salvataggio/caricamento."
+      ],
+      "jpn": [
+        "セーブデータ設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar opciones de datos guardados."
+      ]
+    },
+    "MenuInfoMsg__SAVE_RECORD_REPLAY": {
+      "eng": [
+        "Save replay data up until now."
+      ],
+      "fra": [
+        "Sauvegarder les données de répétition jusqu'à maintenant."
+      ],
+      "ger": [
+        "Sämtliche bisherigen Wiederholungsdaten speichern."
+      ],
+      "ita": [
+        "Salva i dati di replay creati fino ad ora."
+      ],
+      "jpn": [
+        "ここまでのリプレイを保存します。"
+      ],
+      "spa": [
+        "Guardar datos de repetición."
+      ]
+    },
+    "MenuInfoMsg__SCANLINE": {
+      "eng": [
+        "Set to display scan lines like a CRT television."
+      ],
+      "fra": [
+        "Afficher les lignes de balayage comme sur\nune télévision à tube cathodique."
+      ],
+      "ger": [
+        "Aktiviere Scanlines, wie bei einem CRT-Fernseher."
+      ],
+      "ita": [
+        "Mostra le linee di scansione, come un vecchio televisore."
+      ],
+      "jpn": [
+        "ブラウン管テレビのような走査線エフェクトを表示するかどうかを設定します。"
+      ],
+      "spa": [
+        "Activar para mostrar las líneas de imagen como un televisor CRT."
+      ]
+    },
+    "MenuInfoMsg__SCORE_ATTACK": {
+      "eng": [
+        "Start a trial. \nRanking and replay data will be automatically uploaded."
+      ],
+      "fra": [
+        "Commencer une épreuve.\n Le classement et les données de répétition seront automatiquement\n envoyés."
+      ],
+      "ger": [
+        "Herausforderung starten.\nPlatzierung und Wiederholungsdaten werden automatisch hochgeladen."
+      ],
+      "ita": [
+        "Inizia una prova. \nLe Classifiche e i dati Replay verranno caricati automaticamente."
+      ],
+      "jpn": [
+        "トライアルプレイをはじめます。\nランクインした記録とリプレイはランキングサーバーに自動登録されます。"
+      ],
+      "spa": [
+        "Empieza un desafío. \nLos récords y los datos de repetición se cargarán automáticamente."
+      ]
+    },
+    "MenuInfoMsg__SCREEN": {
+      "eng": [
+        "Change the screen settings."
+      ],
+      "fra": [
+        "Modifier les paramètres d'affichage."
+      ],
+      "ger": [
+        "Bildschirmeinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni dello schermo."
+      ],
+      "jpn": [
+        "スクリーン設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar opciones de pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_DotByDot_x2": {
+      "eng": [
+        "Use a pixel display identical to the original game (double size)."
+      ],
+      "fra": [
+        "Utiliser un affichage de pixels identique au jeu original (deux fois plus grand)."
+      ],
+      "ger": [
+        "Benutze eine Pixel-Anzeige, die dem Originalspiel entspricht (doppelte Größe)."
+      ],
+      "ita": [
+        "Usa la stessa visualizzazione di pixel del gioco originale (dimensione x2)."
+      ],
+      "jpn": [
+        "オリジナルゲームと完全に一致したドット処理でスクリーンを表示します （２倍）"
+      ],
+      "spa": [
+        "Usa visualización con píxeles idéntica a la del juego original (tamaño doble)."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_DotByDot_x3": {
+      "eng": [
+        "Use a pixel display identical to the original game (triple size)."
+      ],
+      "fra": [
+        "Utiliser un affichage de pixels identique au jeu original (trois fois plus grand)."
+      ],
+      "ger": [
+        "Benutze eine Pixel-Anzeige, die dem Originalspiel entspricht (dreifache Größe)."
+      ],
+      "ita": [
+        "Usa la stessa visualizzazione di pixel del gioco originale (dimensione x3)."
+      ],
+      "jpn": [
+        "オリジナルゲームと完全に一致したドット処理でスクリーンを表示します （３倍）"
+      ],
+      "spa": [
+        "Usa una visualización con píxeles idéntica a la del juego original (tamaño triple)."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_DotByDot_x4": {
+      "eng": [
+        "Use a pixel display identical to the original game (quadruple size)."
+      ],
+      "fra": [
+        "Utiliser un affichage de pixels identique au jeu original (quatre fois plus grand)."
+      ],
+      "ger": [
+        "Benutze eine Pixel-Anzeige, die dem Originalspiel entspricht (vierfache Größe)."
+      ],
+      "ita": [
+        "Usa la stessa visualizzazione di pixel del gioco originale (dimensione x4)."
+      ],
+      "jpn": [
+        "オリジナルゲームと完全に一致したドット処理でスクリーンを表示します （４倍）"
+      ],
+      "spa": [
+        "Usa una visualización con píxeles idéntica a la del juego original (tamaño cuádruple)."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_FULL": {
+      "eng": [
+        "Expand the game screen to full screen.\nThe aspect ratio will be adjusted to fit the monitor."
+      ],
+      "fra": [
+        "Afficher l'écran de jeu en plein écran.\nLe format d'image sera ajusté à l'écran."
+      ],
+      "ger": [
+        "Spielbildschirm auf Vollbild strecken.\nDas Seitenverhältnis wird dem Monitor angepasst."
+      ],
+      "ita": [
+        "Espandi la schermata di gioco a tutto schermo.\nIl rapporto d'aspetto verrà regolato per adattarsi al monitor."
+      ],
+      "jpn": [
+        "ゲームスクリーンをテレビモニター全体に広げます。\nスクリーンの比率はテレビモニターの比率に従って再構成されます。"
+      ],
+      "spa": [
+        "Amplia el tamaño a pantalla completa.\nLa relación de aspecto se ajustará al tamaño del monitor."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_GAME_SCREEN_BRIGHTNESS": {
+      "eng": [
+        "Set the game screen's brightness."
+      ],
+      "fra": [
+        "Régler la luminosité de l'écran de jeu."
+      ],
+      "ger": [
+        "Bildschirmhelligkeit einstellen."
+      ],
+      "ita": [
+        "Imposta la luminosità della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの明るさを設定します。"
+      ],
+      "spa": [
+        "Regula el brillo de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_MANUAL": {
+      "eng": [
+        "Manually adjust the game screen size."
+      ],
+      "fra": [
+        "Ajuster manuellement la taille de l'écran de jeu."
+      ],
+      "ger": [
+        "Spielbildschirmgröße manuell anpassen."
+      ],
+      "ita": [
+        "Regola manualmente la dimensione della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンサイズを手動で細かく設定できます。"
+      ],
+      "spa": [
+        "Regula manualmente el tamaño de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_MODE": {
+      "eng": [
+        "Set the game screen's display format."
+      ],
+      "fra": [
+        "Régler le format d'affichage de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe das Anzeigeformat des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta il formato della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの表示方式を設定します。"
+      ],
+      "spa": [
+        "Configura el formato de visualización de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_NORMAL": {
+      "eng": [
+        "Display the game screen at a standard screen size."
+      ],
+      "fra": [
+        "Afficher l'écran de jeu en taille standard."
+      ],
+      "ger": [
+        "Den Spielbildschirm in einer Standardgröße anzeigen."
+      ],
+      "ita": [
+        "Visualizza la schermata ad una dimensione normale."
+      ],
+      "jpn": [
+        "スタンダードなスクリーンサイズで表示します。"
+      ],
+      "spa": [
+        "Mostrar la pantalla en tamaño estándar."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_POSITION": {
+      "eng": [
+        "Set the game screen's display position."
+      ],
+      "fra": [
+        "Régler la position d'affichage de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die Anzeigeposition des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta la posizione della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの表示位置を設定します。"
+      ],
+      "spa": [
+        "Configura la posición de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_PRIMARY_DOT_ASPECT": {
+      "eng": [
+        "Use a pixel display identical to the original game (original size)."
+      ],
+      "fra": [
+        "Utiliser un affichage de pixels identique au jeu original (taille d'origine)."
+      ],
+      "ger": [
+        "Benutze eine Pixel-Anzeige, die dem Originalspiel entspricht (Originalgröße)."
+      ],
+      "ita": [
+        "Usa la stessa visualizzazione di pixel del gioco originale (dimensione originale)."
+      ],
+      "jpn": [
+        "オリジナルゲームと完全に一致したドット処理でスクリーンを表示します （等倍）"
+      ],
+      "spa": [
+        "Usa una visualización con píxeles idéntica a la del juego original (tamaño original)."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_SIZE": {
+      "eng": [
+        "Adjust the game screen's height and width."
+      ],
+      "fra": [
+        "Régler la hauteur et la largeur de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe Höhe und Breite des Spielbildschirms an."
+      ],
+      "ita": [
+        "Regola l'altezza e la larghezza della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンサイズを縦・横で自由に設定します。"
+      ],
+      "spa": [
+        "Regula la altura y anchura de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_WALLPAPER_BRIGHTNESS": {
+      "eng": [
+        "Set the wallpaper's brightness."
+      ],
+      "fra": [
+        "Régler la luminosité de l'arrière-plan."
+      ],
+      "ger": [
+        "Hintergrundbildhelligkeit einstellen."
+      ],
+      "ita": [
+        "Imposta la luminosità dello sfondo."
+      ],
+      "jpn": [
+        "壁紙の明るさを設定します。"
+      ],
+      "spa": [
+        "Regula el brillo del fondo de escritorio."
+      ]
+    },
+    "MenuInfoMsg__SCREEN_WIDE": {
+      "eng": [
+        "Display the screen at maximum size while retaining the aspect ratio."
+      ],
+      "fra": [
+        "Afficher l'écran en taille maximum tout en conservant le format d'image."
+      ],
+      "ger": [
+        "Den Spielbildschirm bei maximaler Größe anzeigen, die das Seitenverhältnis zulässt."
+      ],
+      "ita": [
+        "Visualizza la schermata ad una dimensione massima, mantenendo il rapporto d'aspetto."
+      ],
+      "jpn": [
+        "ゲームスクリーン比率を保持したまま　スクリーンサイズを最大にします。"
+      ],
+      "spa": [
+        "Mostrar pantalla en tamaño máximo y mantener la relación de aspecto."
+      ]
+    },
+    "MenuInfoMsg__SELECT_ADHOC_ROOM": {
+      "eng": [
+        "Select a room."
+      ],
+      "fra": [
+        "Choisir un accueil."
+      ],
+      "ger": [
+        "Einen Raum wählen."
+      ],
+      "ita": [
+        "Seleziona una stanza."
+      ],
+      "jpn": [
+        "ルームを選んで下さい。"
+      ],
+      "spa": [
+        "Selecciona una sala."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_CREATE_INVITE_SESSION": {
+      "eng": [
+        "Invite players meeting your conditions."
+      ],
+      "fra": [
+        "Inviter des joueurs correspondant à vos critères."
+      ],
+      "ger": [
+        "Spieler einladen, die deine Bedingungen erfüllen."
+      ],
+      "ita": [
+        "Invita giocatori che possiedono i parametri da te selezionati."
+      ],
+      "jpn": [
+        "設定条件でプレイヤーを招待します。"
+      ],
+      "spa": [
+        "Invita a jugadores que cumplan con tus condiciones."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_CREATE_INVITE_SESSION_360": {
+      "eng": [
+        "Create a private session with specific settings and invite a player."
+      ],
+      "fra": [
+        "Créer une session privée aux paramètres spécifiques et inviter un joueur."
+      ],
+      "ger": [
+        "Erstelle eine private Sitzung mit nutzerspezifischen Einstellungen\nund lade einen Mitspieler ein."
+      ],
+      "ita": [
+        "Crea una sessione privata con impostazioni specifiche e invita un\ngiocatore."
+      ],
+      "jpn": [
+        "設定条件でプライベートセッションを作成し、プレイヤーを招待します。"
+      ],
+      "spa": [
+        "Crea una partida privada con estas condiciones e invita a un jugador. "
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_CREATE_MANY_SESSIONS__DEBUG": {
+      "eng": [
+        "デバッグのため複数のセッションを作ります\n作るセッションの数を　, #ICON_DIGITAL_LR_TEXT#, 　で決めてから　, #ICON_CIRCLE_TEXT#, 　ボタンを押して作成してください"
+      ],
+      "fra": [
+        ""
+      ],
+      "ger": [
+        ""
+      ],
+      "ita": [
+        ""
+      ],
+      "jpn": [
+        "デバッグのため複数のセッションを作ります\n作るセッションの数を　, #ICON_DIGITAL_LR_TEXT#, 　で決めてから　, #ICON_CIRCLE_TEXT#, 　ボタンを押して作成してください"
+      ],
+      "spa": [
+        ""
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_CREATE_PARTY_SESSION": {
+      "eng": [
+        "Begin an Xbox LIVE Party."
+      ],
+      "fra": [
+        "Créer un Groupe d'amis Xbox LIVE."
+      ],
+      "ger": [
+        "Beginne eine Xbox LIVE Party."
+      ],
+      "ita": [
+        "Crea un Party Xbox LIVE."
+      ],
+      "jpn": [
+        "Xbox LIVE パーティーをはじめます。"
+      ],
+      "spa": [
+        "Comenzar una Xbox LIVE Party."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_CREATE_SESSION": {
+      "eng": [
+        "Solicit players meeting your conditions."
+      ],
+      "fra": [
+        "Solliciter des joueurs correspondant à vos critères."
+      ],
+      "ger": [
+        "Nach Spielern suchen, die deine Bedingungen erfüllen."
+      ],
+      "ita": [
+        "Sollecita giocatori che possiedono i parametri da te selezionati."
+      ],
+      "jpn": [
+        "設定条件でプレイヤーをつのります。"
+      ],
+      "spa": [
+        "Solicita jugadores que cumplan con las condiciones."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_DIFFICULTY": {
+      "eng": [
+        "Change the game's difficulty level."
+      ],
+      "fra": [
+        "Régler le niveau de difficulté du jeu."
+      ],
+      "ger": [
+        "Spielschwierigkeit ändern."
+      ],
+      "ita": [
+        "Cambia la difficoltà del gioco."
+      ],
+      "jpn": [
+        "ゲームの難易度を変更します。"
+      ],
+      "spa": [
+        "Regula el nivel de dificultad del juego."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_GAME_MODE": {
+      "eng": [
+        "Set the game mode."
+      ],
+      "fra": [
+        "Régler le mode de jeu."
+      ],
+      "ger": [
+        "Spielmodus festlegen."
+      ],
+      "ita": [
+        "Imposta la modalità di gioco."
+      ],
+      "jpn": [
+        "ゲームのモードを設定します。"
+      ],
+      "spa": [
+        "Configura el modo de juego."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_NETWORK_RESPONSE": {
+      "eng": [
+        "Seek only players with connection strength of at least the selected level."
+      ],
+      "fra": [
+        "Rechercher des joueurs avec une connexion au moins égale au niveau \nsélectionné."
+      ],
+      "ger": [
+        "Nur nach Spielern suchen, deren Verbindung mindestens die eingestellte \nStärke erreicht."
+      ],
+      "ita": [
+        "Cerca altri giocatori con una velocità di connessione pari almeno al livello\nselezionato."
+      ],
+      "jpn": [
+        "選択した通信強度以上のプレイヤーとだけ接続します。"
+      ],
+      "spa": [
+        "Buscar solo jugadores con velocidad de conexión al menos similar \nal nivel seleccionado."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_PLAYER_CATEGORY": {
+      "eng": [
+        "Seek only players from the selected category."
+      ],
+      "fra": [
+        "Rechercher des joueurs de la catégorie sélectionnée."
+      ],
+      "ger": [
+        "Nur nach Spielern aus der gewählten Kategorie suchen."
+      ],
+      "ita": [
+        "Cerca solo giocatori dalla categoria selezionata."
+      ],
+      "jpn": [
+        "選択したカテゴリーのプレイヤーとだけ接続します。"
+      ],
+      "spa": [
+        "Buscar solo jugadores de la categoría seleccionada."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_PLAY_SIDE": {
+      "eng": [
+        "Select the P1 or P2 side to play."
+      ],
+      "fra": [
+        "Choisir de jouer en tant que J1 ou J2."
+      ],
+      "ger": [
+        "Wähle, ob du als Spieler 1 oder Spieler 2 spielen möchtest."
+      ],
+      "ita": [
+        "Scegli se giocare come G1 o G2."
+      ],
+      "jpn": [
+        "１Ｐ側と２Ｐ側のどちらでプレイするかを設定します。"
+      ],
+      "spa": [
+        "Selecciona la posición del J1 o J2 para jugar."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_REGION": {
+      "eng": [
+        "You will only be matched with players who\nhave selected the same game version."
+      ],
+      "fra": [
+        "Vous n'affronterez que des joueurs ayant sélectionné\nla même version du jeu."
+      ],
+      "ger": [
+        "Es wird nur nach Spielern gesucht, die\ndieselbe Spielversion gewählt haben."
+      ],
+      "ita": [
+        "Sarai connesso solo con giocatori che hanno selezionato la stessa\nversione del gioco."
+      ],
+      "jpn": [
+        "選択したゲームバージョンのプレイヤーとだけ接続します。"
+      ],
+      "spa": [
+        "Buscar solo jugadores de la versión del juego seleccionada."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_START_SEARCHING": {
+      "eng": [
+        "Search for a session with certain parameters."
+      ],
+      "fra": [
+        "Chercher une session selon des paramètres."
+      ],
+      "ger": [
+        "Suche eine Sitzung mit best. Parametern."
+      ],
+      "ita": [
+        "Cerca una sessione con certi parametri."
+      ],
+      "jpn": [
+        "設定した条件に合うセッションを探します。"
+      ],
+      "spa": [
+        "Buscar sesión con ciertos parámetros."
+      ]
+    },
+    "MenuInfoMsg__SESSION_MENU_VOICE_CHAT": {
+      "eng": [
+        "Seek only players capable of voice chat."
+      ],
+      "fra": [
+        "Rechercher des joueurs ayant accès au chat vocal."
+      ],
+      "ger": [
+        "Nur nach Spielern mit Sprach-Chat suchen."
+      ],
+      "ita": [
+        "Cerca solo giocatori che supportano la chat vocale."
+      ],
+      "jpn": [
+        "ボイスチャットが可能なプレイヤーとだけ接続します。"
+      ],
+      "spa": [
+        "Buscar a jugadores con charla de voz."
+      ]
+    },
+    "MenuInfoMsg__SESSION_SELECT": {
+      "eng": [
+        "Who do you want to play with?"
+      ],
+      "fra": [
+        "Avec qui voulez-vous jouer ?"
+      ],
+      "ger": [
+        "Mit wem willst du spielen?"
+      ],
+      "ita": [
+        "Con chi vuoi giocare?"
+      ],
+      "jpn": [
+        "どのプレイヤーとプレイしますか？"
+      ],
+      "spa": [
+        "¿Con quién quieres jugar?"
+      ]
+    },
+    "MenuInfoMsg__SIZE_X": {
+      "eng": [
+        "Set the game screen's width."
+      ],
+      "fra": [
+        "Régler la largeur de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die Breite des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta la larghezza della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの横サイズを設定します。"
+      ],
+      "spa": [
+        "Configura el ancho de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SIZE_Y": {
+      "eng": [
+        "Set the game screen's height."
+      ],
+      "fra": [
+        "Régler la hauteur de l'écran de jeu."
+      ],
+      "ger": [
+        "Passe die Höhe des Spielbildschirms an."
+      ],
+      "ita": [
+        "Imposta l'altezza della schermata."
+      ],
+      "jpn": [
+        "ゲームスクリーンの縦サイズを設定します。"
+      ],
+      "spa": [
+        "Configura la altura de la pantalla."
+      ]
+    },
+    "MenuInfoMsg__SMOOTHING": {
+      "eng": [
+        "Turn graphics smoothing ON/OFF."
+      ],
+      "fra": [
+        "Activer/désactiver l'égalisation de l'image."
+      ],
+      "ger": [
+        "Stelle die Grafikglättung EIN/AUS."
+      ],
+      "ita": [
+        "Attiva/Disattiva la funzione di smoothing."
+      ],
+      "jpn": [
+        "スムージングによるなめらかな表示をおこなうかどうかを設定します。"
+      ],
+      "spa": [
+        "Activar/Desactivar suavizado de los gráficos."
+      ]
+    },
+    "MenuInfoMsg__SOUND": {
+      "eng": [
+        "Change the sound settings."
+      ],
+      "fra": [
+        "Modifier les paramètres sonores."
+      ],
+      "ger": [
+        "Toneinstellungen ändern."
+      ],
+      "ita": [
+        "Cambia le impostazioni audio."
+      ],
+      "jpn": [
+        "サウンド設定を変更します。"
+      ],
+      "spa": [
+        "Cambiar opciones de sonido."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_GAMELIST": {
+      "eng": [
+        "Brings up the Game List."
+      ],
+      "fra": [
+        "Affiche la liste des jeux."
+      ],
+      "ger": [
+        "Zeigt die Spieleliste."
+      ],
+      "ita": [
+        "Mostra la lista dei giochi."
+      ],
+      "jpn": [
+        "ゲームタイトルを切り替えます。"
+      ],
+      "spa": [
+        "Acceder a la lista de juegos."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_GAMELISTBTN": {
+      "eng": [
+        "Brings up the Game List."
+      ],
+      "fra": [
+        "Affiche la liste des jeux."
+      ],
+      "ger": [
+        "Zeigt die Spieleliste."
+      ],
+      "ita": [
+        "Mostra la lista dei giochi."
+      ],
+      "jpn": [
+        "ゲームタイトルを切り替えます。"
+      ],
+      "spa": [
+        "Acceder a la lista de juegos."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_LIST": {
+      "eng": [
+        "Select and play a track from the list."
+      ],
+      "fra": [
+        "Choisir une piste dans la liste et l'écouter."
+      ],
+      "ger": [
+        "Einen Titel aus der Liste wählen und abspielen."
+      ],
+      "ita": [
+        "Seleziona e riproduci una traccia dalla lista."
+      ],
+      "jpn": [
+        "リストから曲を選択して再生します。\n→でプレイリストに曲を追加します。"
+      ],
+      "spa": [
+        "Selecciona y reproduce un tema de la lista."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_MASK_ARR": {
+      "eng": [
+        "Select the kinds of music displayed on the song list.\nRemixed background music tracks are added if the button is lit."
+      ],
+      "fra": [
+        "Choisir les styles de musique affichés dans la liste de lecture.\nDes remixes de la musique de fond sont ajoutés si la touche est allumée."
+      ],
+      "ger": [
+        "Musik wählen, die in der Titelliste angezeigt wird.\nHintergrundmusik-Remixe werden hinzugefügt, wenn das Feld leuchtet."
+      ],
+      "ita": [
+        "Seleziona i tipi di brani presenti nella lista.\nLe tracce Musica di sottofondo remix verranno aggiunte se l'opzione è evidenziata."
+      ],
+      "jpn": [
+        "曲リストに表示する曲の種類を選択します。\n点灯時は曲リストにアレンジBGMが追加されます。"
+      ],
+      "spa": [
+        "Selecciona los tipos de música que se muestran en la lista.\nLos temas de la música de fondo remezclados se añaden si el botón se ilumina. "
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_MASK_BGM": {
+      "eng": [
+        "Select the kinds of music displayed on the track list.\nBackground music tracks are added if the button is lit."
+      ],
+      "fra": [
+        "Choisir le type de musique affichée dans la liste de lecture.\nLes pistes de musique de fond sont ajoutées si la touche est allumée."
+      ],
+      "ger": [
+        "Musik wählen, die in der Titelliste angezeigt wird.\nHintergrundmusiktitel werden hinzugefügt, wenn das Feld leuchtet."
+      ],
+      "ita": [
+        "Seleziona i tipi di brani presenti nella lista.\nLe tracce Musica di sottofondo verranno aggiunte se l'opzione è evidenziata."
+      ],
+      "jpn": [
+        "曲リストに表示する曲の種類を選択します。\n点灯時は曲リストにBGMが追加されます。"
+      ],
+      "spa": [
+        "Selecciona los tipos de música que se muestran en la lista.\nLos temas de la música de fondo se añaden si el botón se ilumina. "
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_MASK_SE": {
+      "eng": [
+        "Select the kinds of music displayed on the track list.\nSound effects are added if the button is lit."
+      ],
+      "fra": [
+        "Choisir les styles de musique affichés dans la liste de lecture.\nDes effets sonores sont ajoutés si la touche est allumée."
+      ],
+      "ger": [
+        "Musik wählen, die in der Titelliste angezeigt wird.\nSoundeffekte werden hinzugefügt, wenn das Feld leuchtet."
+      ],
+      "ita": [
+        "Seleziona il tipo di musica presente nella lista.\nLe tracce Effetti sonori verranno aggiunte se l'opzione è evidenziata."
+      ],
+      "jpn": [
+        "曲リストに表示する曲の種類を選択します。\n点灯時は曲リストに効果音が追加されます。"
+      ],
+      "spa": [
+        "Selecciona los tipos de música que se muestran en la lista.\nLos efectos de sonido se añaden si el botón se ilumina. "
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_MYLIST": {
+      "eng": [
+        "Select and play a track from the list."
+      ],
+      "fra": [
+        "Choisir une piste dans la liste et l'écouter."
+      ],
+      "ger": [
+        "Einen Titel aus der Liste wählen und abspielen."
+      ],
+      "ita": [
+        "Seleziona e riproduci una traccia dalla lista."
+      ],
+      "jpn": [
+        "リストから曲を選択して再生します。\n←でプレイリストから曲を削除します。"
+      ],
+      "spa": [
+        "Selecciona y reproduce un tema de la lista."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_MYLISTBTN": {
+      "eng": [
+        "Switch between the Sound List and the playlist.\nThe playlist is displayed when this icon is lit."
+      ],
+      "fra": [
+        "Changer listes de lecture.\nLa liste d'écoute est affichée si l'icône est allumée."
+      ],
+      "ger": [
+        "Musiktitellisten tauschen.\nDie Wiedergabeliste wird angezeigt, wenn das Feld leuchtet."
+      ],
+      "ita": [
+        "Passa dalla lista suoni alla playlist e viceversa.\nLa playlist verrà visualizzata se quest'icona è illuminata."
+      ],
+      "jpn": [
+        "曲リストを切り替えます。\nボタン点灯時はプレイリストを表示します。"
+      ],
+      "spa": [
+        "Cambiar listas de reproducción.\nLa lista de reproducción se muestra si el botón está iluminado."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_NEXT": {
+      "eng": [
+        "Play the next track."
+      ],
+      "fra": [
+        "Écouter la piste suivante."
+      ],
+      "ger": [
+        "Nächsten Titel abspielen."
+      ],
+      "ita": [
+        "Riproduci la traccia successiva."
+      ],
+      "jpn": [
+        "次の曲を演奏します。"
+      ],
+      "spa": [
+        "Reproducir tema siguiente."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_PLAY": {
+      "eng": [
+        "Play the selected track."
+      ],
+      "fra": [
+        "Écouter la piste sélectionnée."
+      ],
+      "ger": [
+        "Gewählten Titel abspielen."
+      ],
+      "ita": [
+        "Riproduci la traccia selezionata."
+      ],
+      "jpn": [
+        "カーソル位置の曲を演奏します。"
+      ],
+      "spa": [
+        "Reproducir tema seleccionado."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_PREV": {
+      "eng": [
+        "Play the previous track."
+      ],
+      "fra": [
+        "Écouter la piste précédente."
+      ],
+      "ger": [
+        "Vorherigen Titel abspielen."
+      ],
+      "ita": [
+        "Riproduci la traccia precedente."
+      ],
+      "jpn": [
+        "前の曲を演奏します。"
+      ],
+      "spa": [
+        "Reproducir tema anterior."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_RANDOM": {
+      "eng": [
+        "Randomize the playlist."
+      ],
+      "fra": [
+        "Lire la liste d'écoute aléatoirement."
+      ],
+      "ger": [
+        "Zufällige Wiedergabeliste."
+      ],
+      "ita": [
+        "Riproduci la playlist in sequenza casuale."
+      ],
+      "jpn": [
+        "リスト内の曲をシャッフルして再生します。"
+      ],
+      "spa": [
+        "Poner orden aleatorio en la lista de reproducción."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_SEQ": {
+      "eng": [
+        "Play the playlist in order."
+      ],
+      "fra": [
+        "Lire la liste d'écoute dans l'ordre."
+      ],
+      "ger": [
+        "Die Wiedergabeliste der Reihe nach abspielen."
+      ],
+      "ita": [
+        "Riproduci la playlist in ordine."
+      ],
+      "jpn": [
+        "リスト内の曲を連続で再生します。"
+      ],
+      "spa": [
+        "Reproducir lista en orden."
+      ]
+    },
+    "MenuInfoMsg__SOUNDMODE_STOP": {
+      "eng": [
+        "Stop playback of the current track.\n(Playback of some sound effects cannot be stopped.)"
+      ],
+      "fra": [
+        "Interrompre la lecture de la piste actuelle.\n(La lecture de certains effets sonores ne peut pas être interrompue.)"
+      ],
+      "ger": [
+        "Aktuellen Titel unterbrechen.\n(Bei einigen Soundeffekten ist dies nicht möglich.)"
+      ],
+      "ita": [
+        "Interrompi la riproduzione.\n(La riproduzione di alcuni effetti sonori non può essere interrotta)."
+      ],
+      "jpn": [
+        "再生中の曲を停止します。\n（効果音は停止できない場合があります）"
+      ],
+      "spa": [
+        "Detener reproducción del tema actual.(La reproducción de algunos \nefectos de sonido no puede detenerse)"
+      ]
+    },
+    "MenuInfoMsg__SOUND_PLAYER": {
+      "eng": [
+        "Launch the Jukebox."
+      ],
+      "fra": [
+        "Lancer le Juke-box."
+      ],
+      "ger": [
+        "Jukebox starten."
+      ],
+      "ita": [
+        "Lancia il Jukebox."
+      ],
+      "jpn": [
+        "ジュークボックスを起動します。"
+      ],
+      "spa": [
+        "Usar la caja de música."
+      ]
+    },
+    "MenuInfoMsg__STAFF_CREDIT": {
+      "eng": [
+        "View the staff credits."
+      ],
+      "fra": [
+        "Voir les crédits."
+      ],
+      "ger": [
+        "Liste der Mitwirkenden ansehen."
+      ],
+      "ita": [
+        "Visualizza la lista dei riconoscimenti."
+      ],
+      "jpn": [
+        "スタッフクレジットを表示します。"
+      ],
+      "spa": [
+        "Ver los créditos."
+      ]
+    },
+    "MenuInfoMsg__START_RECORD_REPLAY": {
+      "eng": [
+        "Start recording the replay."
+      ],
+      "fra": [
+        "Commencer l'enregistrement."
+      ],
+      "ger": [
+        "Aufzeichnung beginnen."
+      ],
+      "ita": [
+        "Inizia la registrazione del replay."
+      ],
+      "jpn": [
+        "リプレイ記録をスタートします。"
+      ],
+      "spa": [
+        "Empezar a grabar la repetición."
+      ]
+    },
+    "MenuInfoMsg__STATE_DELETE": {
+      "eng": [
+        "Delete save data."
+      ],
+      "fra": [
+        "Effacer les données de sauvegarde."
+      ],
+      "ger": [
+        "Speicherdaten löschen."
+      ],
+      "ita": [
+        "Elimina i dati di salvataggio."
+      ],
+      "jpn": [
+        "セーブデータの削除をおこないます。"
+      ],
+      "spa": [
+        "Borrar datos guardados."
+      ]
+    },
+    "MenuInfoMsg__STATE_LOAD": {
+      "eng": [
+        "Load a saved game."
+      ],
+      "fra": [
+        "Charger une partie sauvegardée."
+      ],
+      "ger": [
+        "Gespeichertes Spiel laden."
+      ],
+      "ita": [
+        "Carica i dati di salvataggio."
+      ],
+      "jpn": [
+        "セーブしてあるゲーム中断データをロードします。"
+      ],
+      "spa": [
+        "Cargar una partida guardada."
+      ]
+    },
+    "MenuInfoMsg__STATE_SAVE": {
+      "eng": [
+        "Save the current game."
+      ],
+      "fra": [
+        "Sauvegarder la partie en cours."
+      ],
+      "ger": [
+        "Aktuelles Spiel speichern."
+      ],
+      "ita": [
+        "Salva la partita attuale."
+      ],
+      "jpn": [
+        "現在のゲームをセーブします。"
+      ],
+      "spa": [
+        "Guardar la partida actual."
+      ]
+    },
+    "MenuInfoMsg__STOP_RECORD_REPLAY": {
+      "eng": [
+        "Stop recording the replay and save."
+      ],
+      "fra": [
+        "Arrêter l'enregistrement et sauvegarder."
+      ],
+      "ger": [
+        "Aufzeichnung abbrechen und speichern."
+      ],
+      "ita": [
+        "Interrompi la registrazione del replay e salva."
+      ],
+      "jpn": [
+        "リプレイの記録をストップし　セーブします。"
+      ],
+      "spa": [
+        "Dejar de grabar la repetición y guardar."
+      ]
+    },
+    "MenuInfoMsg__SYSTEM_DATA_LOAD": {
+      "eng": [
+        "Load saved system settings."
+      ],
+      "fra": [
+        "Charger les paramètres du système sauvegardés."
+      ],
+      "ger": [
+        "Gespeicherte Systemeinstellungen laden."
+      ],
+      "ita": [
+        "Carica le impostazioni salvate."
+      ],
+      "jpn": [
+        "セーブしたシステム設定をロードします。"
+      ],
+      "spa": [
+        "Cargar la configuración guardada."
+      ]
+    },
+    "MenuInfoMsg__SYSTEM_DATA_SAVE": {
+      "eng": [
+        "Save the current system settings."
+      ],
+      "fra": [
+        "Sauvegarder les paramètres actuels du système."
+      ],
+      "ger": [
+        "Aktuelle Systemeinstellungen speichern."
+      ],
+      "ita": [
+        "Salva le impostazioni attuali."
+      ],
+      "jpn": [
+        "現在のシステム設定をセーブします。"
+      ],
+      "spa": [
+        "Guardar configuración actual."
+      ]
+    },
+    "MenuInfoMsg__TIME_ATTACK": {
+      "eng": [
+        "Start a trial. \nRanking and replay data will be automatically uploaded."
+      ],
+      "fra": [
+        "Commencer une épreuve.\n Le classement et les données de répétition seront automatiquement\n envoyés."
+      ],
+      "ger": [
+        "Herausforderung starten.\nPlatzierung und Wiederholungsdaten werden automatisch hochgeladen."
+      ],
+      "ita": [
+        "Inizia una prova. \nLe Classifiche e i dati Replay verranno caricati automaticamente."
+      ],
+      "jpn": [
+        "トライアルプレイをはじめます。\nランクインした記録とリプレイはランキングサーバーに自動登録されます。"
+      ],
+      "spa": [
+        "Empieza un desafío. \nLos récords y los datos de repetición se cargarán automáticamente."
+      ]
+    },
+    "MenuInfoMsg__TRIAL_OTAMESHI": {
+      "eng": [
+        "Start a trial. \n#{color,FF9933FF}Records cannot be uploaded in the trial version.#{color,clear}"
+      ],
+      "fra": [
+        "Commencer une épreuve.　\n#{color,FF9933FF}Les records ne peuvent être mis en ligne dans la version d'essai.#{color,clear}"
+      ],
+      "ger": [
+        "Herausforderung starten.\n#{color,FF9933FF}Es können keine Rekorde in der Demo-Version hochgeladen werden.#{color,clear}"
+      ],
+      "ita": [
+        "Inizia una prova. \n#{color,FF9933FF}I record non possono essere caricarti nella versione di prova.#{color,clear}"
+      ],
+      "jpn": [
+        "トライアルプレイをはじめます。\n#{color,FF9933FF}お試し版での記録は、ランキングに登録できません。#{color,clear}"
+      ],
+      "spa": [
+        "Empieza un desafío. \n#{color,FF9933FF}En la versión de prueba los Récords no pueden ser enviados.#{color,clear}"
+      ]
+    },
+    "MenuInfoMsg__UPLOAD_IMAGE_360": {
+      "eng": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ],
+      "fra": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ],
+      "ger": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ],
+      "ita": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ],
+      "jpn": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ],
+      "spa": [
+        "現在のゲーム画面を撮影してfacebookにアップロードします。"
+      ]
+    },
+    "MenuInfoMsg__WALLPAPER": {
+      "eng": [
+        "Set the wallpaper to be displayed behind the game screen."
+      ],
+      "fra": [
+        "Choisir l'arrière-plan de l'écran de jeu."
+      ],
+      "ger": [
+        "Stelle das Hintergrundbild ein, das hinter dem Spiel erscheint."
+      ],
+      "ita": [
+        "Imposta lo sfondo che appare in sottofondo alla schermata di gioco."
+      ],
+      "jpn": [
+        "ゲームスクリーンのバックに表示する壁紙を設定します。"
+      ],
+      "spa": [
+        "El fondo de pantalla se mostrará tras la pantalla de juego."
+      ]
+    },
+    "MenuInfoMsg__WALLPAPER_AUTO_CHANGE": {
+      "eng": [
+        "Set the wallpaper to change at set intervals."
+      ],
+      "fra": [
+        "Choisir de modifier l'arrière-plan à intervalles réguliers."
+      ],
+      "ger": [
+        "Stelle den automatischen Wechsel der Hintergrundbilder ein."
+      ],
+      "ita": [
+        "Imposta il cambio automatico dello sfondo ad intervalli prestabiliti."
+      ],
+      "jpn": [
+        "壁紙を一定時間で変更するかどうかを設定します。"
+      ],
+      "spa": [
+        "El fondo de pantalla cambiará a intervalos de tiempo."
+      ]
+    },
+    "MenuInfoMsg__hoge1": {
+      "eng": [
+        "Resume gameplay while viewing a replay, or retry the game from a set spot without limit."
+      ],
+      "fra": [
+        "Reprendre le jeu en visionnant une répétition ou recommencer la partie à partir d'un point précis sans limite."
+      ],
+      "ger": [
+        "Setze das Spiel fort, während du eine Wiederholung ansiehst, oder versuche das Spiel ab einem bestimmten Punkt ohne Einschränkung erneut."
+      ],
+      "ita": [
+        "Riprendi a giocare mentre guardi un replay o ricomincia a giocare da un punto di salvataggio senza limite."
+      ],
+      "jpn": [
+        "リプレイの途中から続きをプレイしたり　同じところから何度もやり直したりできます。"
+      ],
+      "spa": [
+        "Reanudar juego mientras ves una repetición o vuelve a intentar el juego desde un punto determinado sin límite."
+      ]
+    },
+    "MenuInfoMsg__hoge2": {
+      "eng": [
+        "Set the game save data to load upon launch and resume play."
+      ],
+      "fra": [
+        "Charger les données de sauvegarde au démarrage et reprendre la partie."
+      ],
+      "ger": [
+        "Stelle ein, ob die Speicherdaten beim Start geladen und das Spiel fortgesetzt wird."
+      ],
+      "ita": [
+        "Imposta il caricamento automatico dei dati di salvataggio dopo l'avvio e riprendi a giocare."
+      ],
+      "jpn": [
+        "ゲーム開始時に、ゲームのセーブデータをロードして再開します。"
+      ],
+      "spa": [
+        "Configurar los datos guardados para que se carguen tras iniciar el juego y reanudar la partida."
+      ]
+    },
+    "MenuInfoMsg__hoge3": {
+      "eng": [
+        "Change the game speed."
+      ],
+      "fra": [
+        "Changer la vitesse de jeu."
+      ],
+      "ger": [
+        "Spielgeschwindigkeit ändern."
+      ],
+      "ita": [
+        "Cambia la velocità del gioco."
+      ],
+      "jpn": [
+        "ゲームスピードを変更します。"
+      ],
+      "spa": [
+        "Cambiar velocidad del juego."
+      ]
+    },
+    "MenuInfoMsg__hoge4": {
+      "eng": [
+        "Slow down the game speed."
+      ],
+      "fra": [
+        "Ralentir la vitesse de jeu."
+      ],
+      "ger": [
+        "Spielgeschwindigkeit senken."
+      ],
+      "ita": [
+        "Rallenta la velocità del gioco."
+      ],
+      "jpn": [
+        "ゲームスピードを遅くします。"
+      ],
+      "spa": [
+        "Ralentizar velocidad del juego."
+      ]
+    },
+    "MenuInfoMsg__hoge5": {
+      "eng": [
+        "Return the game speed to default."
+      ],
+      "fra": [
+        "Rétablir la vitesse de jeu par défaut."
+      ],
+      "ger": [
+        "Spielgeschwindigkeit zurücksetzen."
+      ],
+      "ita": [
+        "Ripristina la velocità del gioco ai valori predefiniti."
+      ],
+      "jpn": [
+        "ゲームスピードを元に戻します。"
+      ],
+      "spa": [
+        "Restaurar velocidad predeterminada del juego."
+      ]
+    },
+    "MenuInfoMsg__hoge6": {
+      "eng": [
+        "Return the game to the state ten seconds earlier."
+      ],
+      "fra": [
+        "Revenir à la partie dix secondes plus tôt."
+      ],
+      "ger": [
+        "Spielstatus um 10 Sekunden zurücksetzen."
+      ],
+      "ita": [
+        "Torna al punto del gioco che si è svolto 10 secondi fa."
+      ],
+      "jpn": [
+        "10秒前のゲーム状態に戻します。"
+      ],
+      "spa": [
+        "Retomar el juego en el punto en que estaba hace 10 segundos."
+      ]
+    },
+    "MenuInfoMsg__hoge7": {
+      "eng": [
+        "Resume recording the replay from the current point."
+      ],
+      "fra": [
+        "Recommencer l'enregistrement vidéo à partir du point de sauvegarde."
+      ],
+      "ger": [
+        "Aufzeichnung ab dem aktuellen Punkt fortsetzen."
+      ],
+      "ita": [
+        "Riprendi a registrare il replay dal punto attuale."
+      ],
+      "jpn": [
+        "現在のゲーム状態からリプレイを再記録します。"
+      ],
+      "spa": [
+        "Reanudar grabación de la repetición desde el punto actual."
+      ]
+    }
+  }
+}

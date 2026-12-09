@@ -1,0 +1,18 @@
+{
+  "param": {
+    "PlaySide": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__PLAY_SIDE",
+      "subitem": {
+        "exclusive": false,
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__SESSION_SETTING_PLAYSIDE"
+    },
+    "layout": [
+      "PlaySide"
+    ],
+    "play_type": "coop"
+  }
+}

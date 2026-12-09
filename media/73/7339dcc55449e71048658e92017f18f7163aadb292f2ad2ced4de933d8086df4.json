@@ -1,0 +1,135 @@
+{
+  "root": {
+    "_00_header": [
+      8,
+      "struct_header"
+    ],
+    "_01_added_value": [
+      8,
+      "struct_added_value"
+    ],
+    "_01_setting_game": [
+      8,
+      "struct_setting_game"
+    ],
+    "_02_boundary": [
+      10,
+      240
+    ],
+    "_02_data": [
+      10,
+      262144
+    ],
+    "_04_medalsystem_1gamework": [
+      10,
+      256
+    ],
+    "_99_boundary": [
+      10,
+      3584
+    ]
+  },
+  "struct_added_value": {
+    "_00_title_id": [
+      6,
+      15
+    ],
+    "_01_tick_HI": [
+      4
+    ],
+    "_02_tick_LW": [
+      4
+    ],
+    "_03_ss_width": [
+      3
+    ],
+    "_04_ss_height": [
+      3
+    ],
+    "_05_sram_flag": [
+      4
+    ],
+    "_06_region": [
+      6,
+      15
+    ],
+    "_07_bitflag": [
+      4
+    ],
+    "_08_boot_timer": [
+      4
+    ],
+    "_20_clock": [
+      4
+    ],
+    "_30_round": [
+      4
+    ],
+    "_40_type": [
+      4
+    ],
+    "_50_score": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      24
+    ]
+  },
+  "struct_header": {
+    "_00_version": [
+      4
+    ],
+    "_01_data_version": [
+      4
+    ],
+    "_02_data_size": [
+      4
+    ],
+    "_03_ss_size": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      32
+    ]
+  },
+  "struct_setting_game": {
+    "_00_settings": [
+      10,
+      64
+    ],
+    "_90_boundary": [
+      10,
+      24
+    ],
+    "_92_custom_base_setting": [
+      4
+    ],
+    "_95_custom_settings": [
+      10,
+      32
+    ],
+    "_99_preset_type": [
+      4
+    ]
+  },
+  "struct_setting_game_setting": {
+    "_00_secret_character": [
+      4
+    ],
+    "_01_quick_restart": [
+      4
+    ],
+    "_02_free_play": [
+      4
+    ],
+    "_03_neon": [
+      4
+    ],
+    "_90_boundary": [
+      10,
+      48
+    ]
+  }
+}

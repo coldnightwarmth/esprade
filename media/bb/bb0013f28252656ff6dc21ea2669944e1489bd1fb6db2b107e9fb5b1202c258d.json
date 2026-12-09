@@ -1,0 +1,49 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "Replaydata_Delete": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "delete",
+      "motion_layer": "delete",
+      "msgKey": "MenuInfoMsg__REPLAYDATA_DELETE",
+      "text": "MenuItemText__REPLAY_DELETE"
+    },
+    "Replaydata_Start": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "play",
+      "motion_layer": "play",
+      "msgKey": "MenuInfoMsg__REPLAYDATA_START",
+      "text": "MenuItemText__REPLAY_PLAY"
+    },
+    "layout": [
+      "Replaydata_Start",
+      "Replaydata_Delete",
+      "Exit"
+    ],
+    "motion_chara": "menu_replay"
+  },
+  "param_confirm_play_complete": {
+    "OnceAgain": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_ONCE_AGAIN"
+    },
+    "ReturnToMenu": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_RETURN_TO_REPLAY_MENU"
+    },
+    "StateSave": {
+      "noticeKey": "NoticeMsg__REPLAY_PLAY_END_SL_SAVE_STATEDATA"
+    },
+    "guideKey": "GuideBody__SELECT_DECIDE",
+    "layout": [
+      "OnceAgain",
+      "StateSave",
+      "ReturnToMenu"
+    ],
+    "noticeKey": "NoticeMsg__REPLAY_PLAY_COMPLETE"
+  }
+}
