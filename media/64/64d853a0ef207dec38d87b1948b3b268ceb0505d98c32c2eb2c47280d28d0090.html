@@ -1,0 +1,619 @@
+<!doctype html><meta charset="utf-8"><title>title_mode_challenge_menu.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>title_mode_challenge_menu.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // ゲーム設定</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> </span>
+<span id="L6"><a href="#L6">6</a> function mode_challenge_menu()</span>
+<span id="L7"><a href="#L7">7</a> {</span>
+<span id="L8"><a href="#L8">8</a>   local menu = ModeChallengeMenu();</span>
+<span id="L9"><a href="#L9">9</a>   return menu.exec();</span>
+<span id="L10"><a href="#L10">10</a> }</span>
+<span id="L11"><a href="#L11">11</a> </span>
+<span id="L12"><a href="#L12">12</a> // --</span>
+<span id="L13"><a href="#L13">13</a> </span>
+<span id="L14"><a href="#L14">14</a> class ModeChallengeMenu {</span>
+<span id="L15"><a href="#L15">15</a>   m_repeat_setter = null;</span>
+<span id="L16"><a href="#L16">16</a>   m_control = null;</span>
+<span id="L17"><a href="#L17">17</a>   m_layerBase        = null;</span>
+<span id="L18"><a href="#L18">18</a>   m_motion_menu      = null;</span>
+<span id="L19"><a href="#L19">19</a>   m_motion_difficult = null;</span>
+<span id="L20"><a href="#L20">20</a>   m_motion_garra = null;</span>
+<span id="L21"><a href="#L21">21</a> </span>
+<span id="L22"><a href="#L22">22</a>   m_loop_result = null;</span>
+<span id="L23"><a href="#L23">23</a>   m_loop_exit = null;</span>
+<span id="L24"><a href="#L24">24</a> </span>
+<span id="L25"><a href="#L25">25</a>   m_x = null;</span>
+<span id="L26"><a href="#L26">26</a>   m_y = null;</span>
+<span id="L27"><a href="#L27">27</a> </span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a>   m_fighter = null;</span>
+<span id="L30"><a href="#L30">30</a>   m_side = null;</span>
+<span id="L31"><a href="#L31">31</a>   m_route = null;</span>
+<span id="L32"><a href="#L32">32</a> </span>
+<span id="L33"><a href="#L33">33</a>   m_played = null;</span>
+<span id="L34"><a href="#L34">34</a> </span>
+<span id="L35"><a href="#L35">35</a>   m_difficulty = null;</span>
+<span id="L36"><a href="#L36">36</a>   m_trainingType = null;</span>
+<span id="L37"><a href="#L37">37</a> </span>
+<span id="L38"><a href="#L38">38</a>   c_move_anime_frame = 10;</span>
+<span id="L39"><a href="#L39">39</a>   c_move_wait_count = 5;</span>
+<span id="L40"><a href="#L40">40</a>   m_count = null;</span>
+<span id="L41"><a href="#L41">41</a> </span>
+<span id="L42"><a href="#L42">42</a>   c_count_digit_num = 3;</span>
+<span id="L43"><a href="#L43">43</a> </span>
+<span id="L44"><a href="#L44">44</a>   c_rate_digit_num = 5;</span>
+<span id="L45"><a href="#L45">45</a>   c_road_digit_num = 3;</span>
+<span id="L46"><a href="#L46">46</a> </span>
+<span id="L47"><a href="#L47">47</a>   c_height = 8;</span>
+<span id="L48"><a href="#L48">48</a>   c_width_table  = [3,2,5,5,5,5,6,3];</span>
+<span id="L49"><a href="#L49">49</a>   c_cursor_table = [0,1,2,3,4,5,6,7];</span>
+<span id="L50"><a href="#L50">50</a> </span>
+<span id="L51"><a href="#L51">51</a>   c_garra_phase_max = 5;</span>
+<span id="L52"><a href="#L52">52</a>   c_garra_phase_all = 14;</span>
+<span id="L53"><a href="#L53">53</a> </span>
+<span id="L54"><a href="#L54">54</a>   c_table_challenge = [</span>
+<span id="L55"><a href="#L55">55</a>   [</span>
+<span id="L56"><a href="#L56">56</a>     [ 0, 1, 2, 3,35],</span>
+<span id="L57"><a href="#L57">57</a>     [ 4, 5, 6, 7,36],</span>
+<span id="L58"><a href="#L58">58</a>     [12,13,14,15,38],</span>
+<span id="L59"><a href="#L59">59</a>     [20,21,22,23,40],</span>
+<span id="L60"><a href="#L60">60</a>     [24,25,26,27,28,29],</span>
+<span id="L61"><a href="#L61">61</a>     [30,41,42]</span>
+<span id="L62"><a href="#L62">62</a>   ],[</span>
+<span id="L63"><a href="#L63">63</a>     [ 0, 1, 2, 3,35],</span>
+<span id="L64"><a href="#L64">64</a>     [ 8, 9,10,11,37],</span>
+<span id="L65"><a href="#L65">65</a>     [16,17,18,19,39],</span>
+<span id="L66"><a href="#L66">66</a>     [20,21,22,23,40],</span>
+<span id="L67"><a href="#L67">67</a>     [24,25,26,27,28,29],</span>
+<span id="L68"><a href="#L68">68</a>     [30,41,43]</span>
+<span id="L69"><a href="#L69">69</a>   ] ];</span>
+<span id="L70"><a href="#L70">70</a> </span>
+<span id="L71"><a href="#L71">71</a>   c_table_cursor = [</span>
+<span id="L72"><a href="#L72">72</a>     [[  0,  0,0],[114,  0,0],[228,  0,0],[342,  0,0],[512,  0,1]],</span>
+<span id="L73"><a href="#L73">73</a>     [[  0,116,0],[114,116,0],[228,116,0],[342,116,0],[512,116,1]],</span>
+<span id="L74"><a href="#L74">74</a>     [[  0,234,0],[114,234,0],[228,234,0],[342,234,0],[512,234,1]],</span>
+<span id="L75"><a href="#L75">75</a>     [[  0,350,0],[114,350,0],[228,350,0],[342,350,0],[512,350,1]],</span>
+<span id="L76"><a href="#L76">76</a>     [[  0,468,0],[114,468,0],[228,468,0],[342,468,0],[456,468,0],[570,468,0]],</span>
+<span id="L77"><a href="#L77">77</a>     [[ 56,564,1],[284,564,1],[512,564,1]]</span>
+<span id="L78"><a href="#L78">78</a>   ];</span>
+<span id="L79"><a href="#L79">79</a> </span>
+<span id="L80"><a href="#L80">80</a>   c_table_icon = [</span>
+<span id="L81"><a href="#L81">81</a>     [ [&quot;stage1area1&quot;, 0,0,[ 0, 0, 4, 4, 8, 8]],[&quot;stage1midboss&quot;, 1,1,[1,1,5,5, 9, 9]],</span>
+<span id="L82"><a href="#L82">82</a>       [&quot;stage1area2&quot;, 2,2,[ 2, 2, 6, 6,10,10]],[&quot;stage1boss&quot;   , 3,3,[3,3,7,7,11,11]],[&quot;stage1all&quot;,101,0,[ 1, 1, 2, 2, 3, 3]]],</span>
+<span id="L83"><a href="#L83">83</a> </span>
+<span id="L84"><a href="#L84">84</a>     [ [&quot;stage2area1&quot;, 4,0,[ 4, 8, 8, 0, 0, 4]],[&quot;stage2midboss&quot;, 5,1,[ 5, 9, 9, 1, 1, 5]],</span>
+<span id="L85"><a href="#L85">85</a>       [&quot;stage2area2&quot;, 6,2,[ 6,10,10, 2, 2, 6]],[&quot;stage2boss&quot;   , 7,3,[ 7,11,11, 3, 3, 7]],[&quot;stage2all&quot;,102,0,[ 5, 6,6,4,4,5]]],</span>
+<span id="L86"><a href="#L86">86</a> </span>
+<span id="L87"><a href="#L87">87</a>     [ [&quot;stage3area1&quot;, 8,0,[ 8, 4, 0, 8, 4, 0]],[&quot;stage3midboss&quot;, 9,1,[ 9, 5, 1, 9, 5, 1]],</span>
+<span id="L88"><a href="#L88">88</a>       [&quot;stage3area2&quot;,10,2,[10, 6, 2,10, 6, 2]],[&quot;stage3boss&quot;   ,11,3,[11, 7, 3,11, 7, 3]],[&quot;stage3all&quot;,103,0,[9,8,7,9,8,7]]],</span>
+<span id="L89"><a href="#L89">89</a> </span>
+<span id="L90"><a href="#L90">90</a>     [ [&quot;stage4area1&quot;,12,0,[12,12,12,12,12,12]],[&quot;stage4midboss&quot;,13,1,[13,13,13,13,13,13]],</span>
+<span id="L91"><a href="#L91">91</a>       [&quot;stage4area2&quot;,14,2,[14,14,14,14,14,14]],[&quot;stage4boss&quot;   ,15,3,[15,15,15,15,15,15]],[&quot;stage4all&quot;,104,0,[10,10,10,10,10,10]]],</span>
+<span id="L92"><a href="#L92">92</a> </span>
+<span id="L93"><a href="#L93">93</a>     [ [&quot;stage5aarea1&quot;,16,0,[16,16,16,16,16,16]],[&quot;stage5aarea2&quot;  ,17,2,[17,17,17,17,17,17]],</span>
+<span id="L94"><a href="#L94">94</a>       [&quot;stage5aarea3&quot;,18,4,[18,18,18,18,18,18]],[&quot;stage5amidboss&quot;,19,1,[19,19,19,19,19,19]],</span>
+<span id="L95"><a href="#L95">95</a>       [&quot;stage5barea1&quot;,20,5,[20,20,20,20,20,20]],[&quot;stage5bboss&quot;   ,21,3,[21,21,21,21,21,21]]],</span>
+<span id="L96"><a href="#L96">96</a> </span>
+<span id="L97"><a href="#L97">97</a>     [   [&quot;garra&quot;,106,0,[12,12,12,12,12,12]], [&quot;stage5all&quot; ,105,0,[11,11,11,11,11,11]],[&quot;allstage&quot;,100,0,[0,0,0,0,0,0]] ]</span>
+<span id="L98"><a href="#L98">98</a>   ];</span>
+<span id="L99"><a href="#L99">99</a> </span>
+<span id="L100"><a href="#L100">100</a>   c_table_stage = [</span>
+<span id="L101"><a href="#L101">101</a>     [[0,1,2,3,4],[0,2,1,3,4]],</span>
+<span id="L102"><a href="#L102">102</a>     [[1,2,0,3,4],[1,0,2,3,4]],</span>
+<span id="L103"><a href="#L103">103</a>     [[2,0,1,3,4],[2,1,0,3,4]]</span>
+<span id="L104"><a href="#L104">104</a>   ];</span>
+<span id="L105"><a href="#L105">105</a> </span>
+<span id="L106"><a href="#L106">106</a>   c_table_scene_no = [</span>
+<span id="L107"><a href="#L107">107</a>     [ 0, 4, 8],[ 1, 5, 9],[ 2, 6,10],[ 3, 7,11],</span>
+<span id="L108"><a href="#L108">108</a>     [ 4, 8, 0],[ 5, 9, 1],[ 6,10, 2],[ 7,11, 3],</span>
+<span id="L109"><a href="#L109">109</a>     [ 8, 0, 4],[ 9, 1, 5],[10, 2, 6],[11, 3, 7],</span>
+<span id="L110"><a href="#L110">110</a>     [ 8, 0, 4],[ 9, 1, 5],[10, 2, 6],[11, 3, 7],</span>
+<span id="L111"><a href="#L111">111</a>     [ 4, 8, 0],[ 5, 9, 1],[ 6,10, 2],[ 7,11, 3],</span>
+<span id="L112"><a href="#L112">112</a>     [12,12,12],[13,13,13],[14,14,14],[15,15,15],</span>
+<span id="L113"><a href="#L113">113</a>     [16,16,16],[17,17,17],[18,18,18],[19,19,19],[20,20,20],[21,21,21],</span>
+<span id="L114"><a href="#L114">114</a>     [22,22,22],[22,22,22],[22,22,22],[22,22,22],[22,22,22],</span>
+<span id="L115"><a href="#L115">115</a>     [23,24,25],[24,25,23],[25,23,24],[25,23,24],[24,25,23],</span>
+<span id="L116"><a href="#L116">116</a>     [26,26,26],[27,27,27],[28,28,28],[28,28,28]</span>
+<span id="L117"><a href="#L117">117</a>   ];</span>
+<span id="L118"><a href="#L118">118</a> </span>
+<span id="L119"><a href="#L119">119</a>   c_table_stage_no = [0,1,2,3, 4,5,6,7, 4,5,6,7, 8,9,10,11, 8,9,10,11, 12,13,14,15, 16,17,18,19,20,21,</span>
+<span id="L120"><a href="#L120">120</a>     22,22,22,22,22, 23,24,24,25,25, 26,27,28,28];</span>
+<span id="L121"><a href="#L121">121</a> </span>
+<span id="L122"><a href="#L122">122</a>   constructor() {</span>
+<span id="L123"><a href="#L123">123</a> //参照が残らないように弱参照にします</span>
+<span id="L124"><a href="#L124">124</a>     m_control = ::g_emu_task.getStandaloneControl().weakref();</span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a>     // モーション関連の初期化</span>
+<span id="L127"><a href="#L127">127</a>     local _motionRsc = Resource();</span>
+<span id="L128"><a href="#L128">128</a>     local _motionPath = conv_path(&quot;motion/title_ui_direct_esp_ac.psb&quot;);</span>
+<span id="L129"><a href="#L129">129</a>     _motionRsc.load(_motionPath);</span>
+<span id="L130"><a href="#L130">130</a>     while (_motionRsc.loading) wait(0);</span>
+<span id="L131"><a href="#L131">131</a> </span>
+<span id="L132"><a href="#L132">132</a>     //メニューのレイヤーフォルダーから、スケールドレイヤーで作成します</span>
+<span id="L133"><a href="#L133">133</a>     m_layerBase = ScaledLayer(util_get_menu_layerFolder());</span>
+<span id="L134"><a href="#L134">134</a> </span>
+<span id="L135"><a href="#L135">135</a>     m_layerBase.registerMotionResource(_motionRsc.find(_motionPath));</span>
+<span id="L136"><a href="#L136">136</a>     m_layerBase.registerMotionResource(::g_common_ui_rsc);</span>
+<span id="L137"><a href="#L137">137</a>     m_layerBase.priority = 0;</span>
+<span id="L138"><a href="#L138">138</a>     m_layerBase.smoothing = true;</span>
+<span id="L139"><a href="#L139">139</a> </span>
+<span id="L140"><a href="#L140">140</a>     m_motion_menu = Motion(m_layerBase);</span>
+<span id="L141"><a href="#L141">141</a>     m_motion_menu.chara = &quot;ac_challenge_menu&quot;;</span>
+<span id="L142"><a href="#L142">142</a>     m_motion_menu.motion = &quot;stand&quot;;</span>
+<span id="L143"><a href="#L143">143</a>     m_motion_menu.visible = true;</span>
+<span id="L144"><a href="#L144">144</a>     m_motion_menu.progress(1);</span>
+<span id="L145"><a href="#L145">145</a> </span>
+<span id="L146"><a href="#L146">146</a>     m_motion_difficult = Motion(m_layerBase);</span>
+<span id="L147"><a href="#L147">147</a>     m_motion_difficult.chara = &quot;ac_challenge_difficult&quot;;</span>
+<span id="L148"><a href="#L148">148</a>     m_motion_difficult.motion = &quot;stand&quot;;</span>
+<span id="L149"><a href="#L149">149</a>     m_motion_difficult.visible = false;</span>
+<span id="L150"><a href="#L150">150</a>     m_motion_difficult.progress(1);</span>
+<span id="L151"><a href="#L151">151</a> </span>
+<span id="L152"><a href="#L152">152</a>     m_motion_garra = Motion(m_layerBase);</span>
+<span id="L153"><a href="#L153">153</a>     m_motion_garra.chara = &quot;ac_challenge_garra&quot;;</span>
+<span id="L154"><a href="#L154">154</a>     m_motion_garra.motion = &quot;stand&quot;;</span>
+<span id="L155"><a href="#L155">155</a>     m_motion_garra.visible = false;</span>
+<span id="L156"><a href="#L156">156</a>     m_motion_garra.progress(1);</span>
+<span id="L157"><a href="#L157">157</a> </span>
+<span id="L158"><a href="#L158">158</a>     m_route = ::getItemKey(&quot;mode_challenge_menu_route&quot;,0);</span>
+<span id="L159"><a href="#L159">159</a>     m_fighter = ::getItemKey(&quot;mode_challenge_menu_fighter&quot;,0);</span>
+<span id="L160"><a href="#L160">160</a>     m_x = ::getItemKey(&quot;mode_challenge_menu_x&quot;,0);</span>
+<span id="L161"><a href="#L161">161</a>     m_y = ::getItemKey(&quot;mode_challenge_menu_y&quot;,0);</span>
+<span id="L162"><a href="#L162">162</a>     m_difficulty = SDS_DIFFICULTY_10;//難易度なし</span>
+<span id="L163"><a href="#L163">163</a>     m_trainingType = ::getItemKey(&quot;mode_challenge_menum_trainingType&quot;,0);</span>
+<span id="L164"><a href="#L164">164</a>     m_count = 0;</span>
+<span id="L165"><a href="#L165">165</a> </span>
+<span id="L166"><a href="#L166">166</a>     m_side = ::getItemKey(&quot;mode_challenge_menu_side&quot;,0);</span>
+<span id="L167"><a href="#L167">167</a> </span>
+<span id="L168"><a href="#L168">168</a>     m_played = false;</span>
+<span id="L169"><a href="#L169">169</a> </span>
+<span id="L170"><a href="#L170">170</a>     _update_icon();</span>
+<span id="L171"><a href="#L171">171</a>     _update_cursor();</span>
+<span id="L172"><a href="#L172">172</a> </span>
+<span id="L173"><a href="#L173">173</a>     m_repeat_setter = ::g_input.createKeyRepeatSetter((KEY.UP | KEY.DOWN | KEY.LEFT | KEY.RIGHT), FRAME_KEY_REPEAT_FIRST, FRAME_KEY_REPEAT_NEXT);</span>
+<span id="L174"><a href="#L174">174</a> </span>
+<span id="L175"><a href="#L175">175</a> //PS4はSDK6以降、決定ボタン変更対応必須</span>
+<span id="L176"><a href="#L176">176</a>     if (System.getSpec() == &quot;ps4&quot;) {</span>
+<span id="L177"><a href="#L177">177</a>       local _title_prof = ::get_current_title_prof();</span>
+<span id="L178"><a href="#L178">178</a>       if ( &quot;ps4_decide_button_assign&quot; in _title_prof &amp;&amp; _title_prof.ps4_decide_button_assign ) {</span>
+<span id="L179"><a href="#L179">179</a>         m_motion_menu.setVariable(&quot;button_type&quot;, ::SystemEtc.IsCircleButtonAssignedDecide() ? 0 : 1);</span>
+<span id="L180"><a href="#L180">180</a>         m_motion_difficult.setVariable(&quot;button_type&quot;, ::SystemEtc.IsCircleButtonAssignedDecide() ? 0 : 1);</span>
+<span id="L181"><a href="#L181">181</a>         m_motion_garra.setVariable(&quot;button_type&quot;, ::SystemEtc.IsCircleButtonAssignedDecide() ? 0 : 1);</span>
+<span id="L182"><a href="#L182">182</a>       }</span>
+<span id="L183"><a href="#L183">183</a>     }</span>
+<span id="L184"><a href="#L184">184</a>   }</span>
+<span id="L185"><a href="#L185">185</a> </span>
+<span id="L186"><a href="#L186">186</a>   function system_wait() {</span>
+<span id="L187"><a href="#L187">187</a>     ::util_update_button_motion( m_motion_menu, 2);</span>
+<span id="L188"><a href="#L188">188</a>     ::util_update_button_motion( m_motion_difficult, 2);</span>
+<span id="L189"><a href="#L189">189</a>     ::util_update_button_motion( m_motion_garra, 2);</span>
+<span id="L190"><a href="#L190">190</a>     wait();</span>
+<span id="L191"><a href="#L191">191</a>   }</span>
+<span id="L192"><a href="#L192">192</a> </span>
+<span id="L193"><a href="#L193">193</a>   function exec() {</span>
+<span id="L194"><a href="#L194">194</a> //ダイレクトメニューから呼ばれるとき作られたワイプを閉じます、他では影響なし</span>
+<span id="L195"><a href="#L195">195</a>     ::g_title_wipe.close();</span>
+<span id="L196"><a href="#L196">196</a> </span>
+<span id="L197"><a href="#L197">197</a>     m_motion_menu.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L198"><a href="#L198">198</a>     m_motion_difficult.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L199"><a href="#L199">199</a>     m_motion_garra.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L200"><a href="#L200">200</a> </span>
+<span id="L201"><a href="#L201">201</a>     m_loop_result = 0;</span>
+<span id="L202"><a href="#L202">202</a>     m_loop_exit = false;</span>
+<span id="L203"><a href="#L203">203</a>     _update_cursor();</span>
+<span id="L204"><a href="#L204">204</a> </span>
+<span id="L205"><a href="#L205">205</a>     while (m_loop_exit == false) {</span>
+<span id="L206"><a href="#L206">206</a>       system_wait();</span>
+<span id="L207"><a href="#L207">207</a>       if (m_count &gt; 0) m_count--;</span>
+<span id="L208"><a href="#L208">208</a> </span>
+<span id="L209"><a href="#L209">209</a>       if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.UP)) {</span>
+<span id="L210"><a href="#L210">210</a>         if (m_y &gt; 0) {</span>
+<span id="L211"><a href="#L211">211</a>           m_y--;</span>
+<span id="L212"><a href="#L212">212</a>           if (m_y == 0) {//機体へ</span>
+<span id="L213"><a href="#L213">213</a>             m_x = m_fighter;</span>
+<span id="L214"><a href="#L214">214</a>           } else if (m_y == 1) {//ルートへ</span>
+<span id="L215"><a href="#L215">215</a>             m_x = m_route;</span>
+<span id="L216"><a href="#L216">216</a>           } else if (m_y == 6) {//STAGE5へ</span>
+<span id="L217"><a href="#L217">217</a>             m_x = m_x * 2;</span>
+<span id="L218"><a href="#L218">218</a>           }</span>
+<span id="L219"><a href="#L219">219</a>           if (m_x &gt; c_width_table[m_y] - 1) m_x = c_width_table[m_y] - 1;</span>
+<span id="L220"><a href="#L220">220</a> </span>
+<span id="L221"><a href="#L221">221</a>           if (m_y &lt;= 1)//機体へ</span>
+<span id="L222"><a href="#L222">222</a>             _update_cursor();</span>
+<span id="L223"><a href="#L223">223</a>           else</span>
+<span id="L224"><a href="#L224">224</a>             _cursor_anime();</span>
+<span id="L225"><a href="#L225">225</a>           ::g_menu_sound.on_move_cursor();</span>
+<span id="L226"><a href="#L226">226</a>         }</span>
+<span id="L227"><a href="#L227">227</a>       } else if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.DOWN)) {</span>
+<span id="L228"><a href="#L228">228</a>         if (m_y &lt; c_height - 1) {</span>
+<span id="L229"><a href="#L229">229</a>           m_y++;</span>
+<span id="L230"><a href="#L230">230</a>           if (m_y == 1) {//ルートへ</span>
+<span id="L231"><a href="#L231">231</a>             m_x = m_route;</span>
+<span id="L232"><a href="#L232">232</a>           } else if (m_y == 2) {//STAGE1へ</span>
+<span id="L233"><a href="#L233">233</a>             m_x = m_x * 3;</span>
+<span id="L234"><a href="#L234">234</a>           } else if (m_y == 7) {//ALLPLAYへ</span>
+<span id="L235"><a href="#L235">235</a>             m_x = m_x / 2;</span>
+<span id="L236"><a href="#L236">236</a>           }</span>
+<span id="L237"><a href="#L237">237</a>           if (m_x &gt; c_width_table[m_y] - 1) m_x = c_width_table[m_y] - 1;</span>
+<span id="L238"><a href="#L238">238</a> </span>
+<span id="L239"><a href="#L239">239</a>           if (m_y &lt;= 2)//STAGE1へ</span>
+<span id="L240"><a href="#L240">240</a>             _update_cursor();</span>
+<span id="L241"><a href="#L241">241</a>           else</span>
+<span id="L242"><a href="#L242">242</a>             _cursor_anime();</span>
+<span id="L243"><a href="#L243">243</a>           ::g_menu_sound.on_move_cursor();</span>
+<span id="L244"><a href="#L244">244</a>         }</span>
+<span id="L245"><a href="#L245">245</a>       } else if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.LEFT)) {</span>
+<span id="L246"><a href="#L246">246</a>         if (m_x &gt; 0) {</span>
+<span id="L247"><a href="#L247">247</a>           m_x--;</span>
+<span id="L248"><a href="#L248">248</a> </span>
+<span id="L249"><a href="#L249">249</a>           if (m_y == 0) {</span>
+<span id="L250"><a href="#L250">250</a>             m_fighter = m_x;</span>
+<span id="L251"><a href="#L251">251</a>             _update_icon();</span>
+<span id="L252"><a href="#L252">252</a>           } else if (m_y == 1) {//ルート</span>
+<span id="L253"><a href="#L253">253</a>             m_route = m_x;</span>
+<span id="L254"><a href="#L254">254</a>             _update_icon();</span>
+<span id="L255"><a href="#L255">255</a>           }</span>
+<span id="L256"><a href="#L256">256</a> </span>
+<span id="L257"><a href="#L257">257</a>           _cursor_anime();</span>
+<span id="L258"><a href="#L258">258</a>           ::g_menu_sound.on_move_cursor();</span>
+<span id="L259"><a href="#L259">259</a>         }</span>
+<span id="L260"><a href="#L260">260</a>       } else if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.RIGHT)) {</span>
+<span id="L261"><a href="#L261">261</a>         if (m_x &lt; c_width_table[m_y] - 1) {</span>
+<span id="L262"><a href="#L262">262</a>           m_x++;</span>
+<span id="L263"><a href="#L263">263</a> </span>
+<span id="L264"><a href="#L264">264</a>           if (m_y == 0) {</span>
+<span id="L265"><a href="#L265">265</a>             m_fighter = m_x;</span>
+<span id="L266"><a href="#L266">266</a>             _update_icon();</span>
+<span id="L267"><a href="#L267">267</a>           } else if (m_y == 1) {//ルート</span>
+<span id="L268"><a href="#L268">268</a>             m_route = m_x;</span>
+<span id="L269"><a href="#L269">269</a>             _update_icon();</span>
+<span id="L270"><a href="#L270">270</a>           }</span>
+<span id="L271"><a href="#L271">271</a> </span>
+<span id="L272"><a href="#L272">272</a>           _cursor_anime();</span>
+<span id="L273"><a href="#L273">273</a>           ::g_menu_sound.on_move_cursor();</span>
+<span id="L274"><a href="#L274">274</a>         }</span>
+<span id="L275"><a href="#L275">275</a>       } else if (m_count == 0 &amp;&amp; (::g_input.keyPressed(KEY.L) ||</span>
+<span id="L276"><a href="#L276">276</a>           (System.getSpec() == &quot;nx&quot; &amp;&amp; ::g_input.keyPressed(KEY.L3)) )) {</span>
+<span id="L277"><a href="#L277">277</a>         m_fighter = (m_fighter + 2) % 3;</span>
+<span id="L278"><a href="#L278">278</a>         _update_cursor();</span>
+<span id="L279"><a href="#L279">279</a>         _update_icon();</span>
+<span id="L280"><a href="#L280">280</a>         ::g_menu_sound.on_move_tab();</span>
+<span id="L281"><a href="#L281">281</a>       } else if (m_count == 0 &amp;&amp; (::g_input.keyPressed(KEY.R) ||</span>
+<span id="L282"><a href="#L282">282</a>           (System.getSpec() == &quot;nx&quot; &amp;&amp; ::g_input.keyPressed(KEY.R3)) )) {</span>
+<span id="L283"><a href="#L283">283</a>         m_fighter = (m_fighter + 1) % 3;</span>
+<span id="L284"><a href="#L284">284</a>         _update_cursor();</span>
+<span id="L285"><a href="#L285">285</a>         _update_icon();</span>
+<span id="L286"><a href="#L286">286</a>         ::g_menu_sound.on_move_tab();</span>
+<span id="L287"><a href="#L287">287</a>       } else if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.L2)) {</span>
+<span id="L288"><a href="#L288">288</a>         if (0 &lt; m_route) {</span>
+<span id="L289"><a href="#L289">289</a>           m_route--;</span>
+<span id="L290"><a href="#L290">290</a>           _update_cursor();</span>
+<span id="L291"><a href="#L291">291</a>           _update_icon();</span>
+<span id="L292"><a href="#L292">292</a>           ::g_menu_sound.on_move_tab();</span>
+<span id="L293"><a href="#L293">293</a>         }</span>
+<span id="L294"><a href="#L294">294</a>       } else if (m_count == 0 &amp;&amp; ::g_input.keyPressed(KEY.R2)) {</span>
+<span id="L295"><a href="#L295">295</a>         if (1 &gt; m_route) {</span>
+<span id="L296"><a href="#L296">296</a>           m_route++;</span>
+<span id="L297"><a href="#L297">297</a>           _update_cursor();</span>
+<span id="L298"><a href="#L298">298</a>           _update_icon();</span>
+<span id="L299"><a href="#L299">299</a>           ::g_menu_sound.on_move_tab();</span>
+<span id="L300"><a href="#L300">300</a>         }</span>
+<span id="L301"><a href="#L301">301</a>       } else if (::g_input.keyPressed(KEY.A)) {</span>
+<span id="L302"><a href="#L302">302</a>         if (m_y &gt; 1) {</span>
+<span id="L303"><a href="#L303">303</a> //機体別ではなくしました ルートを別にわけました</span>
+<span id="L304"><a href="#L304">304</a>           local _value = c_table_challenge[m_route][m_y-2][m_x];</span>
+<span id="L305"><a href="#L305">305</a>           ::g_menu_sound.on_decide();</span>
+<span id="L306"><a href="#L306">306</a>           local _ret = _exec_difficulty(m_y-2,m_x,_value);</span>
+<span id="L307"><a href="#L307">307</a>           if (_ret != -1) {</span>
+<span id="L308"><a href="#L308">308</a>             onDECIDE(_value + _ret,m_difficulty,m_trainingType);</span>
+<span id="L309"><a href="#L309">309</a>             ::g_emu_task.getStandaloneControl().m_challenge_omakase = false; //通常で開始</span>
+<span id="L310"><a href="#L310">310</a>             m_played = true;</span>
+<span id="L311"><a href="#L311">311</a>           }</span>
+<span id="L312"><a href="#L312">312</a>         }</span>
+<span id="L313"><a href="#L313">313</a>       } else if (::g_input.keyPressed(KEY.X)) {//おまかせ</span>
+<span id="L314"><a href="#L314">314</a> // オマカセエリア（ACチャレンジ）</span>
+<span id="L315"><a href="#L315">315</a>         local _value = m_control.challengeGuiGetOmakaseArea(m_fighter);</span>
+<span id="L316"><a href="#L316">316</a>         ::g_menu_sound.on_decide();</span>
+<span id="L317"><a href="#L317">317</a>         onDECIDE(_value,SDS_DIFFICULTY_10,m_trainingType);</span>
+<span id="L318"><a href="#L318">318</a>         ::g_emu_task.getStandaloneControl().m_challenge_omakase = true; //おまかせで開始</span>
+<span id="L319"><a href="#L319">319</a>       } else if (::g_input.keyPressed(KEY.Y)) {//プレイサイド</span>
+<span id="L320"><a href="#L320">320</a>         ::g_menu_sound.on_decide();</span>
+<span id="L321"><a href="#L321">321</a>         m_side = m_side ? 0 : 1;</span>
+<span id="L322"><a href="#L322">322</a>         m_motion_menu.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L323"><a href="#L323">323</a>         m_motion_difficult.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L324"><a href="#L324">324</a>         m_motion_garra.setVariable(&quot;player_playside&quot;, 1 + m_side);</span>
+<span id="L325"><a href="#L325">325</a>       } else if (::g_input.keyPressed(KEY.START)) {</span>
+<span id="L326"><a href="#L326">326</a>         ::g_menu_sound.on_decide();</span>
+<span id="L327"><a href="#L327">327</a>         ::util_load_script( conv_path(&quot;script/title_mode_direct_menu.nut&quot;) );</span>
+<span id="L328"><a href="#L328">328</a>         local _ret = mode_direct_menu();</span>
+<span id="L329"><a href="#L329">329</a>         if (_ret &gt; 0) {</span>
+<span id="L330"><a href="#L330">330</a>           m_loop_result = (1 &lt;= _ret &amp;&amp; _ret &lt;= 6) ? MENU_RESULT.NEED_RESET : 2;//ひとまず通常スタイルは全部リセット</span>
+<span id="L331"><a href="#L331">331</a>           m_control.m_challenge_start = false; //チャレンジ開始時フラグをリセットしておきます</span>
+<span id="L332"><a href="#L332">332</a> //返り値をセットして、メニューを終了します</span>
+<span id="L333"><a href="#L333">333</a>           m_loop_exit = true;</span>
+<span id="L334"><a href="#L334">334</a> </span>
+<span id="L335"><a href="#L335">335</a> //コントローラ割り付けを元に戻します</span>
+<span id="L336"><a href="#L336">336</a>           ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).set_IDs(::g_emu_task.getStandaloneControl().m_controller_ids_backup);</span>
+<span id="L337"><a href="#L337">337</a>           ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).update_system_only_IDs();  // IDのみ元に戻す</span>
+<span id="L338"><a href="#L338">338</a>         }</span>
+<span id="L339"><a href="#L339">339</a>       }</span>
+<span id="L340"><a href="#L340">340</a>     }</span>
+<span id="L341"><a href="#L341">341</a> </span>
+<span id="L342"><a href="#L342">342</a>     ::setItemKey(&quot;mode_challenge_menu_route&quot;, m_route);</span>
+<span id="L343"><a href="#L343">343</a>     ::setItemKey(&quot;mode_challenge_menu_fighter&quot;, m_fighter);</span>
+<span id="L344"><a href="#L344">344</a>     ::setItemKey(&quot;mode_challenge_menu_x&quot;, m_x);</span>
+<span id="L345"><a href="#L345">345</a>     ::setItemKey(&quot;mode_challenge_menu_y&quot;, m_y);</span>
+<span id="L346"><a href="#L346">346</a>     ::setItemKey(&quot;mode_challenge_menu_side&quot;, m_side);</span>
+<span id="L347"><a href="#L347">347</a> </span>
+<span id="L348"><a href="#L348">348</a>     return m_loop_result;</span>
+<span id="L349"><a href="#L349">349</a>   }</span>
+<span id="L350"><a href="#L350">350</a> </span>
+<span id="L351"><a href="#L351">351</a> </span>
+<span id="L352"><a href="#L352">352</a>   function _update_cursor_layer() {</span>
+<span id="L353"><a href="#L353">353</a>     local _motion_player_cursor = m_motion_menu.getLayerMotion(&quot;frame_player&quot;);</span>
+<span id="L354"><a href="#L354">354</a>     if (_motion_player_cursor) _motion_player_cursor.visible = (m_y == 0) ? true : false;</span>
+<span id="L355"><a href="#L355">355</a> </span>
+<span id="L356"><a href="#L356">356</a>     local _motion_route_cursor = m_motion_menu.getLayerMotion(&quot;frame_route&quot;);</span>
+<span id="L357"><a href="#L357">357</a>     if (_motion_route_cursor) _motion_route_cursor.visible = (m_y == 1) ? true : false;</span>
+<span id="L358"><a href="#L358">358</a> </span>
+<span id="L359"><a href="#L359">359</a>     local _motion = m_motion_menu.getLayerMotion(&quot;frame_cursor&quot;);</span>
+<span id="L360"><a href="#L360">360</a>     if (_motion) _motion.visible = (m_y &lt;= 1) ? false : true;</span>
+<span id="L361"><a href="#L361">361</a> </span>
+<span id="L362"><a href="#L362">362</a>     m_motion_menu.setVariable(&quot;button_caption&quot; ,(m_y == 0) ? 1 : ((m_y == 1) ? 2 : 0));</span>
+<span id="L363"><a href="#L363">363</a>   }</span>
+<span id="L364"><a href="#L364">364</a> </span>
+<span id="L365"><a href="#L365">365</a>   function _cursor_anime() {</span>
+<span id="L366"><a href="#L366">366</a>     _update_cursor_layer();</span>
+<span id="L367"><a href="#L367">367</a> </span>
+<span id="L368"><a href="#L368">368</a>     m_count = c_move_wait_count;</span>
+<span id="L369"><a href="#L369">369</a>     m_motion_menu.animateVariable(&quot;ac_cursor_pos&quot;, m_y, c_move_anime_frame);</span>
+<span id="L370"><a href="#L370">370</a> </span>
+<span id="L371"><a href="#L371">371</a>     if (m_y == 0) {</span>
+<span id="L372"><a href="#L372">372</a>       m_motion_menu.animateVariable(&quot;ac_player&quot;,m_x,c_move_anime_frame);</span>
+<span id="L373"><a href="#L373">373</a>     } else if (m_y == 1) {</span>
+<span id="L374"><a href="#L374">374</a>       m_motion_menu.animateVariable(&quot;stage_route&quot;,m_x,c_move_anime_frame);</span>
+<span id="L375"><a href="#L375">375</a>     } else {</span>
+<span id="L376"><a href="#L376">376</a>       m_motion_menu.animateVariable(&quot;frame_size&quot;    ,c_table_cursor[m_y-2][m_x][2],c_move_anime_frame);</span>
+<span id="L377"><a href="#L377">377</a>       m_motion_menu.animateVariable(&quot;ac_frame_pos_x&quot;,c_table_cursor[m_y-2][m_x][0],c_move_anime_frame);</span>
+<span id="L378"><a href="#L378">378</a>       m_motion_menu.animateVariable(&quot;ac_frame_pos_y&quot;,c_table_cursor[m_y-2][m_x][1],c_move_anime_frame);</span>
+<span id="L379"><a href="#L379">379</a>     }</span>
+<span id="L380"><a href="#L380">380</a>   }</span>
+<span id="L381"><a href="#L381">381</a> </span>
+<span id="L382"><a href="#L382">382</a>   function _update_cursor() {</span>
+<span id="L383"><a href="#L383">383</a>     _update_cursor_layer();</span>
+<span id="L384"><a href="#L384">384</a> </span>
+<span id="L385"><a href="#L385">385</a> //アニメの停止</span>
+<span id="L386"><a href="#L386">386</a>     m_motion_menu.stopAnime();</span>
+<span id="L387"><a href="#L387">387</a>     m_motion_menu.setVariable(&quot;ac_cursor_pos&quot;, m_y);</span>
+<span id="L388"><a href="#L388">388</a> </span>
+<span id="L389"><a href="#L389">389</a>     m_motion_menu.setVariable(&quot;ac_player&quot;,m_fighter);</span>
+<span id="L390"><a href="#L390">390</a>     m_motion_menu.setVariable(&quot;stage_route&quot;,m_route);</span>
+<span id="L391"><a href="#L391">391</a> </span>
+<span id="L392"><a href="#L392">392</a>     if (m_y &lt;= 1) {</span>
+<span id="L393"><a href="#L393">393</a>     } else {</span>
+<span id="L394"><a href="#L394">394</a>       m_motion_menu.setVariable(&quot;frame_size&quot;    ,c_table_cursor[m_y-2][m_x][2]);</span>
+<span id="L395"><a href="#L395">395</a>       m_motion_menu.setVariable(&quot;ac_frame_pos_x&quot;,c_table_cursor[m_y-2][m_x][0]);</span>
+<span id="L396"><a href="#L396">396</a>       m_motion_menu.setVariable(&quot;ac_frame_pos_y&quot;,c_table_cursor[m_y-2][m_x][1]);</span>
+<span id="L397"><a href="#L397">397</a>     }</span>
+<span id="L398"><a href="#L398">398</a>   }</span>
+<span id="L399"><a href="#L399">399</a> </span>
+<span id="L400"><a href="#L400">400</a> </span>
+<span id="L401"><a href="#L401">401</a>   function _update_icon() {</span>
+<span id="L402"><a href="#L402">402</a>     for (local i=0;i&lt;c_height-2;i++) {</span>
+<span id="L403"><a href="#L403">403</a>       for (local j=0;j&lt;c_width_table[i+2];j++) {</span>
+<span id="L404"><a href="#L404">404</a>         local _motion = m_motion_menu.getLayerMotion(c_table_icon[i][j][0]);</span>
+<span id="L405"><a href="#L405">405</a>         if (_motion) _update_icon_sub(_motion, i, j);</span>
+<span id="L406"><a href="#L406">406</a>       }</span>
+<span id="L407"><a href="#L407">407</a>     }</span>
+<span id="L408"><a href="#L408">408</a> </span>
+<span id="L409"><a href="#L409">409</a>     for (local i=0;i&lt;5;i++) {</span>
+<span id="L410"><a href="#L410">410</a>       local _motion = m_motion_menu.getLayerMotion(format(&quot;stage%1d_subtitle&quot;,i+1));</span>
+<span id="L411"><a href="#L411">411</a>       if (_motion) _motion.setVariable(&quot;stage_subtitle&quot;,c_table_stage[m_fighter][m_route][i]);</span>
+<span id="L412"><a href="#L412">412</a>     }</span>
+<span id="L413"><a href="#L413">413</a>   }</span>
+<span id="L414"><a href="#L414">414</a> </span>
+<span id="L415"><a href="#L415">415</a>   function _update_icon_sub(_motion, i, j) {</span>
+<span id="L416"><a href="#L416">416</a>     local _ret = 0;</span>
+<span id="L417"><a href="#L417">417</a>     if (c_table_icon[i][j][1] &lt; 100) {</span>
+<span id="L418"><a href="#L418">418</a>       _motion.setVariable(&quot;ac_challenge_area&quot;,c_table_icon[i][j][3][m_fighter * 2 + m_route]);</span>
+<span id="L419"><a href="#L419">419</a>       _motion.setVariable(&quot;scene_no&quot;,c_table_icon[i][j][2]);</span>
+<span id="L420"><a href="#L420">420</a>     } else {</span>
+<span id="L421"><a href="#L421">421</a>       _ret = 1;</span>
+<span id="L422"><a href="#L422">422</a>       _motion.setVariable(&quot;ac_challenge_area_long&quot;,c_table_icon[i][j][3][m_fighter * 2 + m_route]);</span>
+<span id="L423"><a href="#L423">423</a>     }</span>
+<span id="L424"><a href="#L424">424</a> </span>
+<span id="L425"><a href="#L425">425</a> //情報取得してクリア状況の表示</span>
+<span id="L426"><a href="#L426">426</a>     local _grade = 3;</span>
+<span id="L427"><a href="#L427">427</a>     if (c_table_challenge[m_route][i][j] == AC_CHALLENGE_30_R1_STAGE5_LASTBOSS_1) {</span>
+<span id="L428"><a href="#L428">428</a>       local _gr = array(6);</span>
+<span id="L429"><a href="#L429">429</a>       for(local _garra=0;_garra&lt;6;_garra++) {</span>
+<span id="L430"><a href="#L430">430</a>         _gr[_garra] = m_control.challengeGuiGetClearGrade(AC_CHALLENGE_30_R1_STAGE5_LASTBOSS_1</span>
+<span id="L431"><a href="#L431">431</a>                          + (_garra == c_garra_phase_max ? c_garra_phase_all : _garra), m_fighter);</span>
+<span id="L432"><a href="#L432">432</a>         if (_gr[_garra] == 4) _grade = 0;</span>
+<span id="L433"><a href="#L433">433</a>         else if (_gr[_garra] &lt; _grade) _grade = _gr[_garra];</span>
+<span id="L434"><a href="#L434">434</a>       }</span>
+<span id="L435"><a href="#L435">435</a>       if (_grade == 0 &amp;&amp; (_gr[0] != 0 || _gr[1] != 0 || _gr[2] != 0 || _gr[3] != 0 || _gr[4] != 0 || _gr[5] != 0)) _grade = 4;</span>
+<span id="L436"><a href="#L436">436</a>     } else {</span>
+<span id="L437"><a href="#L437">437</a>        _grade = m_control.challengeGuiGetClearGrade(c_table_challenge[m_route][i][j],m_fighter);</span>
+<span id="L438"><a href="#L438">438</a>     }</span>
+<span id="L439"><a href="#L439">439</a>     _motion.setVariable(&quot;ac_grade&quot;,_grade);</span>
+<span id="L440"><a href="#L440">440</a> </span>
+<span id="L441"><a href="#L441">441</a> //アンロック状況</span>
+<span id="L442"><a href="#L442">442</a>     local _unlock = m_control.challengeGuiGetIsUnlocked(c_table_challenge[m_route][i][j],m_fighter);</span>
+<span id="L443"><a href="#L443">443</a>     _motion.setVariable(&quot;lock_status&quot;,_unlock ? 0 : 1);</span>
+<span id="L444"><a href="#L444">444</a> </span>
+<span id="L445"><a href="#L445">445</a>     return _ret;</span>
+<span id="L446"><a href="#L446">446</a>   }</span>
+<span id="L447"><a href="#L447">447</a> </span>
+<span id="L448"><a href="#L448">448</a> </span>
+<span id="L449"><a href="#L449">449</a>   function _update_count(_format, _value , _digit_num) {</span>
+<span id="L450"><a href="#L450">450</a>     local _array = ::g_emu_task.splitNumArrayColor2(_value, _digit_num);</span>
+<span id="L451"><a href="#L451">451</a>     for (local i=0;i &lt; _digit_num;i++) {</span>
+<span id="L452"><a href="#L452">452</a>       local _motion = m_motion_difficult.getLayerMotion(format(_format,(_digit_num == 2) ? 1 - i : i));</span>
+<span id="L453"><a href="#L453">453</a>       if (_motion) _motion.setVariable(&quot;num&quot;,_array[i]);</span>
+<span id="L454"><a href="#L454">454</a> </span>
+<span id="L455"><a href="#L455">455</a>       _motion = m_motion_garra.getLayerMotion(format(_format,(_digit_num == 2) ? 1 - i : i));</span>
+<span id="L456"><a href="#L456">456</a>       if (_motion) _motion.setVariable(&quot;num&quot;,_array[i]);</span>
+<span id="L457"><a href="#L457">457</a>     }</span>
+<span id="L458"><a href="#L458">458</a>   }</span>
+<span id="L459"><a href="#L459">459</a> </span>
+<span id="L460"><a href="#L460">460</a> </span>
+<span id="L461"><a href="#L461">461</a>   function _update_info(_challengeSelectNum,_fighter) {</span>
+<span id="L462"><a href="#L462">462</a>     local _gold = m_control.challengeGuiGetGoldCount(_challengeSelectNum , _fighter);</span>
+<span id="L463"><a href="#L463">463</a>     _update_count(&quot;gold_award_num%1d&quot;  , _gold  , c_count_digit_num);</span>
+<span id="L464"><a href="#L464">464</a>     local _silver = m_control.challengeGuiGetSilverCount(_challengeSelectNum , _fighter);</span>
+<span id="L465"><a href="#L465">465</a>     _update_count(&quot;silver_award_num%1d&quot;, _silver, c_count_digit_num);</span>
+<span id="L466"><a href="#L466">466</a>     local _bronze = m_control.challengeGuiGetBronzeCount(_challengeSelectNum , _fighter);</span>
+<span id="L467"><a href="#L467">467</a>     _update_count(&quot;bronze_award_num%1d&quot;, _bronze, c_count_digit_num);</span>
+<span id="L468"><a href="#L468">468</a> </span>
+<span id="L469"><a href="#L469">469</a> // 最小リトライ数</span>
+<span id="L470"><a href="#L470">470</a>     local _retry = m_control.challengeGuiGetMinRetryCount(_challengeSelectNum , _fighter);</span>
+<span id="L471"><a href="#L471">471</a>     if (_retry == AC_CHALLENGE_R_MIN_BOMB_RETRY_INIT) {</span>
+<span id="L472"><a href="#L472">472</a>       local _motion = m_motion_difficult.getLayerMotion(&quot;training_count_0&quot;);</span>
+<span id="L473"><a href="#L473">473</a>       if (_motion) _motion.setVariable(&quot;num&quot;,12);</span>
+<span id="L474"><a href="#L474">474</a>       _motion = m_motion_difficult.getLayerMotion(&quot;training_count_1&quot;);</span>
+<span id="L475"><a href="#L475">475</a>       if (_motion) _motion.setVariable(&quot;num&quot;,12);</span>
+<span id="L476"><a href="#L476">476</a>       _motion = m_motion_garra.getLayerMotion(&quot;training_count_0&quot;);</span>
+<span id="L477"><a href="#L477">477</a>       if (_motion) _motion.setVariable(&quot;num&quot;,12);</span>
+<span id="L478"><a href="#L478">478</a>       _motion = m_motion_garra.getLayerMotion(&quot;training_count_1&quot;);</span>
+<span id="L479"><a href="#L479">479</a>       if (_motion) _motion.setVariable(&quot;num&quot;,12);</span>
+<span id="L480"><a href="#L480">480</a>     } else {</span>
+<span id="L481"><a href="#L481">481</a>       if (_retry &gt; 99) _retry = 99;</span>
+<span id="L482"><a href="#L482">482</a>       _update_count(&quot;training_count_%1d&quot;, _retry, 2);</span>
+<span id="L483"><a href="#L483">483</a>     }</span>
+<span id="L484"><a href="#L484">484</a> }</span>
+<span id="L485"><a href="#L485">485</a> </span>
+<span id="L486"><a href="#L486">486</a> //返り値として、ガラの補正</span>
+<span id="L487"><a href="#L487">487</a>   function _exec_difficulty( i, j,_challengeSelectNum) {</span>
+<span id="L488"><a href="#L488">488</a>     local _is_garra = false;</span>
+<span id="L489"><a href="#L489">489</a>     if (_challengeSelectNum == AC_CHALLENGE_30_R1_STAGE5_LASTBOSS_1) {</span>
+<span id="L490"><a href="#L490">490</a>       m_motion_garra.visible = true;</span>
+<span id="L491"><a href="#L491">491</a>       _is_garra = true;</span>
+<span id="L492"><a href="#L492">492</a>     } else {</span>
+<span id="L493"><a href="#L493">493</a>       m_motion_difficult.visible = true;</span>
+<span id="L494"><a href="#L494">494</a>     }</span>
+<span id="L495"><a href="#L495">495</a> </span>
+<span id="L496"><a href="#L496">496</a> // ハイスコア</span>
+<span id="L497"><a href="#L497">497</a>     printf(&quot;hiscore = %d retry_score = %d sparta_scre = %d\n&quot;,</span>
+<span id="L498"><a href="#L498">498</a>       m_control.challengeGuiGetHiscore(_challengeSelectNum, m_fighter),</span>
+<span id="L499"><a href="#L499">499</a>       m_control.challengeGuiGetHiscoreRetry(_challengeSelectNum, m_fighter),</span>
+<span id="L500"><a href="#L500">500</a>       m_control.challengeGuiGetHiscoreSparta(_challengeSelectNum, m_fighter));</span>
+<span id="L501"><a href="#L501">501</a> </span>
+<span id="L502"><a href="#L502">502</a> //アイコンの変数更新</span>
+<span id="L503"><a href="#L503">503</a>     m_motion_difficult.setVariable(&quot;ac_scene_no&quot;,c_table_scene_no[_challengeSelectNum][m_fighter]);</span>
+<span id="L504"><a href="#L504">504</a>     m_motion_difficult.setVariable(&quot;stage_no&quot;,c_table_stage_no[_challengeSelectNum]);</span>
+<span id="L505"><a href="#L505">505</a>     m_motion_difficult.setVariable(&quot;player_type&quot;,m_fighter);</span>
+<span id="L506"><a href="#L506">506</a> </span>
+<span id="L507"><a href="#L507">507</a>     m_motion_garra.setVariable(&quot;ac_scene_no&quot;,c_table_scene_no[_challengeSelectNum][m_fighter]);</span>
+<span id="L508"><a href="#L508">508</a>     m_motion_garra.setVariable(&quot;stage_no&quot;,c_table_stage_no[_challengeSelectNum]);</span>
+<span id="L509"><a href="#L509">509</a>     m_motion_garra.setVariable(&quot;player_type&quot;,m_fighter);</span>
+<span id="L510"><a href="#L510">510</a> </span>
+<span id="L511"><a href="#L511">511</a>     local _loop_exit = false;</span>
+<span id="L512"><a href="#L512">512</a>     local _ret = 0;</span>
+<span id="L513"><a href="#L513">513</a>     local _cursor = 1;//難易度なし</span>
+<span id="L514"><a href="#L514">514</a>     if (_is_garra) {</span>
+<span id="L515"><a href="#L515">515</a>       _cursor = getItemKey(&quot;mode_challenge_menum_garra_cursor&quot;,0);</span>
+<span id="L516"><a href="#L516">516</a>       _ret = getItemKey(&quot;mode_challenge_menum_garra_phase&quot;,0);</span>
+<span id="L517"><a href="#L517">517</a> </span>
+<span id="L518"><a href="#L518">518</a>       _update_info(_challengeSelectNum + (_ret == c_garra_phase_max ? c_garra_phase_all : _ret) , m_fighter);</span>
+<span id="L519"><a href="#L519">519</a>     } else {</span>
+<span id="L520"><a href="#L520">520</a>       _update_info(_challengeSelectNum, m_fighter);</span>
+<span id="L521"><a href="#L521">521</a>     }</span>
+<span id="L522"><a href="#L522">522</a>     m_difficulty = SDS_DIFFICULTY_10;</span>
+<span id="L523"><a href="#L523">523</a> </span>
+<span id="L524"><a href="#L524">524</a> </span>
+<span id="L525"><a href="#L525">525</a>     while (_loop_exit == false) {</span>
+<span id="L526"><a href="#L526">526</a>       m_motion_difficult.setVariable(&quot;training_type&quot;,m_trainingType);</span>
+<span id="L527"><a href="#L527">527</a> </span>
+<span id="L528"><a href="#L528">528</a>       m_motion_garra.setVariable(&quot;training_type&quot;,m_trainingType);</span>
+<span id="L529"><a href="#L529">529</a>       m_motion_garra.setVariable(&quot;garra_cursor&quot;,_cursor);</span>
+<span id="L530"><a href="#L530">530</a>       m_motion_garra.setVariable(&quot;garra_phase&quot;,_ret);</span>
+<span id="L531"><a href="#L531">531</a> </span>
+<span id="L532"><a href="#L532">532</a>       system_wait();</span>
+<span id="L533"><a href="#L533">533</a> </span>
+<span id="L534"><a href="#L534">534</a>       if (_is_garra &amp;&amp; ::g_input.keyPressed(KEY.UP)) {</span>
+<span id="L535"><a href="#L535">535</a>         _cursor = 0;</span>
+<span id="L536"><a href="#L536">536</a>         m_motion_garra.setVariable(&quot;garra_cursor&quot;,_cursor);</span>
+<span id="L537"><a href="#L537">537</a>       } else if (_is_garra &amp;&amp; ::g_input.keyPressed(KEY.DOWN)) {</span>
+<span id="L538"><a href="#L538">538</a>         _cursor = 1;</span>
+<span id="L539"><a href="#L539">539</a>         m_motion_garra.setVariable(&quot;garra_cursor&quot;,_cursor);</span>
+<span id="L540"><a href="#L540">540</a>       } else if (::g_input.keyPressed(KEY.LEFT)) {</span>
+<span id="L541"><a href="#L541">541</a>         if (_cursor == 0) {</span>
+<span id="L542"><a href="#L542">542</a>           if (_ret &gt; 0) {</span>
+<span id="L543"><a href="#L543">543</a>             _ret--;</span>
+<span id="L544"><a href="#L544">544</a>             ::g_menu_sound.on_move_cursor();</span>
+<span id="L545"><a href="#L545">545</a>             _update_info(_challengeSelectNum + (_ret == c_garra_phase_max ? c_garra_phase_all : _ret) , m_fighter);</span>
+<span id="L546"><a href="#L546">546</a>           }</span>
+<span id="L547"><a href="#L547">547</a>         } else {</span>
+<span id="L548"><a href="#L548">548</a>           if (m_trainingType &gt; 0) {</span>
+<span id="L549"><a href="#L549">549</a>             m_trainingType = 0;</span>
+<span id="L550"><a href="#L550">550</a>             ::g_menu_sound.on_move_cursor();</span>
+<span id="L551"><a href="#L551">551</a>           }</span>
+<span id="L552"><a href="#L552">552</a>         }</span>
+<span id="L553"><a href="#L553">553</a>       } else if (::g_input.keyPressed(KEY.RIGHT)) {</span>
+<span id="L554"><a href="#L554">554</a>         if (_cursor == 0) {</span>
+<span id="L555"><a href="#L555">555</a>           if (_ret &lt; c_garra_phase_max) {</span>
+<span id="L556"><a href="#L556">556</a>             _ret++;</span>
+<span id="L557"><a href="#L557">557</a>             ::g_menu_sound.on_move_cursor();</span>
+<span id="L558"><a href="#L558">558</a>             _update_info(_challengeSelectNum + (_ret == c_garra_phase_max ? c_garra_phase_all : _ret) , m_fighter);</span>
+<span id="L559"><a href="#L559">559</a>           }</span>
+<span id="L560"><a href="#L560">560</a>         } else {</span>
+<span id="L561"><a href="#L561">561</a>           if (m_trainingType &lt; 1) {</span>
+<span id="L562"><a href="#L562">562</a>             m_trainingType = 1;</span>
+<span id="L563"><a href="#L563">563</a>             ::g_menu_sound.on_move_cursor();</span>
+<span id="L564"><a href="#L564">564</a>           }</span>
+<span id="L565"><a href="#L565">565</a>         }</span>
+<span id="L566"><a href="#L566">566</a>       } else if (::g_input.keyPressed(KEY.A)) {</span>
+<span id="L567"><a href="#L567">567</a>         _loop_exit = true;</span>
+<span id="L568"><a href="#L568">568</a>         setItemKey(&quot;mode_challenge_menum_trainingType&quot;, m_trainingType);</span>
+<span id="L569"><a href="#L569">569</a> </span>
+<span id="L570"><a href="#L570">570</a>         setItemKey(&quot;mode_challenge_menum_garra_cursor&quot;, _cursor);</span>
+<span id="L571"><a href="#L571">571</a>         setItemKey(&quot;mode_challenge_menum_garra_phase&quot;, _ret);</span>
+<span id="L572"><a href="#L572">572</a> </span>
+<span id="L573"><a href="#L573">573</a>         ::g_menu_sound.on_decide();</span>
+<span id="L574"><a href="#L574">574</a>       } else if (::g_input.keyPressed(KEY.B)) {</span>
+<span id="L575"><a href="#L575">575</a>         _loop_exit = true;</span>
+<span id="L576"><a href="#L576">576</a>         _ret = -1;</span>
+<span id="L577"><a href="#L577">577</a>         ::g_menu_sound.on_back();</span>
+<span id="L578"><a href="#L578">578</a>       }</span>
+<span id="L579"><a href="#L579">579</a>     }</span>
+<span id="L580"><a href="#L580">580</a>     m_motion_difficult.visible = false;</span>
+<span id="L581"><a href="#L581">581</a>     m_motion_garra.visible = false;</span>
+<span id="L582"><a href="#L582">582</a> </span>
+<span id="L583"><a href="#L583">583</a>     if (_ret == c_garra_phase_max) _ret = c_garra_phase_all;</span>
+<span id="L584"><a href="#L584">584</a> </span>
+<span id="L585"><a href="#L585">585</a>     return _ret;</span>
+<span id="L586"><a href="#L586">586</a>   }</span>
+<span id="L587"><a href="#L587">587</a> </span>
+<span id="L588"><a href="#L588">588</a> </span>
+<span id="L589"><a href="#L589">589</a>   function onDECIDE(_value,_difficulty = SDS_DIFFICULTY_10,_trainingType = 0) {</span>
+<span id="L590"><a href="#L590">590</a>     if (_value &gt; AC_CHALLENGE_R_NUM - 1) _value = AC_CHALLENGE_R_NUM - 1; // 43  通しプレイ</span>
+<span id="L591"><a href="#L591">591</a> </span>
+<span id="L592"><a href="#L592">592</a> //チャレンジ開始時おさらいと共通の初期化処理、すでに行われているはずだが、念のため</span>
+<span id="L593"><a href="#L593">593</a>     m_control.StartUpToOsaraiStyle();</span>
+<span id="L594"><a href="#L594">594</a>     m_control.loadStateAcChallenge(_value, m_fighter, m_side);</span>
+<span id="L595"><a href="#L595">595</a> </span>
+<span id="L596"><a href="#L596">596</a> //返り値をセットして、メニューを終了します</span>
+<span id="L597"><a href="#L597">597</a>     m_loop_result = MENU_RESULT.START;</span>
+<span id="L598"><a href="#L598">598</a>     m_loop_exit = true;</span>
+<span id="L599"><a href="#L599">599</a> //ACチャレンジ フロー開始します</span>
+<span id="L600"><a href="#L600">600</a>     m_control.startAcChallengeFlowByMenu(_value,m_fighter,_difficulty,_trainingType, m_side, m_route);</span>
+<span id="L601"><a href="#L601">601</a>     m_control.m_challenge_start = false; //チャレンジ開始時</span>
+<span id="L602"><a href="#L602">602</a> </span>
+<span id="L603"><a href="#L603">603</a> //押されているボタンをエミュに反映させないようにします</span>
+<span id="L604"><a href="#L604">604</a>     for ( local player_no = 0 ; player_no &lt; ::util_get_player_input_num() ; player_no++ ) {</span>
+<span id="L605"><a href="#L605">605</a>       ::g_emu_task.setSystemKeyFilterCurrentOn( player_no, KEY.BUTTON );</span>
+<span id="L606"><a href="#L606">606</a>     }</span>
+<span id="L607"><a href="#L607">607</a> </span>
+<span id="L608"><a href="#L608">608</a> //コントローラ割り付け</span>
+<span id="L609"><a href="#L609">609</a>     local data = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_current_data();</span>
+<span id="L610"><a href="#L610">610</a>     foreach (i, ID in data[&quot;_01_IDs&quot;]) {</span>
+<span id="L611"><a href="#L611">611</a>       if (i == m_side) data[&quot;_01_IDs&quot;][i] = 0;</span>
+<span id="L612"><a href="#L612">612</a>         else           data[&quot;_01_IDs&quot;][i] = -1;</span>
+<span id="L613"><a href="#L613">613</a>     }</span>
+<span id="L614"><a href="#L614">614</a>     ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).update_system_only_IDs();  // IDのみ元に戻す</span>
+<span id="L615"><a href="#L615">615</a>   }</span>
+<span id="L616"><a href="#L616">616</a> };</span>
+<span id="L617"><a href="#L617">617</a> </span>
+<span id="L618"><a href="#L618">618</a> </span>
+</pre>

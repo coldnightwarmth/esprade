@@ -1,0 +1,421 @@
+<!doctype html><meta charset="utf-8"><title>replay_viewer.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>replay_viewer.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // リプレイビュワー</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> // ----</span>
+<span id="L6"><a href="#L6">6</a> </span>
+<span id="L7"><a href="#L7">7</a> const REPLAY_TAB_MINE = 0;</span>
+<span id="L8"><a href="#L8">8</a> const REPLAY_TAB_DOWN = 1;</span>
+<span id="L9"><a href="#L9">9</a> const REPLAY_TAB_MAX  = 2;</span>
+<span id="L10"><a href="#L10">10</a> </span>
+<span id="L11"><a href="#L11">11</a> const REPLAY_LEVEL_FILTER = 0;</span>
+<span id="L12"><a href="#L12">12</a> const REPLAY_LEVEL_LIST   = 1;</span>
+<span id="L13"><a href="#L13">13</a> </span>
+<span id="L14"><a href="#L14">14</a> const REPLAY_RECORD_MAX = 100;</span>
+<span id="L15"><a href="#L15">15</a> //const REPLAY_RECORD_MAX = 5;</span>
+<span id="L16"><a href="#L16">16</a> const REPLAY_LIST_MAX   = 10;</span>
+<span id="L17"><a href="#L17">17</a> const REPLAY_FILTER_MAX = 5;</span>
+<span id="L18"><a href="#L18">18</a> </span>
+<span id="L19"><a href="#L19">19</a> const REPLAY_NUM_GRAY = 10;</span>
+<span id="L20"><a href="#L20">20</a> const REPLAY_NUM_NONE = 11;</span>
+<span id="L21"><a href="#L21">21</a> </span>
+<span id="L22"><a href="#L22">22</a> const REPLAY_PAGE_L2R2 = 0;</span>
+<span id="L23"><a href="#L23">23</a> const REPLAY_PAGE_R2   = 1;</span>
+<span id="L24"><a href="#L24">24</a> const REPLAY_PAGE_L2   = 2;</span>
+<span id="L25"><a href="#L25">25</a> const REPLAY_PAGE_NONE = 3;</span>
+<span id="L26"><a href="#L26">26</a> </span>
+<span id="L27"><a href="#L27">27</a> const REPLAY_PAGE_UP   = 0x01;</span>
+<span id="L28"><a href="#L28">28</a> const REPLAY_PAGE_DOWN = 0x02;</span>
+<span id="L29"><a href="#L29">29</a> </span>
+<span id="L30"><a href="#L30">30</a> const REPLAY_SORT_DATE  = 0;</span>
+<span id="L31"><a href="#L31">31</a> const REPLAY_SORT_SCORE = 1;</span>
+<span id="L32"><a href="#L32">32</a> const REPLAY_SORT_NONE  = 2;</span>
+<span id="L33"><a href="#L33">33</a> </span>
+<span id="L34"><a href="#L34">34</a> const REPLAY_FILTER_TAB_MINE = 0;</span>
+<span id="L35"><a href="#L35">35</a> const REPLAY_FILTER_TAB_DOWN = 1;</span>
+<span id="L36"><a href="#L36">36</a> </span>
+<span id="L37"><a href="#L37">37</a> class ReplayViewerBase {</span>
+<span id="L38"><a href="#L38">38</a> </span>
+<span id="L39"><a href="#L39">39</a>   m_viewer_mode    = null;</span>
+<span id="L40"><a href="#L40">40</a>   m_replay_array   = null;</span>
+<span id="L41"><a href="#L41">41</a>   m_update_segment = null;</span>
+<span id="L42"><a href="#L42">42</a>   m_menu_level     = null;</span>
+<span id="L43"><a href="#L43">43</a>   m_menu_back      = null;</span>
+<span id="L44"><a href="#L44">44</a>   m_motionRsc      = null;</span>
+<span id="L45"><a href="#L45">45</a>   m_motionPath     = null;</span>
+<span id="L46"><a href="#L46">46</a>   m_fontPath       = null;</span>
+<span id="L47"><a href="#L47">47</a>   m_layerFolder    = null;</span>
+<span id="L48"><a href="#L48">48</a>   m_layerBase      = null;</span>
+<span id="L49"><a href="#L49">49</a>   m_layerOverrap   = null;</span>
+<span id="L50"><a href="#L50">50</a>   m_auto_save      = null;</span>
+<span id="L51"><a href="#L51">51</a>   m_is_change      = null;</span>
+<span id="L52"><a href="#L52">52</a> </span>
+<span id="L53"><a href="#L53">53</a>   function init() {};</span>
+<span id="L54"><a href="#L54">54</a> </span>
+<span id="L55"><a href="#L55">55</a>   function exit() {};</span>
+<span id="L56"><a href="#L56">56</a> </span>
+<span id="L57"><a href="#L57">57</a>   function poll() {};</span>
+<span id="L58"><a href="#L58">58</a> </span>
+<span id="L59"><a href="#L59">59</a>   function sys_initialize() {</span>
+<span id="L60"><a href="#L60">60</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L61"><a href="#L61">61</a> </span>
+<span id="L62"><a href="#L62">62</a>     m_menu_level = 0;</span>
+<span id="L63"><a href="#L63">63</a>     m_menu_back = -1;</span>
+<span id="L64"><a href="#L64">64</a> </span>
+<span id="L65"><a href="#L65">65</a>     // モーション関連の初期化</span>
+<span id="L66"><a href="#L66">66</a>     m_motionRsc = Resource();</span>
+<span id="L67"><a href="#L67">67</a>     m_fontPath = conv_path(MENU_MULTI_FONT_PATH);</span>
+<span id="L68"><a href="#L68">68</a>     if (&quot;ui_ranking_font&quot; in title_prof) {</span>
+<span id="L69"><a href="#L69">69</a>       m_fontPath = conv_path(title_prof[&quot;ui_replay_font&quot;]);</span>
+<span id="L70"><a href="#L70">70</a>     }</span>
+<span id="L71"><a href="#L71">71</a>     if (&quot;ui_replay_motion&quot; in title_prof) {</span>
+<span id="L72"><a href="#L72">72</a>       m_motionPath = conv_path(title_prof[&quot;ui_replay_motion&quot;]);</span>
+<span id="L73"><a href="#L73">73</a>       m_motionRsc.load(m_motionPath, m_fontPath);</span>
+<span id="L74"><a href="#L74">74</a>       while (m_motionRsc.loading)</span>
+<span id="L75"><a href="#L75">75</a>         wait(0);</span>
+<span id="L76"><a href="#L76">76</a>     }</span>
+<span id="L77"><a href="#L77">77</a> </span>
+<span id="L78"><a href="#L78">78</a>     //　メニューのレイヤーフォルダーから、スケールドレイヤーで作成します</span>
+<span id="L79"><a href="#L79">79</a>     m_layerBase = ScaledLayer(util_get_menu_layerFolder());</span>
+<span id="L80"><a href="#L80">80</a> </span>
+<span id="L81"><a href="#L81">81</a>     m_layerBase.registerMotionResource(::g_common_ui_rsc);</span>
+<span id="L82"><a href="#L82">82</a>     if (m_motionPath) m_layerBase.registerMotionResource(m_motionRsc.find(m_motionPath));</span>
+<span id="L83"><a href="#L83">83</a>   	m_layerBase.priority = -1;</span>
+<span id="L84"><a href="#L84">84</a>     m_layerBase.smoothing = false;</span>
+<span id="L85"><a href="#L85">85</a> </span>
+<span id="L86"><a href="#L86">86</a>     //　スケールドレイヤーにすることで、解像度対応されるはずです</span>
+<span id="L87"><a href="#L87">87</a>     m_layerOverrap = ScaledLayer(util_get_menu_layerFolder());</span>
+<span id="L88"><a href="#L88">88</a> </span>
+<span id="L89"><a href="#L89">89</a>     m_layerOverrap.registerMotionResource(::g_common_ui_rsc);</span>
+<span id="L90"><a href="#L90">90</a>     if (m_motionPath) m_layerOverrap.registerMotionResource(m_motionRsc.find(m_motionPath));</span>
+<span id="L91"><a href="#L91">91</a>   	m_layerOverrap.priority = 0;</span>
+<span id="L92"><a href="#L92">92</a>     m_layerOverrap.smoothing = false;</span>
+<span id="L93"><a href="#L93">93</a> </span>
+<span id="L94"><a href="#L94">94</a>     this.init();</span>
+<span id="L95"><a href="#L95">95</a> </span>
+<span id="L96"><a href="#L96">96</a>     return true;</span>
+<span id="L97"><a href="#L97">97</a>   }</span>
+<span id="L98"><a href="#L98">98</a> </span>
+<span id="L99"><a href="#L99">99</a>   function sys_mainloop() {</span>
+<span id="L100"><a href="#L100">100</a>     local ret = false;</span>
+<span id="L101"><a href="#L101">101</a> </span>
+<span id="L102"><a href="#L102">102</a>     while (true) {</span>
+<span id="L103"><a href="#L103">103</a>       ret = this.poll();</span>
+<span id="L104"><a href="#L104">104</a>       wait(0);</span>
+<span id="L105"><a href="#L105">105</a>       if (m_menu_level &lt; 0)</span>
+<span id="L106"><a href="#L106">106</a>         break;</span>
+<span id="L107"><a href="#L107">107</a>     }</span>
+<span id="L108"><a href="#L108">108</a>     this.exit();</span>
+<span id="L109"><a href="#L109">109</a> </span>
+<span id="L110"><a href="#L110">110</a>     return ret; // リプレイ再生で抜ける場合は true を返す</span>
+<span id="L111"><a href="#L111">111</a>   }</span>
+<span id="L112"><a href="#L112">112</a> </span>
+<span id="L113"><a href="#L113">113</a> }</span>
+<span id="L114"><a href="#L114">114</a> </span>
+<span id="L115"><a href="#L115">115</a> </span>
+<span id="L116"><a href="#L116">116</a> // ----</span>
+<span id="L117"><a href="#L117">117</a> //</span>
+<span id="L118"><a href="#L118">118</a> // ビュワースクリプトロード</span>
+<span id="L119"><a href="#L119">119</a> //</span>
+<span id="L120"><a href="#L120">120</a> function load_replayviewer_script() {</span>
+<span id="L121"><a href="#L121">121</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L122"><a href="#L122">122</a>   if (&quot;ui_replay_script&quot; in title_prof)</span>
+<span id="L123"><a href="#L123">123</a>     ::util_load_script(conv_path(title_prof[&quot;ui_replay_script&quot;]));</span>
+<span id="L124"><a href="#L124">124</a> }</span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a> // ----</span>
+<span id="L127"><a href="#L127">127</a> //</span>
+<span id="L128"><a href="#L128">128</a> // リプレイビュワー</span>
+<span id="L129"><a href="#L129">129</a> //</span>
+<span id="L130"><a href="#L130">130</a> </span>
+<span id="L131"><a href="#L131">131</a> function mode_replayviewer(_mode) {</span>
+<span id="L132"><a href="#L132">132</a>   local ret = false;</span>
+<span id="L133"><a href="#L133">133</a> </span>
+<span id="L134"><a href="#L134">134</a>   local _viewer = ReplayViewer(_mode);</span>
+<span id="L135"><a href="#L135">135</a>   if (_viewer) {</span>
+<span id="L136"><a href="#L136">136</a>     _viewer.sys_initialize();</span>
+<span id="L137"><a href="#L137">137</a>     ret = _viewer.sys_mainloop();</span>
+<span id="L138"><a href="#L138">138</a>   }</span>
+<span id="L139"><a href="#L139">139</a> </span>
+<span id="L140"><a href="#L140">140</a>   ::g_replay_end_bypass = false;</span>
+<span id="L141"><a href="#L141">141</a> </span>
+<span id="L142"><a href="#L142">142</a>   return ret;</span>
+<span id="L143"><a href="#L143">143</a> }</span>
+<span id="L144"><a href="#L144">144</a> </span>
+<span id="L145"><a href="#L145">145</a> function load_replaydata(_title_ctrl, _num) {</span>
+<span id="L146"><a href="#L146">146</a>   local _ret = true;</span>
+<span id="L147"><a href="#L147">147</a> </span>
+<span id="L148"><a href="#L148">148</a>   local _struct       = null;</span>
+<span id="L149"><a href="#L149">149</a>   local _struct_array = null;</span>
+<span id="L150"><a href="#L150">150</a>   local _struct_src   = null;</span>
+<span id="L151"><a href="#L151">151</a>   local _struct_dst   = null;</span>
+<span id="L152"><a href="#L152">152</a> </span>
+<span id="L153"><a href="#L153">153</a>   local _seg_num  = (_num - 1) / REPLAY_SEGMENT_SIZE;</span>
+<span id="L154"><a href="#L154">154</a>   local _seg_type = ::get_replay_segment(_seg_num);</span>
+<span id="L155"><a href="#L155">155</a> </span>
+<span id="L156"><a href="#L156">156</a>   // リプレイを再生するには最初のセグメントの０番に入れる</span>
+<span id="L157"><a href="#L157">157</a>   _struct       = get_backup_struct(BackupSegmentTypes.EMU_REPLAY1)[&quot;root&quot;];</span>
+<span id="L158"><a href="#L158">158</a>   _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L159"><a href="#L159">159</a>   _struct_dst   = _struct_array[BACKUP_REPLAY_TEMP];</span>
+<span id="L160"><a href="#L160">160</a> </span>
+<span id="L161"><a href="#L161">161</a>   // 再生するリプレイのセグメントを指定</span>
+<span id="L162"><a href="#L162">162</a>   _struct       = get_backup_struct(_seg_type)[&quot;root&quot;];</span>
+<span id="L163"><a href="#L163">163</a>   _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L164"><a href="#L164">164</a>   _struct_src   = _struct_array[getReplayRecordId(_num)];</span>
+<span id="L165"><a href="#L165">165</a> </span>
+<span id="L166"><a href="#L166">166</a>   ::g_emuver_change = false;</span>
+<span id="L167"><a href="#L167">167</a> </span>
+<span id="L168"><a href="#L168">168</a>   /// XXX isshiki バージョン比較処理（エミュバージョンを切り替える）</span>
+<span id="L169"><a href="#L169">169</a>   local _now_replay_ver = ::g_backup_control.get_backup_struct_version(_seg_type);</span>
+<span id="L170"><a href="#L170">170</a>   local _ply_replay_ver = _struct_src._00_header._00_version;</span>
+<span id="L171"><a href="#L171">171</a> </span>
+<span id="L172"><a href="#L172">172</a> //未来のリプレイは再生できない</span>
+<span id="L173"><a href="#L173">173</a>   if (_ply_replay_ver &amp;&amp; _ply_replay_ver &gt; _now_replay_ver) {</span>
+<span id="L174"><a href="#L174">174</a>     return false;</span>
+<span id="L175"><a href="#L175">175</a>   }</span>
+<span id="L176"><a href="#L176">176</a> </span>
+<span id="L177"><a href="#L177">177</a>   if (_ply_replay_ver &amp;&amp; _ply_replay_ver != _now_replay_ver) {</span>
+<span id="L178"><a href="#L178">178</a>     // ここで切り替え準備</span>
+<span id="L179"><a href="#L179">179</a>     local _num_ply = 0;</span>
+<span id="L180"><a href="#L180">180</a>     if (::util_is_garegga()) _num_ply = _title_ctrl.getReplayVersionToEmuVersion(_ply_replay_ver, _struct_src._01_added_value._15_date);</span>
+<span id="L181"><a href="#L181">181</a>     else                     _num_ply = _title_ctrl.getReplayVersionToEmuVersion(_ply_replay_ver);</span>
+<span id="L182"><a href="#L182">182</a>     ::g_replay_backver = _title_ctrl.getReplayVersionToEmuVersion(_now_replay_ver);</span>
+<span id="L183"><a href="#L183">183</a>     ::g_emu_task.releaseMachine();</span>
+<span id="L184"><a href="#L184">184</a>     ::g_emu_task.loadCoreModuleNum(_num_ply);</span>
+<span id="L185"><a href="#L185">185</a>     ::g_emu_task.loadEmuModuleNum(_num_ply);</span>
+<span id="L186"><a href="#L186">186</a>     ::g_emu_task.createMachine();</span>
+<span id="L187"><a href="#L187">187</a>     ::reset_emulator(null);</span>
+<span id="L188"><a href="#L188">188</a>     ::g_emu_task.setEmuPcmInfo();</span>
+<span id="L189"><a href="#L189">189</a>     ::g_emuver_change = true;</span>
+<span id="L190"><a href="#L190">190</a>   }</span>
+<span id="L191"><a href="#L191">191</a> </span>
+<span id="L192"><a href="#L192">192</a>   BinaryUtil.CopyStructValue(_struct_dst, _struct_src);</span>
+<span id="L193"><a href="#L193">193</a>   ::set_replay_data_to_emu(_struct_src)</span>
+<span id="L194"><a href="#L194">194</a> </span>
+<span id="L195"><a href="#L195">195</a>   local _title_prof = ::get_current_title_prof();</span>
+<span id="L196"><a href="#L196">196</a>   if (&quot;replay_view_do_reset&quot; in _title_prof &amp;&amp; _title_prof.replay_view_do_reset) {</span>
+<span id="L197"><a href="#L197">197</a> //ROM変更するためにリセットします、ステートロードはもっと後で行われているらしい</span>
+<span id="L198"><a href="#L198">198</a> //リセットで現在のセッティングやBGMMODEまでセットされていたので、エミュだけのリセットに修正します</span>
+<span id="L199"><a href="#L199">199</a>     ::g_emu_task.reset(false);</span>
+<span id="L200"><a href="#L200">200</a>   }</span>
+<span id="L201"><a href="#L201">201</a> </span>
+<span id="L202"><a href="#L202">202</a>   _title_ctrl.m_replay_no = _num;</span>
+<span id="L203"><a href="#L203">203</a>   m_ret_replay = true;</span>
+<span id="L204"><a href="#L204">204</a>   m_menu_level = -1;</span>
+<span id="L205"><a href="#L205">205</a>   ::g_replay_play = true;</span>
+<span id="L206"><a href="#L206">206</a>   ::g_replay_is_start = true;</span>
+<span id="L207"><a href="#L207">207</a> </span>
+<span id="L208"><a href="#L208">208</a> //リプレイロード時にボリューム設定します、どこがいいのかわからないのでとりあえずロードした後のここで</span>
+<span id="L209"><a href="#L209">209</a>   ::g_emu_task.setAttribute(&quot;s-bgm_vol&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;VolumeBGM&quot;));</span>
+<span id="L210"><a href="#L210">210</a>   ::g_emu_task.setAttribute(&quot;s-se_vol&quot; , ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;VolumeSE&quot;));</span>
+<span id="L211"><a href="#L211">211</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq5&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_0() );</span>
+<span id="L212"><a href="#L212">212</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq4&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_1() );</span>
+<span id="L213"><a href="#L213">213</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq3&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_2() );</span>
+<span id="L214"><a href="#L214">214</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq2&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_3() );</span>
+<span id="L215"><a href="#L215">215</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq1&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_4() );</span>
+<span id="L216"><a href="#L216">216</a> </span>
+<span id="L217"><a href="#L217">217</a> </span>
+<span id="L218"><a href="#L218">218</a>   if (::util_is_ketsui()) {</span>
+<span id="L219"><a href="#L219">219</a>     if (_struct_src._00_header._01_data_version != 0x00010000) {//モジュールは同一のままでマイナーバージョン設定</span>
+<span id="L220"><a href="#L220">220</a> //printf(&quot;replay minor version 1\n\n&quot;);</span>
+<span id="L221"><a href="#L221">221</a>       ::g_emu_task.setAttribute( &quot;x-minorversion&quot;, 1 );</span>
+<span id="L222"><a href="#L222">222</a>     } else {</span>
+<span id="L223"><a href="#L223">223</a> //printf(&quot;replay minor version 0\n\n&quot;);</span>
+<span id="L224"><a href="#L224">224</a>       ::g_emu_task.setAttribute( &quot;x-minorversion&quot;, 0 );</span>
+<span id="L225"><a href="#L225">225</a>     }</span>
+<span id="L226"><a href="#L226">226</a>   }</span>
+<span id="L227"><a href="#L227">227</a> </span>
+<span id="L228"><a href="#L228">228</a>   return _ret;</span>
+<span id="L229"><a href="#L229">229</a> }</span>
+<span id="L230"><a href="#L230">230</a> </span>
+<span id="L231"><a href="#L231">231</a> function save_replaydata(_title_ctrl, _num) {</span>
+<span id="L232"><a href="#L232">232</a> //  local _title_prof = ::get_current_title_prof();</span>
+<span id="L233"><a href="#L233">233</a>   local _mode = 0;</span>
+<span id="L234"><a href="#L234">234</a>   local _ver = null;</span>
+<span id="L235"><a href="#L235">235</a>   local _score = 0;</span>
+<span id="L236"><a href="#L236">236</a>   local _char_id = 0;</span>
+<span id="L237"><a href="#L237">237</a>   local _stage = 0;</span>
+<span id="L238"><a href="#L238">238</a>   local _extra = 0;</span>
+<span id="L239"><a href="#L239">239</a>   local _date = &quot;&quot;;</span>
+<span id="L240"><a href="#L240">240</a>   local _psnid = &quot;&quot;;</span>
+<span id="L241"><a href="#L241">241</a>   local _attr = true;</span>
+<span id="L242"><a href="#L242">242</a>   local _add_data = [];</span>
+<span id="L243"><a href="#L243">243</a> </span>
+<span id="L244"><a href="#L244">244</a>   _mode    = _title_ctrl.m_replay_mode;</span>
+<span id="L245"><a href="#L245">245</a>   _score   = _title_ctrl.m_replay_score;</span>
+<span id="L246"><a href="#L246">246</a>   _char_id = _title_ctrl.m_replay_char;</span>
+<span id="L247"><a href="#L247">247</a>   _stage   = _title_ctrl.m_replay_stage;</span>
+<span id="L248"><a href="#L248">248</a>   _extra   = _title_ctrl.m_replay_extra;</span>
+<span id="L249"><a href="#L249">249</a>   _date    = _title_ctrl.m_replay_date;</span>
+<span id="L250"><a href="#L250">250</a>   _psnid   = _title_ctrl.m_replay_psnid;</span>
+<span id="L251"><a href="#L251">251</a>   _attr    = ::g_replay_download ? false : true;</span>
+<span id="L252"><a href="#L252">252</a> </span>
+<span id="L253"><a href="#L253">253</a>   if (::isUseAccountID() == true) {</span>
+<span id="L254"><a href="#L254">254</a>     _add_data.append(_title_ctrl.m_replay_account_h);</span>
+<span id="L255"><a href="#L255">255</a>     _add_data.append(_title_ctrl.m_replay_account_l);</span>
+<span id="L256"><a href="#L256">256</a>   }</span>
+<span id="L257"><a href="#L257">257</a> </span>
+<span id="L258"><a href="#L258">258</a>   local _save   = true;</span>
+<span id="L259"><a href="#L259">259</a>   local _ret    = false;</span>
+<span id="L260"><a href="#L260">260</a>   local _backup = BackupReplaydata(::g_backup_control);</span>
+<span id="L261"><a href="#L261">261</a> </span>
+<span id="L262"><a href="#L262">262</a>   local _struct       = null;</span>
+<span id="L263"><a href="#L263">263</a>   local _struct_array = null;</span>
+<span id="L264"><a href="#L264">264</a>   local _struct_src   = null;</span>
+<span id="L265"><a href="#L265">265</a>   local _struct_dst   = null;</span>
+<span id="L266"><a href="#L266">266</a> </span>
+<span id="L267"><a href="#L267">267</a>   local _seg_num  = (_num - 1) / REPLAY_SEGMENT_SIZE;</span>
+<span id="L268"><a href="#L268">268</a>   local _seg_type = ::get_replay_segment(_seg_num);</span>
+<span id="L269"><a href="#L269">269</a>   local _segment  = ::g_backup_control.get_backup_segment(_seg_type);</span>
+<span id="L270"><a href="#L270">270</a> </span>
+<span id="L271"><a href="#L271">271</a>   if (!::g_replay_download) {</span>
+<span id="L272"><a href="#L272">272</a>     // リプレイデータは最初のセグメントの０番に入っている</span>
+<span id="L273"><a href="#L273">273</a>     _struct       = get_backup_struct(BackupSegmentTypes.EMU_REPLAY1)[&quot;root&quot;];</span>
+<span id="L274"><a href="#L274">274</a>     _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L275"><a href="#L275">275</a>     _struct_src   = _struct_array[BACKUP_REPLAY_TEMP];</span>
+<span id="L276"><a href="#L276">276</a>   } else {</span>
+<span id="L277"><a href="#L277">277</a>     _struct_src   = ::g_replay_download;</span>
+<span id="L278"><a href="#L278">278</a>     _ver          = _struct_src._00_header._00_version;</span>
+<span id="L279"><a href="#L279">279</a>   }</span>
+<span id="L280"><a href="#L280">280</a> </span>
+<span id="L281"><a href="#L281">281</a>   ::set_replay_data_header(BackupGameMode.NORMAL, _ver, _mode, _score, _char_id, _stage, _extra, _date, _psnid, _attr, _add_data);</span>
+<span id="L282"><a href="#L282">282</a>   // デバッグログ出力</span>
+<span id="L283"><a href="#L283">283</a>   printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; save_replaydata &quot;);</span>
+<span id="L284"><a href="#L284">284</a>   if (null != _mode) {</span>
+<span id="L285"><a href="#L285">285</a>     printf(&quot;%d, &quot;, _mode);</span>
+<span id="L286"><a href="#L286">286</a>   } else {</span>
+<span id="L287"><a href="#L287">287</a>     // XXX windows版で_modeがnullで落ちる。原因切り分けのためと、後続処理を動かすため、取り急ぎ、落ちないようにしておきます。以降も同僚。</span>
+<span id="L288"><a href="#L288">288</a>     printf(&quot;■■■_modeがnullです■■■, &quot;);</span>
+<span id="L289"><a href="#L289">289</a>   }</span>
+<span id="L290"><a href="#L290">290</a>   if (null != _ver) {</span>
+<span id="L291"><a href="#L291">291</a>     printf(&quot;%08x, &quot;, _ver);</span>
+<span id="L292"><a href="#L292">292</a>   } else {</span>
+<span id="L293"><a href="#L293">293</a>     printf(&quot;■■■_verがnullです■■■, &quot;);</span>
+<span id="L294"><a href="#L294">294</a>   }</span>
+<span id="L295"><a href="#L295">295</a>   if (null != _score) {</span>
+<span id="L296"><a href="#L296">296</a>     printf(&quot;%08d, &quot;, _score);</span>
+<span id="L297"><a href="#L297">297</a>   } else {</span>
+<span id="L298"><a href="#L298">298</a>     printf(&quot;■■■_scoreがnullです■■■, &quot;);</span>
+<span id="L299"><a href="#L299">299</a>   }</span>
+<span id="L300"><a href="#L300">300</a>   if (null != _char_id) {</span>
+<span id="L301"><a href="#L301">301</a>     printf(&quot;%02x &quot;, _char_id);</span>
+<span id="L302"><a href="#L302">302</a>   } else {</span>
+<span id="L303"><a href="#L303">303</a>     printf(&quot;■■■_char_idがnullです■■■, &quot;);</span>
+<span id="L304"><a href="#L304">304</a>   }</span>
+<span id="L305"><a href="#L305">305</a>   if (null != _char_id) {</span>
+<span id="L306"><a href="#L306">306</a>     printf(&quot;%d, &quot;, _char_id);</span>
+<span id="L307"><a href="#L307">307</a>   } else {</span>
+<span id="L308"><a href="#L308">308</a>     printf(&quot;■■■_char_idがnullです■■■, &quot;);</span>
+<span id="L309"><a href="#L309">309</a>   }</span>
+<span id="L310"><a href="#L310">310</a>   if (null != _stage) {</span>
+<span id="L311"><a href="#L311">311</a>     printf(&quot;%d, &quot;, _stage);</span>
+<span id="L312"><a href="#L312">312</a>   } else {</span>
+<span id="L313"><a href="#L313">313</a>     printf(&quot;■■■_stageがnullです■■■, &quot;);</span>
+<span id="L314"><a href="#L314">314</a>   }</span>
+<span id="L315"><a href="#L315">315</a>   if (null != _extra) {</span>
+<span id="L316"><a href="#L316">316</a>     printf(&quot;%d, &quot;, _extra);</span>
+<span id="L317"><a href="#L317">317</a>   } else {</span>
+<span id="L318"><a href="#L318">318</a>     printf(&quot;■■■_extraがnullです■■■, &quot;);</span>
+<span id="L319"><a href="#L319">319</a>   }</span>
+<span id="L320"><a href="#L320">320</a>   if (null != _date) {</span>
+<span id="L321"><a href="#L321">321</a>     printf(&quot;%s, &quot;, _date);</span>
+<span id="L322"><a href="#L322">322</a>   } else {</span>
+<span id="L323"><a href="#L323">323</a>     printf(&quot;■■■_dateがnullです■■■, &quot;);</span>
+<span id="L324"><a href="#L324">324</a>   }</span>
+<span id="L325"><a href="#L325">325</a>   if (null != _psnid) {</span>
+<span id="L326"><a href="#L326">326</a>     printf(&quot;%s&quot;, _psnid);</span>
+<span id="L327"><a href="#L327">327</a>   } else {</span>
+<span id="L328"><a href="#L328">328</a>     printf(&quot;■■■_psnidがnullです■■■, &quot;);</span>
+<span id="L329"><a href="#L329">329</a>   }</span>
+<span id="L330"><a href="#L330">330</a>   printf(&quot;\n&quot;);</span>
+<span id="L331"><a href="#L331">331</a> //  printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; save_replaydata %d, %08x, %08d, %02x, %d, %d, %s, %s\n&quot;, _mode, _ver ? _ver : 0, _score, _char_id, _stage, _extra, _date, _psnid);</span>
+<span id="L332"><a href="#L332">332</a>   // ↑ windows版で落ちるので、落ちる原因切り分けのため、1個ずつprintf</span>
+<span id="L333"><a href="#L333">333</a> </span>
+<span id="L334"><a href="#L334">334</a>   // 保存先セグメントの指定</span>
+<span id="L335"><a href="#L335">335</a>   _struct       = get_backup_struct(_seg_type)[&quot;root&quot;];</span>
+<span id="L336"><a href="#L336">336</a>   _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L337"><a href="#L337">337</a>   _struct_dst   = _struct_array[getReplayRecordId(_num)];</span>
+<span id="L338"><a href="#L338">338</a> </span>
+<span id="L339"><a href="#L339">339</a>   _backup._set_segment_detail(_segment, _struct_src);</span>
+<span id="L340"><a href="#L340">340</a> </span>
+<span id="L341"><a href="#L341">341</a>   if (_struct_dst._00_header._00_version) {</span>
+<span id="L342"><a href="#L342">342</a>     _save = false;</span>
+<span id="L343"><a href="#L343">343</a>     if ((_struct_dst._01_added_value._14_extra &amp; REPLAY_FLAG_LOCK)) {</span>
+<span id="L344"><a href="#L344">344</a>       ::motion_dialog_normal(DIALOG_NORMAL_INFO_REPLAY_LOCK_OVERWRITE);</span>
+<span id="L345"><a href="#L345">345</a>     } else</span>
+<span id="L346"><a href="#L346">346</a>     if (m_auto_save) {</span>
+<span id="L347"><a href="#L347">347</a>       _save = true;</span>
+<span id="L348"><a href="#L348">348</a>     } else</span>
+<span id="L349"><a href="#L349">349</a>     if (::motion_dialog_confirm(DIALOG_NORMAL_REPLAY_OVERWRITE)) {</span>
+<span id="L350"><a href="#L350">350</a>       _save = true;</span>
+<span id="L351"><a href="#L351">351</a>     }</span>
+<span id="L352"><a href="#L352">352</a>   }</span>
+<span id="L353"><a href="#L353">353</a> </span>
+<span id="L354"><a href="#L354">354</a>   if (_save) {</span>
+<span id="L355"><a href="#L355">355</a>     BinaryUtil.CopyStructValue(_struct_dst, _struct_src);</span>
+<span id="L356"><a href="#L356">356</a> //    foreach (_n, _data in _struct_src._01_setting_game._00_settings) {</span>
+<span id="L357"><a href="#L357">357</a> //      printf(&quot;src attr %02d: %d\n&quot;, _n, _data);</span>
+<span id="L358"><a href="#L358">358</a> //    }</span>
+<span id="L359"><a href="#L359">359</a> //    foreach (_n, _data in _struct_dst._01_setting_game._00_settings) {</span>
+<span id="L360"><a href="#L360">360</a> //      printf(&quot;dst attr %02d: %d\n&quot;, _n, _data);</span>
+<span id="L361"><a href="#L361">361</a> //    }</span>
+<span id="L362"><a href="#L362">362</a>     setReplayUpdateSegment(_num);</span>
+<span id="L363"><a href="#L363">363</a>     m_ret_replay = false;</span>
+<span id="L364"><a href="#L364">364</a>     m_menu_level = m_menu_back;</span>
+<span id="L365"><a href="#L365">365</a>     g_replay_num = _num;</span>
+<span id="L366"><a href="#L366">366</a>     m_is_change = true;</span>
+<span id="L367"><a href="#L367">367</a>     _ret = true;</span>
+<span id="L368"><a href="#L368">368</a>   }</span>
+<span id="L369"><a href="#L369">369</a> </span>
+<span id="L370"><a href="#L370">370</a>   return _ret;</span>
+<span id="L371"><a href="#L371">371</a> }</span>
+<span id="L372"><a href="#L372">372</a> </span>
+<span id="L373"><a href="#L373">373</a> function delete_replaydata(_num) {</span>
+<span id="L374"><a href="#L374">374</a>   local _seg_num  = (_num - 1) / REPLAY_SEGMENT_SIZE;</span>
+<span id="L375"><a href="#L375">375</a>   local _seg_type = ::get_replay_segment(_seg_num);</span>
+<span id="L376"><a href="#L376">376</a>   local _struct = get_backup_struct(_seg_type)[&quot;root&quot;];</span>
+<span id="L377"><a href="#L377">377</a>   local _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L378"><a href="#L378">378</a>   local _struct = _struct_array[getReplayRecordId(_num)];</span>
+<span id="L379"><a href="#L379">379</a>   local ret = false;</span>
+<span id="L380"><a href="#L380">380</a>   local _del = true;</span>
+<span id="L381"><a href="#L381">381</a> </span>
+<span id="L382"><a href="#L382">382</a>   printf(&quot;delete_replaydata %d / %d / %d\n&quot;, _num, _seg_num, _seg_type.tointeger());</span>
+<span id="L383"><a href="#L383">383</a> </span>
+<span id="L384"><a href="#L384">384</a>   if (_struct._00_header._00_version) {</span>
+<span id="L385"><a href="#L385">385</a>     if (!(_struct._01_added_value._14_extra &amp; REPLAY_FLAG_LOCK)) {</span>
+<span id="L386"><a href="#L386">386</a>       if (_del) {</span>
+<span id="L387"><a href="#L387">387</a>         setReplayUpdateSegment(_num);</span>
+<span id="L388"><a href="#L388">388</a>         _struct.clear();</span>
+<span id="L389"><a href="#L389">389</a>         ret = true;</span>
+<span id="L390"><a href="#L390">390</a>       }</span>
+<span id="L391"><a href="#L391">391</a>     } else {</span>
+<span id="L392"><a href="#L392">392</a>       ::motion_dialog_normal(DIALOG_NORMAL_INFO_REPLAY_LOCK_DELETE);</span>
+<span id="L393"><a href="#L393">393</a>     }</span>
+<span id="L394"><a href="#L394">394</a>   }</span>
+<span id="L395"><a href="#L395">395</a> </span>
+<span id="L396"><a href="#L396">396</a>   return ret;</span>
+<span id="L397"><a href="#L397">397</a> }</span>
+<span id="L398"><a href="#L398">398</a> </span>
+<span id="L399"><a href="#L399">399</a> function getReplaySegmentId(_num) {</span>
+<span id="L400"><a href="#L400">400</a>   return (_num - 1) / REPLAY_SEGMENT_SIZE;</span>
+<span id="L401"><a href="#L401">401</a> }</span>
+<span id="L402"><a href="#L402">402</a> </span>
+<span id="L403"><a href="#L403">403</a> function setReplayUpdateSegment(_num) {</span>
+<span id="L404"><a href="#L404">404</a>   m_update_segment[getReplaySegmentId(_num)] = true</span>
+<span id="L405"><a href="#L405">405</a>   m_is_change = true;</span>
+<span id="L406"><a href="#L406">406</a> }</span>
+<span id="L407"><a href="#L407">407</a> </span>
+<span id="L408"><a href="#L408">408</a> function getReplayRecordId(_num) {</span>
+<span id="L409"><a href="#L409">409</a>   if (_num &gt; REPLAY_SEGMENT_SIZE) {</span>
+<span id="L410"><a href="#L410">410</a>     if (_num % REPLAY_SEGMENT_SIZE) {</span>
+<span id="L411"><a href="#L411">411</a>       _num = _num % REPLAY_SEGMENT_SIZE;</span>
+<span id="L412"><a href="#L412">412</a>     } else {</span>
+<span id="L413"><a href="#L413">413</a>       // n % REPLAY_SEGMENT_SIZE = 0 の場合はレコードの終端なので直接指定</span>
+<span id="L414"><a href="#L414">414</a>       _num = REPLAY_SEGMENT_SIZE;</span>
+<span id="L415"><a href="#L415">415</a>     }</span>
+<span id="L416"><a href="#L416">416</a>   } </span>
+<span id="L417"><a href="#L417">417</a> </span>
+<span id="L418"><a href="#L418">418</a>   return _num;</span>
+<span id="L419"><a href="#L419">419</a> }</span>
+<span id="L420"><a href="#L420">420</a> </span>
+</pre>

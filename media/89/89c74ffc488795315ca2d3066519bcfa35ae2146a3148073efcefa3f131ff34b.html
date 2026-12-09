@@ -1,0 +1,74 @@
+<!doctype html><meta charset="utf-8"><title>preload.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>preload.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // 常駐リソースのload</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> s_rsc &lt;- null;</span>
+<span id="L6"><a href="#L6">6</a> </span>
+<span id="L7"><a href="#L7">7</a> function preload()</span>
+<span id="L8"><a href="#L8">8</a> {</span>
+<span id="L9"><a href="#L9">9</a>   local path_list = [</span>
+<span id="L10"><a href="#L10">10</a>                      conv_path(MENU_MULTI_FONT_PATH) </span>
+<span id="L11"><a href="#L11">11</a>                      , conv_path(MENU_NOWLOADING_MOTION_PATH)</span>
+<span id="L12"><a href="#L12">12</a>                      , conv_path(CONFIG_FONT_ICON_CODE_PATH)</span>
+<span id="L13"><a href="#L13">13</a>                      , ::get_config_notice_path()</span>
+<span id="L14"><a href="#L14">14</a>                      , ::get_config_menu_info_path()</span>
+<span id="L15"><a href="#L15">15</a> </span>
+<span id="L16"><a href="#L16">16</a>                      , ::get_config_menu_item_path()//menu_item.json</span>
+<span id="L17"><a href="#L17">17</a> </span>
+<span id="L18"><a href="#L18">18</a>                      , conv_path(CONFIG_MENU_STR_REPLACE_PATH)</span>
+<span id="L19"><a href="#L19">19</a>                      , conv_path(CONFIG_MENU_CURSOR_PATH)</span>
+<span id="L20"><a href="#L20">20</a> </span>
+<span id="L21"><a href="#L21">21</a> //                     , conv_path(CONFIG_GUIDE_PARTS_PATH) //menu_guide.nut &gt;&gt; mode_staff.nut title_mode_staff.json</span>
+<span id="L22"><a href="#L22">22</a> //                     , conv_path(CONFIG_GUIDE_BODY_PATH)</span>
+<span id="L23"><a href="#L23">23</a> </span>
+<span id="L24"><a href="#L24">24</a>                      , conv_path(CONFIG_SESSION_PATH) //session_common.nut</span>
+<span id="L25"><a href="#L25">25</a>                      , conv_path(CONFIG_SETTING_SCREEN_PATH) //systemdata,nut setting_screen_motion.nut</span>
+<span id="L26"><a href="#L26">26</a> //                     , conv_path(CONFIG_KINSOKU_PATH)</span>
+<span id="L27"><a href="#L27">27</a> </span>
+<span id="L28"><a href="#L28">28</a>                      , conv_path(STRUCT_SAVEDATA_DUMMY_PATH) //backup.nut struct_savedata_dummy.json</span>
+<span id="L29"><a href="#L29">29</a>                      , conv_path(STRUCT_SYSTEMDATA_PATH)</span>
+<span id="L30"><a href="#L30">30</a>                      , conv_path(STRUCT_SYSTEMDATA_TITLE_PATH)</span>
+<span id="L31"><a href="#L31">31</a>                      , conv_path(STRUCT_SYSTEMDATA_TITLES_PATH)</span>
+<span id="L32"><a href="#L32">32</a>                      , conv_path(STRUCT_SOUND_PLAY_LIST_PATH)</span>
+<span id="L33"><a href="#L33">33</a> </span>
+<span id="L34"><a href="#L34">34</a>                      , conv_path(STRUCT_SRAM_IMAGE_PATH) //backup.nut sram 未使用</span>
+<span id="L35"><a href="#L35">35</a> </span>
+<span id="L36"><a href="#L36">36</a>                      , conv_path(STRUCT_STATEDATA_PATH)</span>
+<span id="L37"><a href="#L37">37</a>                      , conv_path(STRUCT_REPLAY_PATH)</span>
+<span id="L38"><a href="#L38">38</a>                      , conv_path(STRUCT_REPLAYDATA_PATH)</span>
+<span id="L39"><a href="#L39">39</a> </span>
+<span id="L40"><a href="#L40">40</a>                      , conv_path(STRUCT_STATEDATA_EXTEND_PATH) //emulator.nut _init_structでロード 実際には未使用と思われる</span>
+<span id="L41"><a href="#L41">41</a>                      , conv_path(STRUCT_SETTING_GAME_IMAGE_PATH) //setting_game.incだけで作られたstruct</span>
+<span id="L42"><a href="#L42">42</a> </span>
+<span id="L43"><a href="#L43">43</a>                      , conv_path(STRUCT_RULE_SETTING_PATH) // session_rule.nut</span>
+<span id="L44"><a href="#L44">44</a>                      , conv_path(STRUCT_RULE_PLAYSIDE_PATH)</span>
+<span id="L45"><a href="#L45">45</a> </span>
+<span id="L46"><a href="#L46">46</a>                      , conv_path(CONFIG_PAUSE_MAIN_PATH)//pause_main.json 常駐リソース追加</span>
+<span id="L47"><a href="#L47">47</a>                      ];</span>
+<span id="L48"><a href="#L48">48</a>   path_list.extend( ::get_dialog_motion_paths() );</span>
+<span id="L49"><a href="#L49">49</a> </span>
+<span id="L50"><a href="#L50">50</a> //ビジュアルギャラリーのリソースキャッシュ</span>
+<span id="L51"><a href="#L51">51</a>   local title_prof = get_current_title_prof();</span>
+<span id="L52"><a href="#L52">52</a>   if (&quot;visual_gallery_motion_cache&quot; in  title_prof &amp;&amp; title_prof.visual_gallery_motion_cache) {</span>
+<span id="L53"><a href="#L53">53</a>     local _visual_num = 7;</span>
+<span id="L54"><a href="#L54">54</a>     if (&quot;visual_gallery_visual_num&quot; in  title_prof) _visual_num = title_prof.visual_gallery_visual_num;</span>
+<span id="L55"><a href="#L55">55</a>     for (local i = 0;i &lt; _visual_num;i++) path_list.append(conv_path(format(&quot;motion/title_ui_materials_visual_%02d.psb&quot;,i + 1)));</span>
+<span id="L56"><a href="#L56">56</a>   }</span>
+<span id="L57"><a href="#L57">57</a> </span>
+<span id="L58"><a href="#L58">58</a>   if (&quot;title_motion_cache_list&quot; in  title_prof) {</span>
+<span id="L59"><a href="#L59">59</a>     foreach(_filename in title_prof.title_motion_cache_list) {</span>
+<span id="L60"><a href="#L60">60</a>       path_list.append(conv_path(_filename));</span>
+<span id="L61"><a href="#L61">61</a>     }</span>
+<span id="L62"><a href="#L62">62</a>   }</span>
+<span id="L63"><a href="#L63">63</a> </span>
+<span id="L64"><a href="#L64">64</a> </span>
+<span id="L65"><a href="#L65">65</a>   // 必要なリソースをロード</span>
+<span id="L66"><a href="#L66">66</a>   s_rsc = Resource();</span>
+<span id="L67"><a href="#L67">67</a>   s_rsc.load( path_list );</span>
+<span id="L68"><a href="#L68">68</a>   while (s_rsc.loading)</span>
+<span id="L69"><a href="#L69">69</a> 	wait(0);</span>
+<span id="L70"><a href="#L70">70</a> </span>
+<span id="L71"><a href="#L71">71</a>   // その他、一度だけしか使用しないリソースの読み込み＆使用</span>
+<span id="L72"><a href="#L72">72</a> //  Console.setProhibitionString(s_rsc.find(conv_path(CONFIG_KINSOKU_PATH)).root.kinsoku); // コンソールの禁則文字を設定</span>
+<span id="L73"><a href="#L73">73</a> }</span>
+</pre>

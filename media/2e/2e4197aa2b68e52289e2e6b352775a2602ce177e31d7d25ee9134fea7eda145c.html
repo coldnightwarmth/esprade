@@ -1,0 +1,529 @@
+<!doctype html><meta charset="utf-8"><title>backup_replaydata.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>backup_replaydata.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> // </span>
+<span id="L2"><a href="#L2">2</a> // バックアップ</span>
+<span id="L3"><a href="#L3">3</a> // </span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> // buckup.nutからReplaydataのセーブ/ロード部分を独立</span>
+<span id="L6"><a href="#L6">6</a> </span>
+<span id="L7"><a href="#L7">7</a> // -----------------------------------------------------------------------</span>
+<span id="L8"><a href="#L8">8</a> // BackupReplaydata クラス</span>
+<span id="L9"><a href="#L9">9</a> // </span>
+<span id="L10"><a href="#L10">10</a> // -----------------------------------------------------------------------</span>
+<span id="L11"><a href="#L11">11</a> </span>
+<span id="L12"><a href="#L12">12</a> class BackupReplaydata</span>
+<span id="L13"><a href="#L13">13</a> {</span>
+<span id="L14"><a href="#L14">14</a>   backup_control = null;</span>
+<span id="L15"><a href="#L15">15</a>   seg_type = null;</span>
+<span id="L16"><a href="#L16">16</a>   error_msg = null;</span>
+<span id="L17"><a href="#L17">17</a> </span>
+<span id="L18"><a href="#L18">18</a>   replay_save_array = null;</span>
+<span id="L19"><a href="#L19">19</a> </span>
+<span id="L20"><a href="#L20">20</a>   // ----------------------------------</span>
+<span id="L21"><a href="#L21">21</a>   // コンストラクタ</span>
+<span id="L22"><a href="#L22">22</a>   // ----------------------------------</span>
+<span id="L23"><a href="#L23">23</a>   constructor(_backup_control = null, _id = 0, _error_msg = true) {</span>
+<span id="L24"><a href="#L24">24</a>     seg_type = BackupSegmentTypes.EMU_REPLAY1;</span>
+<span id="L25"><a href="#L25">25</a> </span>
+<span id="L26"><a href="#L26">26</a>     error_msg = _error_msg;</span>
+<span id="L27"><a href="#L27">27</a> </span>
+<span id="L28"><a href="#L28">28</a>     backup_control = _backup_control;</span>
+<span id="L29"><a href="#L29">29</a>     if (! backup_control) </span>
+<span id="L30"><a href="#L30">30</a>       backup_control = get_backup_control(seg_type);</span>
+<span id="L31"><a href="#L31">31</a> </span>
+<span id="L32"><a href="#L32">32</a>     replay_save_array = [];</span>
+<span id="L33"><a href="#L33">33</a>   }</span>
+<span id="L34"><a href="#L34">34</a> </span>
+<span id="L35"><a href="#L35">35</a>   // ----------------------------------</span>
+<span id="L36"><a href="#L36">36</a>   // エラー表示(ダイアログ)を行うかを設定する</span>
+<span id="L37"><a href="#L37">37</a>   // (コンストラクタの引数と同内容)</span>
+<span id="L38"><a href="#L38">38</a>   // ----------------------------------</span>
+<span id="L39"><a href="#L39">39</a>   function set_error_msg(_error_msg) {</span>
+<span id="L40"><a href="#L40">40</a>     error_msg = _error_msg;</span>
+<span id="L41"><a href="#L41">41</a>   }</span>
+<span id="L42"><a href="#L42">42</a> </span>
+<span id="L43"><a href="#L43">43</a>   // ----------------------------------</span>
+<span id="L44"><a href="#L44">44</a>   // backup_manager_titleに設定されたtitleIdかチェックする</span>
+<span id="L45"><a href="#L45">45</a>   // (同一titleでpackageRegion毎にtitleIdが違うケースも考慮する)</span>
+<span id="L46"><a href="#L46">46</a>   // ----------------------------------</span>
+<span id="L47"><a href="#L47">47</a>   function _check_titleId(titleId) {</span>
+<span id="L48"><a href="#L48">48</a>     local ret = false;</span>
+<span id="L49"><a href="#L49">49</a> </span>
+<span id="L50"><a href="#L50">50</a>     if (!backup_control || !backup_control.is_init()) </span>
+<span id="L51"><a href="#L51">51</a>       return ret;</span>
+<span id="L52"><a href="#L52">52</a> </span>
+<span id="L53"><a href="#L53">53</a>     ret = backup_control.check_titleId(titleId);</span>
+<span id="L54"><a href="#L54">54</a> </span>
+<span id="L55"><a href="#L55">55</a>     return ret;</span>
+<span id="L56"><a href="#L56">56</a>   }</span>
+<span id="L57"><a href="#L57">57</a> </span>
+<span id="L58"><a href="#L58">58</a>   // ----------------------------------</span>
+<span id="L59"><a href="#L59">59</a>   // backup_manager_titleに設定されたtitleIdを返す</span>
+<span id="L60"><a href="#L60">60</a>   // ----------------------------------</span>
+<span id="L61"><a href="#L61">61</a>   function _get_titleId() {</span>
+<span id="L62"><a href="#L62">62</a>     local ret = null;</span>
+<span id="L63"><a href="#L63">63</a> </span>
+<span id="L64"><a href="#L64">64</a>     if (!backup_control || !backup_control.is_init()) </span>
+<span id="L65"><a href="#L65">65</a>       return ret;</span>
+<span id="L66"><a href="#L66">66</a> </span>
+<span id="L67"><a href="#L67">67</a>     ret = backup_control.get_titleId();</span>
+<span id="L68"><a href="#L68">68</a> </span>
+<span id="L69"><a href="#L69">69</a>     return ret;</span>
+<span id="L70"><a href="#L70">70</a>   }</span>
+<span id="L71"><a href="#L71">71</a> </span>
+<span id="L72"><a href="#L72">72</a>   // ----------------------------------</span>
+<span id="L73"><a href="#L73">73</a>   // エラーダイアログを呼び出す</span>
+<span id="L74"><a href="#L74">74</a>   // ----------------------------------</span>
+<span id="L75"><a href="#L75">75</a>   function _error_dialog(noticeKey) {</span>
+<span id="L76"><a href="#L76">76</a>     if (!error_msg) </span>
+<span id="L77"><a href="#L77">77</a>       return;</span>
+<span id="L78"><a href="#L78">78</a>     if (!backup_control || !backup_control.is_init()) </span>
+<span id="L79"><a href="#L79">79</a>       return;</span>
+<span id="L80"><a href="#L80">80</a> </span>
+<span id="L81"><a href="#L81">81</a>     backup_control.savedata_error(noticeKey);</span>
+<span id="L82"><a href="#L82">82</a>   }</span>
+<span id="L83"><a href="#L83">83</a> </span>
+<span id="L84"><a href="#L84">84</a>   // ----------------------------------</span>
+<span id="L85"><a href="#L85">85</a>   // segment詳細を追加する</span>
+<span id="L86"><a href="#L86">86</a>   // ----------------------------------</span>
+<span id="L87"><a href="#L87">87</a>   function _set_segment_detail(segment, struct_replay) {</span>
+<span id="L88"><a href="#L88">88</a>     local savedata_str = backup_control.get_savedata_string();</span>
+<span id="L89"><a href="#L89">89</a>     if ( &quot;replaydata_detail&quot; in savedata_str ) {</span>
+<span id="L90"><a href="#L90">90</a>       local base_str = backup_control.get_join_message_title(&quot;replaydata_detail&quot;);</span>
+<span id="L91"><a href="#L91">91</a> </span>
+<span id="L92"><a href="#L92">92</a> /*</span>
+<span id="L93"><a href="#L93">93</a>       local add_form = backup_control.get_join_message_title(&quot;replaydata_detail_additional_form&quot;);</span>
+<span id="L94"><a href="#L94">94</a>       local sec = struct_replay._00_header._05_consumed_frame / 60;</span>
+<span id="L95"><a href="#L95">95</a>       local add_str = &quot;&quot;;</span>
+<span id="L96"><a href="#L96">96</a> </span>
+<span id="L97"><a href="#L97">97</a>       switch (struct_replay._01_added_value._09_mode) {</span>
+<span id="L98"><a href="#L98">98</a>       case BackupGameMode.RANKING:</span>
+<span id="L99"><a href="#L99">99</a>         add_str = format(add_form, </span>
+<span id="L100"><a href="#L100">100</a>                          sec / 60, sec % 60, </span>
+<span id="L101"><a href="#L101">101</a>                          get_item_string(&quot;MenuItemText__LEADERBOARDS_MODE&quot;),</span>
+<span id="L102"><a href="#L102">102</a>                          get_rankingattack_kind_text_from_savedata( struct_replay._01_added_value._10_submode )</span>
+<span id="L103"><a href="#L103">103</a>                          );</span>
+<span id="L104"><a href="#L104">104</a>         break;</span>
+<span id="L105"><a href="#L105">105</a> </span>
+<span id="L106"><a href="#L106">106</a>       case BackupGameMode.NETWORK:</span>
+<span id="L107"><a href="#L107">107</a>         add_str = format(add_form, </span>
+<span id="L108"><a href="#L108">108</a>                          sec / 60, sec % 60, </span>
+<span id="L109"><a href="#L109">109</a>                          ::get_item_string(&quot;MenuItemText__MAIN_NETWORK_MODE&quot;) + &quot; &quot; + ::get_item_string(&quot;MenuItemText__REGION&quot;),</span>
+<span id="L110"><a href="#L110">110</a>                          ::get_game_regionString( struct_replay._01_added_value._06_region )</span>
+<span id="L111"><a href="#L111">111</a>                          );</span>
+<span id="L112"><a href="#L112">112</a>         break;</span>
+<span id="L113"><a href="#L113">113</a> </span>
+<span id="L114"><a href="#L114">114</a>       case BackupGameMode.NORMAL:</span>
+<span id="L115"><a href="#L115">115</a>       default:</span>
+<span id="L116"><a href="#L116">116</a>         add_str = format(add_form, </span>
+<span id="L117"><a href="#L117">117</a>                          sec / 60, sec % 60, </span>
+<span id="L118"><a href="#L118">118</a>                          get_item_string(&quot;MenuItemText__REGION&quot;),</span>
+<span id="L119"><a href="#L119">119</a>                          get_game_regionString( struct_replay._01_added_value._06_region )</span>
+<span id="L120"><a href="#L120">120</a>                          );</span>
+<span id="L121"><a href="#L121">121</a>         break;</span>
+<span id="L122"><a href="#L122">122</a>       }</span>
+<span id="L123"><a href="#L123">123</a>       segment.detail = base_str + add_str;</span>
+<span id="L124"><a href="#L124">124</a> */</span>
+<span id="L125"><a href="#L125">125</a>       segment.detail = base_str;</span>
+<span id="L126"><a href="#L126">126</a>     }</span>
+<span id="L127"><a href="#L127">127</a>   }</span>
+<span id="L128"><a href="#L128">128</a> </span>
+<span id="L129"><a href="#L129">129</a>   // emuからゲーム設定をセーブするstructに設定</span>
+<span id="L130"><a href="#L130">130</a>   function _from_emu_attr(struct_replay) {</span>
+<span id="L131"><a href="#L131">131</a>     local attr = EmuAttr();</span>
+<span id="L132"><a href="#L132">132</a>     attr.capture_from_emu(::g_emu_task);</span>
+<span id="L133"><a href="#L133">133</a>     attr.get_to_struct(struct_replay._01_setting_game);</span>
+<span id="L134"><a href="#L134">134</a>   }</span>
+<span id="L135"><a href="#L135">135</a> </span>
+<span id="L136"><a href="#L136">136</a>   // ロードしたstructからゲーム設定をemuに反映</span>
+<span id="L137"><a href="#L137">137</a>   function _to_emu_attr(struct_replay) {</span>
+<span id="L138"><a href="#L138">138</a>     local attr = EmuAttr();</span>
+<span id="L139"><a href="#L139">139</a>     attr.set_from_struct(struct_replay._01_setting_game);</span>
+<span id="L140"><a href="#L140">140</a>     attr.apply_to_emu(::g_emu_task);</span>
+<span id="L141"><a href="#L141">141</a>   }</span>
+<span id="L142"><a href="#L142">142</a> </span>
+<span id="L143"><a href="#L143">143</a>   // ----------------------------------</span>
+<span id="L144"><a href="#L144">144</a>   // struct内のheaderを設定する</span>
+<span id="L145"><a href="#L145">145</a>   // ----------------------------------</span>
+<span id="L146"><a href="#L146">146</a>   function set_header(struct_replay, _ver = null, _mode = BackupGameMode.NORMAL, _submode = 0, _score = 0, _char_id = 0, _stage = 0, _extra = 0, _date = &quot;1900/01/01 00:00&quot;, _psnid = &quot;&quot;, _attr = true, _add_data = []) {</span>
+<span id="L147"><a href="#L147">147</a>     if (!_ver) {</span>
+<span id="L148"><a href="#L148">148</a>       struct_replay._00_header._00_version = backup_control.get_backup_struct_version(seg_type);</span>
+<span id="L149"><a href="#L149">149</a>     } else {</span>
+<span id="L150"><a href="#L150">150</a>       struct_replay._00_header._00_version = _ver;</span>
+<span id="L151"><a href="#L151">151</a>     }</span>
+<span id="L152"><a href="#L152">152</a> </span>
+<span id="L153"><a href="#L153">153</a> //ケツイではダウンロードリプレイでない時だけ、エミュバージョンの設定</span>
+<span id="L154"><a href="#L154">154</a>     if (!::util_is_ketsui() || _attr)</span>
+<span id="L155"><a href="#L155">155</a>       struct_replay._00_header._01_data_version = ::g_emu_task.getEmuVersion();</span>
+<span id="L156"><a href="#L156">156</a> </span>
+<span id="L157"><a href="#L157">157</a>     // （&quot;data_size&quot;はserializeReplay()が入れてくれる）</span>
+<span id="L158"><a href="#L158">158</a> 		</span>
+<span id="L159"><a href="#L159">159</a>     struct_replay._01_added_value._00_title_id = _get_titleId();</span>
+<span id="L160"><a href="#L160">160</a>     struct_replay._01_added_value._06_region = get_last_init_emulator_region();</span>
+<span id="L161"><a href="#L161">161</a> </span>
+<span id="L162"><a href="#L162">162</a> //    local tick = SystemEtc.getCurrentTick();</span>
+<span id="L163"><a href="#L163">163</a>     local tick = SystemEtc.getNetworkTick();</span>
+<span id="L164"><a href="#L164">164</a>     struct_replay._01_added_value._01_tick_HI = tick.HI;</span>
+<span id="L165"><a href="#L165">165</a>     struct_replay._01_added_value._02_tick_LW = tick.LW;</span>
+<span id="L166"><a href="#L166">166</a> </span>
+<span id="L167"><a href="#L167">167</a>     print(&quot;replay set_header : &quot; + SystemEtc.getStringLocalTime(tick.HI, tick.LW) + &quot;\n&quot;);</span>
+<span id="L168"><a href="#L168">168</a> </span>
+<span id="L169"><a href="#L169">169</a>     local flag = 0;</span>
+<span id="L170"><a href="#L170">170</a>     flag = flag | (::get_last_requestEmulateOriginalBug() ? BackupReplaydataBitFlag.EMULATE_ORIGINAL_BUG : 0);</span>
+<span id="L171"><a href="#L171">171</a> </span>
+<span id="L172"><a href="#L172">172</a>     struct_replay._01_added_value._07_bitflag = flag;</span>
+<span id="L173"><a href="#L173">173</a>     struct_replay._01_added_value._09_mode    = _mode;</span>
+<span id="L174"><a href="#L174">174</a>     struct_replay._01_added_value._10_submode = _submode;</span>
+<span id="L175"><a href="#L175">175</a>     struct_replay._01_added_value._11_score   = _score;</span>
+<span id="L176"><a href="#L176">176</a>     struct_replay._01_added_value._12_char_id = _char_id;</span>
+<span id="L177"><a href="#L177">177</a>     struct_replay._01_added_value._13_stage   = _stage;</span>
+<span id="L178"><a href="#L178">178</a>     struct_replay._01_added_value._14_extra   = _extra;</span>
+<span id="L179"><a href="#L179">179</a>     struct_replay._01_added_value._15_date    = _date;</span>
+<span id="L180"><a href="#L180">180</a>     struct_replay._01_added_value._16_psnid   = _psnid;</span>
+<span id="L181"><a href="#L181">181</a> </span>
+<span id="L182"><a href="#L182">182</a>     if (::isUseAccountID() == true) {</span>
+<span id="L183"><a href="#L183">183</a>       if (_add_data.len() &gt;= 2) {</span>
+<span id="L184"><a href="#L184">184</a>         if (&quot;_18_account_h&quot; in struct_replay._01_added_value) {</span>
+<span id="L185"><a href="#L185">185</a>           struct_replay._01_added_value._18_account_h = _add_data[0];</span>
+<span id="L186"><a href="#L186">186</a>         }</span>
+<span id="L187"><a href="#L187">187</a>         if (&quot;_19_account_l&quot; in struct_replay._01_added_value) {</span>
+<span id="L188"><a href="#L188">188</a>           struct_replay._01_added_value._19_account_l = _add_data[1];</span>
+<span id="L189"><a href="#L189">189</a>         }</span>
+<span id="L190"><a href="#L190">190</a>         //printf(&quot;download : account id : 0x%08x%08x\n&quot;, struct_replay._01_added_value._18_account_h, struct_replay._01_added_value._19_account_l);</span>
+<span id="L191"><a href="#L191">191</a>       }</span>
+<span id="L192"><a href="#L192">192</a>     }</span>
+<span id="L193"><a href="#L193">193</a> </span>
+<span id="L194"><a href="#L194">194</a>     //printf(&quot;title_id : %s\n&quot;, struct_replay._01_added_value._00_title_id);</span>
+<span id="L195"><a href="#L195">195</a>     //printf(&quot;region  : %s\n&quot;, struct_replay._01_added_value._06_region);</span>
+<span id="L196"><a href="#L196">196</a>     //printf(&quot;set_replay_header: submode = 0x%02x\n&quot;, _submode);</span>
+<span id="L197"><a href="#L197">197</a> </span>
+<span id="L198"><a href="#L198">198</a>     if (_attr) {</span>
+<span id="L199"><a href="#L199">199</a>       this._from_emu_attr(struct_replay); // emuからstruct内のゲーム設定をセットする</span>
+<span id="L200"><a href="#L200">200</a>     }</span>
+<span id="L201"><a href="#L201">201</a> </span>
+<span id="L202"><a href="#L202">202</a>     return true;</span>
+<span id="L203"><a href="#L203">203</a>   }</span>
+<span id="L204"><a href="#L204">204</a> </span>
+<span id="L205"><a href="#L205">205</a>   // ----------------------------------</span>
+<span id="L206"><a href="#L206">206</a>   // struct内のheaderチェックを行う</span>
+<span id="L207"><a href="#L207">207</a>   // ----------------------------------</span>
+<span id="L208"><a href="#L208">208</a>   function check_header(struct_replay, is_not_owner = false) {</span>
+<span id="L209"><a href="#L209">209</a>     printf(&quot;header.version       : %08x\n&quot;, struct_replay._00_header._00_version);</span>
+<span id="L210"><a href="#L210">210</a>     printf(&quot;header.data_version  : %08x\n&quot;, struct_replay._00_header._01_data_version);</span>
+<span id="L211"><a href="#L211">211</a>     printf(&quot;header.data_size     : %d\n&quot;,   struct_replay._00_header._02_data_size);</span>
+<span id="L212"><a href="#L212">212</a>     printf(&quot;added_value.region   : %s\n&quot;,   struct_replay._01_added_value._06_region);</span>
+<span id="L213"><a href="#L213">213</a>     printf(&quot;added_value.title_id : %s\n&quot;,   struct_replay._01_added_value._00_title_id);</span>
+<span id="L214"><a href="#L214">214</a>     printf(&quot;added_value.bitflag  : %s\n&quot;,   struct_replay._01_added_value._07_bitflag);</span>
+<span id="L215"><a href="#L215">215</a>     printf(&quot;added_value.mode     : %s\n&quot;,   struct_replay._01_added_value._09_mode);</span>
+<span id="L216"><a href="#L216">216</a>     printf(&quot;added_value.submode  : %s\n&quot;,   struct_replay._01_added_value._10_submode);</span>
+<span id="L217"><a href="#L217">217</a>     printf(&quot;added_value.score    : %d\n&quot;,   struct_replay._01_added_value._11_score);</span>
+<span id="L218"><a href="#L218">218</a>     printf(&quot;added_value.char_id  : %04x\n&quot;, struct_replay._01_added_value._12_char_id);</span>
+<span id="L219"><a href="#L219">219</a>     printf(&quot;added_value.stage    : %d\n&quot;,   struct_replay._01_added_value._13_stage);</span>
+<span id="L220"><a href="#L220">220</a>     printf(&quot;added_value.extra    : %04x\n&quot;, struct_replay._01_added_value._14_extra);</span>
+<span id="L221"><a href="#L221">221</a>     printf(&quot;added_value.date     : %s\n&quot;,   struct_replay._01_added_value._15_date);</span>
+<span id="L222"><a href="#L222">222</a>     printf(&quot;added_value.psnid    : %s\n&quot;,   struct_replay._01_added_value._16_psnid);</span>
+<span id="L223"><a href="#L223">223</a> </span>
+<span id="L224"><a href="#L224">224</a> /*</span>
+<span id="L225"><a href="#L225">225</a> // バージョン違いでも使えるため、削除等の捜査は行わない</span>
+<span id="L226"><a href="#L226">226</a>     // 構造体バージョン</span>
+<span id="L227"><a href="#L227">227</a>     local struct_version = backup_control.get_backup_struct_version(seg_type);</span>
+<span id="L228"><a href="#L228">228</a>     if (struct_replay._00_header._00_version != struct_version) {</span>
+<span id="L229"><a href="#L229">229</a>       printf(&quot;invalid version ...\n&quot;);</span>
+<span id="L230"><a href="#L230">230</a>       if (struct_replay._00_header._00_version != struct_version)</span>
+<span id="L231"><a href="#L231">231</a>         _error_dialog(&quot;NoticeMsg__SAVEDATA_VERSION_TO_UPPER&quot;);</span>
+<span id="L232"><a href="#L232">232</a>       else </span>
+<span id="L233"><a href="#L233">233</a>         _error_dialog(&quot;NoticeMsg__SAVEDATA_VERSION_DIFFER_OR_BROKEN&quot;);</span>
+<span id="L234"><a href="#L234">234</a> </span>
+<span id="L235"><a href="#L235">235</a>       return false;</span>
+<span id="L236"><a href="#L236">236</a>     }</span>
+<span id="L237"><a href="#L237">237</a> </span>
+<span id="L238"><a href="#L238">238</a>     // ReplayDataバージョン。(EmuVersion)</span>
+<span id="L239"><a href="#L239">239</a>     if (struct_replay._00_header._01_data_version != ::g_emu_task.getEmuVersion()) {</span>
+<span id="L240"><a href="#L240">240</a>       printf(&quot;invalid data_version ...\n&quot;);</span>
+<span id="L241"><a href="#L241">241</a>       _error_dialog(&quot;NoticeMsg__SAVEDATA_VERSION_DIFFER_OR_BROKEN&quot;);</span>
+<span id="L242"><a href="#L242">242</a> </span>
+<span id="L243"><a href="#L243">243</a>       return false;</span>
+<span id="L244"><a href="#L244">244</a>     }</span>
+<span id="L245"><a href="#L245">245</a> </span>
+<span id="L246"><a href="#L246">246</a>     // ゲームリージョン</span>
+<span id="L247"><a href="#L247">247</a>     if (! is_entity_game_region(struct_replay._01_added_value._06_region)) {</span>
+<span id="L248"><a href="#L248">248</a>       printf(&quot;not entity_game_region ...\n&quot;);</span>
+<span id="L249"><a href="#L249">249</a>       _error_dialog(&quot;NoticeMsg__SAVEDATA_INVALID_GAME_REGION&quot;);</span>
+<span id="L250"><a href="#L250">250</a> </span>
+<span id="L251"><a href="#L251">251</a>       return false;</span>
+<span id="L252"><a href="#L252">252</a>     }</span>
+<span id="L253"><a href="#L253">253</a> */</span>
+<span id="L254"><a href="#L254">254</a>     // 他人のセーブデータをロードした場合は、SNS機能利用不可フラグを立てておく</span>
+<span id="L255"><a href="#L255">255</a>     if ( is_not_owner ) {</span>
+<span id="L256"><a href="#L256">256</a>       struct_replay._01_added_value._07_bitflag = struct_replay._01_added_value._07_bitflag | BackupReplaydataBitFlag.DISABLE_SNS;</span>
+<span id="L257"><a href="#L257">257</a>     }</span>
+<span id="L258"><a href="#L258">258</a> </span>
+<span id="L259"><a href="#L259">259</a>     return true;</span>
+<span id="L260"><a href="#L260">260</a>   }</span>
+<span id="L261"><a href="#L261">261</a> </span>
+<span id="L262"><a href="#L262">262</a>   // ----------------------------------</span>
+<span id="L263"><a href="#L263">263</a>   // emu_taskにReplayDataを反映する</span>
+<span id="L264"><a href="#L264">264</a>   // ----------------------------------</span>
+<span id="L265"><a href="#L265">265</a>   function to_emu(struct_replay) {</span>
+<span id="L266"><a href="#L266">266</a>     local ret = false;</span>
+<span id="L267"><a href="#L267">267</a> </span>
+<span id="L268"><a href="#L268">268</a>     do {</span>
+<span id="L269"><a href="#L269">269</a>       local res;</span>
+<span id="L270"><a href="#L270">270</a> </span>
+<span id="L271"><a href="#L271">271</a>       local region = struct_replay._01_added_value._06_region;</span>
+<span id="L272"><a href="#L272">272</a>       local last_init_region = get_last_init_emulator_region();</span>
+<span id="L273"><a href="#L273">273</a>       // 有無を言わさず再初期化を試みる</span>
+<span id="L274"><a href="#L274">274</a>       {</span>
+<span id="L275"><a href="#L275">275</a>         // wipeのプライオリティをnowloadingより下げる</span>
+<span id="L276"><a href="#L276">276</a>         local bu_prio = ::g_wipe.getPriority();</span>
+<span id="L277"><a href="#L277">277</a>         ::g_wipe.setPriority(PRIORITY_NOWLOADING_LAYER-1);</span>
+<span id="L278"><a href="#L278">278</a> </span>
+<span id="L279"><a href="#L279">279</a>         request_re_init_emulator(region); // emulator 再初期化 リクエスト</span>
+<span id="L280"><a href="#L280">280</a>         res = re_init_emulator();         // emulator 再初期化</span>
+<span id="L281"><a href="#L281">281</a>         this._to_emu_attr(struct_replay); // ゲーム設定をリプレイ再生用の情報で上書き</span>
+<span id="L282"><a href="#L282">282</a> </span>
+<span id="L283"><a href="#L283">283</a>         // wipeのプライオリティを元に戻す</span>
+<span id="L284"><a href="#L284">284</a>         ::g_wipe.setPriority(bu_prio);</span>
+<span id="L285"><a href="#L285">285</a> </span>
+<span id="L286"><a href="#L286">286</a>         if (!res) {</span>
+<span id="L287"><a href="#L287">287</a>           // (ホントに再初期化が必要だった場合はエラー)</span>
+<span id="L288"><a href="#L288">288</a>           if (region != last_init_region) {</span>
+<span id="L289"><a href="#L289">289</a>             print(&quot;re_init_emulator() failed ...\n&quot;);</span>
+<span id="L290"><a href="#L290">290</a>             break;</span>
+<span id="L291"><a href="#L291">291</a>           }</span>
+<span id="L292"><a href="#L292">292</a>         }</span>
+<span id="L293"><a href="#L293">293</a> </span>
+<span id="L294"><a href="#L294">294</a>       }</span>
+<span id="L295"><a href="#L295">295</a> </span>
+<span id="L296"><a href="#L296">296</a>       // Original Bug Emulate フック登録</span>
+<span id="L297"><a href="#L297">297</a>       local flag = struct_replay._01_added_value._07_bitflag;</span>
+<span id="L298"><a href="#L298">298</a>       hookEmulateOriginalBug( (flag &amp; 0x0001) ? true : false );</span>
+<span id="L299"><a href="#L299">299</a> </span>
+<span id="L300"><a href="#L300">300</a>       // （emulator_resetの兼ね合いで、再生準備とアンシリアライズは</span>
+<span id="L301"><a href="#L301">301</a>       // 　実際のリプレイ再生開始時に行う）</span>
+<span id="L302"><a href="#L302">302</a> </span>
+<span id="L303"><a href="#L303">303</a>       ret = true;</span>
+<span id="L304"><a href="#L304">304</a> </span>
+<span id="L305"><a href="#L305">305</a>     } while (0);</span>
+<span id="L306"><a href="#L306">306</a> </span>
+<span id="L307"><a href="#L307">307</a>     return ret;</span>
+<span id="L308"><a href="#L308">308</a>   }</span>
+<span id="L309"><a href="#L309">309</a> </span>
+<span id="L310"><a href="#L310">310</a>   // ----------------------------------</span>
+<span id="L311"><a href="#L311">311</a>   // セーブ（リプレイデータ用）</span>
+<span id="L312"><a href="#L312">312</a>   // ----------------------------------</span>
+<span id="L313"><a href="#L313">313</a>   function save_replay_data(_update, _id) {</span>
+<span id="L314"><a href="#L314">314</a>     local ret = false;</span>
+<span id="L315"><a href="#L315">315</a> </span>
+<span id="L316"><a href="#L316">316</a>     if (!_update) {</span>
+<span id="L317"><a href="#L317">317</a>       if ( !::g_emu_task || ::g_emu_task.replayMode != &quot;record&quot; ) </span>
+<span id="L318"><a href="#L318">318</a>         return ret;</span>
+<span id="L319"><a href="#L319">319</a>     }</span>
+<span id="L320"><a href="#L320">320</a> //空き容量不足時、セーブ機能を使いません</span>
+<span id="L321"><a href="#L321">321</a> //    if ( ::get_backup_is_disabled_nospace() ) return ret;</span>
+<span id="L322"><a href="#L322">322</a> </span>
+<span id="L323"><a href="#L323">323</a>     backup_control.pre_process(); // セーブ/ロード 前処理</span>
+<span id="L324"><a href="#L324">324</a> </span>
+<span id="L325"><a href="#L325">325</a>     print(&quot;start save_replay_data() \n&quot;);</span>
+<span id="L326"><a href="#L326">326</a> </span>
+<span id="L327"><a href="#L327">327</a>     // テスト</span>
+<span id="L328"><a href="#L328">328</a>     local expectedRestSecond = ::g_emu_task.replayExpectedRestFrame / 60;</span>
+<span id="L329"><a href="#L329">329</a>     printf(&quot;%d min, %dsec rest.\n%3.2f%% of memory elapsed.\n%3.2f%% of frame elasped.\n&quot;, </span>
+<span id="L330"><a href="#L330">330</a>            expectedRestSecond / 60, </span>
+<span id="L331"><a href="#L331">331</a>            expectedRestSecond % 60,</span>
+<span id="L332"><a href="#L332">332</a>            ::g_emu_task.replayMemoryElapsedRatio * 100,</span>
+<span id="L333"><a href="#L333">333</a>            ::g_emu_task.replayFrameElapsedRatio * 100</span>
+<span id="L334"><a href="#L334">334</a>            );</span>
+<span id="L335"><a href="#L335">335</a> </span>
+<span id="L336"><a href="#L336">336</a>     seg_type = ::get_replay_segment(_id);</span>
+<span id="L337"><a href="#L337">337</a> </span>
+<span id="L338"><a href="#L338">338</a>     backup_control.swap_backup_title(seg_type); // title文字列をスリかえる</span>
+<span id="L339"><a href="#L339">339</a> </span>
+<span id="L340"><a href="#L340">340</a>     local segment       = backup_control.get_backup_segment(seg_type);</span>
+<span id="L341"><a href="#L341">341</a>     local struct_replay = backup_control.get_backup_struct(seg_type);</span>
+<span id="L342"><a href="#L342">342</a>     backup_control.set_segment_info_emu_replay(segment);</span>
+<span id="L343"><a href="#L343">343</a> </span>
+<span id="L344"><a href="#L344">344</a>     segment.fileId = _id.tointeger();</span>
+<span id="L345"><a href="#L345">345</a>     this._set_segment_detail(segment, struct_replay); // 詳細を追加する</span>
+<span id="L346"><a href="#L346">346</a> </span>
+<span id="L347"><a href="#L347">347</a>     do  {</span>
+<span id="L348"><a href="#L348">348</a>       segment.autosave();</span>
+<span id="L349"><a href="#L349">349</a>       while (segment.running) </span>
+<span id="L350"><a href="#L350">350</a>         wait(0);</span>
+<span id="L351"><a href="#L351">351</a> </span>
+<span id="L352"><a href="#L352">352</a>       if (segment.success) {</span>
+<span id="L353"><a href="#L353">353</a>         ret = true;</span>
+<span id="L354"><a href="#L354">354</a>         break;</span>
+<span id="L355"><a href="#L355">355</a>       }</span>
+<span id="L356"><a href="#L356">356</a> 				</span>
+<span id="L357"><a href="#L357">357</a>       // 容量不足によるセーブ失敗？</span>
+<span id="L358"><a href="#L358">358</a>       if (segment.nospace) {</span>
+<span id="L359"><a href="#L359">359</a>         // 容量不足時</span>
+<span id="L360"><a href="#L360">360</a>         if ( &quot;datasize&quot; in segment ) {</span>
+<span id="L361"><a href="#L361">361</a>           segment.datasize();</span>
+<span id="L362"><a href="#L362">362</a>           while (segment.running)</span>
+<span id="L363"><a href="#L363">363</a>             wait(0);</span>
+<span id="L364"><a href="#L364">364</a>         }</span>
+<span id="L365"><a href="#L365">365</a> </span>
+<span id="L366"><a href="#L366">366</a>         // デリート（確認ダイアログあり）</span>
+<span id="L367"><a href="#L367">367</a> //青いダイアログは出しません</span>
+<span id="L368"><a href="#L368">368</a> /////        if (!backup_control.delete_because_of_nospace(seg_type, false, false)) </span>
+<span id="L369"><a href="#L369">369</a> //          break;</span>
+<span id="L370"><a href="#L370">370</a> //ループさせます</span>
+<span id="L371"><a href="#L371">371</a>       }</span>
+<span id="L372"><a href="#L372">372</a>       else if (segment.broken) {</span>
+<span id="L373"><a href="#L373">373</a>         // 破壊データ検出時のデリート（確認ダイアログあり）</span>
+<span id="L374"><a href="#L374">374</a>         if (!backup_control.delete_because_of_broken(seg_type, false, false)) </span>
+<span id="L375"><a href="#L375">375</a>           break;</span>
+<span id="L376"><a href="#L376">376</a>       }</span>
+<span id="L377"><a href="#L377">377</a>       else </span>
+<span id="L378"><a href="#L378">378</a>         break;</span>
+<span id="L379"><a href="#L379">379</a> </span>
+<span id="L380"><a href="#L380">380</a>     } while(1);</span>
+<span id="L381"><a href="#L381">381</a> </span>
+<span id="L382"><a href="#L382">382</a>     backup_control.reset_segment_icon(seg_type); // captureの参照外し</span>
+<span id="L383"><a href="#L383">383</a>     backup_control.swap_backup_title(seg_type);  // title文字列を元に戻す</span>
+<span id="L384"><a href="#L384">384</a>     backup_control.post_process(); // セーブ/ロード 後処理</span>
+<span id="L385"><a href="#L385">385</a> </span>
+<span id="L386"><a href="#L386">386</a>     return ret;</span>
+<span id="L387"><a href="#L387">387</a>   }</span>
+<span id="L388"><a href="#L388">388</a> </span>
+<span id="L389"><a href="#L389">389</a>   // ----------------------------------</span>
+<span id="L390"><a href="#L390">390</a>   // ロード（リプレイデータ用）</span>
+<span id="L391"><a href="#L391">391</a>   // ----------------------------------</span>
+<span id="L392"><a href="#L392">392</a>   function load_replay_data(_safely, _id) {</span>
+<span id="L393"><a href="#L393">393</a>     local ret = false;</span>
+<span id="L394"><a href="#L394">394</a> </span>
+<span id="L395"><a href="#L395">395</a>     if ( !::g_emu_task || !backup_control || !backup_control.is_init() ) </span>
+<span id="L396"><a href="#L396">396</a>       return ret;</span>
+<span id="L397"><a href="#L397">397</a> </span>
+<span id="L398"><a href="#L398">398</a>     backup_control.pre_process(); // セーブ/ロード 前処理</span>
+<span id="L399"><a href="#L399">399</a> </span>
+<span id="L400"><a href="#L400">400</a>     print(&quot;start load_replay_data() \n&quot;);</span>
+<span id="L401"><a href="#L401">401</a> </span>
+<span id="L402"><a href="#L402">402</a>     seg_type = ::get_replay_segment(_id);</span>
+<span id="L403"><a href="#L403">403</a> </span>
+<span id="L404"><a href="#L404">404</a>     local segment       = backup_control.get_backup_segment(seg_type);</span>
+<span id="L405"><a href="#L405">405</a>     local struct_replay = backup_control.get_backup_struct(seg_type);</span>
+<span id="L406"><a href="#L406">406</a> </span>
+<span id="L407"><a href="#L407">407</a>     segment.fileId = _id.tointeger();</span>
+<span id="L408"><a href="#L408">408</a> </span>
+<span id="L409"><a href="#L409">409</a>     local rsc = null;</span>
+<span id="L410"><a href="#L410">410</a>     local replay_struct_tmp = null;</span>
+<span id="L411"><a href="#L411">411</a>     if (_safely) {</span>
+<span id="L412"><a href="#L412">412</a>       rsc = Resource();</span>
+<span id="L413"><a href="#L413">413</a> </span>
+<span id="L414"><a href="#L414">414</a>       local replay_struct_path = conv_path(STRUCT_REPLAYDATA_PATH);</span>
+<span id="L415"><a href="#L415">415</a> //リプレイセーブデータストラクトをタイトル固有で設定できるようにしました</span>
+<span id="L416"><a href="#L416">416</a>       local _title_prof = ::get_current_title_prof();</span>
+<span id="L417"><a href="#L417">417</a>       if (&quot;use_title_struct_replaydata&quot; in _title_prof &amp;&amp; _title_prof.use_title_struct_replaydata) {</span>
+<span id="L418"><a href="#L418">418</a>         replay_struct_path = conv_path(TITLE_STRUCT_REPLAYDATA_PATH);</span>
+<span id="L419"><a href="#L419">419</a>       }</span>
+<span id="L420"><a href="#L420">420</a>       rsc.load(replay_struct_path);</span>
+<span id="L421"><a href="#L421">421</a>       while (rsc.loading)</span>
+<span id="L422"><a href="#L422">422</a>         wait(0);</span>
+<span id="L423"><a href="#L423">423</a>       replay_struct_tmp = Struct( rsc.find(replay_struct_path) );</span>
+<span id="L424"><a href="#L424">424</a>       BinaryUtil.Struct2Struct(replay_struct_tmp, struct_replay);</span>
+<span id="L425"><a href="#L425">425</a>     }</span>
+<span id="L426"><a href="#L426">426</a> </span>
+<span id="L427"><a href="#L427">427</a>     segment.autoload();</span>
+<span id="L428"><a href="#L428">428</a>     while (segment.running) </span>
+<span id="L429"><a href="#L429">429</a>       wait(0);</span>
+<span id="L430"><a href="#L430">430</a> </span>
+<span id="L431"><a href="#L431">431</a>     if (segment.success) {</span>
+<span id="L432"><a href="#L432">432</a>       ret = true;</span>
+<span id="L433"><a href="#L433">433</a>     }</span>
+<span id="L434"><a href="#L434">434</a>     else  {</span>
+<span id="L435"><a href="#L435">435</a>       if (segment.broken) {</span>
+<span id="L436"><a href="#L436">436</a>         ::motion_dialog_normal(DIALOG_NORMAL_INFO_REPLAY_SAVEDATA_BROKEN);</span>
+<span id="L437"><a href="#L437">437</a>       }</span>
+<span id="L438"><a href="#L438">438</a>       printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; append replay save data request : %d\n&quot;, _id);</span>
+<span id="L439"><a href="#L439">439</a>     }</span>
+<span id="L440"><a href="#L440">440</a> </span>
+<span id="L441"><a href="#L441">441</a>     if (_safely &amp;&amp; !ret) {</span>
+<span id="L442"><a href="#L442">442</a>       BinaryUtil.Struct2Struct(struct_replay, replay_struct_tmp);</span>
+<span id="L443"><a href="#L443">443</a>     }</span>
+<span id="L444"><a href="#L444">444</a> </span>
+<span id="L445"><a href="#L445">445</a>     backup_control.post_process(); // セーブ/ロード 後処理</span>
+<span id="L446"><a href="#L446">446</a> </span>
+<span id="L447"><a href="#L447">447</a>     return ret;</span>
+<span id="L448"><a href="#L448">448</a>   }</span>
+<span id="L449"><a href="#L449">449</a> </span>
+<span id="L450"><a href="#L450">450</a>   // ----------------------------------</span>
+<span id="L451"><a href="#L451">451</a>   // 既存チェック（リプレイデータ用）</span>
+<span id="L452"><a href="#L452">452</a>   // ----------------------------------</span>
+<span id="L453"><a href="#L453">453</a>   function check_exist_replay_data() {</span>
+<span id="L454"><a href="#L454">454</a>     local ret = false;</span>
+<span id="L455"><a href="#L455">455</a> </span>
+<span id="L456"><a href="#L456">456</a>     if (!backup_control || !backup_control.is_init()) </span>
+<span id="L457"><a href="#L457">457</a>       return ret;</span>
+<span id="L458"><a href="#L458">458</a> </span>
+<span id="L459"><a href="#L459">459</a>     print(&quot;start check_exist_replay_data() \n&quot;);</span>
+<span id="L460"><a href="#L460">460</a> </span>
+<span id="L461"><a href="#L461">461</a>     local segment = backup_control.get_backup_segment(seg_type);</span>
+<span id="L462"><a href="#L462">462</a> </span>
+<span id="L463"><a href="#L463">463</a>     // FileId/recordFileIdを退避</span>
+<span id="L464"><a href="#L464">464</a>     local is_recordFileId = segment.recordFileId;</span>
+<span id="L465"><a href="#L465">465</a>     local fileId = segment.fileId;</span>
+<span id="L466"><a href="#L466">466</a>     // fileIdを汚させない(Utilityにsegment.fileIdを書き換えさせない)</span>
+<span id="L467"><a href="#L467">467</a>     segment.recordFileId = false;</span>
+<span id="L468"><a href="#L468">468</a> </span>
+<span id="L469"><a href="#L469">469</a>     segment.existentcheck();</span>
+<span id="L470"><a href="#L470">470</a>     while (segment.running) </span>
+<span id="L471"><a href="#L471">471</a>       wait(0);</span>
+<span id="L472"><a href="#L472">472</a> </span>
+<span id="L473"><a href="#L473">473</a>     if (segment.success) {</span>
+<span id="L474"><a href="#L474">474</a>       print(&quot;segment.existentcheck() ... success!\n&quot;);</span>
+<span id="L475"><a href="#L475">475</a>       ret = true;</span>
+<span id="L476"><a href="#L476">476</a>     }</span>
+<span id="L477"><a href="#L477">477</a> </span>
+<span id="L478"><a href="#L478">478</a>     // fileId/recordFileIdを復元</span>
+<span id="L479"><a href="#L479">479</a>     segment.recordFileId = is_recordFileId;</span>
+<span id="L480"><a href="#L480">480</a>     segment.fileId = fileId;</span>
+<span id="L481"><a href="#L481">481</a> </span>
+<span id="L482"><a href="#L482">482</a>     return ret;</span>
+<span id="L483"><a href="#L483">483</a>   }</span>
+<span id="L484"><a href="#L484">484</a> </span>
+<span id="L485"><a href="#L485">485</a>   // ----------------------------------</span>
+<span id="L486"><a href="#L486">486</a>   // デリート（リプレイデータ用）</span>
+<span id="L487"><a href="#L487">487</a>   // ----------------------------------</span>
+<span id="L488"><a href="#L488">488</a>   function delete_replay_data(){</span>
+<span id="L489"><a href="#L489">489</a>     local ret = false;</span>
+<span id="L490"><a href="#L490">490</a> </span>
+<span id="L491"><a href="#L491">491</a>     if ( !::g_emu_task || !backup_control || !backup_control.is_init() ) </span>
+<span id="L492"><a href="#L492">492</a>       return ret;</span>
+<span id="L493"><a href="#L493">493</a> </span>
+<span id="L494"><a href="#L494">494</a>     backup_control.pre_process(); // セーブ/ロード 前処理</span>
+<span id="L495"><a href="#L495">495</a> </span>
+<span id="L496"><a href="#L496">496</a>     print(&quot;start delete_replay_data() \n&quot;);</span>
+<span id="L497"><a href="#L497">497</a> </span>
+<span id="L498"><a href="#L498">498</a>     ::g_wipe.open(false, FRAME_SAVELOAD_WIPE, 0x00c0);</span>
+<span id="L499"><a href="#L499">499</a> </span>
+<span id="L500"><a href="#L500">500</a>     local segment = backup_control.get_backup_segment(seg_type);</span>
+<span id="L501"><a href="#L501">501</a> </span>
+<span id="L502"><a href="#L502">502</a>     segment.listdelete();</span>
+<span id="L503"><a href="#L503">503</a>     while (segment.running) </span>
+<span id="L504"><a href="#L504">504</a>       wait(0);</span>
+<span id="L505"><a href="#L505">505</a> 		</span>
+<span id="L506"><a href="#L506">506</a>     if (segment.success) </span>
+<span id="L507"><a href="#L507">507</a>       ret = true;</span>
+<span id="L508"><a href="#L508">508</a> </span>
+<span id="L509"><a href="#L509">509</a>     ::g_wipe.close(false, 0, 0x0000);</span>
+<span id="L510"><a href="#L510">510</a> </span>
+<span id="L511"><a href="#L511">511</a>     backup_control.post_process(); // セーブ/ロード 後処理</span>
+<span id="L512"><a href="#L512">512</a> </span>
+<span id="L513"><a href="#L513">513</a>     return ret;</span>
+<span id="L514"><a href="#L514">514</a>   }</span>
+<span id="L515"><a href="#L515">515</a> </span>
+<span id="L516"><a href="#L516">516</a>   // ----------------------------------</span>
+<span id="L517"><a href="#L517">517</a>   function get_struct() {</span>
+<span id="L518"><a href="#L518">518</a>     if (!backup_control || !backup_control.is_init()) </span>
+<span id="L519"><a href="#L519">519</a>       return;</span>
+<span id="L520"><a href="#L520">520</a> </span>
+<span id="L521"><a href="#L521">521</a>     return backup_control.get_backup_struct(seg_type);</span>
+<span id="L522"><a href="#L522">522</a>   }</span>
+<span id="L523"><a href="#L523">523</a> </span>
+<span id="L524"><a href="#L524">524</a>   // ----------------------------------</span>
+<span id="L525"><a href="#L525">525</a>   function purge_struct() {</span>
+<span id="L526"><a href="#L526">526</a>   }</span>
+<span id="L527"><a href="#L527">527</a> </span>
+<span id="L528"><a href="#L528">528</a> };</span>
+</pre>

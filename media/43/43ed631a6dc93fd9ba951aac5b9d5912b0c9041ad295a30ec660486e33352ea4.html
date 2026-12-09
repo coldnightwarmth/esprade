@@ -1,0 +1,415 @@
+<!doctype html><meta charset="utf-8"><title>menu_sound.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>menu_sound.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // メニュー用 サウンド</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> const SOUND_CONFIG_FILENAME = &quot;system/sound/menu_sound.psb&quot;;</span>
+<span id="L6"><a href="#L6">6</a> </span>
+<span id="L7"><a href="#L7">7</a> SE_ID_TABLE &lt;- {</span>
+<span id="L8"><a href="#L8">8</a>   ENTER        = &quot;se_enter&quot;,</span>
+<span id="L9"><a href="#L9">9</a>   BACK         = &quot;se_back&quot;,</span>
+<span id="L10"><a href="#L10">10</a>   MOVE_CURSOR  = &quot;se_move&quot;,</span>
+<span id="L11"><a href="#L11">11</a>   VALUE_INC    = &quot;se_increment&quot;,</span>
+<span id="L12"><a href="#L12">12</a>   VALUE_DEC    = &quot;se_decrement&quot;,</span>
+<span id="L13"><a href="#L13">13</a>   DECIDE       = &quot;se_decide&quot;,</span>
+<span id="L14"><a href="#L14">14</a>   TOUCH        = &quot;se_move&quot;,</span>
+<span id="L15"><a href="#L15">15</a>   TOUCH_EXEC   = &quot;se_enter&quot;,</span>
+<span id="L16"><a href="#L16">16</a>   TOUCH_CANCEL = &quot;se_back&quot;,</span>
+<span id="L17"><a href="#L17">17</a>   POINT        = &quot;se_move&quot;,</span>
+<span id="L18"><a href="#L18">18</a>   POINT_EXEC   = &quot;se_enter&quot;,</span>
+<span id="L19"><a href="#L19">19</a>   POINT_CANCEL = &quot;se_back&quot;,</span>
+<span id="L20"><a href="#L20">20</a>   MATCHING_OK  = &quot;se_open&quot;,</span>
+<span id="L21"><a href="#L21">21</a>   NG           = &quot;se_ng&quot;,</span>
+<span id="L22"><a href="#L22">22</a>   SEARCHING    = &quot;se_search&quot;, // loop</span>
+<span id="L23"><a href="#L23">23</a>   MOVE_TAB     = &quot;se_tab_move&quot;,</span>
+<span id="L24"><a href="#L24">24</a>   LONG_PRESS   = &quot;se_long_press&quot;,</span>
+<span id="L25"><a href="#L25">25</a> };</span>
+<span id="L26"><a href="#L26">26</a> </span>
+<span id="L27"><a href="#L27">27</a> // --</span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a> class MenuSound {</span>
+<span id="L30"><a href="#L30">30</a> </span>
+<span id="L31"><a href="#L31">31</a>   m_config_path = null;</span>
+<span id="L32"><a href="#L32">32</a> </span>
+<span id="L33"><a href="#L33">33</a>   m_bgm_id = null;</span>
+<span id="L34"><a href="#L34">34</a>   m_bgm_id_main = null;</span>
+<span id="L35"><a href="#L35">35</a>   m_bgm_id_table = null;</span>
+<span id="L36"><a href="#L36">36</a>   m_bgm_locked = null;</span>
+<span id="L37"><a href="#L37">37</a>   m_master_source_pan = null;</span>
+<span id="L38"><a href="#L38">38</a> </span>
+<span id="L39"><a href="#L39">39</a>   m_se_paused = null;</span>
+<span id="L40"><a href="#L40">40</a> </span>
+<span id="L41"><a href="#L41">41</a>   static SE_ARCHIVE = &quot;se&quot;;</span>
+<span id="L42"><a href="#L42">42</a>   static INVALID_PRONOUNCE_ID = -1;</span>
+<span id="L43"><a href="#L43">43</a> </span>
+<span id="L44"><a href="#L44">44</a>   //------------------------------</span>
+<span id="L45"><a href="#L45">45</a>   // コンストラクタ</span>
+<span id="L46"><a href="#L46">46</a>   //------------------------------</span>
+<span id="L47"><a href="#L47">47</a>   constructor()</span>
+<span id="L48"><a href="#L48">48</a>   {</span>
+<span id="L49"><a href="#L49">49</a>     m_config_path = null;</span>
+<span id="L50"><a href="#L50">50</a> </span>
+<span id="L51"><a href="#L51">51</a>     m_bgm_locked = true;</span>
+<span id="L52"><a href="#L52">52</a>     m_bgm_id = null;</span>
+<span id="L53"><a href="#L53">53</a>     m_bgm_id_main = null;</span>
+<span id="L54"><a href="#L54">54</a>     m_bgm_id_table = {};</span>
+<span id="L55"><a href="#L55">55</a>     this._calc_master_source_pan(M2EpiSoundSourcePan.STEREO);</span>
+<span id="L56"><a href="#L56">56</a> </span>
+<span id="L57"><a href="#L57">57</a>     m_se_paused = false;</span>
+<span id="L58"><a href="#L58">58</a>   }</span>
+<span id="L59"><a href="#L59">59</a> </span>
+<span id="L60"><a href="#L60">60</a>   //------------------------------</span>
+<span id="L61"><a href="#L61">61</a>   // 初期化</span>
+<span id="L62"><a href="#L62">62</a>   //------------------------------</span>
+<span id="L63"><a href="#L63">63</a>   function init()</span>
+<span id="L64"><a href="#L64">64</a>   {</span>
+<span id="L65"><a href="#L65">65</a>     m_config_path = conv_path(SOUND_CONFIG_FILENAME);</span>
+<span id="L66"><a href="#L66">66</a> </span>
+<span id="L67"><a href="#L67">67</a>     local title_prof = get_current_title_prof();</span>
+<span id="L68"><a href="#L68">68</a>     if (&quot;use_title_sound_config&quot; in  title_prof &amp;&amp; title_prof.use_title_sound_config)</span>
+<span id="L69"><a href="#L69">69</a>       m_config_path = conv_path(&quot;sound/title_menu_sound.psb&quot;);</span>
+<span id="L70"><a href="#L70">70</a> </span>
+<span id="L71"><a href="#L71">71</a>     Sound.load(m_config_path);</span>
+<span id="L72"><a href="#L72">72</a>     while ( Sound.getLoading(m_config_path) ) wait(0);</span>
+<span id="L73"><a href="#L73">73</a> </span>
+<span id="L74"><a href="#L74">74</a> </span>
+<span id="L75"><a href="#L75">75</a>     this.setup_main_bgm();</span>
+<span id="L76"><a href="#L76">76</a> </span>
+<span id="L77"><a href="#L77">77</a>     Sound.loadArchive(SE_ARCHIVE);</span>
+<span id="L78"><a href="#L78">78</a>     while ( Sound.getArchiveLoading(SE_ARCHIVE) ) wait(0);</span>
+<span id="L79"><a href="#L79">79</a> </span>
+<span id="L80"><a href="#L80">80</a> //title_profにBGM記述するようにしました</span>
+<span id="L81"><a href="#L81">81</a>     if (&quot;setting_sound_play_bgm&quot; in  title_prof) {</span>
+<span id="L82"><a href="#L82">82</a>       this.setup_bgm(title_prof.setting_sound_play_bgm);</span>
+<span id="L83"><a href="#L83">83</a>       if (!this.is_bgm_setuped()) wait(0);</span>
+<span id="L84"><a href="#L84">84</a>     }</span>
+<span id="L85"><a href="#L85">85</a>     if (&quot;setting_sound_play_se&quot; in  title_prof) {</span>
+<span id="L86"><a href="#L86">86</a>       this.setup_bgm(title_prof.setting_sound_play_se);</span>
+<span id="L87"><a href="#L87">87</a>       if (!this.is_bgm_setuped()) wait(0);</span>
+<span id="L88"><a href="#L88">88</a>     }</span>
+<span id="L89"><a href="#L89">89</a>     if (&quot;mode_staff_bgm&quot; in  title_prof) {</span>
+<span id="L90"><a href="#L90">90</a>       this.setup_bgm(title_prof.mode_staff_bgm);</span>
+<span id="L91"><a href="#L91">91</a>       if (!this.is_bgm_setuped()) wait(0);</span>
+<span id="L92"><a href="#L92">92</a>     }</span>
+<span id="L93"><a href="#L93">93</a>   }</span>
+<span id="L94"><a href="#L94">94</a> </span>
+<span id="L95"><a href="#L95">95</a>   //------------------------------</span>
+<span id="L96"><a href="#L96">96</a>   // 解放</span>
+<span id="L97"><a href="#L97">97</a>   //------------------------------</span>
+<span id="L98"><a href="#L98">98</a>   function release()</span>
+<span id="L99"><a href="#L99">99</a>   {</span>
+<span id="L100"><a href="#L100">100</a>     Sound.stopAll();</span>
+<span id="L101"><a href="#L101">101</a> </span>
+<span id="L102"><a href="#L102">102</a>     Sound.unloadArchive(SE_ARCHIVE);</span>
+<span id="L103"><a href="#L103">103</a> </span>
+<span id="L104"><a href="#L104">104</a>     foreach (bgm_id in m_bgm_id_table) {</span>
+<span id="L105"><a href="#L105">105</a>       Sound.unloadArchive(bgm_id);</span>
+<span id="L106"><a href="#L106">106</a>     }</span>
+<span id="L107"><a href="#L107">107</a> </span>
+<span id="L108"><a href="#L108">108</a>     Sound.unload(m_config_path);</span>
+<span id="L109"><a href="#L109">109</a>   }</span>
+<span id="L110"><a href="#L110">110</a> </span>
+<span id="L111"><a href="#L111">111</a>   function set_master_volume(_vol)</span>
+<span id="L112"><a href="#L112">112</a>   {</span>
+<span id="L113"><a href="#L113">113</a> //title_profにサウンドボリュームを設定しました</span>
+<span id="L114"><a href="#L114">114</a>     local title_prof = get_current_title_prof();</span>
+<span id="L115"><a href="#L115">115</a>     if (&quot;title_ui_volume&quot; in  title_prof) {</span>
+<span id="L116"><a href="#L116">116</a>       Sound.setMasterVolume(title_prof.title_ui_volume);</span>
+<span id="L117"><a href="#L117">117</a>     } else {</span>
+<span id="L118"><a href="#L118">118</a> //従来タイトル、ガレッガと同じ60%にUIボリュームを固定します</span>
+<span id="L119"><a href="#L119">119</a>       Sound.setMasterVolume(0.6);</span>
+<span id="L120"><a href="#L120">120</a>     }</span>
+<span id="L121"><a href="#L121">121</a> </span>
+<span id="L122"><a href="#L122">122</a>     if (::g_emu_task)</span>
+<span id="L123"><a href="#L123">123</a>       ::g_emu_task.SetSoundMasterVolume(_vol);</span>
+<span id="L124"><a href="#L124">124</a>   }</span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a>   function set_ch_mode_all(_mode) </span>
+<span id="L127"><a href="#L127">127</a>   {</span>
+<span id="L128"><a href="#L128">128</a>     local pan = (_mode == 0) ? M2EpiSoundSourcePan.MONO : M2EpiSoundSourcePan.STEREO;</span>
+<span id="L129"><a href="#L129">129</a>     this._calc_master_source_pan(pan);</span>
+<span id="L130"><a href="#L130">130</a>     this._set_se_source_pan_all();</span>
+<span id="L131"><a href="#L131">131</a>     this._set_bgm_source_pan();</span>
+<span id="L132"><a href="#L132">132</a> </span>
+<span id="L133"><a href="#L133">133</a>     if (::g_emu_task)</span>
+<span id="L134"><a href="#L134">134</a>       ::g_emu_task.setSoundSourcePan(pan);</span>
+<span id="L135"><a href="#L135">135</a>   }</span>
+<span id="L136"><a href="#L136">136</a> </span>
+<span id="L137"><a href="#L137">137</a>   function set_raw_volume(_vol)</span>
+<span id="L138"><a href="#L138">138</a>   {</span>
+<span id="L139"><a href="#L139">139</a>     /* Sound.raw_volume(_vol); */</span>
+<span id="L140"><a href="#L140">140</a>   }</span>
+<span id="L141"><a href="#L141">141</a> </span>
+<span id="L142"><a href="#L142">142</a>   function setup_main_bgm(id = null) {</span>
+<span id="L143"><a href="#L143">143</a>     // sound testで各メニュー曲が聞けるように引数追加</span>
+<span id="L144"><a href="#L144">144</a>     if (id == null)</span>
+<span id="L145"><a href="#L145">145</a>       id = ::get_current_title_dev_id() ;</span>
+<span id="L146"><a href="#L146">146</a>     local package_bgm = copy_PSBValue( ::get_title_menu_bgm( id ) );</span>
+<span id="L147"><a href="#L147">147</a>     if ( null != package_bgm ) {</span>
+<span id="L148"><a href="#L148">148</a>       m_bgm_id_main = package_bgm;</span>
+<span id="L149"><a href="#L149">149</a>       this.setup_bgm(m_bgm_id_main);</span>
+<span id="L150"><a href="#L150">150</a>     }</span>
+<span id="L151"><a href="#L151">151</a>   }</span>
+<span id="L152"><a href="#L152">152</a> </span>
+<span id="L153"><a href="#L153">153</a>   function setup_bgm(_name) </span>
+<span id="L154"><a href="#L154">154</a>   {</span>
+<span id="L155"><a href="#L155">155</a>     m_bgm_id = _name;</span>
+<span id="L156"><a href="#L156">156</a>     if ( !Sound.getArchiveLoaded(m_bgm_id) ) {</span>
+<span id="L157"><a href="#L157">157</a>       Sound.loadArchive(m_bgm_id);</span>
+<span id="L158"><a href="#L158">158</a>       if (! (m_bgm_id in m_bgm_id_table) ) {</span>
+<span id="L159"><a href="#L159">159</a>         m_bgm_id_table[m_bgm_id] &lt;- m_bgm_id;</span>
+<span id="L160"><a href="#L160">160</a>       }</span>
+<span id="L161"><a href="#L161">161</a>     }</span>
+<span id="L162"><a href="#L162">162</a>   }</span>
+<span id="L163"><a href="#L163">163</a> </span>
+<span id="L164"><a href="#L164">164</a>   function is_bgm_setuped()</span>
+<span id="L165"><a href="#L165">165</a>   {</span>
+<span id="L166"><a href="#L166">166</a>     return !Sound.getArchiveLoading(m_bgm_id);</span>
+<span id="L167"><a href="#L167">167</a>   }</span>
+<span id="L168"><a href="#L168">168</a> </span>
+<span id="L169"><a href="#L169">169</a>   function play_bgm(_fade_in_frame = 0)</span>
+<span id="L170"><a href="#L170">170</a>   {</span>
+<span id="L171"><a href="#L171">171</a>     if (m_bgm_id) {</span>
+<span id="L172"><a href="#L172">172</a>       this.stop_bgm_all();</span>
+<span id="L173"><a href="#L173">173</a>       Sound.playVoice(m_bgm_id);</span>
+<span id="L174"><a href="#L174">174</a>       Sound.setVoiceSourcePan(m_bgm_id, m_master_source_pan);</span>
+<span id="L175"><a href="#L175">175</a>     }</span>
+<span id="L176"><a href="#L176">176</a>   }</span>
+<span id="L177"><a href="#L177">177</a> </span>
+<span id="L178"><a href="#L178">178</a>   function stop_bgm_all() {</span>
+<span id="L179"><a href="#L179">179</a>     foreach (bgm_id in m_bgm_id_table) {</span>
+<span id="L180"><a href="#L180">180</a>       if ( Sound.getVoicePlaying(bgm_id) ) {</span>
+<span id="L181"><a href="#L181">181</a>         Sound.stopVoice(bgm_id);</span>
+<span id="L182"><a href="#L182">182</a>       }</span>
+<span id="L183"><a href="#L183">183</a>     }</span>
+<span id="L184"><a href="#L184">184</a>   }</span>
+<span id="L185"><a href="#L185">185</a> </span>
+<span id="L186"><a href="#L186">186</a>   function stop_bgm(_fade_out_frame = 0)</span>
+<span id="L187"><a href="#L187">187</a>   {</span>
+<span id="L188"><a href="#L188">188</a>     if (m_bgm_id) {</span>
+<span id="L189"><a href="#L189">189</a>       if (_fade_out_frame &gt; 0)</span>
+<span id="L190"><a href="#L190">190</a>         Sound.animateVoiceVolume(m_bgm_id, 0, _fade_out_frame, 0); // 音が消えても再生が止まらないのに注意</span>
+<span id="L191"><a href="#L191">191</a>       else {</span>
+<span id="L192"><a href="#L192">192</a>         Sound.stopVoice(m_bgm_id);</span>
+<span id="L193"><a href="#L193">193</a>         m_bgm_id = null;</span>
+<span id="L194"><a href="#L194">194</a>       }</span>
+<span id="L195"><a href="#L195">195</a>     }</span>
+<span id="L196"><a href="#L196">196</a>   }</span>
+<span id="L197"><a href="#L197">197</a> </span>
+<span id="L198"><a href="#L198">198</a>   function set_bgm_volume(_vol)</span>
+<span id="L199"><a href="#L199">199</a>   {</span>
+<span id="L200"><a href="#L200">200</a>     if (m_bgm_id) </span>
+<span id="L201"><a href="#L201">201</a>       Sound.setVoiceVolume(m_bgm_id, _vol);</span>
+<span id="L202"><a href="#L202">202</a>   }</span>
+<span id="L203"><a href="#L203">203</a>   </span>
+<span id="L204"><a href="#L204">204</a>   function _calc_master_source_pan(_source_pan)</span>
+<span id="L205"><a href="#L205">205</a>   {</span>
+<span id="L206"><a href="#L206">206</a>     m_master_source_pan = {};</span>
+<span id="L207"><a href="#L207">207</a>     if ( _source_pan == M2EpiSoundSourcePan.STEREO ) {</span>
+<span id="L208"><a href="#L208">208</a>       m_master_source_pan[&quot;source_l&quot;] &lt;- { l = 1.0, r = 0.0 };</span>
+<span id="L209"><a href="#L209">209</a>       m_master_source_pan[&quot;source_r&quot;] &lt;- { l = 0.0, r = 1.0 };</span>
+<span id="L210"><a href="#L210">210</a>     }</span>
+<span id="L211"><a href="#L211">211</a>     else {</span>
+<span id="L212"><a href="#L212">212</a>       m_master_source_pan[&quot;source_l&quot;] &lt;- { l = 0.5, r = 0.5 };</span>
+<span id="L213"><a href="#L213">213</a>       m_master_source_pan[&quot;source_r&quot;] &lt;- { l = 0.5, r = 0.5 };</span>
+<span id="L214"><a href="#L214">214</a>     }</span>
+<span id="L215"><a href="#L215">215</a>     return m_master_source_pan;</span>
+<span id="L216"><a href="#L216">216</a>   }</span>
+<span id="L217"><a href="#L217">217</a> </span>
+<span id="L218"><a href="#L218">218</a>   function _set_bgm_source_pan(_bgm_source_pan = null)</span>
+<span id="L219"><a href="#L219">219</a>   {</span>
+<span id="L220"><a href="#L220">220</a>     if (m_bgm_id) {</span>
+<span id="L221"><a href="#L221">221</a>       Sound.setVoiceSourcePan(m_bgm_id, m_master_source_pan);</span>
+<span id="L222"><a href="#L222">222</a>     }</span>
+<span id="L223"><a href="#L223">223</a>   }</span>
+<span id="L224"><a href="#L224">224</a> </span>
+<span id="L225"><a href="#L225">225</a>   function _set_se_source_pan_all()</span>
+<span id="L226"><a href="#L226">226</a>   {</span>
+<span id="L227"><a href="#L227">227</a>     foreach (se_id in SE_ID_TABLE) {</span>
+<span id="L228"><a href="#L228">228</a>       Sound.setVoiceSourcePan(se_id, m_master_source_pan);</span>
+<span id="L229"><a href="#L229">229</a>     }</span>
+<span id="L230"><a href="#L230">230</a>   }</span>
+<span id="L231"><a href="#L231">231</a> </span>
+<span id="L232"><a href="#L232">232</a>   function pause_bgm(_pause)</span>
+<span id="L233"><a href="#L233">233</a>   {</span>
+<span id="L234"><a href="#L234">234</a>     if (m_bgm_id) {</span>
+<span id="L235"><a href="#L235">235</a>       if (_pause)</span>
+<span id="L236"><a href="#L236">236</a>         Sound.pauseVoice(m_bgm_id);</span>
+<span id="L237"><a href="#L237">237</a>       else</span>
+<span id="L238"><a href="#L238">238</a>         Sound.resumeVoice(m_bgm_id);</span>
+<span id="L239"><a href="#L239">239</a>     }</span>
+<span id="L240"><a href="#L240">240</a>   }</span>
+<span id="L241"><a href="#L241">241</a> </span>
+<span id="L242"><a href="#L242">242</a>   function lock_bgm(_b, _fade_out_frame = 0)</span>
+<span id="L243"><a href="#L243">243</a>   {</span>
+<span id="L244"><a href="#L244">244</a>     if (_b) </span>
+<span id="L245"><a href="#L245">245</a>       this.stop_bgm(_fade_out_frame); // _fade_out_frame != 0だと音が消えても再生が止まらないのに注意</span>
+<span id="L246"><a href="#L246">246</a>     else {</span>
+<span id="L247"><a href="#L247">247</a>       if (m_bgm_id_main &amp;&amp; (m_bgm_id != m_bgm_id_main || !Sound.getVoicePlaying(m_bgm_id)) ) {</span>
+<span id="L248"><a href="#L248">248</a>         m_bgm_id = m_bgm_id_main;</span>
+<span id="L249"><a href="#L249">249</a>         this.play_bgm();</span>
+<span id="L250"><a href="#L250">250</a>       }</span>
+<span id="L251"><a href="#L251">251</a>       this.set_bgm_volume(BGM_MAIN_VOLUME);</span>
+<span id="L252"><a href="#L252">252</a>     }</span>
+<span id="L253"><a href="#L253">253</a> </span>
+<span id="L254"><a href="#L254">254</a>     m_bgm_locked = _b;</span>
+<span id="L255"><a href="#L255">255</a>   }</span>
+<span id="L256"><a href="#L256">256</a> </span>
+<span id="L257"><a href="#L257">257</a>   function is_lock_bgm()</span>
+<span id="L258"><a href="#L258">258</a>   {</span>
+<span id="L259"><a href="#L259">259</a>     return m_bgm_locked;</span>
+<span id="L260"><a href="#L260">260</a>   }</span>
+<span id="L261"><a href="#L261">261</a> </span>
+<span id="L262"><a href="#L262">262</a>   function get_bgm_id()</span>
+<span id="L263"><a href="#L263">263</a>   {</span>
+<span id="L264"><a href="#L264">264</a>     return m_bgm_id;</span>
+<span id="L265"><a href="#L265">265</a>   }</span>
+<span id="L266"><a href="#L266">266</a> </span>
+<span id="L267"><a href="#L267">267</a>   // --</span>
+<span id="L268"><a href="#L268">268</a> </span>
+<span id="L269"><a href="#L269">269</a>   // pasue / resume （SE用）</span>
+<span id="L270"><a href="#L270">270</a>   function pause(_b)</span>
+<span id="L271"><a href="#L271">271</a>   {</span>
+<span id="L272"><a href="#L272">272</a> //メニューサウンドポーズをしないようにしました</span>
+<span id="L273"><a href="#L273">273</a>     return;</span>
+<span id="L274"><a href="#L274">274</a>   }</span>
+<span id="L275"><a href="#L275">275</a> </span>
+<span id="L276"><a href="#L276">276</a>   // pasue / resume （sound_gallery用）</span>
+<span id="L277"><a href="#L277">277</a>   function sound_ui_pause(_b)</span>
+<span id="L278"><a href="#L278">278</a>   {</span>
+<span id="L279"><a href="#L279">279</a>     if (m_se_paused == _b)</span>
+<span id="L280"><a href="#L280">280</a>       return;</span>
+<span id="L281"><a href="#L281">281</a> </span>
+<span id="L282"><a href="#L282">282</a>     if (_b) {</span>
+<span id="L283"><a href="#L283">283</a>       foreach (se_id in SE_ID_TABLE) {</span>
+<span id="L284"><a href="#L284">284</a> //独自関数なので変更自由、停止に変えてしまいます</span>
+<span id="L285"><a href="#L285">285</a>         Sound.stopVoice(se_id);</span>
+<span id="L286"><a href="#L286">286</a>       }</span>
+<span id="L287"><a href="#L287">287</a>     }</span>
+<span id="L288"><a href="#L288">288</a> </span>
+<span id="L289"><a href="#L289">289</a>     m_se_paused = _b;</span>
+<span id="L290"><a href="#L290">290</a>   }</span>
+<span id="L291"><a href="#L291">291</a> </span>
+<span id="L292"><a href="#L292">292</a>   // SEがpauseされている？</span>
+<span id="L293"><a href="#L293">293</a>   function is_pause()</span>
+<span id="L294"><a href="#L294">294</a>   {</span>
+<span id="L295"><a href="#L295">295</a>     return m_se_paused;</span>
+<span id="L296"><a href="#L296">296</a>   }</span>
+<span id="L297"><a href="#L297">297</a> </span>
+<span id="L298"><a href="#L298">298</a> </span>
+<span id="L299"><a href="#L299">299</a>   // 各SE毎の再生</span>
+<span id="L300"><a href="#L300">300</a>   function on_enter()</span>
+<span id="L301"><a href="#L301">301</a>   {</span>
+<span id="L302"><a href="#L302">302</a>     this.on_se(SE_ID_TABLE.ENTER);</span>
+<span id="L303"><a href="#L303">303</a>   }</span>
+<span id="L304"><a href="#L304">304</a> </span>
+<span id="L305"><a href="#L305">305</a>   function on_back()</span>
+<span id="L306"><a href="#L306">306</a>   {</span>
+<span id="L307"><a href="#L307">307</a>     this.on_se(SE_ID_TABLE.BACK);</span>
+<span id="L308"><a href="#L308">308</a>   }</span>
+<span id="L309"><a href="#L309">309</a> </span>
+<span id="L310"><a href="#L310">310</a>   function on_move_cursor()</span>
+<span id="L311"><a href="#L311">311</a>   {</span>
+<span id="L312"><a href="#L312">312</a>     this.on_se(SE_ID_TABLE.MOVE_CURSOR);</span>
+<span id="L313"><a href="#L313">313</a>   }</span>
+<span id="L314"><a href="#L314">314</a> </span>
+<span id="L315"><a href="#L315">315</a>   function on_move_tab()</span>
+<span id="L316"><a href="#L316">316</a>   {</span>
+<span id="L317"><a href="#L317">317</a>     this.on_se(SE_ID_TABLE.MOVE_TAB);</span>
+<span id="L318"><a href="#L318">318</a>   }</span>
+<span id="L319"><a href="#L319">319</a> </span>
+<span id="L320"><a href="#L320">320</a>   function on_value_inc()</span>
+<span id="L321"><a href="#L321">321</a>   {</span>
+<span id="L322"><a href="#L322">322</a>     this.on_se(SE_ID_TABLE.VALUE_INC);</span>
+<span id="L323"><a href="#L323">323</a>   }</span>
+<span id="L324"><a href="#L324">324</a> </span>
+<span id="L325"><a href="#L325">325</a>   function on_value_dec()</span>
+<span id="L326"><a href="#L326">326</a>   {</span>
+<span id="L327"><a href="#L327">327</a>     this.on_se(SE_ID_TABLE.VALUE_DEC);</span>
+<span id="L328"><a href="#L328">328</a>   }</span>
+<span id="L329"><a href="#L329">329</a> </span>
+<span id="L330"><a href="#L330">330</a>   function on_decide()</span>
+<span id="L331"><a href="#L331">331</a>   {</span>
+<span id="L332"><a href="#L332">332</a>     this.on_se(SE_ID_TABLE.DECIDE);</span>
+<span id="L333"><a href="#L333">333</a>   }</span>
+<span id="L334"><a href="#L334">334</a> </span>
+<span id="L335"><a href="#L335">335</a>   function on_ng()</span>
+<span id="L336"><a href="#L336">336</a>   {</span>
+<span id="L337"><a href="#L337">337</a>     this.on_se(SE_ID_TABLE.NG);</span>
+<span id="L338"><a href="#L338">338</a>   }</span>
+<span id="L339"><a href="#L339">339</a> </span>
+<span id="L340"><a href="#L340">340</a>   function on_matching_ok()</span>
+<span id="L341"><a href="#L341">341</a>   {</span>
+<span id="L342"><a href="#L342">342</a>     this.on_se(SE_ID_TABLE.MATCHING_OK);</span>
+<span id="L343"><a href="#L343">343</a>   }</span>
+<span id="L344"><a href="#L344">344</a> </span>
+<span id="L345"><a href="#L345">345</a>   function on_searching(_b=true)</span>
+<span id="L346"><a href="#L346">346</a>   {</span>
+<span id="L347"><a href="#L347">347</a>     // if (_b) </span>
+<span id="L348"><a href="#L348">348</a>     //   this.on_se(SE_ID_TABLE.SEARCHING);</span>
+<span id="L349"><a href="#L349">349</a>     // else </span>
+<span id="L350"><a href="#L350">350</a>     //   Sound.stopVoice(SE_ID_TABLE.SEARCHING);</span>
+<span id="L351"><a href="#L351">351</a>   }</span>
+<span id="L352"><a href="#L352">352</a> </span>
+<span id="L353"><a href="#L353">353</a>   function on_long_press()</span>
+<span id="L354"><a href="#L354">354</a>   {</span>
+<span id="L355"><a href="#L355">355</a>     this.on_se(SE_ID_TABLE.LONG_PRESS);</span>
+<span id="L356"><a href="#L356">356</a>   }</span>
+<span id="L357"><a href="#L357">357</a> </span>
+<span id="L358"><a href="#L358">358</a>   function on_se(_id, _hid_mask = null)</span>
+<span id="L359"><a href="#L359">359</a>   {</span>
+<span id="L360"><a href="#L360">360</a>     if (m_se_paused)</span>
+<span id="L361"><a href="#L361">361</a>       return;</span>
+<span id="L362"><a href="#L362">362</a> </span>
+<span id="L363"><a href="#L363">363</a>     this._play_se(_id, _hid_mask);</span>
+<span id="L364"><a href="#L364">364</a>   }</span>
+<span id="L365"><a href="#L365">365</a> </span>
+<span id="L366"><a href="#L366">366</a>   function _play_se(_se_id, _hid_mask)</span>
+<span id="L367"><a href="#L367">367</a>   {</span>
+<span id="L368"><a href="#L368">368</a>     if ( _hid_mask != null ) {</span>
+<span id="L369"><a href="#L369">369</a>       local param = { hidMask = _hid_mask };</span>
+<span id="L370"><a href="#L370">370</a>       Sound.playVoice(SE_ARCHIVE, _se_id, param);</span>
+<span id="L371"><a href="#L371">371</a>     }</span>
+<span id="L372"><a href="#L372">372</a>     else {</span>
+<span id="L373"><a href="#L373">373</a>       Sound.playVoice(SE_ARCHIVE, _se_id);</span>
+<span id="L374"><a href="#L374">374</a>     }</span>
+<span id="L375"><a href="#L375">375</a>     Sound.setVoiceSourcePan(_se_id, m_master_source_pan);</span>
+<span id="L376"><a href="#L376">376</a>   }</span>
+<span id="L377"><a href="#L377">377</a> </span>
+<span id="L378"><a href="#L378">378</a>   function _stop_se(_se_id)</span>
+<span id="L379"><a href="#L379">379</a>   {</span>
+<span id="L380"><a href="#L380">380</a>     Sound.stopVoice(_se_id);</span>
+<span id="L381"><a href="#L381">381</a>   }</span>
+<span id="L382"><a href="#L382">382</a> };</span>
+<span id="L383"><a href="#L383">383</a> </span>
+<span id="L384"><a href="#L384">384</a> // --</span>
+<span id="L385"><a href="#L385">385</a> </span>
+<span id="L386"><a href="#L386">386</a> class MenuSoundLockBgmRegion extends Object {</span>
+<span id="L387"><a href="#L387">387</a>   m_menu_sound = null;</span>
+<span id="L388"><a href="#L388">388</a>   m_last       = null;</span>
+<span id="L389"><a href="#L389">389</a> </span>
+<span id="L390"><a href="#L390">390</a>   constructor(_menu_sound) {</span>
+<span id="L391"><a href="#L391">391</a>     ::Object.constructor();</span>
+<span id="L392"><a href="#L392">392</a> </span>
+<span id="L393"><a href="#L393">393</a>     m_menu_sound = _menu_sound;</span>
+<span id="L394"><a href="#L394">394</a>     m_last = m_menu_sound.is_lock_bgm();</span>
+<span id="L395"><a href="#L395">395</a>     if (!m_last)</span>
+<span id="L396"><a href="#L396">396</a>       m_menu_sound.lock_bgm(true);</span>
+<span id="L397"><a href="#L397">397</a>   }</span>
+<span id="L398"><a href="#L398">398</a> </span>
+<span id="L399"><a href="#L399">399</a>   function destructor() {</span>
+<span id="L400"><a href="#L400">400</a>     if (!m_last)</span>
+<span id="L401"><a href="#L401">401</a>       m_menu_sound.lock_bgm(false);</span>
+<span id="L402"><a href="#L402">402</a>   }</span>
+<span id="L403"><a href="#L403">403</a> };</span>
+<span id="L404"><a href="#L404">404</a> </span>
+<span id="L405"><a href="#L405">405</a> // -----------------------------------------------------------------------</span>
+<span id="L406"><a href="#L406">406</a> function init_menu_sound()</span>
+<span id="L407"><a href="#L407">407</a> {</span>
+<span id="L408"><a href="#L408">408</a>   if (::g_menu_sound) </span>
+<span id="L409"><a href="#L409">409</a>     ::g_menu_sound.release();</span>
+<span id="L410"><a href="#L410">410</a> </span>
+<span id="L411"><a href="#L411">411</a>   ::g_menu_sound = MenuSound();</span>
+<span id="L412"><a href="#L412">412</a>   ::g_menu_sound.init();</span>
+<span id="L413"><a href="#L413">413</a> }</span>
+<span id="L414"><a href="#L414">414</a> </span>
+</pre>

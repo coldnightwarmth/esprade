@@ -1,0 +1,2322 @@
+<!doctype html><meta charset="utf-8"><title>utils.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>utils.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // ユーティリティ関数定義</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> //----------------------------------------------------------------------</span>
+<span id="L6"><a href="#L6">6</a> // メッセージarrayの文字列結合</span>
+<span id="L7"><a href="#L7">7</a> // ・メッセージarray内の要素が1以上の数値（integer）の場合は</span>
+<span id="L8"><a href="#L8">8</a> // 　iconコードindexとみなす。</span>
+<span id="L9"><a href="#L9">9</a> // ・メッセージarray内の要素が0の数値（integer）の場合は</span>
+<span id="L10"><a href="#L10">10</a> // 　code_0_stringとみなす。</span>
+<span id="L11"><a href="#L11">11</a> // ・決定ボタンに相当するiconコードのswap機能付き</span>
+<span id="L12"><a href="#L12">12</a> //----------------------------------------------------------------------</span>
+<span id="L13"><a href="#L13">13</a> function join_message_array(msg_array, icon_code_array, code_0_string=null)</span>
+<span id="L14"><a href="#L14">14</a> {</span>
+<span id="L15"><a href="#L15">15</a>   local bCircleButtonIsDecide = SystemEtc.IsCircleButtonAssignedDecide();</span>
+<span id="L16"><a href="#L16">16</a>   local bFontIcon = false;</span>
+<span id="L17"><a href="#L17">17</a>   if (icon_code_array &amp;&amp; icon_code_array[0] == FONT_ICON_CODE_0_TAG)</span>
+<span id="L18"><a href="#L18">18</a>     bFontIcon = true;</span>
+<span id="L19"><a href="#L19">19</a> </span>
+<span id="L20"><a href="#L20">20</a>   local join_str = &quot;&quot;;</span>
+<span id="L21"><a href="#L21">21</a> </span>
+<span id="L22"><a href="#L22">22</a>   foreach (val in msg_array) {</span>
+<span id="L23"><a href="#L23">23</a>     local str;</span>
+<span id="L24"><a href="#L24">24</a>     if ( (typeof val) == &quot;integer&quot; ) {</span>
+<span id="L25"><a href="#L25">25</a>       if (icon_code_array &amp;&amp; val &gt; 0 &amp;&amp; val &lt; icon_code_array.len()) {</span>
+<span id="L26"><a href="#L26">26</a>         if (bFontIcon &amp;&amp; false == bCircleButtonIsDecide) {</span>
+<span id="L27"><a href="#L27">27</a>           switch (val) {</span>
+<span id="L28"><a href="#L28">28</a>           case FontIconCodeIDs.CIRCLE:	// circle_button icon</span>
+<span id="L29"><a href="#L29">29</a>             val = FontIconCodeIDs.CROSS;</span>
+<span id="L30"><a href="#L30">30</a>             break;</span>
+<span id="L31"><a href="#L31">31</a>           case FontIconCodeIDs.CROSS:	// cross_button icon</span>
+<span id="L32"><a href="#L32">32</a>             val = FontIconCodeIDs.CIRCLE;</span>
+<span id="L33"><a href="#L33">33</a>             break;</span>
+<span id="L34"><a href="#L34">34</a>           case FontIconCodeIDs.CIRCLE__T:	// circle_button icon</span>
+<span id="L35"><a href="#L35">35</a>             val = FontIconCodeIDs.CROSS__T;</span>
+<span id="L36"><a href="#L36">36</a>             break;</span>
+<span id="L37"><a href="#L37">37</a>           case FontIconCodeIDs.CROSS__T:	// cross_button icon</span>
+<span id="L38"><a href="#L38">38</a>             val = FontIconCodeIDs.CIRCLE__T;</span>
+<span id="L39"><a href="#L39">39</a>             break;</span>
+<span id="L40"><a href="#L40">40</a>           }</span>
+<span id="L41"><a href="#L41">41</a>         }</span>
+<span id="L42"><a href="#L42">42</a>         str = join_str + icon_code_array[val];</span>
+<span id="L43"><a href="#L43">43</a>       }</span>
+<span id="L44"><a href="#L44">44</a>       else if (val == 0 &amp;&amp; code_0_string &amp;&amp; code_0_string.len()) {</span>
+<span id="L45"><a href="#L45">45</a>         str = join_str + code_0_string;</span>
+<span id="L46"><a href="#L46">46</a>       }</span>
+<span id="L47"><a href="#L47">47</a>       else {</span>
+<span id="L48"><a href="#L48">48</a>         if (bFontIcon) </span>
+<span id="L49"><a href="#L49">49</a>           str = join_str;</span>
+<span id="L50"><a href="#L50">50</a>         else </span>
+<span id="L51"><a href="#L51">51</a>           str = join_str + val.tostring();</span>
+<span id="L52"><a href="#L52">52</a>       }</span>
+<span id="L53"><a href="#L53">53</a>     }</span>
+<span id="L54"><a href="#L54">54</a>     else {</span>
+<span id="L55"><a href="#L55">55</a>       str = join_str + val;</span>
+<span id="L56"><a href="#L56">56</a>     }</span>
+<span id="L57"><a href="#L57">57</a>     join_str = str;</span>
+<span id="L58"><a href="#L58">58</a>   }</span>
+<span id="L59"><a href="#L59">59</a> </span>
+<span id="L60"><a href="#L60">60</a>   return join_str;</span>
+<span id="L61"><a href="#L61">61</a> }</span>
+<span id="L62"><a href="#L62">62</a> </span>
+<span id="L63"><a href="#L63">63</a> // ----</span>
+<span id="L64"><a href="#L64">64</a> </span>
+<span id="L65"><a href="#L65">65</a> s_default_language_tag &lt;- LANGUAGE_TAG_ENGLISH;</span>
+<span id="L66"><a href="#L66">66</a> </span>
+<span id="L67"><a href="#L67">67</a> function set_item_string_default_language(_langTag)</span>
+<span id="L68"><a href="#L68">68</a> {</span>
+<span id="L69"><a href="#L69">69</a>   s_default_language_tag = _langTag;</span>
+<span id="L70"><a href="#L70">70</a>   printf(&quot;set_item_string_default_language: %s\n&quot;, _langTag);</span>
+<span id="L71"><a href="#L71">71</a> }</span>
+<span id="L72"><a href="#L72">72</a> </span>
+<span id="L73"><a href="#L73">73</a> function get_item_string_default_language()</span>
+<span id="L74"><a href="#L74">74</a> {</span>
+<span id="L75"><a href="#L75">75</a>   return s_default_language_tag;</span>
+<span id="L76"><a href="#L76">76</a> }</span>
+<span id="L77"><a href="#L77">77</a> </span>
+<span id="L78"><a href="#L78">78</a> //----------------------------------------------------------------------</span>
+<span id="L79"><a href="#L79">79</a> // 表示言語</span>
+<span id="L80"><a href="#L80">80</a> //----------------------------------------------------------------------</span>
+<span id="L81"><a href="#L81">81</a> s_debug_language_tag &lt;- null;</span>
+<span id="L82"><a href="#L82">82</a> </span>
+<span id="L83"><a href="#L83">83</a> function sys_get_language_tag()</span>
+<span id="L84"><a href="#L84">84</a> {</span>
+<span id="L85"><a href="#L85">85</a>   if ( System.getDebugBuild() &amp;&amp; (null != s_debug_language_tag) ) {</span>
+<span id="L86"><a href="#L86">86</a>     return s_debug_language_tag;</span>
+<span id="L87"><a href="#L87">87</a>   }</span>
+<span id="L88"><a href="#L88">88</a>   local langTag = ::SystemEtc.getLanguageTag();</span>
+<span id="L89"><a href="#L89">89</a>   if ( langTag == LANGUAGE_TAG_ENGLISH &amp;&amp; s_default_language_tag == LANGUAGE_TAG_ENGLISH_UK ) {</span>
+<span id="L90"><a href="#L90">90</a>     langTag = LANGUAGE_TAG_ENGLISH_UK; // 言語が英語かつパッケージのデフォルト言語がイギリス英語の場合は、イギリス英語を使う</span>
+<span id="L91"><a href="#L91">91</a>   }</span>
+<span id="L92"><a href="#L92">92</a>   return langTag;</span>
+<span id="L93"><a href="#L93">93</a> }</span>
+<span id="L94"><a href="#L94">94</a> </span>
+<span id="L95"><a href="#L95">95</a> function debug_sys_set_language_tag(_tag)</span>
+<span id="L96"><a href="#L96">96</a> {</span>
+<span id="L97"><a href="#L97">97</a>   s_debug_language_tag = _tag;</span>
+<span id="L98"><a href="#L98">98</a> }</span>
+<span id="L99"><a href="#L99">99</a> </span>
+<span id="L100"><a href="#L100">100</a> //----------------------------------------------------------------------</span>
+<span id="L101"><a href="#L101">101</a> // 文字列の格納方法を判別して、中の文字列を返す</span>
+<span id="L102"><a href="#L102">102</a> // 		・テーブルの場合は多言語対応もしくはpackageRegion対応と見なす</span>
+<span id="L103"><a href="#L103">103</a> // 		・配列の場合は文字列結合を行う</span>
+<span id="L104"><a href="#L104">104</a> // 注：配列（文字列結合）内のテーブル（多言語対応）には未対応</span>
+<span id="L105"><a href="#L105">105</a> //----------------------------------------------------------------------</span>
+<span id="L106"><a href="#L106">106</a> function get_item_string(item, icon_code_array=null, code_0_string=null)</span>
+<span id="L107"><a href="#L107">107</a> {</span>
+<span id="L108"><a href="#L108">108</a>   if ((typeof item) == &quot;string&quot;) {</span>
+<span id="L109"><a href="#L109">109</a> /*</span>
+<span id="L110"><a href="#L110">110</a> //未使用なアイテムテキストの変換を使わないようにしました</span>
+<span id="L111"><a href="#L111">111</a>     if ( regexp(&quot;MenuItemText__.*&quot;).match(item) ) {</span>
+<span id="L112"><a href="#L112">112</a>       local table = ::_get_item_string_menu_item_text(item);</span>
+<span id="L113"><a href="#L113">113</a>       return table ? ::get_item_string(table, icon_code_array, code_0_string) : item;</span>
+<span id="L114"><a href="#L114">114</a>     }</span>
+<span id="L115"><a href="#L115">115</a>     else if ( regexp(&quot;MenuInfoMsg__.*&quot;).match(item) ) {</span>
+<span id="L116"><a href="#L116">116</a>       local table = ::_get_item_string_menu_info_msg(item);</span>
+<span id="L117"><a href="#L117">117</a>       return table ? ::get_item_string(table, icon_code_array, code_0_string) : item;</span>
+<span id="L118"><a href="#L118">118</a>     }</span>
+<span id="L119"><a href="#L119">119</a>     else if ( regexp(&quot;NoticeMsg__.*&quot;).match(item) ) {</span>
+<span id="L120"><a href="#L120">120</a>       local table = ::_get_item_string_notice_text(item);</span>
+<span id="L121"><a href="#L121">121</a>       return table ? ::get_item_string(table, icon_code_array, code_0_string) : item;</span>
+<span id="L122"><a href="#L122">122</a>     }</span>
+<span id="L123"><a href="#L123">123</a>     else</span>
+<span id="L124"><a href="#L124">124</a> */</span>
+<span id="L125"><a href="#L125">125</a>       return item;</span>
+<span id="L126"><a href="#L126">126</a>   }</span>
+<span id="L127"><a href="#L127">127</a>   else if ((typeof item) == &quot;table&quot;) {</span>
+<span id="L128"><a href="#L128">128</a>     item = copy_PSBValue( item ); // XXX psbやstructの対応</span>
+<span id="L129"><a href="#L129">129</a>     local bLang = (s_default_language_tag in item);</span>
+<span id="L130"><a href="#L130">130</a>     if (bLang) {</span>
+<span id="L131"><a href="#L131">131</a>       local languageTag = ::sys_get_language_tag();</span>
+<span id="L132"><a href="#L132">132</a>       local str = (languageTag in item) ? item[ languageTag ] : item[ s_default_language_tag ];</span>
+<span id="L133"><a href="#L133">133</a>       return ::get_item_string(str, icon_code_array, code_0_string);</span>
+<span id="L134"><a href="#L134">134</a>     }</span>
+<span id="L135"><a href="#L135">135</a>     else {</span>
+<span id="L136"><a href="#L136">136</a>       local regionTag = ::get_package_regionTag();</span>
+<span id="L137"><a href="#L137">137</a> //パッケージリージョンを正しくとれるようにしました</span>
+<span id="L138"><a href="#L138">138</a>       local str = (regionTag in item) ? item[ regionTag ] : item[ PACKAGE_REGION_USA ];</span>
+<span id="L139"><a href="#L139">139</a>       return ::get_item_string(str, icon_code_array, code_0_string);</span>
+<span id="L140"><a href="#L140">140</a>     }</span>
+<span id="L141"><a href="#L141">141</a>   }</span>
+<span id="L142"><a href="#L142">142</a>   else if ((typeof item) == &quot;array&quot;) {</span>
+<span id="L143"><a href="#L143">143</a>     local str = join_message_array(item, icon_code_array, code_0_string);</span>
+<span id="L144"><a href="#L144">144</a>     return ::get_item_string(str, icon_code_array, code_0_string);</span>
+<span id="L145"><a href="#L145">145</a>   }</span>
+<span id="L146"><a href="#L146">146</a>   else if (item) {</span>
+<span id="L147"><a href="#L147">147</a>     local str = item.tostring();</span>
+<span id="L148"><a href="#L148">148</a>     return ::get_item_string(str, icon_code_array, code_0_string);</span>
+<span id="L149"><a href="#L149">149</a>   }</span>
+<span id="L150"><a href="#L150">150</a>   else</span>
+<span id="L151"><a href="#L151">151</a>     return &quot;&quot;;</span>
+<span id="L152"><a href="#L152">152</a> }</span>
+<span id="L153"><a href="#L153">153</a> </span>
+<span id="L154"><a href="#L154">154</a> function _get_item_string_menu_info_msg(_item)</span>
+<span id="L155"><a href="#L155">155</a> {</span>
+<span id="L156"><a href="#L156">156</a>   local menu_info_path = ::get_config_menu_info_path()</span>
+<span id="L157"><a href="#L157">157</a>   return ::get_item_string_base(_item, menu_info_path, &quot;message&quot;);</span>
+<span id="L158"><a href="#L158">158</a> }</span>
+<span id="L159"><a href="#L159">159</a> </span>
+<span id="L160"><a href="#L160">160</a> function _get_item_string_menu_item_text(_item)</span>
+<span id="L161"><a href="#L161">161</a> {</span>
+<span id="L162"><a href="#L162">162</a>   local menu_item_path = ::get_config_menu_item_path()</span>
+<span id="L163"><a href="#L163">163</a>   return ::get_item_string_base(_item, menu_item_path, &quot;item&quot;);</span>
+<span id="L164"><a href="#L164">164</a> }</span>
+<span id="L165"><a href="#L165">165</a> </span>
+<span id="L166"><a href="#L166">166</a> function _get_item_string_notice_text(_item)</span>
+<span id="L167"><a href="#L167">167</a> {</span>
+<span id="L168"><a href="#L168">168</a>   local notice_path = ::get_config_notice_path()</span>
+<span id="L169"><a href="#L169">169</a>   return ::get_item_string_base(_item, notice_path, &quot;notice&quot;);</span>
+<span id="L170"><a href="#L170">170</a> }</span>
+<span id="L171"><a href="#L171">171</a> </span>
+<span id="L172"><a href="#L172">172</a> function get_item_string_base(_item, _base_path, _menu_string_key)</span>
+<span id="L173"><a href="#L173">173</a> {</span>
+<span id="L174"><a href="#L174">174</a>   local str = null;</span>
+<span id="L175"><a href="#L175">175</a>   local replace_path           = conv_path(CONFIG_MENU_STR_REPLACE_PATH);</span>
+<span id="L176"><a href="#L176">176</a>   local pack_menu_string_path  = conv_path(CONFIG_TITLE_MENU_STRING_PATH, ::get_package_dev_id());</span>
+<span id="L177"><a href="#L177">177</a>   local title_menu_string_path = conv_path(CONFIG_TITLE_MENU_STRING_PATH);</span>
+<span id="L178"><a href="#L178">178</a>   local rsc = Resource();</span>
+<span id="L179"><a href="#L179">179</a>   rsc.load(_base_path, replace_path, pack_menu_string_path, title_menu_string_path);</span>
+<span id="L180"><a href="#L180">180</a>   while (rsc.loading)</span>
+<span id="L181"><a href="#L181">181</a>     wait(0);</span>
+<span id="L182"><a href="#L182">182</a> </span>
+<span id="L183"><a href="#L183">183</a>   local value = rsc.find(replace_path).root[_menu_string_key];</span>
+<span id="L184"><a href="#L184">184</a>   if ( _item in value )</span>
+<span id="L185"><a href="#L185">185</a>     _item = value[_item];</span>
+<span id="L186"><a href="#L186">186</a> </span>
+<span id="L187"><a href="#L187">187</a>   local value_title = rsc.find(title_menu_string_path).root;</span>
+<span id="L188"><a href="#L188">188</a>   local value_pack  = rsc.find(pack_menu_string_path).root;</span>
+<span id="L189"><a href="#L189">189</a>   local value       = rsc.find(_base_path).root.message;</span>
+<span id="L190"><a href="#L190">190</a>   if ( (_menu_string_key in value_title) &amp;&amp; ( _item in value_title[_menu_string_key]) ) {</span>
+<span id="L191"><a href="#L191">191</a>     str = copy_PSBValue( value_title[_menu_string_key][ _item ] );</span>
+<span id="L192"><a href="#L192">192</a>   }</span>
+<span id="L193"><a href="#L193">193</a>   else if ( (_menu_string_key in value_pack) &amp;&amp; (_item in value_pack[_menu_string_key]) ) {</span>
+<span id="L194"><a href="#L194">194</a>     str = copy_PSBValue( value_pack[_menu_string_key][ _item ] );</span>
+<span id="L195"><a href="#L195">195</a>   }</span>
+<span id="L196"><a href="#L196">196</a>   else if ( _item in value ) {</span>
+<span id="L197"><a href="#L197">197</a>     str = copy_PSBValue( value[ _item ] );</span>
+<span id="L198"><a href="#L198">198</a>   }</span>
+<span id="L199"><a href="#L199">199</a>   else {</span>
+<span id="L200"><a href="#L200">200</a>     str = &quot;!&quot; + _item; // キーが存在しなかった時の表示用</span>
+<span id="L201"><a href="#L201">201</a>   }</span>
+<span id="L202"><a href="#L202">202</a> </span>
+<span id="L203"><a href="#L203">203</a>   return str;</span>
+<span id="L204"><a href="#L204">204</a> }</span>
+<span id="L205"><a href="#L205">205</a> </span>
+<span id="L206"><a href="#L206">206</a> //----------------------------------------------------------------------</span>
+<span id="L207"><a href="#L207">207</a> // 文字列中の日付指定記号を実際の日付けの数字に置き換え</span>
+<span id="L208"><a href="#L208">208</a> function util_replace_time_string(_string, _date_info_table)</span>
+<span id="L209"><a href="#L209">209</a> {</span>
+<span id="L210"><a href="#L210">210</a>   local replace_table = [</span>
+<span id="L211"><a href="#L211">211</a>                          { exp = &quot;$yyyy&quot;, key = &quot;year&quot;,   format = &quot;%04d&quot; },</span>
+<span id="L212"><a href="#L212">212</a>                          { exp = &quot;$mm&quot;,   key = &quot;month&quot;,  format = &quot;%02d&quot; },</span>
+<span id="L213"><a href="#L213">213</a>                          { exp = &quot;$dd&quot;,   key = &quot;day&quot;,    format = &quot;%02d&quot; },</span>
+<span id="L214"><a href="#L214">214</a>                          { exp = &quot;$HH&quot;,   key = &quot;hour&quot;,   format = &quot;%02d&quot; },</span>
+<span id="L215"><a href="#L215">215</a>                          { exp = &quot;$MM&quot;,   key = &quot;minute&quot;, format = &quot;%02d&quot; },</span>
+<span id="L216"><a href="#L216">216</a>                          ];</span>
+<span id="L217"><a href="#L217">217</a>   for (local no = 0; no &lt; replace_table.len(); no++) {</span>
+<span id="L218"><a href="#L218">218</a>     local index = null;</span>
+<span id="L219"><a href="#L219">219</a>     local exp = replace_table[no][&quot;exp&quot;];</span>
+<span id="L220"><a href="#L220">220</a>     while ( (index  = _string.find(exp)) != null ) {</span>
+<span id="L221"><a href="#L221">221</a>       local before  = _string.slice(0, index);</span>
+<span id="L222"><a href="#L222">222</a>       local after   = _string.slice(index + exp.len());</span>
+<span id="L223"><a href="#L223">223</a>       local replace = format(replace_table[no][&quot;format&quot;], _date_info_table[replace_table[no][&quot;key&quot;]]);</span>
+<span id="L224"><a href="#L224">224</a>       _string = before + replace  + after;</span>
+<span id="L225"><a href="#L225">225</a>     }</span>
+<span id="L226"><a href="#L226">226</a>   }</span>
+<span id="L227"><a href="#L227">227</a>   return _string;</span>
+<span id="L228"><a href="#L228">228</a> }</span>
+<span id="L229"><a href="#L229">229</a> </span>
+<span id="L230"><a href="#L230">230</a> //----------------------------------------------------------------------</span>
+<span id="L231"><a href="#L231">231</a> // ファイルパスからファイル名、パス、拡張子に分解して返す。</span>
+<span id="L232"><a href="#L232">232</a> // 戻り値 : テーブル {</span>
+<span id="L233"><a href="#L233">233</a> // 				path : path部分  (無ければ&quot;&quot;、有れば終端に&#x27;/&#x27;を含む)</span>
+<span id="L234"><a href="#L234">234</a> // 				name : name部分  (無ければ&quot;&quot;、拡張子は最後のだけ取り除かれる)</span>
+<span id="L235"><a href="#L235">235</a> // 				ext  : 拡張子部分(無ければ&quot;&quot;、有れば先頭に&#x27;.&#x27;を含む)</span>
+<span id="L236"><a href="#L236">236</a> // 			};</span>
+<span id="L237"><a href="#L237">237</a> //----------------------------------------------------------------------</span>
+<span id="L238"><a href="#L238">238</a> function fileparse(pathname)</span>
+<span id="L239"><a href="#L239">239</a> {</span>
+<span id="L240"><a href="#L240">240</a>   local ret = { path=&quot;&quot;, name=&quot;&quot;, ext=&quot;&quot; };</span>
+<span id="L241"><a href="#L241">241</a> </span>
+<span id="L242"><a href="#L242">242</a>   local last_at = function (str, sub) {</span>
+<span id="L243"><a href="#L243">243</a>     local ret = null;</span>
+<span id="L244"><a href="#L244">244</a>     local i = 0;</span>
+<span id="L245"><a href="#L245">245</a>     do {</span>
+<span id="L246"><a href="#L246">246</a>       i = str.find(sub, i);</span>
+<span id="L247"><a href="#L247">247</a>       if (i != null) {</span>
+<span id="L248"><a href="#L248">248</a>         i += sub.len();</span>
+<span id="L249"><a href="#L249">249</a>         ret = i;</span>
+<span id="L250"><a href="#L250">250</a>       }</span>
+<span id="L251"><a href="#L251">251</a>     } while (i != null);</span>
+<span id="L252"><a href="#L252">252</a>     return ret;</span>
+<span id="L253"><a href="#L253">253</a>   }</span>
+<span id="L254"><a href="#L254">254</a> </span>
+<span id="L255"><a href="#L255">255</a>   if (typeof(pathname) == &quot;string&quot;) {</span>
+<span id="L256"><a href="#L256">256</a>     local c0 = last_at(pathname, &quot;/&quot;);</span>
+<span id="L257"><a href="#L257">257</a>     local c1 = last_at(pathname, &quot;.&quot;);</span>
+<span id="L258"><a href="#L258">258</a> </span>
+<span id="L259"><a href="#L259">259</a>     if (c0 != null) </span>
+<span id="L260"><a href="#L260">260</a>       ret.path = pathname.slice(0, c0);</span>
+<span id="L261"><a href="#L261">261</a>     else </span>
+<span id="L262"><a href="#L262">262</a>       c0 = 0;</span>
+<span id="L263"><a href="#L263">263</a> </span>
+<span id="L264"><a href="#L264">264</a>     if (c1 != null) </span>
+<span id="L265"><a href="#L265">265</a>       ret.ext  = pathname.slice(--c1);</span>
+<span id="L266"><a href="#L266">266</a>     else </span>
+<span id="L267"><a href="#L267">267</a>       c1 = pathname.len();</span>
+<span id="L268"><a href="#L268">268</a> </span>
+<span id="L269"><a href="#L269">269</a>     ret.name = pathname.slice(c0, c1);</span>
+<span id="L270"><a href="#L270">270</a>   }</span>
+<span id="L271"><a href="#L271">271</a> </span>
+<span id="L272"><a href="#L272">272</a>   return ret;</span>
+<span id="L273"><a href="#L273">273</a> }</span>
+<span id="L274"><a href="#L274">274</a> </span>
+<span id="L275"><a href="#L275">275</a> //----------------------------------------------------------------------</span>
+<span id="L276"><a href="#L276">276</a> // ScreenBoundsからV周波数を決定する</span>
+<span id="L277"><a href="#L277">277</a> //----------------------------------------------------------------------</span>
+<span id="L278"><a href="#L278">278</a> s_bInitFV &lt;- false;</span>
+<span id="L279"><a href="#L279">279</a> s_fFV &lt;- null;</span>
+<span id="L280"><a href="#L280">280</a> </span>
+<span id="L281"><a href="#L281">281</a> function init_frequency_V()</span>
+<span id="L282"><a href="#L282">282</a> {</span>
+<span id="L283"><a href="#L283">283</a>   local rect = System.getScreenBounds();</span>
+<span id="L284"><a href="#L284">284</a>   local spec = System.getSpec();</span>
+<span id="L285"><a href="#L285">285</a>   switch (spec) {</span>
+<span id="L286"><a href="#L286">286</a>   case &quot;psp&quot;:</span>
+<span id="L287"><a href="#L287">287</a>     s_fFV = (60.0 * 1000.0) / 1001.0;</span>
+<span id="L288"><a href="#L288">288</a>     break;</span>
+<span id="L289"><a href="#L289">289</a> </span>
+<span id="L290"><a href="#L290">290</a>   case &quot;ps3&quot;:</span>
+<span id="L291"><a href="#L291">291</a>     if (rect.height == 576) 	// 720x576</span>
+<span id="L292"><a href="#L292">292</a>       {</span>
+<span id="L293"><a href="#L293">293</a>         //			s_fFV = 50.0;</span>
+<span id="L294"><a href="#L294">294</a>         s_fFV = (60.0 * 1000.0) / 1001.0;</span>
+<span id="L295"><a href="#L295">295</a>       }</span>
+<span id="L296"><a href="#L296">296</a>     else</span>
+<span id="L297"><a href="#L297">297</a>       {</span>
+<span id="L298"><a href="#L298">298</a>         s_fFV = (60.0 * 1000.0) / 1001.0;</span>
+<span id="L299"><a href="#L299">299</a>       }</span>
+<span id="L300"><a href="#L300">300</a>     break;</span>
+<span id="L301"><a href="#L301">301</a> </span>
+<span id="L302"><a href="#L302">302</a>   default:</span>
+<span id="L303"><a href="#L303">303</a>     s_fFV = (60.0 * 1000.0) / 1001.0;</span>
+<span id="L304"><a href="#L304">304</a>     break;</span>
+<span id="L305"><a href="#L305">305</a>   }</span>
+<span id="L306"><a href="#L306">306</a> 	</span>
+<span id="L307"><a href="#L307">307</a>   s_bInitFV = true;</span>
+<span id="L308"><a href="#L308">308</a> }</span>
+<span id="L309"><a href="#L309">309</a> </span>
+<span id="L310"><a href="#L310">310</a> function get_frequency_V()</span>
+<span id="L311"><a href="#L311">311</a> {</span>
+<span id="L312"><a href="#L312">312</a>   if (!s_bInitFV) </span>
+<span id="L313"><a href="#L313">313</a>     init_frequency_V();</span>
+<span id="L314"><a href="#L314">314</a> </span>
+<span id="L315"><a href="#L315">315</a>   return s_fFV;</span>
+<span id="L316"><a href="#L316">316</a> }</span>
+<span id="L317"><a href="#L317">317</a> </span>
+<span id="L318"><a href="#L318">318</a> //----------------------------------------------------------------------</span>
+<span id="L319"><a href="#L319">319</a> // ScreenBoundsからlayerの倍率を決定する</span>
+<span id="L320"><a href="#L320">320</a> // （将来的には廃止）</span>
+<span id="L321"><a href="#L321">321</a> //----------------------------------------------------------------------</span>
+<span id="L322"><a href="#L322">322</a> </span>
+<span id="L323"><a href="#L323">323</a> function set_layer_scale(_layer)</span>
+<span id="L324"><a href="#L324">324</a> {</span>
+<span id="L325"><a href="#L325">325</a>   local rect = System.getScreenBounds();</span>
+<span id="L326"><a href="#L326">326</a>   local scale = rect.height / SCREEN_YSIZE;</span>
+<span id="L327"><a href="#L327">327</a> </span>
+<span id="L328"><a href="#L328">328</a>   _layer.setZoom(scale);</span>
+<span id="L329"><a href="#L329">329</a>   if (1.0 != scale) {</span>
+<span id="L330"><a href="#L330">330</a>     _layer.smoothing = true;</span>
+<span id="L331"><a href="#L331">331</a>   }</span>
+<span id="L332"><a href="#L332">332</a> </span>
+<span id="L333"><a href="#L333">333</a>   return scale; // 呼び元での再計算＆設定用に倍率値を返す</span>
+<span id="L334"><a href="#L334">334</a> }</span>
+<span id="L335"><a href="#L335">335</a> </span>
+<span id="L336"><a href="#L336">336</a> // ----</span>
+<span id="L337"><a href="#L337">337</a> </span>
+<span id="L338"><a href="#L338">338</a> s_session_dialog_layerFolder &lt;- null;</span>
+<span id="L339"><a href="#L339">339</a> s_backup_control_layerFolder &lt;- null;</span>
+<span id="L340"><a href="#L340">340</a> s_menu_normal_layerFolder &lt;- null;</span>
+<span id="L341"><a href="#L341">341</a> s_game_screen_layerFolder &lt;- null;</span>
+<span id="L342"><a href="#L342">342</a> s_menu_bg_layerFolder &lt;- null;</span>
+<span id="L343"><a href="#L343">343</a> </span>
+<span id="L344"><a href="#L344">344</a> //NX用、バーチャルスクリーン</span>
+<span id="L345"><a href="#L345">345</a> s_ScreenBG &lt;- null;</span>
+<span id="L346"><a href="#L346">346</a> s_ScreenBGProjection &lt;- null;</span>
+<span id="L347"><a href="#L347">347</a> </span>
+<span id="L348"><a href="#L348">348</a> function util_create_virtual_screen()</span>
+<span id="L349"><a href="#L349">349</a> {</span>
+<span id="L350"><a href="#L350">350</a> // 表示関連の取得＆初期化</span>
+<span id="L351"><a href="#L351">351</a>   local bounds = System.getScreenBounds();</span>
+<span id="L352"><a href="#L352">352</a>   local _screenW = bounds.width;</span>
+<span id="L353"><a href="#L353">353</a>   local _screenH = bounds.height;</span>
+<span id="L354"><a href="#L354">354</a>   if (s_ScreenBG &amp;&amp; s_ScreenBG.getBounds().width != _screenW ) {</span>
+<span id="L355"><a href="#L355">355</a>     s_ScreenBGProjection = null;</span>
+<span id="L356"><a href="#L356">356</a>     s_ScreenBG = null;</span>
+<span id="L357"><a href="#L357">357</a>   }</span>
+<span id="L358"><a href="#L358">358</a> </span>
+<span id="L359"><a href="#L359">359</a>   if (s_ScreenBG == null) {</span>
+<span id="L360"><a href="#L360">360</a>   // 新規スクリーンを作成</span>
+<span id="L361"><a href="#L361">361</a>     s_ScreenBG = Screen(_screenW, _screenH);</span>
+<span id="L362"><a href="#L362">362</a> //バーチャルスクリーンを黒で埋める、gDisplayのクリアカラーはOMIT</span>
+<span id="L363"><a href="#L363">363</a> //    s_ScreenBG.setBackgroundColor(0,0,0,255);</span>
+<span id="L364"><a href="#L364">364</a> //黒つぶしになるため、最奥でしか使えない</span>
+<span id="L365"><a href="#L365">365</a>     s_ScreenBG.setBackgroundColor(0,0,0,0);</span>
+<span id="L366"><a href="#L366">366</a> </span>
+<span id="L367"><a href="#L367">367</a>     s_ScreenBGProjection = ScreenProjection(s_ScreenBG);</span>
+<span id="L368"><a href="#L368">368</a>     s_ScreenBGProjection.visible = true;</span>
+<span id="L369"><a href="#L369">369</a> //    s_ScreenBGProjection.setPriority(PRIORITY_LAYER_FOLDER_WALLPAPER);</span>
+<span id="L370"><a href="#L370">370</a>     s_ScreenBGProjection.setPriority(-10);</span>
+<span id="L371"><a href="#L371">371</a> //ノーマル＝０だとメニューより上</span>
+<span id="L372"><a href="#L372">372</a>     s_ScreenBGProjection.setCenter(s_ScreenBGProjection.width / 2, s_ScreenBGProjection.height / 2);</span>
+<span id="L373"><a href="#L373">373</a>     s_ScreenBGProjection.setOffset(s_ScreenBGProjection.width / 2, s_ScreenBGProjection.height / 2);</span>
+<span id="L374"><a href="#L374">374</a>   }</span>
+<span id="L375"><a href="#L375">375</a> }</span>
+<span id="L376"><a href="#L376">376</a> </span>
+<span id="L377"><a href="#L377">377</a> function util_create_layerFolders(_display = null)</span>
+<span id="L378"><a href="#L378">378</a> {</span>
+<span id="L379"><a href="#L379">379</a>   s_session_dialog_layerFolder = ScaledLayerFolder(_display, PRIORITY_LAYER_FOLDER_MENU_NOTIFY);//まわる</span>
+<span id="L380"><a href="#L380">380</a>   s_backup_control_layerFolder = ScaledLayerFolder(_display, PRIORITY_LAYER_FOLDER_MENU_BACKUP);//まわらない</span>
+<span id="L381"><a href="#L381">381</a>   s_menu_normal_layerFolder    = ScaledLayerFolder(_display);//まわる</span>
+<span id="L382"><a href="#L382">382</a>   s_game_screen_layerFolder    = ScaledLayerFolder(_display, PRIORITY_LAYER_FOLDER_GAME_SCREEN);</span>
+<span id="L383"><a href="#L383">383</a>   s_menu_bg_layerFolder        = ScaledLayerFolder(_display, PRIORITY_LAYER_FOLDER_WALLPAPER);//まわらない</span>
+<span id="L384"><a href="#L384">384</a> </span>
+<span id="L385"><a href="#L385">385</a>   if (System.getSpec() == &quot;nx&quot;) util_create_virtual_screen();</span>
+<span id="L386"><a href="#L386">386</a> }</span>
+<span id="L387"><a href="#L387">387</a> </span>
+<span id="L388"><a href="#L388">388</a> function util_get_session_dialog_layerFolder()</span>
+<span id="L389"><a href="#L389">389</a> {</span>
+<span id="L390"><a href="#L390">390</a>   return s_session_dialog_layerFolder;</span>
+<span id="L391"><a href="#L391">391</a> }</span>
+<span id="L392"><a href="#L392">392</a> </span>
+<span id="L393"><a href="#L393">393</a> function util_get_backup_control_layerFolder()</span>
+<span id="L394"><a href="#L394">394</a> {</span>
+<span id="L395"><a href="#L395">395</a>   return s_backup_control_layerFolder;</span>
+<span id="L396"><a href="#L396">396</a> }</span>
+<span id="L397"><a href="#L397">397</a> </span>
+<span id="L398"><a href="#L398">398</a> function util_get_menu_layerFolder()</span>
+<span id="L399"><a href="#L399">399</a> {</span>
+<span id="L400"><a href="#L400">400</a>   return s_menu_normal_layerFolder;</span>
+<span id="L401"><a href="#L401">401</a> }</span>
+<span id="L402"><a href="#L402">402</a> </span>
+<span id="L403"><a href="#L403">403</a> function util_get_game_screen_layerFolder()</span>
+<span id="L404"><a href="#L404">404</a> {</span>
+<span id="L405"><a href="#L405">405</a>   return s_game_screen_layerFolder;</span>
+<span id="L406"><a href="#L406">406</a> }</span>
+<span id="L407"><a href="#L407">407</a> </span>
+<span id="L408"><a href="#L408">408</a> function util_get_menu_bg_layerFolder()</span>
+<span id="L409"><a href="#L409">409</a> {</span>
+<span id="L410"><a href="#L410">410</a>   return s_menu_bg_layerFolder;</span>
+<span id="L411"><a href="#L411">411</a> }</span>
+<span id="L412"><a href="#L412">412</a> </span>
+<span id="L413"><a href="#L413">413</a> class ScaledLayerFolder extends LayerFolder {</span>
+<span id="L414"><a href="#L414">414</a> </span>
+<span id="L415"><a href="#L415">415</a>   rotate_mode = null;</span>
+<span id="L416"><a href="#L416">416</a> </span>
+<span id="L417"><a href="#L417">417</a>   constructor(_owner = null, _priority = null) {</span>
+<span id="L418"><a href="#L418">418</a>     ::LayerFolder.constructor(_owner);</span>
+<span id="L419"><a href="#L419">419</a> </span>
+<span id="L420"><a href="#L420">420</a>     rotate_mode = RotateMode.NONE;</span>
+<span id="L421"><a href="#L421">421</a>     ::LayerFolder.setAngleDeg( _calc_deg(rotate_mode) );</span>
+<span id="L422"><a href="#L422">422</a>     ::LayerFolder.setPriority( _priority != null ? _priority : PRIORITY_LAYER_FOLDER_MENU_NORMAL );</span>
+<span id="L423"><a href="#L423">423</a>   }</span>
+<span id="L424"><a href="#L424">424</a> </span>
+<span id="L425"><a href="#L425">425</a>   function _calc_deg(_mode) {</span>
+<span id="L426"><a href="#L426">426</a>     local deg = 0;</span>
+<span id="L427"><a href="#L427">427</a>     switch (_mode) {</span>
+<span id="L428"><a href="#L428">428</a>     case RotateMode.NONE:    deg =   0; break;</span>
+<span id="L429"><a href="#L429">429</a>     case RotateMode.ROT_L:   deg = -90; break;</span>
+<span id="L430"><a href="#L430">430</a>     case RotateMode.ROT_R:   deg =  90; break;</span>
+<span id="L431"><a href="#L431">431</a>     case RotateMode.ROT_180: deg = 180; break;</span>
+<span id="L432"><a href="#L432">432</a>     }</span>
+<span id="L433"><a href="#L433">433</a>     return deg;</span>
+<span id="L434"><a href="#L434">434</a>   }</span>
+<span id="L435"><a href="#L435">435</a>   function _calc_scale(_mode) {</span>
+<span id="L436"><a href="#L436">436</a> //ローテーションに関係なくします</span>
+<span id="L437"><a href="#L437">437</a>     return 1.0;</span>
+<span id="L438"><a href="#L438">438</a> /*</span>
+<span id="L439"><a href="#L439">439</a>     local scale = 0.7;// XXX</span>
+<span id="L440"><a href="#L440">440</a>     switch (_mode) {</span>
+<span id="L441"><a href="#L441">441</a>     case RotateMode.NONE:    scale = 1.0; break;</span>
+<span id="L442"><a href="#L442">442</a>     case RotateMode.ROT_L:                break;</span>
+<span id="L443"><a href="#L443">443</a>     case RotateMode.ROT_R:                break;</span>
+<span id="L444"><a href="#L444">444</a>     case RotateMode.ROT_180: scale = 1.0; break;</span>
+<span id="L445"><a href="#L445">445</a>     }</span>
+<span id="L446"><a href="#L446">446</a>     return scale;</span>
+<span id="L447"><a href="#L447">447</a> */</span>
+<span id="L448"><a href="#L448">448</a>   }</span>
+<span id="L449"><a href="#L449">449</a> </span>
+<span id="L450"><a href="#L450">450</a> </span>
+<span id="L451"><a href="#L451">451</a>   function set_rotate_mode(_mode) {</span>
+<span id="L452"><a href="#L452">452</a>     if (rotate_mode == _mode) {</span>
+<span id="L453"><a href="#L453">453</a>       return;</span>
+<span id="L454"><a href="#L454">454</a>     }</span>
+<span id="L455"><a href="#L455">455</a>     rotate_mode = _mode;</span>
+<span id="L456"><a href="#L456">456</a> </span>
+<span id="L457"><a href="#L457">457</a>     local deg   = _calc_deg(_mode);</span>
+<span id="L458"><a href="#L458">458</a>     local scale = _calc_scale(_mode);</span>
+<span id="L459"><a href="#L459">459</a>     </span>
+<span id="L460"><a href="#L460">460</a>     ::LayerFolder.setAngleDeg( deg );</span>
+<span id="L461"><a href="#L461">461</a>     ::LayerFolder.setZoom( scale );</span>
+<span id="L462"><a href="#L462">462</a>   }</span>
+<span id="L463"><a href="#L463">463</a> </span>
+<span id="L464"><a href="#L464">464</a> };</span>
+<span id="L465"><a href="#L465">465</a> </span>
+<span id="L466"><a href="#L466">466</a> class ScaledLayer extends LayerFit {</span>
+<span id="L467"><a href="#L467">467</a> </span>
+<span id="L468"><a href="#L468">468</a>   constructor(owner = null) {</span>
+<span id="L469"><a href="#L469">469</a>     ::LayerFit.constructor( owner ? owner : ::util_get_menu_layerFolder() );</span>
+<span id="L470"><a href="#L470">470</a> </span>
+<span id="L471"><a href="#L471">471</a>     ::LayerFit.setFitHeight( SCREEN_YSIZE );</span>
+<span id="L472"><a href="#L472">472</a>   }</span>
+<span id="L473"><a href="#L473">473</a> </span>
+<span id="L474"><a href="#L474">474</a>   function registerMotionResource(_motion_psb, _purge_psb = null) {</span>
+<span id="L475"><a href="#L475">475</a>     if ( null != _purge_psb &amp;&amp; &quot;ps3&quot; == System.getSpec() )</span>
+<span id="L476"><a href="#L476">476</a>       _motion_psb.preparePurge();</span>
+<span id="L477"><a href="#L477">477</a> </span>
+<span id="L478"><a href="#L478">478</a>     local resourceId = ::Layer.registerMotionResource(_motion_psb);</span>
+<span id="L479"><a href="#L479">479</a> </span>
+<span id="L480"><a href="#L480">480</a>     if ( null != _purge_psb &amp;&amp; &quot;ps3&quot; == System.getSpec() )</span>
+<span id="L481"><a href="#L481">481</a>       _motion_psb.purgeStreamEntity();</span>
+<span id="L482"><a href="#L482">482</a> </span>
+<span id="L483"><a href="#L483">483</a>     return resourceId;</span>
+<span id="L484"><a href="#L484">484</a>   }</span>
+<span id="L485"><a href="#L485">485</a> </span>
+<span id="L486"><a href="#L486">486</a>   function clip_coord_by_safe_area(_coord_x, _coord_y, _check_bounds) {</span>
+<span id="L487"><a href="#L487">487</a>     local safe_bounds = SystemEtc.getSafeScreenBounds();</span>
+<span id="L488"><a href="#L488">488</a>     local scale = this.getFitScale();</span>
+<span id="L489"><a href="#L489">489</a>     {</span>
+<span id="L490"><a href="#L490">490</a>       // XXX （将来的には廃止）D5スケールでの座標に変換</span>
+<span id="L491"><a href="#L491">491</a>       safe_bounds.left   /= scale;</span>
+<span id="L492"><a href="#L492">492</a>       safe_bounds.right  /= scale;</span>
+<span id="L493"><a href="#L493">493</a>       safe_bounds.top    /= scale;</span>
+<span id="L494"><a href="#L494">494</a>       safe_bounds.bottom /= scale;</span>
+<span id="L495"><a href="#L495">495</a>     }</span>
+<span id="L496"><a href="#L496">496</a> </span>
+<span id="L497"><a href="#L497">497</a>     if (_coord_x + _check_bounds.left &lt; safe_bounds.left)</span>
+<span id="L498"><a href="#L498">498</a>       _coord_x = safe_bounds.left - _check_bounds.left;</span>
+<span id="L499"><a href="#L499">499</a>     if (_coord_x + _check_bounds.right &gt; safe_bounds.right)</span>
+<span id="L500"><a href="#L500">500</a>       _coord_x = safe_bounds.right - _check_bounds.right;</span>
+<span id="L501"><a href="#L501">501</a> </span>
+<span id="L502"><a href="#L502">502</a>     if (_coord_y + _check_bounds.top &lt; safe_bounds.top)</span>
+<span id="L503"><a href="#L503">503</a>       _coord_y = safe_bounds.top - _check_bounds.top;</span>
+<span id="L504"><a href="#L504">504</a>     if (_coord_y + _check_bounds.bottom &gt; safe_bounds.bottom) {</span>
+<span id="L505"><a href="#L505">505</a>       _coord_y = safe_bounds.bottom - _check_bounds.bottom;</span>
+<span id="L506"><a href="#L506">506</a>     }</span>
+<span id="L507"><a href="#L507">507</a> </span>
+<span id="L508"><a href="#L508">508</a>     return {x = _coord_x, y = _coord_y};</span>
+<span id="L509"><a href="#L509">509</a>   }</span>
+<span id="L510"><a href="#L510">510</a> </span>
+<span id="L511"><a href="#L511">511</a> };</span>
+<span id="L512"><a href="#L512">512</a> </span>
+<span id="L513"><a href="#L513">513</a> // ----</span>
+<span id="L514"><a href="#L514">514</a> </span>
+<span id="L515"><a href="#L515">515</a> // リリース時キャッシュするリソース用</span>
+<span id="L516"><a href="#L516">516</a> class ResourceCache {</span>
+<span id="L517"><a href="#L517">517</a>   m_rsc = null;</span>
+<span id="L518"><a href="#L518">518</a>   m_path = null;</span>
+<span id="L519"><a href="#L519">519</a> </span>
+<span id="L520"><a href="#L520">520</a>   constructor() {</span>
+<span id="L521"><a href="#L521">521</a>     m_rsc = null;</span>
+<span id="L522"><a href="#L522">522</a>     m_path = [];</span>
+<span id="L523"><a href="#L523">523</a>   }</span>
+<span id="L524"><a href="#L524">524</a>   </span>
+<span id="L525"><a href="#L525">525</a>   function init(_path) {</span>
+<span id="L526"><a href="#L526">526</a>     local path;</span>
+<span id="L527"><a href="#L527">527</a>     if ( &quot;array&quot; == typeof(_path) ) {</span>
+<span id="L528"><a href="#L528">528</a>       path = _path;</span>
+<span id="L529"><a href="#L529">529</a>     }</span>
+<span id="L530"><a href="#L530">530</a>     else {</span>
+<span id="L531"><a href="#L531">531</a>       path = [];</span>
+<span id="L532"><a href="#L532">532</a>       path.append(_path);</span>
+<span id="L533"><a href="#L533">533</a>     }</span>
+<span id="L534"><a href="#L534">534</a> </span>
+<span id="L535"><a href="#L535">535</a>     local no; </span>
+<span id="L536"><a href="#L536">536</a>     for (no = 0; no &lt; path.len() &amp;&amp; no &lt; m_path.len(); no++) {</span>
+<span id="L537"><a href="#L537">537</a>       if (path[no] != m_path[no])</span>
+<span id="L538"><a href="#L538">538</a>         break;</span>
+<span id="L539"><a href="#L539">539</a>     }</span>
+<span id="L540"><a href="#L540">540</a>     if (no != path.len()) {</span>
+<span id="L541"><a href="#L541">541</a>       m_path = path;</span>
+<span id="L542"><a href="#L542">542</a>       if (null == m_rsc)</span>
+<span id="L543"><a href="#L543">543</a>         m_rsc = Resource();</span>
+<span id="L544"><a href="#L544">544</a>       else</span>
+<span id="L545"><a href="#L545">545</a>         m_rsc.unload();</span>
+<span id="L546"><a href="#L546">546</a> </span>
+<span id="L547"><a href="#L547">547</a>       m_rsc.load(m_path);</span>
+<span id="L548"><a href="#L548">548</a>       while (m_rsc.loading)</span>
+<span id="L549"><a href="#L549">549</a>         wait(0);</span>
+<span id="L550"><a href="#L550">550</a>     }</span>
+<span id="L551"><a href="#L551">551</a>   } </span>
+<span id="L552"><a href="#L552">552</a> </span>
+<span id="L553"><a href="#L553">553</a>   function get(_path) {</span>
+<span id="L554"><a href="#L554">554</a>     return m_rsc.find(_path);</span>
+<span id="L555"><a href="#L555">555</a>   }</span>
+<span id="L556"><a href="#L556">556</a> </span>
+<span id="L557"><a href="#L557">557</a> };</span>
+<span id="L558"><a href="#L558">558</a> </span>
+<span id="L559"><a href="#L559">559</a> // ----</span>
+<span id="L560"><a href="#L560">560</a> </span>
+<span id="L561"><a href="#L561">561</a> // 指定サイズ以上になったら幅を縮小して指定幅に収まるように表示するインジケータ</span>
+<span id="L562"><a href="#L562">562</a> class IndicatorFitMaxWidth extends Indicator {</span>
+<span id="L563"><a href="#L563">563</a>   </span>
+<span id="L564"><a href="#L564">564</a>   m_max_width = null;</span>
+<span id="L565"><a href="#L565">565</a>   m_text = &quot;&quot;;</span>
+<span id="L566"><a href="#L566">566</a> </span>
+<span id="L567"><a href="#L567">567</a>   constructor(_layer, _font, _max_width = 0) {</span>
+<span id="L568"><a href="#L568">568</a>     m_max_width = _max_width;</span>
+<span id="L569"><a href="#L569">569</a>     ::Indicator.constructor(_layer, _font);</span>
+<span id="L570"><a href="#L570">570</a>   }</span>
+<span id="L571"><a href="#L571">571</a> </span>
+<span id="L572"><a href="#L572">572</a>   function print(_text) {</span>
+<span id="L573"><a href="#L573">573</a>     m_text = _text;</span>
+<span id="L574"><a href="#L574">574</a>     ::Indicator.print(m_text);</span>
+<span id="L575"><a href="#L575">575</a>     if (m_max_width != 0 &amp;&amp; m_max_width &lt; this.width) {</span>
+<span id="L576"><a href="#L576">576</a>       local old_scale = ::Indicator.getFontScaleX();</span>
+<span id="L577"><a href="#L577">577</a>       ::Indicator.setFontScaleX( old_scale * m_max_width / this.width );</span>
+<span id="L578"><a href="#L578">578</a>       ::Indicator.print(m_text);</span>
+<span id="L579"><a href="#L579">579</a>     }</span>
+<span id="L580"><a href="#L580">580</a>   }</span>
+<span id="L581"><a href="#L581">581</a> </span>
+<span id="L582"><a href="#L582">582</a>   function setFontScaleX(_scaleX) {</span>
+<span id="L583"><a href="#L583">583</a>     ::Indicator.setFontScaleX( _scaleX );</span>
+<span id="L584"><a href="#L584">584</a>     this.print( m_text );</span>
+<span id="L585"><a href="#L585">585</a>   }</span>
+<span id="L586"><a href="#L586">586</a> </span>
+<span id="L587"><a href="#L587">587</a> };</span>
+<span id="L588"><a href="#L588">588</a> </span>
+<span id="L589"><a href="#L589">589</a> // ----</span>
+<span id="L590"><a href="#L590">590</a> </span>
+<span id="L591"><a href="#L591">591</a> class PauseMenuControlRegion {</span>
+<span id="L592"><a href="#L592">592</a>   </span>
+<span id="L593"><a href="#L593">593</a> /////  m_latency_region = null;</span>
+<span id="L594"><a href="#L594">594</a>   m_screen_saver = null;</span>
+<span id="L595"><a href="#L595">595</a>   </span>
+<span id="L596"><a href="#L596">596</a>   constructor() {</span>
+<span id="L597"><a href="#L597">597</a> /////    m_latency_region = DrawLatencyInPlayerControlRegion(DrawLatencyInPlayerControlRegion.NOT_PLAYER_CONTROL);</span>
+<span id="L598"><a href="#L598">598</a>     m_screen_saver   = EnableScreenSaverRegion(true);</span>
+<span id="L599"><a href="#L599">599</a>   }</span>
+<span id="L600"><a href="#L600">600</a> </span>
+<span id="L601"><a href="#L601">601</a> };</span>
+<span id="L602"><a href="#L602">602</a> </span>
+<span id="L603"><a href="#L603">603</a> // ----</span>
+<span id="L604"><a href="#L604">604</a> </span>
+<span id="L605"><a href="#L605">605</a> class DrawLatencyInPlayerControlRegion extends Object {</span>
+<span id="L606"><a href="#L606">606</a> </span>
+<span id="L607"><a href="#L607">607</a>   m_last = null;</span>
+<span id="L608"><a href="#L608">608</a>   static NOT_PLAYER_CONTROL = true;</span>
+<span id="L609"><a href="#L609">609</a> </span>
+<span id="L610"><a href="#L610">610</a>   constructor(_not_player_control = false) {</span>
+<span id="L611"><a href="#L611">611</a>     ::Object.constructor();</span>
+<span id="L612"><a href="#L612">612</a> </span>
+<span id="L613"><a href="#L613">613</a>     m_last = System.getDrawLatency();</span>
+<span id="L614"><a href="#L614">614</a>     local disable_1v = ::util_is_disable_1v();</span>
+<span id="L615"><a href="#L615">615</a>     local latency = (_not_player_control || disable_1v) ? SystemDrawLatency.MODE_2V : SystemDrawLatency.MODE_1V;</span>
+<span id="L616"><a href="#L616">616</a>     if ( ::util_is_use_3dmode() ) {</span>
+<span id="L617"><a href="#L617">617</a>       latency = SystemDrawLatency.MODE_2V; // XXX 現状360で60でまわらないので</span>
+<span id="L618"><a href="#L618">618</a>     }</span>
+<span id="L619"><a href="#L619">619</a>     System.setDrawLatency( latency );</span>
+<span id="L620"><a href="#L620">620</a>     printf(&quot;\n\nSet to Latency %s-&gt;%s\n\n&quot;, m_last, latency);</span>
+<span id="L621"><a href="#L621">621</a>   }</span>
+<span id="L622"><a href="#L622">622</a> </span>
+<span id="L623"><a href="#L623">623</a>   function destructor() {</span>
+<span id="L624"><a href="#L624">624</a>     System.setDrawLatency( m_last );</span>
+<span id="L625"><a href="#L625">625</a>     printf(&quot;\n\nReturn to Latency %s\n\n&quot;, m_last);</span>
+<span id="L626"><a href="#L626">626</a>   }</span>
+<span id="L627"><a href="#L627">627</a> </span>
+<span id="L628"><a href="#L628">628</a> };</span>
+<span id="L629"><a href="#L629">629</a> </span>
+<span id="L630"><a href="#L630">630</a> // ----</span>
+<span id="L631"><a href="#L631">631</a> </span>
+<span id="L632"><a href="#L632">632</a> class EnableScreenSaverRegion extends Object {</span>
+<span id="L633"><a href="#L633">633</a> </span>
+<span id="L634"><a href="#L634">634</a>   m_last = null;</span>
+<span id="L635"><a href="#L635">635</a> </span>
+<span id="L636"><a href="#L636">636</a>   constructor(_enable) {</span>
+<span id="L637"><a href="#L637">637</a>     ::Object.constructor();</span>
+<span id="L638"><a href="#L638">638</a> </span>
+<span id="L639"><a href="#L639">639</a>     m_last = SystemEtc.getEnableScreenSaver();</span>
+<span id="L640"><a href="#L640">640</a>     SystemEtc.setEnableScreenSaver( _enable );</span>
+<span id="L641"><a href="#L641">641</a>   }</span>
+<span id="L642"><a href="#L642">642</a> </span>
+<span id="L643"><a href="#L643">643</a>   function destructor() {</span>
+<span id="L644"><a href="#L644">644</a>     SystemEtc.setEnableScreenSaver(m_last);</span>
+<span id="L645"><a href="#L645">645</a>   }</span>
+<span id="L646"><a href="#L646">646</a> </span>
+<span id="L647"><a href="#L647">647</a> };</span>
+<span id="L648"><a href="#L648">648</a> </span>
+<span id="L649"><a href="#L649">649</a> //----------------------------------------------------------------------</span>
+<span id="L650"><a href="#L650">650</a> // PSBValueの完全なコピーを生成する</span>
+<span id="L651"><a href="#L651">651</a> //----------------------------------------------------------------------</span>
+<span id="L652"><a href="#L652">652</a> function _recursive_copy_PSBValue(dst, srcValue)</span>
+<span id="L653"><a href="#L653">653</a> {</span>
+<span id="L654"><a href="#L654">654</a>   switch (typeof srcValue) {</span>
+<span id="L655"><a href="#L655">655</a>   case &quot;null&quot;:</span>
+<span id="L656"><a href="#L656">656</a>   case &quot;integer&quot;:</span>
+<span id="L657"><a href="#L657">657</a>   case &quot;float&quot;:</span>
+<span id="L658"><a href="#L658">658</a>   case &quot;bool&quot;:</span>
+<span id="L659"><a href="#L659">659</a>     dst = srcValue;</span>
+<span id="L660"><a href="#L660">660</a>   break;</span>
+<span id="L661"><a href="#L661">661</a> </span>
+<span id="L662"><a href="#L662">662</a>   case &quot;string&quot;:</span>
+<span id="L663"><a href="#L663">663</a>     dst = srcValue.slice(0);</span>
+<span id="L664"><a href="#L664">664</a>     break;</span>
+<span id="L665"><a href="#L665">665</a> </span>
+<span id="L666"><a href="#L666">666</a>   case &quot;array&quot;:</span>
+<span id="L667"><a href="#L667">667</a>     dst = [];</span>
+<span id="L668"><a href="#L668">668</a>     foreach (val in srcValue) {</span>
+<span id="L669"><a href="#L669">669</a>       dst.append( _recursive_copy_PSBValue(null, val) );</span>
+<span id="L670"><a href="#L670">670</a>     }</span>
+<span id="L671"><a href="#L671">671</a>     break;</span>
+<span id="L672"><a href="#L672">672</a> </span>
+<span id="L673"><a href="#L673">673</a>   case &quot;table&quot;:</span>
+<span id="L674"><a href="#L674">674</a>     dst = {};</span>
+<span id="L675"><a href="#L675">675</a>     foreach (key, val in srcValue) {</span>
+<span id="L676"><a href="#L676">676</a>       dst[ key ] &lt;- _recursive_copy_PSBValue(null, val);</span>
+<span id="L677"><a href="#L677">677</a>     }</span>
+<span id="L678"><a href="#L678">678</a>     break;</span>
+<span id="L679"><a href="#L679">679</a>   }</span>
+<span id="L680"><a href="#L680">680</a> 	</span>
+<span id="L681"><a href="#L681">681</a>   return dst;</span>
+<span id="L682"><a href="#L682">682</a> }</span>
+<span id="L683"><a href="#L683">683</a> </span>
+<span id="L684"><a href="#L684">684</a> function copy_PSBValue(srcValue)</span>
+<span id="L685"><a href="#L685">685</a> {</span>
+<span id="L686"><a href="#L686">686</a>   local copied_table = _recursive_copy_PSBValue(null, srcValue);</span>
+<span id="L687"><a href="#L687">687</a>   return copied_table;</span>
+<span id="L688"><a href="#L688">688</a> }</span>
+<span id="L689"><a href="#L689">689</a> </span>
+<span id="L690"><a href="#L690">690</a> //----------------------------------------------------------------------</span>
+<span id="L691"><a href="#L691">691</a> // テーブルから同一構造のStructへ各フィールド値を代入する</span>
+<span id="L692"><a href="#L692">692</a> //----------------------------------------------------------------------</span>
+<span id="L693"><a href="#L693">693</a> function setField_Table2Struct(_dstStruct, _srcTable)</span>
+<span id="L694"><a href="#L694">694</a> {</span>
+<span id="L695"><a href="#L695">695</a>   _recursive_setField_Table2Struct(_dstStruct.root, _srcTable)</span>
+<span id="L696"><a href="#L696">696</a> }</span>
+<span id="L697"><a href="#L697">697</a> </span>
+<span id="L698"><a href="#L698">698</a> function _recursive_setField_Table2Struct(_dst, _src)</span>
+<span id="L699"><a href="#L699">699</a> {</span>
+<span id="L700"><a href="#L700">700</a>   switch (typeof _src) {</span>
+<span id="L701"><a href="#L701">701</a>   case &quot;array&quot;:</span>
+<span id="L702"><a href="#L702">702</a>     // Structの配列は全要素同一型</span>
+<span id="L703"><a href="#L703">703</a>     switch (typeof _src[ 0 ]) {</span>
+<span id="L704"><a href="#L704">704</a>     case &quot;array&quot;:</span>
+<span id="L705"><a href="#L705">705</a>     case &quot;table&quot;:</span>
+<span id="L706"><a href="#L706">706</a>       local src_len = _src.len();</span>
+<span id="L707"><a href="#L707">707</a>       local dst_len = _dst.len();</span>
+<span id="L708"><a href="#L708">708</a>       for (local index = 0; index &lt; src_len &amp;&amp; index &lt; dst_len; index++) {</span>
+<span id="L709"><a href="#L709">709</a>         _recursive_setField_Table2Struct(_dst[ index ], _src[ index ]);</span>
+<span id="L710"><a href="#L710">710</a>       }</span>
+<span id="L711"><a href="#L711">711</a>       break;</span>
+<span id="L712"><a href="#L712">712</a> </span>
+<span id="L713"><a href="#L713">713</a>     default:</span>
+<span id="L714"><a href="#L714">714</a>       local src_len = _src.len();</span>
+<span id="L715"><a href="#L715">715</a>       local dst_len = _dst.len();</span>
+<span id="L716"><a href="#L716">716</a>       for (local index = 0; index &lt; src_len &amp;&amp; index &lt; dst_len; index++) {</span>
+<span id="L717"><a href="#L717">717</a>         _dst[ index ] = _src[ index ];</span>
+<span id="L718"><a href="#L718">718</a>       }</span>
+<span id="L719"><a href="#L719">719</a>       break;</span>
+<span id="L720"><a href="#L720">720</a>     }</span>
+<span id="L721"><a href="#L721">721</a>     break;</span>
+<span id="L722"><a href="#L722">722</a> </span>
+<span id="L723"><a href="#L723">723</a>   case &quot;table&quot;:</span>
+<span id="L724"><a href="#L724">724</a>     foreach (key, val in _src) {</span>
+<span id="L725"><a href="#L725">725</a>       switch (typeof val) {</span>
+<span id="L726"><a href="#L726">726</a>       case &quot;array&quot;:</span>
+<span id="L727"><a href="#L727">727</a>       case &quot;table&quot;:</span>
+<span id="L728"><a href="#L728">728</a>         _recursive_setField_Table2Struct(_dst[ key ], val);</span>
+<span id="L729"><a href="#L729">729</a>         break;</span>
+<span id="L730"><a href="#L730">730</a> </span>
+<span id="L731"><a href="#L731">731</a>       default:</span>
+<span id="L732"><a href="#L732">732</a>         _dst[ key ] = val;</span>
+<span id="L733"><a href="#L733">733</a>         break;</span>
+<span id="L734"><a href="#L734">734</a>       }</span>
+<span id="L735"><a href="#L735">735</a>     }</span>
+<span id="L736"><a href="#L736">736</a>     break;</span>
+<span id="L737"><a href="#L737">737</a> </span>
+<span id="L738"><a href="#L738">738</a>   default:</span>
+<span id="L739"><a href="#L739">739</a>     printf(&quot;\n\t_recursive_setField_Table2Struct: Illegal struct src=%s typeof src=%s dst=%s\n\n&quot;, _src, typeof _src, _dst);</span>
+<span id="L740"><a href="#L740">740</a>     break;</span>
+<span id="L741"><a href="#L741">741</a>   }</span>
+<span id="L742"><a href="#L742">742</a> 	</span>
+<span id="L743"><a href="#L743">743</a>   return _dst;</span>
+<span id="L744"><a href="#L744">744</a> }</span>
+<span id="L745"><a href="#L745">745</a> </span>
+<span id="L746"><a href="#L746">746</a> //----------------------------------------------------------------------</span>
+<span id="L747"><a href="#L747">747</a> // Structから同一構造を持つTableを生成する</span>
+<span id="L748"><a href="#L748">748</a> //----------------------------------------------------------------------</span>
+<span id="L749"><a href="#L749">749</a> function copy_Struct2Table(_srcStruct)</span>
+<span id="L750"><a href="#L750">750</a> {</span>
+<span id="L751"><a href="#L751">751</a>   local srcValue = _srcStruct.getRoot();</span>
+<span id="L752"><a href="#L752">752</a>   return _recursive_copy_Struct2Table(srcValue)</span>
+<span id="L753"><a href="#L753">753</a> }</span>
+<span id="L754"><a href="#L754">754</a> </span>
+<span id="L755"><a href="#L755">755</a> function _recursive_copy_Struct2Table(_src)</span>
+<span id="L756"><a href="#L756">756</a> {</span>
+<span id="L757"><a href="#L757">757</a>   local dst = null;</span>
+<span id="L758"><a href="#L758">758</a>   switch (typeof _src) {</span>
+<span id="L759"><a href="#L759">759</a>   case &quot;array&quot;:</span>
+<span id="L760"><a href="#L760">760</a>     // Structの配列は全要素同一型</span>
+<span id="L761"><a href="#L761">761</a>     dst = [];</span>
+<span id="L762"><a href="#L762">762</a>     switch (typeof _src[ 0 ]) {</span>
+<span id="L763"><a href="#L763">763</a>     case &quot;array&quot;:</span>
+<span id="L764"><a href="#L764">764</a>     case &quot;object&quot;:</span>
+<span id="L765"><a href="#L765">765</a>       local src_len = _src.len();</span>
+<span id="L766"><a href="#L766">766</a>       for (local index = 0; index &lt; src_len; index++) {</span>
+<span id="L767"><a href="#L767">767</a>         dst.append( _recursive_copy_Struct2Table(_src[ index ]) );</span>
+<span id="L768"><a href="#L768">768</a>       }</span>
+<span id="L769"><a href="#L769">769</a>       break;</span>
+<span id="L770"><a href="#L770">770</a> </span>
+<span id="L771"><a href="#L771">771</a>     default:</span>
+<span id="L772"><a href="#L772">772</a>       local src_len = _src.len();</span>
+<span id="L773"><a href="#L773">773</a>       for (local index = 0; index &lt; src_len; index++) {</span>
+<span id="L774"><a href="#L774">774</a>         dst.append( _src[ index ] );</span>
+<span id="L775"><a href="#L775">775</a>       }</span>
+<span id="L776"><a href="#L776">776</a>       break;</span>
+<span id="L777"><a href="#L777">777</a>     }</span>
+<span id="L778"><a href="#L778">778</a>     break;</span>
+<span id="L779"><a href="#L779">779</a> </span>
+<span id="L780"><a href="#L780">780</a>   case &quot;object&quot;:</span>
+<span id="L781"><a href="#L781">781</a>     dst = {};</span>
+<span id="L782"><a href="#L782">782</a>     foreach (key, val in _src) {</span>
+<span id="L783"><a href="#L783">783</a>       switch (typeof val) {</span>
+<span id="L784"><a href="#L784">784</a>       case &quot;array&quot;:</span>
+<span id="L785"><a href="#L785">785</a>       case &quot;object&quot;:</span>
+<span id="L786"><a href="#L786">786</a>         dst[ key ] &lt;- _recursive_copy_Struct2Table(val);</span>
+<span id="L787"><a href="#L787">787</a>         break;</span>
+<span id="L788"><a href="#L788">788</a> </span>
+<span id="L789"><a href="#L789">789</a>       default:</span>
+<span id="L790"><a href="#L790">790</a>         dst[ key ] &lt;- val;</span>
+<span id="L791"><a href="#L791">791</a>         break;</span>
+<span id="L792"><a href="#L792">792</a>       }</span>
+<span id="L793"><a href="#L793">793</a>     }</span>
+<span id="L794"><a href="#L794">794</a>     break;</span>
+<span id="L795"><a href="#L795">795</a> </span>
+<span id="L796"><a href="#L796">796</a>   default:</span>
+<span id="L797"><a href="#L797">797</a>     printf(&quot;\n\t_recursive_copy_Struct2Table: Illegal struct src=%s typeof src=%s dst=%s\n\n&quot;, _src, typeof _src, dst);</span>
+<span id="L798"><a href="#L798">798</a>     break;</span>
+<span id="L799"><a href="#L799">799</a>   }</span>
+<span id="L800"><a href="#L800">800</a> 	</span>
+<span id="L801"><a href="#L801">801</a>   return dst;</span>
+<span id="L802"><a href="#L802">802</a> }</span>
+<span id="L803"><a href="#L803">803</a> </span>
+<span id="L804"><a href="#L804">804</a> //----------------------------------------------------------------------</span>
+<span id="L805"><a href="#L805">805</a> // _targetテーブルに_srcをテーブルを上書きマージする</span>
+<span id="L806"><a href="#L806">806</a> //----------------------------------------------------------------------</span>
+<span id="L807"><a href="#L807">807</a> function merge_tables(_src, _target)</span>
+<span id="L808"><a href="#L808">808</a> {</span>
+<span id="L809"><a href="#L809">809</a>   // printf(&quot;merge_tables: src=%s typeof src=%s _target=%s typeof _target=%s\n&quot;, _src, typeof _src, _target, typeof _target);</span>
+<span id="L810"><a href="#L810">810</a>   switch (typeof _src) {</span>
+<span id="L811"><a href="#L811">811</a>   case &quot;array&quot;:</span>
+<span id="L812"><a href="#L812">812</a>     if ( (null == _target) || (typeof _target != &quot;array&quot;) ) </span>
+<span id="L813"><a href="#L813">813</a>       _target = [];</span>
+<span id="L814"><a href="#L814">814</a>     local src_len = _src.len();</span>
+<span id="L815"><a href="#L815">815</a>     for (local index = 0; index &lt; src_len; index++) {</span>
+<span id="L816"><a href="#L816">816</a>       switch (typeof _src[ 0 ]) {</span>
+<span id="L817"><a href="#L817">817</a>       case &quot;array&quot;:</span>
+<span id="L818"><a href="#L818">818</a>       case &quot;table&quot;:</span>
+<span id="L819"><a href="#L819">819</a>         if (_target.len() &gt; index)</span>
+<span id="L820"><a href="#L820">820</a>           _target[index] = merge_tables(_src[ index ], _target[index]);</span>
+<span id="L821"><a href="#L821">821</a>         else</span>
+<span id="L822"><a href="#L822">822</a>           _target.append( merge_tables(_src[ index ], null) );</span>
+<span id="L823"><a href="#L823">823</a>       break;</span>
+<span id="L824"><a href="#L824">824</a> </span>
+<span id="L825"><a href="#L825">825</a>       default:</span>
+<span id="L826"><a href="#L826">826</a>         // printf(&quot;\tmerge_tables: index=%10d val=%s\n&quot;, index, _src[index]);</span>
+<span id="L827"><a href="#L827">827</a>         if (_target.len() &gt; index)</span>
+<span id="L828"><a href="#L828">828</a>           _target[index] = _src[index];</span>
+<span id="L829"><a href="#L829">829</a>         else</span>
+<span id="L830"><a href="#L830">830</a>           _target.append( _src[ index ] );</span>
+<span id="L831"><a href="#L831">831</a>         break;</span>
+<span id="L832"><a href="#L832">832</a>       }</span>
+<span id="L833"><a href="#L833">833</a>     }</span>
+<span id="L834"><a href="#L834">834</a>     break;</span>
+<span id="L835"><a href="#L835">835</a> </span>
+<span id="L836"><a href="#L836">836</a>   case &quot;table&quot;:</span>
+<span id="L837"><a href="#L837">837</a>     if ( (null == _target) || (typeof _target != &quot;table&quot;) ) </span>
+<span id="L838"><a href="#L838">838</a>       _target = {};</span>
+<span id="L839"><a href="#L839">839</a>     foreach (key, val in _src) {</span>
+<span id="L840"><a href="#L840">840</a>       switch (typeof val) {</span>
+<span id="L841"><a href="#L841">841</a>       case &quot;array&quot;:</span>
+<span id="L842"><a href="#L842">842</a>       case &quot;table&quot;:</span>
+<span id="L843"><a href="#L843">843</a>         if (key in _target) </span>
+<span id="L844"><a href="#L844">844</a>           _target[ key ] = merge_tables(val, _target[ key ]);</span>
+<span id="L845"><a href="#L845">845</a>         else</span>
+<span id="L846"><a href="#L846">846</a>           _target[ key ] &lt;- merge_tables(val, null)</span>
+<span id="L847"><a href="#L847">847</a>         break;</span>
+<span id="L848"><a href="#L848">848</a> </span>
+<span id="L849"><a href="#L849">849</a>       default:</span>
+<span id="L850"><a href="#L850">850</a>         // printf(&quot;\tmerge_tables: key=%-20s val=%-20s\n&quot;, key, val);</span>
+<span id="L851"><a href="#L851">851</a>         if (key in _target) </span>
+<span id="L852"><a href="#L852">852</a>           _target[ key ] = val;</span>
+<span id="L853"><a href="#L853">853</a>         else</span>
+<span id="L854"><a href="#L854">854</a>           _target[ key ] &lt;- val;</span>
+<span id="L855"><a href="#L855">855</a>         break;</span>
+<span id="L856"><a href="#L856">856</a>       }</span>
+<span id="L857"><a href="#L857">857</a>     }</span>
+<span id="L858"><a href="#L858">858</a>     break;</span>
+<span id="L859"><a href="#L859">859</a> </span>
+<span id="L860"><a href="#L860">860</a>   default:</span>
+<span id="L861"><a href="#L861">861</a>     printf(&quot;\n\tmerge_tables: Illegal struct src=%s typeof src=%s _target=%s\n\n&quot;, _src, typeof _src, _target);</span>
+<span id="L862"><a href="#L862">862</a>     break;</span>
+<span id="L863"><a href="#L863">863</a>   }</span>
+<span id="L864"><a href="#L864">864</a> 	</span>
+<span id="L865"><a href="#L865">865</a>   return _target;</span>
+<span id="L866"><a href="#L866">866</a> }</span>
+<span id="L867"><a href="#L867">867</a> </span>
+<span id="L868"><a href="#L868">868</a> //----------------------------------------------------------------------</span>
+<span id="L869"><a href="#L869">869</a> // リプレイ再生 リセット</span>
+<span id="L870"><a href="#L870">870</a> //----------------------------------------------------------------------</span>
+<span id="L871"><a href="#L871">871</a> function reset_play_replay(_is_rankingattack = false)</span>
+<span id="L872"><a href="#L872">872</a> {</span>
+<span id="L873"><a href="#L873">873</a>   // リプレイ再生 リセット</span>
+<span id="L874"><a href="#L874">874</a>   ::g_emu_task.setPlayReplayMode(PlayReplayMode.RESET);</span>
+<span id="L875"><a href="#L875">875</a> </span>
+<span id="L876"><a href="#L876">876</a>   // PlayReplayMode.RESETが未サポート？</span>
+<span id="L877"><a href="#L877">877</a>   if ( ::g_emu_task.getPlayReplayMode() != PlayReplayMode.RESET) {</span>
+<span id="L878"><a href="#L878">878</a>     // リプレイ再生 開始</span>
+<span id="L879"><a href="#L879">879</a>     ::start_replay_play( _is_rankingattack );</span>
+<span id="L880"><a href="#L880">880</a>   }</span>
+<span id="L881"><a href="#L881">881</a>   else {</span>
+<span id="L882"><a href="#L882">882</a>     // PlayReplayMode.RESETがサポートされてるなら、あとは勝手に</span>
+<span id="L883"><a href="#L883">883</a>     // リセット後にPlayReplayMode.PLAY_REPLAY_PLAYへ移行する</span>
+<span id="L884"><a href="#L884">884</a>   }</span>
+<span id="L885"><a href="#L885">885</a> </span>
+<span id="L886"><a href="#L886">886</a>   if ( ::g_replay_control ) {</span>
+<span id="L887"><a href="#L887">887</a>     ::g_replay_control.reseted_play_replay();</span>
+<span id="L888"><a href="#L888">888</a>   }</span>
+<span id="L889"><a href="#L889">889</a> </span>
+<span id="L890"><a href="#L890">890</a>   local state_check = ::g_emu_task.getStateCheckControl();</span>
+<span id="L891"><a href="#L891">891</a>   if ( null != state_check ) {</span>
+<span id="L892"><a href="#L892">892</a>     state_check.init_status(::g_emu_task, ::g_systemdata);</span>
+<span id="L893"><a href="#L893">893</a>   }</span>
+<span id="L894"><a href="#L894">894</a> }</span>
+<span id="L895"><a href="#L895">895</a> </span>
+<span id="L896"><a href="#L896">896</a> //----------------------------------------------------------------------</span>
+<span id="L897"><a href="#L897">897</a> // リプレイ再生が終わったか</span>
+<span id="L898"><a href="#L898">898</a> //----------------------------------------------------------------------</span>
+<span id="L899"><a href="#L899">899</a> function is_replay_complete(_emu_task)</span>
+<span id="L900"><a href="#L900">900</a> {</span>
+<span id="L901"><a href="#L901">901</a>   return _emu_task.replayComplete &amp;&amp; (</span>
+<span id="L902"><a href="#L902">902</a>                                       (_emu_task.replayMode == &quot;record&quot;) ||</span>
+<span id="L903"><a href="#L903">903</a> //                                      (_emu_task.replayMode == &quot;play&quot; &amp;&amp; (_emu_task.getPlayReplayMode() != PlayReplayMode.PAUSE))</span>
+<span id="L904"><a href="#L904">904</a>                                       (_emu_task.replayMode == &quot;play&quot;)</span>
+<span id="L905"><a href="#L905">905</a>                                       );</span>
+<span id="L906"><a href="#L906">906</a> }</span>
+<span id="L907"><a href="#L907">907</a> </span>
+<span id="L908"><a href="#L908">908</a> //----------------------------------------------------------------------</span>
+<span id="L909"><a href="#L909">909</a> // 名前で設定、検索を行うキーリスト</span>
+<span id="L910"><a href="#L910">910</a> //	動的な変数として使える</span>
+<span id="L911"><a href="#L911">911</a> //----------------------------------------------------------------------</span>
+<span id="L912"><a href="#L912">912</a> listItemKey &lt;- null;</span>
+<span id="L913"><a href="#L913">913</a> listItemKeyMode &lt;- true;</span>
+<span id="L914"><a href="#L914">914</a> </span>
+<span id="L915"><a href="#L915">915</a> class listItemKeyData</span>
+<span id="L916"><a href="#L916">916</a> {</span>
+<span id="L917"><a href="#L917">917</a> 	name = null;</span>
+<span id="L918"><a href="#L918">918</a> 	key  = null;</span>
+<span id="L919"><a href="#L919">919</a> 	init = null;</span>
+<span id="L920"><a href="#L920">920</a> </span>
+<span id="L921"><a href="#L921">921</a> 	constructor(_name, _item)</span>
+<span id="L922"><a href="#L922">922</a> 	{</span>
+<span id="L923"><a href="#L923">923</a> 		name = _name;</span>
+<span id="L924"><a href="#L924">924</a> 		key  = _item;</span>
+<span id="L925"><a href="#L925">925</a> 		init = _item;</span>
+<span id="L926"><a href="#L926">926</a> 	}</span>
+<span id="L927"><a href="#L927">927</a> };</span>
+<span id="L928"><a href="#L928">928</a> </span>
+<span id="L929"><a href="#L929">929</a> //記録、検索の有無を設定</span>
+<span id="L930"><a href="#L930">930</a> function modetItemKey(_mode)</span>
+<span id="L931"><a href="#L931">931</a> {</span>
+<span id="L932"><a href="#L932">932</a> 	listItemKeyMode = _mode</span>
+<span id="L933"><a href="#L933">933</a> }</span>
+<span id="L934"><a href="#L934">934</a> </span>
+<span id="L935"><a href="#L935">935</a> //名称をつけてキーを設定</span>
+<span id="L936"><a href="#L936">936</a> function setItemKey(name, itemKey)</span>
+<span id="L937"><a href="#L937">937</a> {</span>
+<span id="L938"><a href="#L938">938</a> 	if( listItemKeyMode == false )</span>
+<span id="L939"><a href="#L939">939</a> 	{</span>
+<span id="L940"><a href="#L940">940</a> 		return false;</span>
+<span id="L941"><a href="#L941">941</a> 	}</span>
+<span id="L942"><a href="#L942">942</a> </span>
+<span id="L943"><a href="#L943">943</a> 	if( listItemKey == null )</span>
+<span id="L944"><a href="#L944">944</a> 	{</span>
+<span id="L945"><a href="#L945">945</a> 		listItemKey = [];</span>
+<span id="L946"><a href="#L946">946</a> 	}</span>
+<span id="L947"><a href="#L947">947</a> 	else</span>
+<span id="L948"><a href="#L948">948</a> 	{</span>
+<span id="L949"><a href="#L949">949</a> 		//登録内に見つかったらキーを変更</span>
+<span id="L950"><a href="#L950">950</a> 		foreach(item in listItemKey)</span>
+<span id="L951"><a href="#L951">951</a> 		{</span>
+<span id="L952"><a href="#L952">952</a> 			if( item.name == name )</span>
+<span id="L953"><a href="#L953">953</a> 			{</span>
+<span id="L954"><a href="#L954">954</a> 				item.key = itemKey;</span>
+<span id="L955"><a href="#L955">955</a> 				return true;</span>
+<span id="L956"><a href="#L956">956</a> 			}</span>
+<span id="L957"><a href="#L957">957</a> 		}</span>
+<span id="L958"><a href="#L958">958</a> 	}</span>
+<span id="L959"><a href="#L959">959</a> </span>
+<span id="L960"><a href="#L960">960</a> 	listItemKey.append</span>
+<span id="L961"><a href="#L961">961</a> 	(</span>
+<span id="L962"><a href="#L962">962</a> 		listItemKeyData</span>
+<span id="L963"><a href="#L963">963</a> 		(</span>
+<span id="L964"><a href="#L964">964</a> 			name,</span>
+<span id="L965"><a href="#L965">965</a> 			itemKey</span>
+<span id="L966"><a href="#L966">966</a> 		)</span>
+<span id="L967"><a href="#L967">967</a> 	);</span>
+<span id="L968"><a href="#L968">968</a> </span>
+<span id="L969"><a href="#L969">969</a> 	return false;</span>
+<span id="L970"><a href="#L970">970</a> }</span>
+<span id="L971"><a href="#L971">971</a> </span>
+<span id="L972"><a href="#L972">972</a> //名称からキーを検索</span>
+<span id="L973"><a href="#L973">973</a> //（みつからない場合は、初期値を設定して返す）</span>
+<span id="L974"><a href="#L974">974</a> function getItemKey(name, initKey=0)</span>
+<span id="L975"><a href="#L975">975</a> {</span>
+<span id="L976"><a href="#L976">976</a> 	if( listItemKeyMode == false )</span>
+<span id="L977"><a href="#L977">977</a> 	{</span>
+<span id="L978"><a href="#L978">978</a> 		return initKey;</span>
+<span id="L979"><a href="#L979">979</a> 	}</span>
+<span id="L980"><a href="#L980">980</a> </span>
+<span id="L981"><a href="#L981">981</a> 	if( listItemKey == null )</span>
+<span id="L982"><a href="#L982">982</a> 	{</span>
+<span id="L983"><a href="#L983">983</a> 		listItemKey = [];</span>
+<span id="L984"><a href="#L984">984</a> 	}</span>
+<span id="L985"><a href="#L985">985</a> 	else</span>
+<span id="L986"><a href="#L986">986</a> 	{</span>
+<span id="L987"><a href="#L987">987</a> 		//登録量が多くなった場合の検索速度が心配。（毎サイクル呼ぶような処理には適していない）</span>
+<span id="L988"><a href="#L988">988</a> 		foreach(item in listItemKey)</span>
+<span id="L989"><a href="#L989">989</a> 		{</span>
+<span id="L990"><a href="#L990">990</a> 			if( item.name == name )</span>
+<span id="L991"><a href="#L991">991</a> 			{</span>
+<span id="L992"><a href="#L992">992</a> </span>
+<span id="L993"><a href="#L993">993</a> 				return item.key;</span>
+<span id="L994"><a href="#L994">994</a> 			}</span>
+<span id="L995"><a href="#L995">995</a> 		}</span>
+<span id="L996"><a href="#L996">996</a> 	}</span>
+<span id="L997"><a href="#L997">997</a> </span>
+<span id="L998"><a href="#L998">998</a> 	listItemKey.append</span>
+<span id="L999"><a href="#L999">999</a> 	(</span>
+<span id="L1000"><a href="#L1000">1000</a> 		listItemKeyData</span>
+<span id="L1001"><a href="#L1001">1001</a> 		(</span>
+<span id="L1002"><a href="#L1002">1002</a> 			name,</span>
+<span id="L1003"><a href="#L1003">1003</a> 			initKey</span>
+<span id="L1004"><a href="#L1004">1004</a> 		)</span>
+<span id="L1005"><a href="#L1005">1005</a> 	);</span>
+<span id="L1006"><a href="#L1006">1006</a> </span>
+<span id="L1007"><a href="#L1007">1007</a> 	return initKey;</span>
+<span id="L1008"><a href="#L1008">1008</a> }</span>
+<span id="L1009"><a href="#L1009">1009</a> </span>
+<span id="L1010"><a href="#L1010">1010</a> //登録されているキーを削除する</span>
+<span id="L1011"><a href="#L1011">1011</a> //	何か削除できたらtrueを返す</span>
+<span id="L1012"><a href="#L1012">1012</a> function delItemKey(name=null, itemKey=null)</span>
+<span id="L1013"><a href="#L1013">1013</a> {</span>
+<span id="L1014"><a href="#L1014">1014</a> 	if( listItemKey == null )</span>
+<span id="L1015"><a href="#L1015">1015</a> 	{</span>
+<span id="L1016"><a href="#L1016">1016</a> 		return false;</span>
+<span id="L1017"><a href="#L1017">1017</a> 	}</span>
+<span id="L1018"><a href="#L1018">1018</a> </span>
+<span id="L1019"><a href="#L1019">1019</a> 	//名称で検索して削除</span>
+<span id="L1020"><a href="#L1020">1020</a> 	if( name )</span>
+<span id="L1021"><a href="#L1021">1021</a> 	{</span>
+<span id="L1022"><a href="#L1022">1022</a> 		foreach(item in listItemKey)</span>
+<span id="L1023"><a href="#L1023">1023</a> 		{</span>
+<span id="L1024"><a href="#L1024">1024</a> 			if( item.name == name )</span>
+<span id="L1025"><a href="#L1025">1025</a> 			{</span>
+<span id="L1026"><a href="#L1026">1026</a> 				listItemKey.remove(item);</span>
+<span id="L1027"><a href="#L1027">1027</a> 				return true;</span>
+<span id="L1028"><a href="#L1028">1028</a> 			}</span>
+<span id="L1029"><a href="#L1029">1029</a> 		}</span>
+<span id="L1030"><a href="#L1030">1030</a> 	}</span>
+<span id="L1031"><a href="#L1031">1031</a> 	//キーで検索して見つかったもの全てを削除</span>
+<span id="L1032"><a href="#L1032">1032</a> 	else</span>
+<span id="L1033"><a href="#L1033">1033</a> 	if( itemKey )</span>
+<span id="L1034"><a href="#L1034">1034</a> 	{</span>
+<span id="L1035"><a href="#L1035">1035</a> 		local result = false;</span>
+<span id="L1036"><a href="#L1036">1036</a> 		foreach(item in listItemKey)</span>
+<span id="L1037"><a href="#L1037">1037</a> 		{</span>
+<span id="L1038"><a href="#L1038">1038</a> 			if( item.key == itemKey )</span>
+<span id="L1039"><a href="#L1039">1039</a> 			{</span>
+<span id="L1040"><a href="#L1040">1040</a> 				result = true;</span>
+<span id="L1041"><a href="#L1041">1041</a> 				listItemKey.remove(item);</span>
+<span id="L1042"><a href="#L1042">1042</a> 			}</span>
+<span id="L1043"><a href="#L1043">1043</a> 		}</span>
+<span id="L1044"><a href="#L1044">1044</a> </span>
+<span id="L1045"><a href="#L1045">1045</a> 		return result;</span>
+<span id="L1046"><a href="#L1046">1046</a> 	}</span>
+<span id="L1047"><a href="#L1047">1047</a> 	//全削除</span>
+<span id="L1048"><a href="#L1048">1048</a> 	else</span>
+<span id="L1049"><a href="#L1049">1049</a> 	{</span>
+<span id="L1050"><a href="#L1050">1050</a> 		listItemKey = null;</span>
+<span id="L1051"><a href="#L1051">1051</a> </span>
+<span id="L1052"><a href="#L1052">1052</a> 		return true;</span>
+<span id="L1053"><a href="#L1053">1053</a> 	}</span>
+<span id="L1054"><a href="#L1054">1054</a> </span>
+<span id="L1055"><a href="#L1055">1055</a> 	return false;</span>
+<span id="L1056"><a href="#L1056">1056</a> }</span>
+<span id="L1057"><a href="#L1057">1057</a> </span>
+<span id="L1058"><a href="#L1058">1058</a> //初期値に戻す(initKey設定時は初期値を変えて設定)</span>
+<span id="L1059"><a href="#L1059">1059</a> function initItemKey(name, initKey=null )</span>
+<span id="L1060"><a href="#L1060">1060</a> {</span>
+<span id="L1061"><a href="#L1061">1061</a> 	if( listItemKey == null )</span>
+<span id="L1062"><a href="#L1062">1062</a> 	{</span>
+<span id="L1063"><a href="#L1063">1063</a> 		return false;</span>
+<span id="L1064"><a href="#L1064">1064</a> 	}</span>
+<span id="L1065"><a href="#L1065">1065</a> </span>
+<span id="L1066"><a href="#L1066">1066</a> 	{</span>
+<span id="L1067"><a href="#L1067">1067</a> 		foreach(item in listItemKey)</span>
+<span id="L1068"><a href="#L1068">1068</a> 		{</span>
+<span id="L1069"><a href="#L1069">1069</a> 			if( item.name == name )</span>
+<span id="L1070"><a href="#L1070">1070</a> 			{</span>
+<span id="L1071"><a href="#L1071">1071</a> 				//再設定</span>
+<span id="L1072"><a href="#L1072">1072</a> 				if( initKey )</span>
+<span id="L1073"><a href="#L1073">1073</a> 				{</span>
+<span id="L1074"><a href="#L1074">1074</a> 					item.init = initKey;</span>
+<span id="L1075"><a href="#L1075">1075</a> 				}</span>
+<span id="L1076"><a href="#L1076">1076</a> </span>
+<span id="L1077"><a href="#L1077">1077</a> 				item.key = item.init</span>
+<span id="L1078"><a href="#L1078">1078</a> </span>
+<span id="L1079"><a href="#L1079">1079</a> 				return true;</span>
+<span id="L1080"><a href="#L1080">1080</a> 			}</span>
+<span id="L1081"><a href="#L1081">1081</a> 		}</span>
+<span id="L1082"><a href="#L1082">1082</a> 	}</span>
+<span id="L1083"><a href="#L1083">1083</a> </span>
+<span id="L1084"><a href="#L1084">1084</a> 	return false;</span>
+<span id="L1085"><a href="#L1085">1085</a> }</span>
+<span id="L1086"><a href="#L1086">1086</a> </span>
+<span id="L1087"><a href="#L1087">1087</a> //全てのキーを初期値に戻す</span>
+<span id="L1088"><a href="#L1088">1088</a> function initallItemKey()</span>
+<span id="L1089"><a href="#L1089">1089</a> {</span>
+<span id="L1090"><a href="#L1090">1090</a> 	if( listItemKey == null )</span>
+<span id="L1091"><a href="#L1091">1091</a> 	{</span>
+<span id="L1092"><a href="#L1092">1092</a> 		return false;</span>
+<span id="L1093"><a href="#L1093">1093</a> 	}</span>
+<span id="L1094"><a href="#L1094">1094</a> </span>
+<span id="L1095"><a href="#L1095">1095</a> 	{</span>
+<span id="L1096"><a href="#L1096">1096</a> 		foreach(item in listItemKey)</span>
+<span id="L1097"><a href="#L1097">1097</a> 		{</span>
+<span id="L1098"><a href="#L1098">1098</a> 			item.key = item.init</span>
+<span id="L1099"><a href="#L1099">1099</a> 			printf( &quot;&gt;%s	%s\n&quot;, item.name, item.key );</span>
+<span id="L1100"><a href="#L1100">1100</a> 		}</span>
+<span id="L1101"><a href="#L1101">1101</a> 	}</span>
+<span id="L1102"><a href="#L1102">1102</a> </span>
+<span id="L1103"><a href="#L1103">1103</a> 	return true;</span>
+<span id="L1104"><a href="#L1104">1104</a> }</span>
+<span id="L1105"><a href="#L1105">1105</a> </span>
+<span id="L1106"><a href="#L1106">1106</a> //----------------------------------------------------------------------</span>
+<span id="L1107"><a href="#L1107">1107</a> // １６進数の文字列を数値に変換</span>
+<span id="L1108"><a href="#L1108">1108</a> //----------------------------------------------------------------------</span>
+<span id="L1109"><a href="#L1109">1109</a> function hexstr_tointeger(str)</span>
+<span id="L1110"><a href="#L1110">1110</a> {</span>
+<span id="L1111"><a href="#L1111">1111</a> 	local num = 0;				// 結果</span>
+<span id="L1112"><a href="#L1112">1112</a> 	local mul = 1;				// 桁ごとの基本値</span>
+<span id="L1113"><a href="#L1113">1113</a> </span>
+<span id="L1114"><a href="#L1114">1114</a> 	//最後の文字から順番に変換</span>
+<span id="L1115"><a href="#L1115">1115</a> 	for( local i = (str.len() - 1) ; i &gt;= 0 ; i-- )</span>
+<span id="L1116"><a href="#L1116">1116</a> 	{</span>
+<span id="L1117"><a href="#L1117">1117</a> 		local tgt = str[i];</span>
+<span id="L1118"><a href="#L1118">1118</a> </span>
+<span id="L1119"><a href="#L1119">1119</a> 		switch( tgt )</span>
+<span id="L1120"><a href="#L1120">1120</a> 		{</span>
+<span id="L1121"><a href="#L1121">1121</a> 		case &#x27;0&#x27;:</span>
+<span id="L1122"><a href="#L1122">1122</a> 		case &#x27;1&#x27;:</span>
+<span id="L1123"><a href="#L1123">1123</a> 		case &#x27;2&#x27;:</span>
+<span id="L1124"><a href="#L1124">1124</a> 		case &#x27;3&#x27;:</span>
+<span id="L1125"><a href="#L1125">1125</a> 		case &#x27;4&#x27;:</span>
+<span id="L1126"><a href="#L1126">1126</a> 		case &#x27;5&#x27;:</span>
+<span id="L1127"><a href="#L1127">1127</a> 		case &#x27;6&#x27;:</span>
+<span id="L1128"><a href="#L1128">1128</a> 		case &#x27;7&#x27;:</span>
+<span id="L1129"><a href="#L1129">1129</a> 		case &#x27;8&#x27;:</span>
+<span id="L1130"><a href="#L1130">1130</a> 		case &#x27;9&#x27;:</span>
+<span id="L1131"><a href="#L1131">1131</a> 			num += (tgt - &#x27;0&#x27;     ) * mul;</span>
+<span id="L1132"><a href="#L1132">1132</a> 		break;</span>
+<span id="L1133"><a href="#L1133">1133</a> 		case &#x27;a&#x27;:</span>
+<span id="L1134"><a href="#L1134">1134</a> 		case &#x27;b&#x27;:</span>
+<span id="L1135"><a href="#L1135">1135</a> 		case &#x27;c&#x27;:</span>
+<span id="L1136"><a href="#L1136">1136</a> 		case &#x27;d&#x27;:</span>
+<span id="L1137"><a href="#L1137">1137</a> 		case &#x27;e&#x27;:</span>
+<span id="L1138"><a href="#L1138">1138</a> 		case &#x27;f&#x27;:</span>
+<span id="L1139"><a href="#L1139">1139</a> 			num += (tgt - &#x27;a&#x27; + 10) * mul;</span>
+<span id="L1140"><a href="#L1140">1140</a> 		break;</span>
+<span id="L1141"><a href="#L1141">1141</a> 		case &#x27;A&#x27;:</span>
+<span id="L1142"><a href="#L1142">1142</a> 		case &#x27;B&#x27;:</span>
+<span id="L1143"><a href="#L1143">1143</a> 		case &#x27;C&#x27;:</span>
+<span id="L1144"><a href="#L1144">1144</a> 		case &#x27;D&#x27;:</span>
+<span id="L1145"><a href="#L1145">1145</a> 		case &#x27;E&#x27;:</span>
+<span id="L1146"><a href="#L1146">1146</a> 		case &#x27;F&#x27;:</span>
+<span id="L1147"><a href="#L1147">1147</a> 			num += (tgt - &#x27;A&#x27; + 10) * mul;</span>
+<span id="L1148"><a href="#L1148">1148</a> 		break;</span>
+<span id="L1149"><a href="#L1149">1149</a> 		//対象外の文字は無視する</span>
+<span id="L1150"><a href="#L1150">1150</a> 		default:</span>
+<span id="L1151"><a href="#L1151">1151</a> 			continue;</span>
+<span id="L1152"><a href="#L1152">1152</a> 		break;</span>
+<span id="L1153"><a href="#L1153">1153</a> 		}</span>
+<span id="L1154"><a href="#L1154">1154</a> </span>
+<span id="L1155"><a href="#L1155">1155</a> 		//桁上がり</span>
+<span id="L1156"><a href="#L1156">1156</a> 		mul *= 16;</span>
+<span id="L1157"><a href="#L1157">1157</a> 	}</span>
+<span id="L1158"><a href="#L1158">1158</a> </span>
+<span id="L1159"><a href="#L1159">1159</a> 	return num;</span>
+<span id="L1160"><a href="#L1160">1160</a> }</span>
+<span id="L1161"><a href="#L1161">1161</a> </span>
+<span id="L1162"><a href="#L1162">1162</a> </span>
+<span id="L1163"><a href="#L1163">1163</a> //----------------------------------------------------------------------</span>
+<span id="L1164"><a href="#L1164">1164</a> // 文字列中の半角スペースを全角スペースに変換</span>
+<span id="L1165"><a href="#L1165">1165</a> //----------------------------------------------------------------------</span>
+<span id="L1166"><a href="#L1166">1166</a> function string_half_space_to_wide_space(_str)</span>
+<span id="L1167"><a href="#L1167">1167</a> {</span>
+<span id="L1168"><a href="#L1168">1168</a>   local ret_str = &quot;&quot;;</span>
+<span id="L1169"><a href="#L1169">1169</a>   for (local no = 0; no &lt; _str.len(); no++) {</span>
+<span id="L1170"><a href="#L1170">1170</a>     local letter = _str.slice(no, no+1);</span>
+<span id="L1171"><a href="#L1171">1171</a>     ret_str += (&quot; &quot; == letter) ? &quot;　&quot; : letter;</span>
+<span id="L1172"><a href="#L1172">1172</a>   }</span>
+<span id="L1173"><a href="#L1173">1173</a> </span>
+<span id="L1174"><a href="#L1174">1174</a>   return ret_str;</span>
+<span id="L1175"><a href="#L1175">1175</a> }</span>
+<span id="L1176"><a href="#L1176">1176</a> </span>
+<span id="L1177"><a href="#L1177">1177</a> //----------------------------------------------------------------------</span>
+<span id="L1178"><a href="#L1178">1178</a> // SD4:3解像度モードか</span>
+<span id="L1179"><a href="#L1179">1179</a> //----------------------------------------------------------------------</span>
+<span id="L1180"><a href="#L1180">1180</a> function is_screen_mode_sd4_3()</span>
+<span id="L1181"><a href="#L1181">1181</a> {</span>
+<span id="L1182"><a href="#L1182">1182</a>   return is_screen_mode_sd() &amp;&amp; !is_screen_mode_wide();</span>
+<span id="L1183"><a href="#L1183">1183</a> }</span>
+<span id="L1184"><a href="#L1184">1184</a> </span>
+<span id="L1185"><a href="#L1185">1185</a> //----------------------------------------------------------------------</span>
+<span id="L1186"><a href="#L1186">1186</a> // SD解像度モードか</span>
+<span id="L1187"><a href="#L1187">1187</a> //----------------------------------------------------------------------</span>
+<span id="L1188"><a href="#L1188">1188</a> function is_screen_mode_sd()</span>
+<span id="L1189"><a href="#L1189">1189</a> {</span>
+<span id="L1190"><a href="#L1190">1190</a>   return System.getScreenBounds().height &lt;= 576.0;</span>
+<span id="L1191"><a href="#L1191">1191</a> }</span>
+<span id="L1192"><a href="#L1192">1192</a> </span>
+<span id="L1193"><a href="#L1193">1193</a> //----------------------------------------------------------------------</span>
+<span id="L1194"><a href="#L1194">1194</a> // WIDE解像度か</span>
+<span id="L1195"><a href="#L1195">1195</a> //----------------------------------------------------------------------</span>
+<span id="L1196"><a href="#L1196">1196</a> function is_screen_mode_wide()</span>
+<span id="L1197"><a href="#L1197">1197</a> {</span>
+<span id="L1198"><a href="#L1198">1198</a>   return System.getScreenBounds().height / System.getScreenBounds().width &lt;= 0.7;</span>
+<span id="L1199"><a href="#L1199">1199</a> } </span>
+<span id="L1200"><a href="#L1200">1200</a> </span>
+<span id="L1201"><a href="#L1201">1201</a> function get_scale_value_to_fit_wide()</span>
+<span id="L1202"><a href="#L1202">1202</a> {</span>
+<span id="L1203"><a href="#L1203">1203</a>   local width = SCREEN_YSIZE * System.getScreenBounds().width / System.getScreenBounds().height;</span>
+<span id="L1204"><a href="#L1204">1204</a>   return width / SCREEN_XSIZE;</span>
+<span id="L1205"><a href="#L1205">1205</a> }</span>
+<span id="L1206"><a href="#L1206">1206</a> </span>
+<span id="L1207"><a href="#L1207">1207</a> </span>
+<span id="L1208"><a href="#L1208">1208</a> // 外部参照で複数に分かれている可能性のあるモーションファイルを登録する</span>
+<span id="L1209"><a href="#L1209">1209</a> function register_multi_motion_to_layer(_layer, _config, _key, _default_path = null, _purge = null, _ignore_language = false)</span>
+<span id="L1210"><a href="#L1210">1210</a> {</span>
+<span id="L1211"><a href="#L1211">1211</a>   local key_base = _key + &quot;_base&quot;;</span>
+<span id="L1212"><a href="#L1212">1212</a>   local paths = ::get_multi_motion_paths(_config, _key, _default_path, _ignore_language);</span>
+<span id="L1213"><a href="#L1213">1213</a>   local rsc = Resource();</span>
+<span id="L1214"><a href="#L1214">1214</a>   rsc.load(paths);</span>
+<span id="L1215"><a href="#L1215">1215</a>   while (rsc.loading) {</span>
+<span id="L1216"><a href="#L1216">1216</a>     wait(0);</span>
+<span id="L1217"><a href="#L1217">1217</a>   }</span>
+<span id="L1218"><a href="#L1218">1218</a>   for (local no = 0; no &lt; paths.len(); no++) {</span>
+<span id="L1219"><a href="#L1219">1219</a>     _layer.registerMotionResource( rsc.find(paths[no], _purge) );</span>
+<span id="L1220"><a href="#L1220">1220</a>   }</span>
+<span id="L1221"><a href="#L1221">1221</a> }</span>
+<span id="L1222"><a href="#L1222">1222</a> </span>
+<span id="L1223"><a href="#L1223">1223</a> // 外部参照で複数に分かれている可能性のあるモーションファイルのファイルリストを取得する</span>
+<span id="L1224"><a href="#L1224">1224</a> function get_multi_motion_paths(_config, _key, _default_path = null, _ignore_language = false)</span>
+<span id="L1225"><a href="#L1225">1225</a> {</span>
+<span id="L1226"><a href="#L1226">1226</a>   local key_base = _key + &quot;_base&quot;;</span>
+<span id="L1227"><a href="#L1227">1227</a>   local motion_base_path = key_base in _config ? ::conv_path( ::get_motion_path_by_environment(_config[key_base]) ) : null;</span>
+<span id="L1228"><a href="#L1228">1228</a>   local motion_lang_path = _key     in _config ? ::conv_path( ::get_motion_path_by_environment( _config[_key]   ) ) : null;</span>
+<span id="L1229"><a href="#L1229">1229</a>   local lists = [];</span>
+<span id="L1230"><a href="#L1230">1230</a>   if (motion_base_path) {</span>
+<span id="L1231"><a href="#L1231">1231</a>     lists.append(motion_base_path);</span>
+<span id="L1232"><a href="#L1232">1232</a>   }</span>
+<span id="L1233"><a href="#L1233">1233</a>   if (motion_lang_path) {</span>
+<span id="L1234"><a href="#L1234">1234</a>     lists.append(motion_lang_path);</span>
+<span id="L1235"><a href="#L1235">1235</a>   }</span>
+<span id="L1236"><a href="#L1236">1236</a>   else if (_default_path) {</span>
+<span id="L1237"><a href="#L1237">1237</a>     lists.append(_default_path);</span>
+<span id="L1238"><a href="#L1238">1238</a>   }</span>
+<span id="L1239"><a href="#L1239">1239</a>   </span>
+<span id="L1240"><a href="#L1240">1240</a>   return lists;</span>
+<span id="L1241"><a href="#L1241">1241</a> }</span>
+<span id="L1242"><a href="#L1242">1242</a> </span>
+<span id="L1243"><a href="#L1243">1243</a> function get_motion_path_by_environment(_motion_path, _ignore_language = false)</span>
+<span id="L1244"><a href="#L1244">1244</a> {</span>
+<span id="L1245"><a href="#L1245">1245</a>   if (_ignore_language || (typeof _motion_path == &quot;string&quot;)) { </span>
+<span id="L1246"><a href="#L1246">1246</a>     return &quot;motion/&quot; + _motion_path + &quot;.psb&quot;;</span>
+<span id="L1247"><a href="#L1247">1247</a>   }</span>
+<span id="L1248"><a href="#L1248">1248</a>   else {</span>
+<span id="L1249"><a href="#L1249">1249</a>     return &quot;motion/&quot; + ::get_item_string(_motion_path) + &quot;.psb&quot;;</span>
+<span id="L1250"><a href="#L1250">1250</a>   }</span>
+<span id="L1251"><a href="#L1251">1251</a> }</span>
+<span id="L1252"><a href="#L1252">1252</a> </span>
+<span id="L1253"><a href="#L1253">1253</a> //----------------------------------------------------------------------</span>
+<span id="L1254"><a href="#L1254">1254</a> // replay_structにロード済みのリプレイを再生する</span>
+<span id="L1255"><a href="#L1255">1255</a> //----------------------------------------------------------------------</span>
+<span id="L1256"><a href="#L1256">1256</a> function play_replay_on_replay_struct()</span>
+<span id="L1257"><a href="#L1257">1257</a> {</span>
+<span id="L1258"><a href="#L1258">1258</a>   local result = null;</span>
+<span id="L1259"><a href="#L1259">1259</a>   local replay_struct = ::get_backup_struct(BackupSegmentTypes.EMU_REPLAY1);</span>
+<span id="L1260"><a href="#L1260">1260</a>   local replay_mode   = replay_struct.root._01_added_value._09_mode;</span>
+<span id="L1261"><a href="#L1261">1261</a> </span>
+<span id="L1262"><a href="#L1262">1262</a>   if ( ::isDebugBuild() ) {</span>
+<span id="L1263"><a href="#L1263">1263</a>     if ( ::g_input.key(KEY.L) ) {</span>
+<span id="L1264"><a href="#L1264">1264</a>       ::host_save_emulator_replaydata(true);</span>
+<span id="L1265"><a href="#L1265">1265</a>     }</span>
+<span id="L1266"><a href="#L1266">1266</a>     else if ( ::g_input.key(KEY.L2) ) {</span>
+<span id="L1267"><a href="#L1267">1267</a>       ::host_load_emulator_replaydata();</span>
+<span id="L1268"><a href="#L1268">1268</a>     }</span>
+<span id="L1269"><a href="#L1269">1269</a>     else if ( ::g_input.key(KEY.R) ) {</span>
+<span id="L1270"><a href="#L1270">1270</a>       switch (replay_mode) {</span>
+<span id="L1271"><a href="#L1271">1271</a>       case BackupGameMode.RANKING:</span>
+<span id="L1272"><a href="#L1272">1272</a>         ::util_load_script( conv_path(SCRIPT_PLAY_RANKINGATTACK_PATH) );</span>
+<span id="L1273"><a href="#L1273">1273</a>         ::save_replay_data();</span>
+<span id="L1274"><a href="#L1274">1274</a>         break;</span>
+<span id="L1275"><a href="#L1275">1275</a> </span>
+<span id="L1276"><a href="#L1276">1276</a>       default:</span>
+<span id="L1277"><a href="#L1277">1277</a>         create_savedata_capture(); // セーブデータicon用 emu画面キャプチャ</span>
+<span id="L1278"><a href="#L1278">1278</a>         ::save_replay_data();</span>
+<span id="L1279"><a href="#L1279">1279</a>         release_savedata_capture(); // セーブデータicon用 emu画面キャプチャ解放</span>
+<span id="L1280"><a href="#L1280">1280</a>         break;</span>
+<span id="L1281"><a href="#L1281">1281</a>       }</span>
+<span id="L1282"><a href="#L1282">1282</a>     }</span>
+<span id="L1283"><a href="#L1283">1283</a>   }</span>
+<span id="L1284"><a href="#L1284">1284</a> </span>
+<span id="L1285"><a href="#L1285">1285</a>   switch (replay_mode) {</span>
+<span id="L1286"><a href="#L1286">1286</a>   case BackupGameMode.RANKING:</span>
+<span id="L1287"><a href="#L1287">1287</a>     result = ::play_rankingattack_replay();</span>
+<span id="L1288"><a href="#L1288">1288</a>     break;</span>
+<span id="L1289"><a href="#L1289">1289</a> </span>
+<span id="L1290"><a href="#L1290">1290</a>   default:</span>
+<span id="L1291"><a href="#L1291">1291</a>     ::util_load_script( conv_path(SCRIPT_PLAY_STANDALONE_PATH) );</span>
+<span id="L1292"><a href="#L1292">1292</a>     local disable_sns = replay_struct.root._01_added_value._07_bitflag &amp; BackupReplaydataBitFlag.DISABLE_SNS;</span>
+<span id="L1293"><a href="#L1293">1293</a>     result = ::play_standalone(true, replay_mode, disable_sns);</span>
+<span id="L1294"><a href="#L1294">1294</a>     break;</span>
+<span id="L1295"><a href="#L1295">1295</a>   }</span>
+<span id="L1296"><a href="#L1296">1296</a>   return result;</span>
+<span id="L1297"><a href="#L1297">1297</a> }</span>
+<span id="L1298"><a href="#L1298">1298</a> </span>
+<span id="L1299"><a href="#L1299">1299</a> //----------------------------------------------------------------------</span>
+<span id="L1300"><a href="#L1300">1300</a> // replay_structにロード済みのトライアルのリプレイを再生する</span>
+<span id="L1301"><a href="#L1301">1301</a> //----------------------------------------------------------------------</span>
+<span id="L1302"><a href="#L1302">1302</a> function play_rankingattack_replay(_from_leaderboard = false)</span>
+<span id="L1303"><a href="#L1303">1303</a> {</span>
+<span id="L1304"><a href="#L1304">1304</a>   local rsc = Resource();</span>
+<span id="L1305"><a href="#L1305">1305</a>   local replay_struct_path = conv_path(STRUCT_REPLAYDATA_PATH);</span>
+<span id="L1306"><a href="#L1306">1306</a> //リプレイセーブデータストラクトをタイトル固有で設定できるようにしました</span>
+<span id="L1307"><a href="#L1307">1307</a>   local _title_prof = ::get_current_title_prof();</span>
+<span id="L1308"><a href="#L1308">1308</a>   if (&quot;use_title_struct_replaydata&quot; in _title_prof &amp;&amp; _title_prof.use_title_struct_replaydata) {</span>
+<span id="L1309"><a href="#L1309">1309</a>     replay_struct_path = conv_path(TITLE_STRUCT_REPLAYDATA_PATH);</span>
+<span id="L1310"><a href="#L1310">1310</a>   }</span>
+<span id="L1311"><a href="#L1311">1311</a> </span>
+<span id="L1312"><a href="#L1312">1312</a>   rsc.load(replay_struct_path);</span>
+<span id="L1313"><a href="#L1313">1313</a>   while (rsc.loading)</span>
+<span id="L1314"><a href="#L1314">1314</a>     wait(0);</span>
+<span id="L1315"><a href="#L1315">1315</a> </span>
+<span id="L1316"><a href="#L1316">1316</a>   local game_exit = false;</span>
+<span id="L1317"><a href="#L1317">1317</a>   local replay_struct_src = ::get_backup_struct(BackupSegmentTypes.EMU_REPLAY1);</span>
+<span id="L1318"><a href="#L1318">1318</a>   local replay_struct_dst = Struct( rsc.find(replay_struct_path) );</span>
+<span id="L1319"><a href="#L1319">1319</a>   if ( BinaryUtil.Struct2Struct(replay_struct_dst, replay_struct_src) &amp;&amp; ::set_replay_data_to_emu(replay_struct_src) ) {</span>
+<span id="L1320"><a href="#L1320">1320</a>     ::util_load_script( conv_path(SCRIPT_PLAY_RANKINGATTACK_PATH) );</span>
+<span id="L1321"><a href="#L1321">1321</a>     ::util_load_script( conv_path(SCRIPT_PLAY_REPLAY_PATH) );</span>
+<span id="L1322"><a href="#L1322">1322</a>     game_exit = ::play_rankingattack(::get_rankingattack_kind_from_savedata( replay_struct_src.root._01_added_value._10_submode ),</span>
+<span id="L1323"><a href="#L1323">1323</a>                                      true,</span>
+<span id="L1324"><a href="#L1324">1324</a>                                      replay_struct_dst,</span>
+<span id="L1325"><a href="#L1325">1325</a>                                      _from_leaderboard,</span>
+<span id="L1326"><a href="#L1326">1326</a>                                      replay_struct_src.root._01_added_value._07_bitflag &amp; BackupReplaydataBitFlag.DISABLE_SNS</span>
+<span id="L1327"><a href="#L1327">1327</a>                                      );</span>
+<span id="L1328"><a href="#L1328">1328</a>   }</span>
+<span id="L1329"><a href="#L1329">1329</a>   return game_exit;</span>
+<span id="L1330"><a href="#L1330">1330</a> }</span>
+<span id="L1331"><a href="#L1331">1331</a> </span>
+<span id="L1332"><a href="#L1332">1332</a> //----------------------------------------------------------------------</span>
+<span id="L1333"><a href="#L1333">1333</a> // ロードしたconfigをキャッシュして取得するためのラッパー</span>
+<span id="L1334"><a href="#L1334">1334</a> s_loaded_config &lt;- {};</span>
+<span id="L1335"><a href="#L1335">1335</a> </span>
+<span id="L1336"><a href="#L1336">1336</a> function util_load_psb_get_by_instance(_path, _only_cache_when_release_build = false)</span>
+<span id="L1337"><a href="#L1337">1337</a> {</span>
+<span id="L1338"><a href="#L1338">1338</a>   local force_reload = _only_cache_when_release_build &amp;&amp; ::isDebugBuild(); // 読み替えると最後の参照しか生きていないので、instanceで使う時は読み替えず常にキャッシュ</span>
+<span id="L1339"><a href="#L1339">1339</a>   if ( !(_path in s_loaded_config) || force_reload ) {</span>
+<span id="L1340"><a href="#L1340">1340</a>     s_loaded_config[_path] &lt;- ResourceCache();</span>
+<span id="L1341"><a href="#L1341">1341</a>   }</span>
+<span id="L1342"><a href="#L1342">1342</a>   s_loaded_config[_path].init(_path);</span>
+<span id="L1343"><a href="#L1343">1343</a>   return s_loaded_config[_path].get(_path);</span>
+<span id="L1344"><a href="#L1344">1344</a> }</span>
+<span id="L1345"><a href="#L1345">1345</a> </span>
+<span id="L1346"><a href="#L1346">1346</a> function util_load_config(_path)</span>
+<span id="L1347"><a href="#L1347">1347</a> {</span>
+<span id="L1348"><a href="#L1348">1348</a>   return copy_PSBValue( ::util_load_psb_get_by_instance(_path, true).root );</span>
+<span id="L1349"><a href="#L1349">1349</a> }</span>
+<span id="L1350"><a href="#L1350">1350</a> </span>
+<span id="L1351"><a href="#L1351">1351</a> //----------------------------------------------------------------------</span>
+<span id="L1352"><a href="#L1352">1352</a> // 実際にゲームするプレイヤー人数</span>
+<span id="L1353"><a href="#L1353">1353</a> function util_get_player_real_num(_title_prof = null, _gameRegionTag = null)</span>
+<span id="L1354"><a href="#L1354">1354</a> {</span>
+<span id="L1355"><a href="#L1355">1355</a>   local title_prof = (null == _title_prof) ? ::get_current_title_prof() : _title_prof;</span>
+<span id="L1356"><a href="#L1356">1356</a>   local gameRegionTag = (null == _gameRegionTag) ? ::g_systemdata.get_data_setting_etc__game_regionTag() : _gameRegionTag;</span>
+<span id="L1357"><a href="#L1357">1357</a> </span>
+<span id="L1358"><a href="#L1358">1358</a>   if ( &quot;player_num&quot; in title_prof.m2epi.version[gameRegionTag] ) {</span>
+<span id="L1359"><a href="#L1359">1359</a>     return title_prof.m2epi.version[gameRegionTag].player_num;</span>
+<span id="L1360"><a href="#L1360">1360</a>   }</span>
+<span id="L1361"><a href="#L1361">1361</a>   else {</span>
+<span id="L1362"><a href="#L1362">1362</a>     return title_prof.player_num;</span>
+<span id="L1363"><a href="#L1363">1363</a>   }</span>
+<span id="L1364"><a href="#L1364">1364</a> }</span>
+<span id="L1365"><a href="#L1365">1365</a> </span>
+<span id="L1366"><a href="#L1366">1366</a> // 有効なコントローラ数(通常はプレイヤー人数に一致)</span>
+<span id="L1367"><a href="#L1367">1367</a> function util_get_player_input_num(_title_prof = null, _gameRegionTag = null)</span>
+<span id="L1368"><a href="#L1368">1368</a> {</span>
+<span id="L1369"><a href="#L1369">1369</a>   local title_prof = (null == _title_prof) ? ::get_current_title_prof() : _title_prof;</span>
+<span id="L1370"><a href="#L1370">1370</a> </span>
+<span id="L1371"><a href="#L1371">1371</a>   if ( &quot;player_input_num&quot; in title_prof)</span>
+<span id="L1372"><a href="#L1372">1372</a>     return title_prof.player_input_num;</span>
+<span id="L1373"><a href="#L1373">1373</a>   else</span>
+<span id="L1374"><a href="#L1374">1374</a>     return ::util_get_player_real_num(title_prof, _gameRegionTag);</span>
+<span id="L1375"><a href="#L1375">1375</a> }</span>
+<span id="L1376"><a href="#L1376">1376</a> </span>
+<span id="L1377"><a href="#L1377">1377</a> // ゲーム設定がある(主にアーケード)タイトルか</span>
+<span id="L1378"><a href="#L1378">1378</a> function util_is_use_gamesettings()</span>
+<span id="L1379"><a href="#L1379">1379</a> {</span>
+<span id="L1380"><a href="#L1380">1380</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1381"><a href="#L1381">1381</a>   if ( &quot;use_gamesettings&quot; in title_prof &amp;&amp; title_prof.use_gamesettings )</span>
+<span id="L1382"><a href="#L1382">1382</a>     return true;</span>
+<span id="L1383"><a href="#L1383">1383</a>   else </span>
+<span id="L1384"><a href="#L1384">1384</a>     return false;</span>
+<span id="L1385"><a href="#L1385">1385</a> }</span>
+<span id="L1386"><a href="#L1386">1386</a> </span>
+<span id="L1387"><a href="#L1387">1387</a> // 立体視3D表示に対応したタイトルか</span>
+<span id="L1388"><a href="#L1388">1388</a> function util_is_use_3dmode(_title_prof = null)</span>
+<span id="L1389"><a href="#L1389">1389</a> {</span>
+<span id="L1390"><a href="#L1390">1390</a>   local title_prof = (null == _title_prof) ? ::get_current_title_prof() : _title_prof;</span>
+<span id="L1391"><a href="#L1391">1391</a>   if ( &quot;use_3dmode&quot; in title_prof &amp;&amp; title_prof.use_3dmode )</span>
+<span id="L1392"><a href="#L1392">1392</a>     return true;</span>
+<span id="L1393"><a href="#L1393">1393</a>   else </span>
+<span id="L1394"><a href="#L1394">1394</a>     return false;</span>
+<span id="L1395"><a href="#L1395">1395</a> }</span>
+<span id="L1396"><a href="#L1396">1396</a> </span>
+<span id="L1397"><a href="#L1397">1397</a> // ネットワークマルチプレイに対応したタイトルか</span>
+<span id="L1398"><a href="#L1398">1398</a> function util_is_use_multiplay()</span>
+<span id="L1399"><a href="#L1399">1399</a> {</span>
+<span id="L1400"><a href="#L1400">1400</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1401"><a href="#L1401">1401</a> </span>
+<span id="L1402"><a href="#L1402">1402</a>   if ( &quot;use_multiplay&quot; in title_prof &amp;&amp; title_prof.use_multiplay )</span>
+<span id="L1403"><a href="#L1403">1403</a>     return true;</span>
+<span id="L1404"><a href="#L1404">1404</a>   else </span>
+<span id="L1405"><a href="#L1405">1405</a>     return false;</span>
+<span id="L1406"><a href="#L1406">1406</a> }</span>
+<span id="L1407"><a href="#L1407">1407</a> </span>
+<span id="L1408"><a href="#L1408">1408</a> // SRAMクリア(プレイデータリセット)に対応したタイトルか</span>
+<span id="L1409"><a href="#L1409">1409</a> function util_is_use_sram_clear()</span>
+<span id="L1410"><a href="#L1410">1410</a> {</span>
+<span id="L1411"><a href="#L1411">1411</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1412"><a href="#L1412">1412</a> </span>
+<span id="L1413"><a href="#L1413">1413</a>   if ( &quot;use_sram_clear&quot; in title_prof &amp;&amp; title_prof.use_sram_clear )</span>
+<span id="L1414"><a href="#L1414">1414</a>     return true;</span>
+<span id="L1415"><a href="#L1415">1415</a>   else </span>
+<span id="L1416"><a href="#L1416">1416</a>     return false;</span>
+<span id="L1417"><a href="#L1417">1417</a> }</span>
+<span id="L1418"><a href="#L1418">1418</a> </span>
+<span id="L1419"><a href="#L1419">1419</a> // 1Vを許可しないタイトルか</span>
+<span id="L1420"><a href="#L1420">1420</a> function util_is_disable_1v()</span>
+<span id="L1421"><a href="#L1421">1421</a> {</span>
+<span id="L1422"><a href="#L1422">1422</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1423"><a href="#L1423">1423</a> </span>
+<span id="L1424"><a href="#L1424">1424</a>   if ( &quot;disable_1v&quot; in title_prof &amp;&amp; title_prof.disable_1v )</span>
+<span id="L1425"><a href="#L1425">1425</a>     return true;</span>
+<span id="L1426"><a href="#L1426">1426</a>   else </span>
+<span id="L1427"><a href="#L1427">1427</a>     return false;</span>
+<span id="L1428"><a href="#L1428">1428</a> }</span>
+<span id="L1429"><a href="#L1429">1429</a> </span>
+<span id="L1430"><a href="#L1430">1430</a> // 画面モードファインの正数倍方向を逆転させるか</span>
+<span id="L1431"><a href="#L1431">1431</a> function util_is_screen_fine_reverse()</span>
+<span id="L1432"><a href="#L1432">1432</a> {</span>
+<span id="L1433"><a href="#L1433">1433</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1434"><a href="#L1434">1434</a>   if ( &quot;screen_fine_reverse&quot; in title_prof &amp;&amp; title_prof.screen_fine_reverse )</span>
+<span id="L1435"><a href="#L1435">1435</a>     return true;</span>
+<span id="L1436"><a href="#L1436">1436</a>   else </span>
+<span id="L1437"><a href="#L1437">1437</a>     return false;</span>
+<span id="L1438"><a href="#L1438">1438</a> }</span>
+<span id="L1439"><a href="#L1439">1439</a> </span>
+<span id="L1440"><a href="#L1440">1440</a> // 実績に対応したタイトルか</span>
+<span id="L1441"><a href="#L1441">1441</a> function util_is_medal_system_support()</span>
+<span id="L1442"><a href="#L1442">1442</a> {</span>
+<span id="L1443"><a href="#L1443">1443</a>   local title_prof = get_current_title_prof();</span>
+<span id="L1444"><a href="#L1444">1444</a> </span>
+<span id="L1445"><a href="#L1445">1445</a>   if ( &quot;medal_system_support&quot; in title_prof &amp;&amp; title_prof.medal_system_support )</span>
+<span id="L1446"><a href="#L1446">1446</a>     return true;</span>
+<span id="L1447"><a href="#L1447">1447</a>   else</span>
+<span id="L1448"><a href="#L1448">1448</a>     return false;</span>
+<span id="L1449"><a href="#L1449">1449</a> }</span>
+<span id="L1450"><a href="#L1450">1450</a> </span>
+<span id="L1451"><a href="#L1451">1451</a> // ステートロード時にsramを反映させないタイトルか</span>
+<span id="L1452"><a href="#L1452">1452</a> function util_is_no_update_sram_when_state_load()</span>
+<span id="L1453"><a href="#L1453">1453</a> {</span>
+<span id="L1454"><a href="#L1454">1454</a>   local title_prof = get_current_title_prof();</span>
+<span id="L1455"><a href="#L1455">1455</a> </span>
+<span id="L1456"><a href="#L1456">1456</a>   if ( &quot;sram_noupdate_when_state_load&quot; in title_prof.m2epi &amp;&amp; title_prof.m2epi.sram_noupdate_when_state_load )</span>
+<span id="L1457"><a href="#L1457">1457</a>     return true;</span>
+<span id="L1458"><a href="#L1458">1458</a>   else</span>
+<span id="L1459"><a href="#L1459">1459</a>     return false;</span>
+<span id="L1460"><a href="#L1460">1460</a> }</span>
+<span id="L1461"><a href="#L1461">1461</a> </span>
+<span id="L1462"><a href="#L1462">1462</a> // ステートロード時のシステム状態変更チェックでSRAMの変更を考慮しないタイトルか</span>
+<span id="L1463"><a href="#L1463">1463</a> function util_is_no_check_sram_when_state_load()</span>
+<span id="L1464"><a href="#L1464">1464</a> {</span>
+<span id="L1465"><a href="#L1465">1465</a>   local title_prof = get_current_title_prof();</span>
+<span id="L1466"><a href="#L1466">1466</a> </span>
+<span id="L1467"><a href="#L1467">1467</a>   if ( &quot;sram_nocheck_when_state_load&quot; in title_prof.m2epi &amp;&amp; title_prof.m2epi.sram_nocheck_when_state_load )</span>
+<span id="L1468"><a href="#L1468">1468</a>     return true;</span>
+<span id="L1469"><a href="#L1469">1469</a>   else</span>
+<span id="L1470"><a href="#L1470">1470</a>     return false;</span>
+<span id="L1471"><a href="#L1471">1471</a> }</span>
+<span id="L1472"><a href="#L1472">1472</a> </span>
+<span id="L1473"><a href="#L1473">1473</a> // バックアップメモリが存在するか</span>
+<span id="L1474"><a href="#L1474">1474</a> function util_is_sram_support()</span>
+<span id="L1475"><a href="#L1475">1475</a> {</span>
+<span id="L1476"><a href="#L1476">1476</a>   local title_prof = get_current_title_prof();</span>
+<span id="L1477"><a href="#L1477">1477</a> </span>
+<span id="L1478"><a href="#L1478">1478</a>   if ( &quot;sram_support&quot; in title_prof.m2epi &amp;&amp; title_prof.m2epi.sram_support )</span>
+<span id="L1479"><a href="#L1479">1479</a>     return true;</span>
+<span id="L1480"><a href="#L1480">1480</a>   else</span>
+<span id="L1481"><a href="#L1481">1481</a>     return false;</span>
+<span id="L1482"><a href="#L1482">1482</a> }</span>
+<span id="L1483"><a href="#L1483">1483</a> </span>
+<span id="L1484"><a href="#L1484">1484</a> // 起動時デバッグ用ログ出力ありのタイトルか</span>
+<span id="L1485"><a href="#L1485">1485</a> function util_is_debug_logging_at_start()</span>
+<span id="L1486"><a href="#L1486">1486</a> {</span>
+<span id="L1487"><a href="#L1487">1487</a>   local title_prof = get_current_title_prof();</span>
+<span id="L1488"><a href="#L1488">1488</a> </span>
+<span id="L1489"><a href="#L1489">1489</a>   if ( &quot;debug_logging&quot; in title_prof.m2epi &amp;&amp; title_prof.m2epi.debug_logging )</span>
+<span id="L1490"><a href="#L1490">1490</a>     return true;</span>
+<span id="L1491"><a href="#L1491">1491</a>   else</span>
+<span id="L1492"><a href="#L1492">1492</a>     return false;</span>
+<span id="L1493"><a href="#L1493">1493</a> }</span>
+<span id="L1494"><a href="#L1494">1494</a> </span>
+<span id="L1495"><a href="#L1495">1495</a> // IDダブ割当許可タイトルか</span>
+<span id="L1496"><a href="#L1496">1496</a> function util_is_enable_same_pad_id_assign()</span>
+<span id="L1497"><a href="#L1497">1497</a> {</span>
+<span id="L1498"><a href="#L1498">1498</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1499"><a href="#L1499">1499</a> </span>
+<span id="L1500"><a href="#L1500">1500</a>   if ( &quot;enable_same_id_assign&quot; in title_prof.controller &amp;&amp; title_prof.controller.enable_same_id_assign )</span>
+<span id="L1501"><a href="#L1501">1501</a>     return true;</span>
+<span id="L1502"><a href="#L1502">1502</a>   else</span>
+<span id="L1503"><a href="#L1503">1503</a>     return false;</span>
+<span id="L1504"><a href="#L1504">1504</a> }</span>
+<span id="L1505"><a href="#L1505">1505</a> </span>
+<span id="L1506"><a href="#L1506">1506</a> // --</span>
+<span id="L1507"><a href="#L1507">1507</a> </span>
+<span id="L1508"><a href="#L1508">1508</a> // タイトル画面ありか</span>
+<span id="L1509"><a href="#L1509">1509</a> function util_is_exist_title_screen()</span>
+<span id="L1510"><a href="#L1510">1510</a> {</span>
+<span id="L1511"><a href="#L1511">1511</a>   return (</span>
+<span id="L1512"><a href="#L1512">1512</a>           ::is_package_containing_multi_title() // 複数タイトルまとめパックはタイトル画面あり</span>
+<span id="L1513"><a href="#L1513">1513</a>           || System.getSpec() == &quot;x360&quot;         // 360はサインインの関係で必ずタイトル画面あり</span>
+<span id="L1514"><a href="#L1514">1514</a>           );</span>
+<span id="L1515"><a href="#L1515">1515</a> }</span>
+<span id="L1516"><a href="#L1516">1516</a> </span>
+<span id="L1517"><a href="#L1517">1517</a> // エミュレータの3Dモードからシステムの3Dモードを設定する</span>
+<span id="L1518"><a href="#L1518">1518</a> function util_set_system_3d_mode(_m2epi_3dmode) {</span>
+<span id="L1519"><a href="#L1519">1519</a>   switch (_m2epi_3dmode) {</span>
+<span id="L1520"><a href="#L1520">1520</a>   case M2Epi3DMode.FRAMEPACKING:</span>
+<span id="L1521"><a href="#L1521">1521</a>     System.setStereo3DMode(1);</span>
+<span id="L1522"><a href="#L1522">1522</a>     break;</span>
+<span id="L1523"><a href="#L1523">1523</a> </span>
+<span id="L1524"><a href="#L1524">1524</a>   case M2Epi3DMode.SIDEBYSIDE:</span>
+<span id="L1525"><a href="#L1525">1525</a>     System.setStereo3DMode(2); // real side by side</span>
+<span id="L1526"><a href="#L1526">1526</a>     break;</span>
+<span id="L1527"><a href="#L1527">1527</a> </span>
+<span id="L1528"><a href="#L1528">1528</a>   default:</span>
+<span id="L1529"><a href="#L1529">1529</a>     System.setStereo3DMode(0);</span>
+<span id="L1530"><a href="#L1530">1530</a>     break;</span>
+<span id="L1531"><a href="#L1531">1531</a>   }</span>
+<span id="L1532"><a href="#L1532">1532</a> }</span>
+<span id="L1533"><a href="#L1533">1533</a> </span>
+<span id="L1534"><a href="#L1534">1534</a> // エミュレータの3Dモードからシステムの3Dが必要か判定</span>
+<span id="L1535"><a href="#L1535">1535</a> function util_is_need_system_3d(_m2epi_3dmode) {</span>
+<span id="L1536"><a href="#L1536">1536</a>   if (M2Epi3DMode.FRAMEPACKING == _m2epi_3dmode)</span>
+<span id="L1537"><a href="#L1537">1537</a>     return true;</span>
+<span id="L1538"><a href="#L1538">1538</a>   else </span>
+<span id="L1539"><a href="#L1539">1539</a>     return false;</span>
+<span id="L1540"><a href="#L1540">1540</a> }</span>
+<span id="L1541"><a href="#L1541">1541</a> </span>
+<span id="L1542"><a href="#L1542">1542</a> // ----</span>
+<span id="L1543"><a href="#L1543">1543</a> </span>
+<span id="L1544"><a href="#L1544">1544</a> // ボタンを押したPadのidを取得する</span>
+<span id="L1545"><a href="#L1545">1545</a> function util_get_start_pad_id(_key)</span>
+<span id="L1546"><a href="#L1546">1546</a> {</span>
+<span id="L1547"><a href="#L1547">1547</a>   local start_pad_bits = ::g_input.padOnKeyPressed(_key, false);</span>
+<span id="L1548"><a href="#L1548">1548</a>   local start_player_no = 0;</span>
+<span id="L1549"><a href="#L1549">1549</a>   local padNum = ::g_inputHub.inputNum;  // コントローラID数</span>
+<span id="L1550"><a href="#L1550">1550</a>   local start_pad_id = 0;</span>
+<span id="L1551"><a href="#L1551">1551</a>   for (local pad_id = 0; pad_id &lt; padNum; pad_id++) {</span>
+<span id="L1552"><a href="#L1552">1552</a>     if ( (1 &lt;&lt; pad_id) &amp; start_pad_bits ) {</span>
+<span id="L1553"><a href="#L1553">1553</a>       start_pad_id = pad_id;</span>
+<span id="L1554"><a href="#L1554">1554</a>       break;</span>
+<span id="L1555"><a href="#L1555">1555</a>     }</span>
+<span id="L1556"><a href="#L1556">1556</a>   }</span>
+<span id="L1557"><a href="#L1557">1557</a>   printf(&quot;key=0x%08x: start_pad_bits=0x%08x, connected=0x%08x, inputNum = %d -&gt; start_pad_id = %d\n&quot;, _key, start_pad_bits, ::g_inputHub.connected, padNum, start_pad_id);</span>
+<span id="L1558"><a href="#L1558">1558</a>   return start_pad_id;</span>
+<span id="L1559"><a href="#L1559">1559</a> }</span>
+<span id="L1560"><a href="#L1560">1560</a> </span>
+<span id="L1561"><a href="#L1561">1561</a> // ボタンを押したPadに割り当てられているプレイヤーを取得する(割り当てがなければnull)</span>
+<span id="L1562"><a href="#L1562">1562</a> function util_get_start_player_no(_key)</span>
+<span id="L1563"><a href="#L1563">1563</a> {</span>
+<span id="L1564"><a href="#L1564">1564</a>   local start_pad_id    = ::util_get_start_pad_id(_key);</span>
+<span id="L1565"><a href="#L1565">1565</a>   local paramLists_IDs  = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_IDs();</span>
+<span id="L1566"><a href="#L1566">1566</a>   local start_player_no = null;</span>
+<span id="L1567"><a href="#L1567">1567</a>   for (local player_no = 0; player_no &lt; ::util_get_player_real_num(); player_no++) {</span>
+<span id="L1568"><a href="#L1568">1568</a>     if (paramLists_IDs[player_no] == start_pad_id) {</span>
+<span id="L1569"><a href="#L1569">1569</a>       start_player_no = player_no;</span>
+<span id="L1570"><a href="#L1570">1570</a>       break;</span>
+<span id="L1571"><a href="#L1571">1571</a>     }</span>
+<span id="L1572"><a href="#L1572">1572</a>   }</span>
+<span id="L1573"><a href="#L1573">1573</a>   return start_player_no;</span>
+<span id="L1574"><a href="#L1574">1574</a> }</span>
+<span id="L1575"><a href="#L1575">1575</a> </span>
+<span id="L1576"><a href="#L1576">1576</a> // 完全版購入</span>
+<span id="L1577"><a href="#L1577">1577</a> function util_buy_full_game(_pad_id)</span>
+<span id="L1578"><a href="#L1578">1578</a> {</span>
+<span id="L1579"><a href="#L1579">1579</a>   ::check_login(_pad_id);</span>
+<span id="L1580"><a href="#L1580">1580</a> </span>
+<span id="L1581"><a href="#L1581">1581</a>   local dev_id = ::get_package_dev_id();</span>
+<span id="L1582"><a href="#L1582">1582</a>   local title_item = get_title_item(dev_id);</span>
+<span id="L1583"><a href="#L1583">1583</a> </span>
+<span id="L1584"><a href="#L1584">1584</a>   if ( SystemEtc.buyFullGame(_pad_id, title_item) ) {</span>
+<span id="L1585"><a href="#L1585">1585</a>     while (!SystemEtc.IsNeedPausing()) {</span>
+<span id="L1586"><a href="#L1586">1586</a>       wait(0);</span>
+<span id="L1587"><a href="#L1587">1587</a>     }</span>
+<span id="L1588"><a href="#L1588">1588</a>     while ( SystemEtc.IsNeedPausing()) {</span>
+<span id="L1589"><a href="#L1589">1589</a>       wait(0);</span>
+<span id="L1590"><a href="#L1590">1590</a>     }</span>
+<span id="L1591"><a href="#L1591">1591</a>   }</span>
+<span id="L1592"><a href="#L1592">1592</a> </span>
+<span id="L1593"><a href="#L1593">1593</a>   SystemEtc.updateTrialVersionStatus(); // 購入済み確認</span>
+<span id="L1594"><a href="#L1594">1594</a> </span>
+<span id="L1595"><a href="#L1595">1595</a>   if ( !::util_is_trial_version() ) {</span>
+<span id="L1596"><a href="#L1596">1596</a>     ::g_systemdata.login_game_start(_pad_id, true);</span>
+<span id="L1597"><a href="#L1597">1597</a>   }</span>
+<span id="L1598"><a href="#L1598">1598</a> }</span>
+<span id="L1599"><a href="#L1599">1599</a> </span>
+<span id="L1600"><a href="#L1600">1600</a> // 体験版か</span>
+<span id="L1601"><a href="#L1601">1601</a> function util_is_trial_version()</span>
+<span id="L1602"><a href="#L1602">1602</a> {</span>
+<span id="L1603"><a href="#L1603">1603</a>   // XXX isshiki debugで体験版をテストするときはここをカット</span>
+<span id="L1604"><a href="#L1604">1604</a>   if ( ::isDebugBuild() )  </span>
+<span id="L1605"><a href="#L1605">1605</a>      return false; // XXX 常に完全版</span>
+<span id="L1606"><a href="#L1606">1606</a> </span>
+<span id="L1607"><a href="#L1607">1607</a>   return SystemEtc.isTrialVersion();</span>
+<span id="L1608"><a href="#L1608">1608</a> }</span>
+<span id="L1609"><a href="#L1609">1609</a> </span>
+<span id="L1610"><a href="#L1610">1610</a> // 指定したプレイヤーに割り当てられているコントローラがプライマリコントローラか</span>
+<span id="L1611"><a href="#L1611">1611</a> function util_is_play_at_primary_controller(_player_no)</span>
+<span id="L1612"><a href="#L1612">1612</a> {</span>
+<span id="L1613"><a href="#L1613">1613</a>   if ( SystemEtc.isExistPrimaryController() ) {</span>
+<span id="L1614"><a href="#L1614">1614</a>     local primaryID = SystemEtc.getPrimaryUserIndex();</span>
+<span id="L1615"><a href="#L1615">1615</a>     local paramLists_IDs = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_IDs();</span>
+<span id="L1616"><a href="#L1616">1616</a>     return ( primaryID == paramLists_IDs[_player_no] );</span>
+<span id="L1617"><a href="#L1617">1617</a>   }</span>
+<span id="L1618"><a href="#L1618">1618</a>   else</span>
+<span id="L1619"><a href="#L1619">1619</a>     return true; // プライマリコントローラの概念がないシステムでは常にプライマリと判断</span>
+<span id="L1620"><a href="#L1620">1620</a> }</span>
+<span id="L1621"><a href="#L1621">1621</a> </span>
+<span id="L1622"><a href="#L1622">1622</a> // ボタンを押してゲームを開始したPadのidを元に、各playerにidを自動割り当てする</span>
+<span id="L1623"><a href="#L1623">1623</a> function util_set_auto_pad_id(_key)</span>
+<span id="L1624"><a href="#L1624">1624</a> {</span>
+<span id="L1625"><a href="#L1625">1625</a>   local paramLists_IDs = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_IDs();</span>
+<span id="L1626"><a href="#L1626">1626</a>   local start_pad_id = ::util_get_start_pad_id(_key);</span>
+<span id="L1627"><a href="#L1627">1627</a>   local player1_pad_id_old = paramLists_IDs[0];</span>
+<span id="L1628"><a href="#L1628">1628</a>   paramLists_IDs[0] = start_pad_id; // プレイヤー1に開始したpad_idを割当</span>
+<span id="L1629"><a href="#L1629">1629</a>   </span>
+<span id="L1630"><a href="#L1630">1630</a>   // プレイヤー2以降が存在すれば、1に割り当てたものと同じものがないように調整</span>
+<span id="L1631"><a href="#L1631">1631</a>   if ( !::util_is_enable_same_pad_id_assign() || (start_pad_id != player1_pad_id_old) ) {</span>
+<span id="L1632"><a href="#L1632">1632</a>     _util_set_auto_pad_id_fix_new_without_start_id(paramLists_IDs, start_pad_id, player1_pad_id_old);</span>
+<span id="L1633"><a href="#L1633">1633</a>   }</span>
+<span id="L1634"><a href="#L1634">1634</a> </span>
+<span id="L1635"><a href="#L1635">1635</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).set_IDs(paramLists_IDs);</span>
+<span id="L1636"><a href="#L1636">1636</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).complete_only_IDs(true);</span>
+<span id="L1637"><a href="#L1637">1637</a> }</span>
+<span id="L1638"><a href="#L1638">1638</a> </span>
+<span id="L1639"><a href="#L1639">1639</a> // プレイヤー2以降が存在すれば、ゲームスタート用に割り当てたものと同じものがないように調整</span>
+<span id="L1640"><a href="#L1640">1640</a> function _util_set_auto_pad_id_fix_new_without_start_id(_paramLists_IDs, _start_pad_id, _old_pad_id)</span>
+<span id="L1641"><a href="#L1641">1641</a> {</span>
+<span id="L1642"><a href="#L1642">1642</a> //  local playerNum = ::util_get_player_input_num();</span>
+<span id="L1643"><a href="#L1643">1643</a> /// XXX isshiki</span>
+<span id="L1644"><a href="#L1644">1644</a>   local playerNum = ::util_get_player_real_num(); // ゲームの入力デバイス数ではなく、実際のプレイ人数分を確認</span>
+<span id="L1645"><a href="#L1645">1645</a>   for (local player_no = 1 ; player_no &lt; playerNum; player_no++) {</span>
+<span id="L1646"><a href="#L1646">1646</a>     local pad_id = _paramLists_IDs[player_no];</span>
+<span id="L1647"><a href="#L1647">1647</a>     if (_start_pad_id == pad_id) {</span>
+<span id="L1648"><a href="#L1648">1648</a>       _paramLists_IDs[player_no] = _old_pad_id; </span>
+<span id="L1649"><a href="#L1649">1649</a>       break;</span>
+<span id="L1650"><a href="#L1650">1650</a>     }</span>
+<span id="L1651"><a href="#L1651">1651</a>   }</span>
+<span id="L1652"><a href="#L1652">1652</a> }</span>
+<span id="L1653"><a href="#L1653">1653</a> </span>
+<span id="L1654"><a href="#L1654">1654</a> // アクティブで余っているidを検索</span>
+<span id="L1655"><a href="#L1655">1655</a> function _util_found_auto_pad_id_active_empty(_paramLists_IDs, _pad_id_player, _player_no_decide)</span>
+<span id="L1656"><a href="#L1656">1656</a> {</span>
+<span id="L1657"><a href="#L1657">1657</a>   local pad_id_active_empty = -1;</span>
+<span id="L1658"><a href="#L1658">1658</a>   local padConnected = ::g_inputHub.connected;</span>
+<span id="L1659"><a href="#L1659">1659</a>   local padNum = ::g_inputHub.inputNum;  // コントローラID数</span>
+<span id="L1660"><a href="#L1660">1660</a>   for (local pad_id = 0; pad_id &lt; padNum; pad_id++) {</span>
+<span id="L1661"><a href="#L1661">1661</a>     if ( ( (1 &lt;&lt; pad_id) &amp; padConnected ) ) {</span>
+<span id="L1662"><a href="#L1662">1662</a>       // アクティブなコントローラ</span>
+<span id="L1663"><a href="#L1663">1663</a>       local is_empty_id = true;</span>
+<span id="L1664"><a href="#L1664">1664</a>       for (local player_no_check = 0; player_no_check &lt; _player_no_decide; player_no_check++) {</span>
+<span id="L1665"><a href="#L1665">1665</a>         if (pad_id == _paramLists_IDs[player_no_check]) {</span>
+<span id="L1666"><a href="#L1666">1666</a>           is_empty_id = false;</span>
+<span id="L1667"><a href="#L1667">1667</a>           break;</span>
+<span id="L1668"><a href="#L1668">1668</a>         }</span>
+<span id="L1669"><a href="#L1669">1669</a>       }</span>
+<span id="L1670"><a href="#L1670">1670</a>       if (is_empty_id) {</span>
+<span id="L1671"><a href="#L1671">1671</a>         pad_id_active_empty = pad_id;</span>
+<span id="L1672"><a href="#L1672">1672</a>         printf(&quot;player_no:%d found empty active id %d.\n&quot;, _player_no_decide, pad_id);</span>
+<span id="L1673"><a href="#L1673">1673</a>         break;</span>
+<span id="L1674"><a href="#L1674">1674</a>       }</span>
+<span id="L1675"><a href="#L1675">1675</a>     }</span>
+<span id="L1676"><a href="#L1676">1676</a>   }</span>
+<span id="L1677"><a href="#L1677">1677</a>   return pad_id_active_empty;</span>
+<span id="L1678"><a href="#L1678">1678</a> }</span>
+<span id="L1679"><a href="#L1679">1679</a> </span>
+<span id="L1680"><a href="#L1680">1680</a> // ダブってID設定されるのを回避</span>
+<span id="L1681"><a href="#L1681">1681</a> function util_set_pad_id_with_check_same(_paramLists_IDs, _decide_player, _old_id)</span>
+<span id="L1682"><a href="#L1682">1682</a> {</span>
+<span id="L1683"><a href="#L1683">1683</a>   if ( ::util_is_enable_same_pad_id_assign() ) {</span>
+<span id="L1684"><a href="#L1684">1684</a>     // ダブ割当許可タイトル</span>
+<span id="L1685"><a href="#L1685">1685</a>     return false;</span>
+<span id="L1686"><a href="#L1686">1686</a>   }</span>
+<span id="L1687"><a href="#L1687">1687</a>   else {</span>
+<span id="L1688"><a href="#L1688">1688</a>     local playerNum = ::util_get_player_real_num(); // ゲームの入力デバイス数ではなく、実際のプレイ人数分を確認</span>
+<span id="L1689"><a href="#L1689">1689</a>     local decideId  = _paramLists_IDs[_decide_player];</span>
+<span id="L1690"><a href="#L1690">1690</a>     printf(&quot;old_id = %s decide_id=%s\n&quot;, _old_id, decideId);</span>
+<span id="L1691"><a href="#L1691">1691</a>     for (local player_no = 0; player_no &lt; playerNum; player_no++) {</span>
+<span id="L1692"><a href="#L1692">1692</a>       if ( player_no != _decide_player &amp;&amp; decideId == _paramLists_IDs[player_no] ) {</span>
+<span id="L1693"><a href="#L1693">1693</a>         _paramLists_IDs[player_no] = _old_id;</span>
+<span id="L1694"><a href="#L1694">1694</a>       }</span>
+<span id="L1695"><a href="#L1695">1695</a>     }</span>
+<span id="L1696"><a href="#L1696">1696</a>   }</span>
+<span id="L1697"><a href="#L1697">1697</a> </span>
+<span id="L1698"><a href="#L1698">1698</a>   return true;</span>
+<span id="L1699"><a href="#L1699">1699</a> }</span>
+<span id="L1700"><a href="#L1700">1700</a> </span>
+<span id="L1701"><a href="#L1701">1701</a> // ポーズメニュー用のキーを取得</span>
+<span id="L1702"><a href="#L1702">1702</a> s_pad_key_for_menu &lt;- [KEY.SELECT,KEY.SELECT];</span>
+<span id="L1703"><a href="#L1703">1703</a> </span>
+<span id="L1704"><a href="#L1704">1704</a> function util_get_pad_key_for_menu(_player = 0)</span>
+<span id="L1705"><a href="#L1705">1705</a> {</span>
+<span id="L1706"><a href="#L1706">1706</a>   return s_pad_key_for_menu[_player];</span>
+<span id="L1707"><a href="#L1707">1707</a> }</span>
+<span id="L1708"><a href="#L1708">1708</a> </span>
+<span id="L1709"><a href="#L1709">1709</a> function util_update_pad_key_for_menu(_key)</span>
+<span id="L1710"><a href="#L1710">1710</a> {</span>
+<span id="L1711"><a href="#L1711">1711</a> //  local player_num = ::util_get_player_input_num();</span>
+<span id="L1712"><a href="#L1712">1712</a> /// XXX isshiki</span>
+<span id="L1713"><a href="#L1713">1713</a>   local player_num = ::util_get_player_real_num(); // ゲームの入力デバイス数ではなく、実際のプレイ人数分を確認</span>
+<span id="L1714"><a href="#L1714">1714</a>   for (local player_no = 0; player_no &lt; player_num; player_no++) {</span>
+<span id="L1715"><a href="#L1715">1715</a>     if (_key[player_no] != null) {</span>
+<span id="L1716"><a href="#L1716">1716</a> //    printf(&quot;util_update_pad_key_for_menu 0x%08x\n&quot;, _key[_player]);</span>
+<span id="L1717"><a href="#L1717">1717</a>       s_pad_key_for_menu[player_no] = _key[player_no];</span>
+<span id="L1718"><a href="#L1718">1718</a>     }</span>
+<span id="L1719"><a href="#L1719">1719</a>   }</span>
+<span id="L1720"><a href="#L1720">1720</a> }</span>
+<span id="L1721"><a href="#L1721">1721</a> </span>
+<span id="L1722"><a href="#L1722">1722</a> // リスタート用のキーを取得</span>
+<span id="L1723"><a href="#L1723">1723</a> s_pad_key_for_restart &lt;- [0,0];</span>
+<span id="L1724"><a href="#L1724">1724</a> </span>
+<span id="L1725"><a href="#L1725">1725</a> function util_get_pad_key_for_restart(_player = 0)</span>
+<span id="L1726"><a href="#L1726">1726</a> {</span>
+<span id="L1727"><a href="#L1727">1727</a>   return s_pad_key_for_restart[_player];</span>
+<span id="L1728"><a href="#L1728">1728</a> }</span>
+<span id="L1729"><a href="#L1729">1729</a> </span>
+<span id="L1730"><a href="#L1730">1730</a> function util_update_pad_key_for_restart(_key)</span>
+<span id="L1731"><a href="#L1731">1731</a> {</span>
+<span id="L1732"><a href="#L1732">1732</a> //  local player_num = ::util_get_player_input_num();</span>
+<span id="L1733"><a href="#L1733">1733</a> /// XXX isshiki</span>
+<span id="L1734"><a href="#L1734">1734</a>   local player_num = ::util_get_player_real_num(); // ゲームの入力デバイス数ではなく、実際のプレイ人数分を確認</span>
+<span id="L1735"><a href="#L1735">1735</a>   for (local player_no = 0; player_no &lt; player_num; player_no++) {</span>
+<span id="L1736"><a href="#L1736">1736</a>     if (_key[player_no] != null) {</span>
+<span id="L1737"><a href="#L1737">1737</a> //printf(&quot;util_update_pad_key_for_restart 0x%08x\n&quot;, _key[player_no]);</span>
+<span id="L1738"><a href="#L1738">1738</a>       s_pad_key_for_restart[player_no] = _key[player_no];</span>
+<span id="L1739"><a href="#L1739">1739</a>     }</span>
+<span id="L1740"><a href="#L1740">1740</a>   }</span>
+<span id="L1741"><a href="#L1741">1741</a> }</span>
+<span id="L1742"><a href="#L1742">1742</a> </span>
+<span id="L1743"><a href="#L1743">1743</a> // 連射速度変更のキーを取得</span>
+<span id="L1744"><a href="#L1744">1744</a> s_pad_key_for_rapid &lt;- [0,0];</span>
+<span id="L1745"><a href="#L1745">1745</a> </span>
+<span id="L1746"><a href="#L1746">1746</a> function util_get_pad_key_for_rapid(_player = 0)</span>
+<span id="L1747"><a href="#L1747">1747</a> {</span>
+<span id="L1748"><a href="#L1748">1748</a>   return s_pad_key_for_rapid[_player];</span>
+<span id="L1749"><a href="#L1749">1749</a> }</span>
+<span id="L1750"><a href="#L1750">1750</a> </span>
+<span id="L1751"><a href="#L1751">1751</a> function util_update_pad_key_for_rapid(_key)</span>
+<span id="L1752"><a href="#L1752">1752</a> {</span>
+<span id="L1753"><a href="#L1753">1753</a> //  local player_num = ::util_get_player_input_num();</span>
+<span id="L1754"><a href="#L1754">1754</a> /// XXX isshiki</span>
+<span id="L1755"><a href="#L1755">1755</a>   local player_num = ::util_get_player_real_num(); // ゲームの入力デバイス数ではなく、実際のプレイ人数分を確認</span>
+<span id="L1756"><a href="#L1756">1756</a>   for (local player_no = 0; player_no &lt; player_num; player_no++) {</span>
+<span id="L1757"><a href="#L1757">1757</a>     if (_key[player_no] != null) {</span>
+<span id="L1758"><a href="#L1758">1758</a> //    printf(&quot;util_update_pad_key_for_rapid 0x%08x\n&quot;, _key[player_no]);</span>
+<span id="L1759"><a href="#L1759">1759</a>       s_pad_key_for_rapid[player_no] = _key[player_no];</span>
+<span id="L1760"><a href="#L1760">1760</a>     }</span>
+<span id="L1761"><a href="#L1761">1761</a>   }</span>
+<span id="L1762"><a href="#L1762">1762</a> }</span>
+<span id="L1763"><a href="#L1763">1763</a> </span>
+<span id="L1764"><a href="#L1764">1764</a> // 連射速度変更のキーを取得</span>
+<span id="L1765"><a href="#L1765">1765</a> s_rapid_speed &lt;- [0,0];</span>
+<span id="L1766"><a href="#L1766">1766</a> const s_rapid_speed_list_num = 5;</span>
+<span id="L1767"><a href="#L1767">1767</a> function util_reset_rapid_speed()</span>
+<span id="L1768"><a href="#L1768">1768</a> {</span>
+<span id="L1769"><a href="#L1769">1769</a>   local player_num = 2;</span>
+<span id="L1770"><a href="#L1770">1770</a>   for (local player_no = 0; player_no &lt; player_num; player_no++) {</span>
+<span id="L1771"><a href="#L1771">1771</a>     s_rapid_speed[player_no] = 0;</span>
+<span id="L1772"><a href="#L1772">1772</a>     util_system_set_rapid_speed(player_no);</span>
+<span id="L1773"><a href="#L1773">1773</a>   }</span>
+<span id="L1774"><a href="#L1774">1774</a> }</span>
+<span id="L1775"><a href="#L1775">1775</a> function util_get_rapid_speed(_player = 0)</span>
+<span id="L1776"><a href="#L1776">1776</a> {</span>
+<span id="L1777"><a href="#L1777">1777</a>   local s_rapid_speed_list = [10,12,15,20,30];</span>
+<span id="L1778"><a href="#L1778">1778</a> </span>
+<span id="L1779"><a href="#L1779">1779</a>   return s_rapid_speed_list[s_rapid_speed[_player]];</span>
+<span id="L1780"><a href="#L1780">1780</a> }</span>
+<span id="L1781"><a href="#L1781">1781</a> function util_update_rapid_speed(_player = 0)</span>
+<span id="L1782"><a href="#L1782">1782</a> {</span>
+<span id="L1783"><a href="#L1783">1783</a>   s_rapid_speed[_player] = (s_rapid_speed[_player] + 1) % s_rapid_speed_list_num;</span>
+<span id="L1784"><a href="#L1784">1784</a>   printf(&quot;rapid speed = %d\n&quot;, util_get_rapid_speed(_player));</span>
+<span id="L1785"><a href="#L1785">1785</a> }</span>
+<span id="L1786"><a href="#L1786">1786</a> </span>
+<span id="L1787"><a href="#L1787">1787</a> function util_system_set_rapid_speed(_player = 0)</span>
+<span id="L1788"><a href="#L1788">1788</a> {</span>
+<span id="L1789"><a href="#L1789">1789</a>   local _data = [0,0,0,0,0, 0,0,0,0,0];</span>
+<span id="L1790"><a href="#L1790">1790</a>   local _data_rapid_speed = [0,0,0,0,0, 0,0,0,0,0];</span>
+<span id="L1791"><a href="#L1791">1791</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_emu_key_unit(_player,_data);</span>
+<span id="L1792"><a href="#L1792">1792</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).get_rapid_speed_unit(_player,_data_rapid_speed);</span>
+<span id="L1793"><a href="#L1793">1793</a> </span>
+<span id="L1794"><a href="#L1794">1794</a>   for (local i=0;i&lt;_data.len();i++) {</span>
+<span id="L1795"><a href="#L1795">1795</a>     if ((_data[i] &amp; 0x8000) &amp;&amp; (_data[i] &amp; 0x40000 ) &amp;&amp; _data_rapid_speed[i] &gt; 0) _data_rapid_speed[i] = util_get_rapid_speed(_player);</span>
+<span id="L1796"><a href="#L1796">1796</a>   }</span>
+<span id="L1797"><a href="#L1797">1797</a> </span>
+<span id="L1798"><a href="#L1798">1798</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).set_rapid_speed_unit(_player,_data_rapid_speed);</span>
+<span id="L1799"><a href="#L1799">1799</a>   ::g_systemdata.get_value(SystemDataValueIndex.SETTING_PAD).update_system();</span>
+<span id="L1800"><a href="#L1800">1800</a> }</span>
+<span id="L1801"><a href="#L1801">1801</a> </span>
+<span id="L1802"><a href="#L1802">1802</a> //----------------------------------------------------------------------</span>
+<span id="L1803"><a href="#L1803">1803</a> // 汎用param操作用ユーティリティ</span>
+<span id="L1804"><a href="#L1804">1804</a> </span>
+<span id="L1805"><a href="#L1805">1805</a> function get_layout(param, layoutKey=&quot;layout&quot;)</span>
+<span id="L1806"><a href="#L1806">1806</a> {</span>
+<span id="L1807"><a href="#L1807">1807</a>   local ret = null;</span>
+<span id="L1808"><a href="#L1808">1808</a> 	</span>
+<span id="L1809"><a href="#L1809">1809</a>   switch (typeof param[layoutKey]) {</span>
+<span id="L1810"><a href="#L1810">1810</a>   case &quot;array&quot;:</span>
+<span id="L1811"><a href="#L1811">1811</a>     ret = param[layoutKey];</span>
+<span id="L1812"><a href="#L1812">1812</a>     break;</span>
+<span id="L1813"><a href="#L1813">1813</a> </span>
+<span id="L1814"><a href="#L1814">1814</a>   case &quot;table&quot;:</span>
+<span id="L1815"><a href="#L1815">1815</a>     local bLang = false;</span>
+<span id="L1816"><a href="#L1816">1816</a>     foreach (key, val in param[layoutKey]) {</span>
+<span id="L1817"><a href="#L1817">1817</a>       if (key == s_default_language_tag) {</span>
+<span id="L1818"><a href="#L1818">1818</a>         bLang = true;</span>
+<span id="L1819"><a href="#L1819">1819</a>         break;</span>
+<span id="L1820"><a href="#L1820">1820</a>       }</span>
+<span id="L1821"><a href="#L1821">1821</a>     }</span>
+<span id="L1822"><a href="#L1822">1822</a>     if (bLang) </span>
+<span id="L1823"><a href="#L1823">1823</a>       ret = param[layoutKey][ ::sys_get_language_tag() ];</span>
+<span id="L1824"><a href="#L1824">1824</a>     else </span>
+<span id="L1825"><a href="#L1825">1825</a>       ret = param[layoutKey][ ::get_package_regionTag() ];</span>
+<span id="L1826"><a href="#L1826">1826</a>     break;</span>
+<span id="L1827"><a href="#L1827">1827</a>   }</span>
+<span id="L1828"><a href="#L1828">1828</a> </span>
+<span id="L1829"><a href="#L1829">1829</a>   return ret;</span>
+<span id="L1830"><a href="#L1830">1830</a> }</span>
+<span id="L1831"><a href="#L1831">1831</a> </span>
+<span id="L1832"><a href="#L1832">1832</a> </span>
+<span id="L1833"><a href="#L1833">1833</a> function get_layout_value(param, index)</span>
+<span id="L1834"><a href="#L1834">1834</a> {</span>
+<span id="L1835"><a href="#L1835">1835</a>   return ::get_layout(param)[index];</span>
+<span id="L1836"><a href="#L1836">1836</a> }</span>
+<span id="L1837"><a href="#L1837">1837</a> </span>
+<span id="L1838"><a href="#L1838">1838</a> function get_layout_index(param, itemKey)</span>
+<span id="L1839"><a href="#L1839">1839</a> {</span>
+<span id="L1840"><a href="#L1840">1840</a>   local ret = null;</span>
+<span id="L1841"><a href="#L1841">1841</a> 	</span>
+<span id="L1842"><a href="#L1842">1842</a>   local layout = ::get_layout(param);</span>
+<span id="L1843"><a href="#L1843">1843</a>   foreach (i, val in layout) {</span>
+<span id="L1844"><a href="#L1844">1844</a>     if (val == itemKey) {</span>
+<span id="L1845"><a href="#L1845">1845</a>       ret = i;</span>
+<span id="L1846"><a href="#L1846">1846</a>       break;</span>
+<span id="L1847"><a href="#L1847">1847</a>     }</span>
+<span id="L1848"><a href="#L1848">1848</a>   }</span>
+<span id="L1849"><a href="#L1849">1849</a> 	</span>
+<span id="L1850"><a href="#L1850">1850</a>   return ret;</span>
+<span id="L1851"><a href="#L1851">1851</a> }</span>
+<span id="L1852"><a href="#L1852">1852</a> </span>
+<span id="L1853"><a href="#L1853">1853</a> function change_layout(param, itemKeyOld, itemKeyNew)</span>
+<span id="L1854"><a href="#L1854">1854</a> {</span>
+<span id="L1855"><a href="#L1855">1855</a>   local layout = ::get_layout(param);</span>
+<span id="L1856"><a href="#L1856">1856</a>   foreach (i, val in layout) {</span>
+<span id="L1857"><a href="#L1857">1857</a>     if (val == itemKeyOld) {</span>
+<span id="L1858"><a href="#L1858">1858</a>       layout[i] = itemKeyNew;</span>
+<span id="L1859"><a href="#L1859">1859</a>       break;</span>
+<span id="L1860"><a href="#L1860">1860</a>     }</span>
+<span id="L1861"><a href="#L1861">1861</a>   }</span>
+<span id="L1862"><a href="#L1862">1862</a> }</span>
+<span id="L1863"><a href="#L1863">1863</a> </span>
+<span id="L1864"><a href="#L1864">1864</a> function remove_layout(param, itemKey)</span>
+<span id="L1865"><a href="#L1865">1865</a> {</span>
+<span id="L1866"><a href="#L1866">1866</a>   local layout = ::get_layout(param);</span>
+<span id="L1867"><a href="#L1867">1867</a>   foreach (i, val in layout) {</span>
+<span id="L1868"><a href="#L1868">1868</a>     if (val == itemKey) {</span>
+<span id="L1869"><a href="#L1869">1869</a>       layout.remove(i);</span>
+<span id="L1870"><a href="#L1870">1870</a>       break;</span>
+<span id="L1871"><a href="#L1871">1871</a>     }</span>
+<span id="L1872"><a href="#L1872">1872</a>   }</span>
+<span id="L1873"><a href="#L1873">1873</a> }</span>
+<span id="L1874"><a href="#L1874">1874</a> </span>
+<span id="L1875"><a href="#L1875">1875</a> function insert_layout(param, itemKey, index)</span>
+<span id="L1876"><a href="#L1876">1876</a> {</span>
+<span id="L1877"><a href="#L1877">1877</a>   local layout = ::get_layout(param);</span>
+<span id="L1878"><a href="#L1878">1878</a>   layout.insert(index, itemKey);</span>
+<span id="L1879"><a href="#L1879">1879</a> }</span>
+<span id="L1880"><a href="#L1880">1880</a> </span>
+<span id="L1881"><a href="#L1881">1881</a> function change_guide_key(param, guideKeyOld, guideKeyNew)</span>
+<span id="L1882"><a href="#L1882">1882</a> {</span>
+<span id="L1883"><a href="#L1883">1883</a>   local layout = ::get_layout(param);</span>
+<span id="L1884"><a href="#L1884">1884</a>   foreach (val in layout) {</span>
+<span id="L1885"><a href="#L1885">1885</a>     if (val) {</span>
+<span id="L1886"><a href="#L1886">1886</a>       local item = param[val];</span>
+<span id="L1887"><a href="#L1887">1887</a>       if (item &amp;&amp; &quot;guideKey&quot; in item &amp;&amp; item[&quot;guideKey&quot;] == guideKeyOld) {</span>
+<span id="L1888"><a href="#L1888">1888</a>         item[&quot;guideKey&quot;] = guideKeyNew;</span>
+<span id="L1889"><a href="#L1889">1889</a>       }</span>
+<span id="L1890"><a href="#L1890">1890</a>     }</span>
+<span id="L1891"><a href="#L1891">1891</a>   }</span>
+<span id="L1892"><a href="#L1892">1892</a> }</span>
+<span id="L1893"><a href="#L1893">1893</a> </span>
+<span id="L1894"><a href="#L1894">1894</a> function swap_layout(param, itemKey1, itemKey2)</span>
+<span id="L1895"><a href="#L1895">1895</a> {</span>
+<span id="L1896"><a href="#L1896">1896</a>   local _index1 = null;</span>
+<span id="L1897"><a href="#L1897">1897</a>   local _index2 = null;</span>
+<span id="L1898"><a href="#L1898">1898</a>   local layout = ::get_layout(param);</span>
+<span id="L1899"><a href="#L1899">1899</a>   foreach (i, val in layout) {</span>
+<span id="L1900"><a href="#L1900">1900</a>     switch (val) {</span>
+<span id="L1901"><a href="#L1901">1901</a>     case itemKey1:	_index1 = i;	break;</span>
+<span id="L1902"><a href="#L1902">1902</a>     case itemKey2:	_index2 = i;	break;</span>
+<span id="L1903"><a href="#L1903">1903</a>     }</span>
+<span id="L1904"><a href="#L1904">1904</a>   }</span>
+<span id="L1905"><a href="#L1905">1905</a>   if (_index1 != null &amp;&amp; _index2 != null) {</span>
+<span id="L1906"><a href="#L1906">1906</a>     layout[_index1] = itemKey2;</span>
+<span id="L1907"><a href="#L1907">1907</a>     layout[_index2] = itemKey1;</span>
+<span id="L1908"><a href="#L1908">1908</a>   }</span>
+<span id="L1909"><a href="#L1909">1909</a> }</span>
+<span id="L1910"><a href="#L1910">1910</a> </span>
+<span id="L1911"><a href="#L1911">1911</a> //------------------------------</span>
+<span id="L1912"><a href="#L1912">1912</a> // </span>
+<span id="L1913"><a href="#L1913">1913</a> //------------------------------</span>
+<span id="L1914"><a href="#L1914">1914</a> function is_disable_on_trial_version(param, itemKey)</span>
+<span id="L1915"><a href="#L1915">1915</a> {</span>
+<span id="L1916"><a href="#L1916">1916</a>   if ( ::util_is_trial_version()</span>
+<span id="L1917"><a href="#L1917">1917</a>        &amp;&amp; MENU_ITEMKEY_DISABLE_ON_TRIAL_VERSION in param[itemKey]</span>
+<span id="L1918"><a href="#L1918">1918</a>        &amp;&amp; param[itemKey][MENU_ITEMKEY_DISABLE_ON_TRIAL_VERSION] ) {</span>
+<span id="L1919"><a href="#L1919">1919</a>     return true;</span>
+<span id="L1920"><a href="#L1920">1920</a>   }</span>
+<span id="L1921"><a href="#L1921">1921</a>   else {</span>
+<span id="L1922"><a href="#L1922">1922</a>     return false;</span>
+<span id="L1923"><a href="#L1923">1923</a>   }</span>
+<span id="L1924"><a href="#L1924">1924</a> }</span>
+<span id="L1925"><a href="#L1925">1925</a> </span>
+<span id="L1926"><a href="#L1926">1926</a> //------------------------------</span>
+<span id="L1927"><a href="#L1927">1927</a> // リプレイ関連</span>
+<span id="L1928"><a href="#L1928">1928</a> //------------------------------</span>
+<span id="L1929"><a href="#L1929">1929</a> // セグメントIDを取得する（-1の場合はテーブル全体）</span>
+<span id="L1930"><a href="#L1930">1930</a> function get_replay_segment(_id = -1) {</span>
+<span id="L1931"><a href="#L1931">1931</a>   local _seg_tbl = [</span>
+<span id="L1932"><a href="#L1932">1932</a>                      BackupSegmentTypes.EMU_REPLAY1, </span>
+<span id="L1933"><a href="#L1933">1933</a>                      BackupSegmentTypes.EMU_REPLAY2,</span>
+<span id="L1934"><a href="#L1934">1934</a>                      BackupSegmentTypes.EMU_REPLAY3,</span>
+<span id="L1935"><a href="#L1935">1935</a>                      BackupSegmentTypes.EMU_REPLAY4,</span>
+<span id="L1936"><a href="#L1936">1936</a>                      BackupSegmentTypes.EMU_REPLAY5,</span>
+<span id="L1937"><a href="#L1937">1937</a>                    ];</span>
+<span id="L1938"><a href="#L1938">1938</a> </span>
+<span id="L1939"><a href="#L1939">1939</a>   if (_id &gt;= 0)</span>
+<span id="L1940"><a href="#L1940">1940</a>     return _seg_tbl[_id];</span>
+<span id="L1941"><a href="#L1941">1941</a> </span>
+<span id="L1942"><a href="#L1942">1942</a>   return _seg_tbl;</span>
+<span id="L1943"><a href="#L1943">1943</a> }</span>
+<span id="L1944"><a href="#L1944">1944</a> </span>
+<span id="L1945"><a href="#L1945">1945</a> //------------------------------</span>
+<span id="L1946"><a href="#L1946">1946</a> // UI共通モーションの読み込み </span>
+<span id="L1947"><a href="#L1947">1947</a> //------------------------------</span>
+<span id="L1948"><a href="#L1948">1948</a> function load_ui_common_motion() {</span>
+<span id="L1949"><a href="#L1949">1949</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L1950"><a href="#L1950">1950</a> </span>
+<span id="L1951"><a href="#L1951">1951</a>   if (&quot;ui_common_motion&quot; in title_prof) {</span>
+<span id="L1952"><a href="#L1952">1952</a>     local _rsc = Resource();</span>
+<span id="L1953"><a href="#L1953">1953</a>     local _path = conv_path(title_prof[&quot;ui_common_motion&quot;]);</span>
+<span id="L1954"><a href="#L1954">1954</a>     _rsc.load(_path);</span>
+<span id="L1955"><a href="#L1955">1955</a>     while (_rsc.loading)</span>
+<span id="L1956"><a href="#L1956">1956</a>       wait(0);</span>
+<span id="L1957"><a href="#L1957">1957</a>     ::g_common_ui_rsc = _rsc.find(_path);</span>
+<span id="L1958"><a href="#L1958">1958</a>   }</span>
+<span id="L1959"><a href="#L1959">1959</a> }</span>
+<span id="L1960"><a href="#L1960">1960</a> </span>
+<span id="L1961"><a href="#L1961">1961</a> //------------------------------</span>
+<span id="L1962"><a href="#L1962">1962</a> // ユーザー作成コンテンツ制限エラーダイアログ</span>
+<span id="L1963"><a href="#L1963">1963</a> //------------------------------</span>
+<span id="L1964"><a href="#L1964">1964</a> function ugc_error_dialog() {</span>
+<span id="L1965"><a href="#L1965">1965</a>   local ret = false;</span>
+<span id="L1966"><a href="#L1966">1966</a> </span>
+<span id="L1967"><a href="#L1967">1967</a>   local _net = null;</span>
+<span id="L1968"><a href="#L1968">1968</a>   if (System.getSpec() == &quot;nx&quot;)</span>
+<span id="L1969"><a href="#L1969">1969</a>     _net = ::g_CommonSession.net;</span>
+<span id="L1970"><a href="#L1970">1970</a>   else</span>
+<span id="L1971"><a href="#L1971">1971</a>     _net = NetworkModule(null);</span>
+<span id="L1972"><a href="#L1972">1972</a> </span>
+<span id="L1973"><a href="#L1973">1973</a>   // ネットワークエラー検出</span>
+<span id="L1974"><a href="#L1974">1974</a>   if (!ranking_is_network_ok_with_sign_in()) {</span>
+<span id="L1975"><a href="#L1975">1975</a>     if (System.getSpec() == &quot;ps4&quot;)</span>
+<span id="L1976"><a href="#L1976">1976</a>     if (!_net.isSignedinUser()) {</span>
+<span id="L1977"><a href="#L1977">1977</a>       // サインアウトしている場合</span>
+<span id="L1978"><a href="#L1978">1978</a>       ::motion_dialog_normal(6/*DIALOG_NORMAL_INFO_SIGNOUT*/);          /// XXX isshiki 定数が使えないため直値指定（※要注意！！！）</span>
+<span id="L1979"><a href="#L1979">1979</a>       ::g_network_status = NETWORK_STATUS_SIGNOUT;</span>
+<span id="L1980"><a href="#L1980">1980</a>       wait(0);</span>
+<span id="L1981"><a href="#L1981">1981</a>       return true;</span>
+<span id="L1982"><a href="#L1982">1982</a>     }</span>
+<span id="L1983"><a href="#L1983">1983</a>     if (!_net.isConnected()) {</span>
+<span id="L1984"><a href="#L1984">1984</a>       ::motion_dialog_normal(12/*DIALOG_NORMAL_INFO_NETWORK_ERROR*/);   /// XXX isshiki 定数が使えないため直値指定（※要注意！！！）</span>
+<span id="L1985"><a href="#L1985">1985</a>       ::g_network_status = NETWORK_STATUS_NETERR;</span>
+<span id="L1986"><a href="#L1986">1986</a>       wait(0);</span>
+<span id="L1987"><a href="#L1987">1987</a>       return true;</span>
+<span id="L1988"><a href="#L1988">1988</a>     }</span>
+<span id="L1989"><a href="#L1989">1989</a> </span>
+<span id="L1990"><a href="#L1990">1990</a> //何らかのエラー</span>
+<span id="L1991"><a href="#L1991">1991</a>     ::motion_dialog_normal(12/*DIALOG_NORMAL_INFO_NETWORK_ERROR*/);   /// XXX isshiki 定数が使えないため直値指定（※要注意！！！）</span>
+<span id="L1992"><a href="#L1992">1992</a>     ::g_network_status = NETWORK_STATUS_NETERR;</span>
+<span id="L1993"><a href="#L1993">1993</a>     wait(0);</span>
+<span id="L1994"><a href="#L1994">1994</a>     return true;</span>
+<span id="L1995"><a href="#L1995">1995</a>   }</span>
+<span id="L1996"><a href="#L1996">1996</a> </span>
+<span id="L1997"><a href="#L1997">1997</a>   if (System.getSpec() == &quot;ps4&quot;)</span>
+<span id="L1998"><a href="#L1998">1998</a>   // ユーザー作成コンテンツ制限の場合はダイアログ表示</span>
+<span id="L1999"><a href="#L1999">1999</a>   if (_net.getUgcRestricted()) {</span>
+<span id="L2000"><a href="#L2000">2000</a>     //printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; getUgcRestricted\n&quot;);</span>
+<span id="L2001"><a href="#L2001">2001</a>     ::GameContent.showUgcErrorDialog();</span>
+<span id="L2002"><a href="#L2002">2002</a>     while (true) {</span>
+<span id="L2003"><a href="#L2003">2003</a>       if (!::GameContent.isUgcErrorDialog())</span>
+<span id="L2004"><a href="#L2004">2004</a>         break;</span>
+<span id="L2005"><a href="#L2005">2005</a>       wait(0);</span>
+<span id="L2006"><a href="#L2006">2006</a>     }</span>
+<span id="L2007"><a href="#L2007">2007</a>     ret = true;</span>
+<span id="L2008"><a href="#L2008">2008</a>   }</span>
+<span id="L2009"><a href="#L2009">2009</a> </span>
+<span id="L2010"><a href="#L2010">2010</a>   return ret;</span>
+<span id="L2011"><a href="#L2011">2011</a> }</span>
+<span id="L2012"><a href="#L2012">2012</a> </span>
+<span id="L2013"><a href="#L2013">2013</a> //------------------------------</span>
+<span id="L2014"><a href="#L2014">2014</a> // リプレイ保存可能か？</span>
+<span id="L2015"><a href="#L2015">2015</a> //------------------------------</span>
+<span id="L2016"><a href="#L2016">2016</a> function is_replay_saveload() {</span>
+<span id="L2017"><a href="#L2017">2017</a>   if (System.getSpec() == &quot;ps4&quot;) return true;</span>
+<span id="L2018"><a href="#L2018">2018</a> </span>
+<span id="L2019"><a href="#L2019">2019</a> //return true;</span>
+<span id="L2020"><a href="#L2020">2020</a>   if (::g_systemdata.get_data_setting_etc__game_regionTag() != &quot;AMATSUKI&quot;)</span>
+<span id="L2021"><a href="#L2021">2021</a>     return true;</span>
+<span id="L2022"><a href="#L2022">2022</a> </span>
+<span id="L2023"><a href="#L2023">2023</a>   return false;</span>
+<span id="L2024"><a href="#L2024">2024</a> }</span>
+<span id="L2025"><a href="#L2025">2025</a> </span>
+<span id="L2026"><a href="#L2026">2026</a> //------------------------------</span>
+<span id="L2027"><a href="#L2027">2027</a> // ポーズ可能なタイトル（リージョン）か？</span>
+<span id="L2028"><a href="#L2028">2028</a> //------------------------------</span>
+<span id="L2029"><a href="#L2029">2029</a> function is_pause_possible() {</span>
+<span id="L2030"><a href="#L2030">2030</a>   if (System.getSpec() == &quot;ps4&quot;) return true;</span>
+<span id="L2031"><a href="#L2031">2031</a> </span>
+<span id="L2032"><a href="#L2032">2032</a> //return true;</span>
+<span id="L2033"><a href="#L2033">2033</a>   if (::g_systemdata.get_data_setting_etc__game_regionTag() != &quot;AMATSUKI&quot;)</span>
+<span id="L2034"><a href="#L2034">2034</a>     return true;</span>
+<span id="L2035"><a href="#L2035">2035</a> </span>
+<span id="L2036"><a href="#L2036">2036</a>   return false;</span>
+<span id="L2037"><a href="#L2037">2037</a> }</span>
+<span id="L2038"><a href="#L2038">2038</a> </span>
+<span id="L2039"><a href="#L2039">2039</a> //------------------------------</span>
+<span id="L2040"><a href="#L2040">2040</a> // アーケード筐体稼働プレイか？</span>
+<span id="L2041"><a href="#L2041">2041</a> //------------------------------</span>
+<span id="L2042"><a href="#L2042">2042</a> function is_cabinet_play() {</span>
+<span id="L2043"><a href="#L2043">2043</a>   if (System.getSpec() == &quot;ps4&quot;) return false;</span>
+<span id="L2044"><a href="#L2044">2044</a> </span>
+<span id="L2045"><a href="#L2045">2045</a> //return false;</span>
+<span id="L2046"><a href="#L2046">2046</a>   if (::g_systemdata.get_data_setting_etc__game_regionTag() == &quot;AMATSUKI&quot;)</span>
+<span id="L2047"><a href="#L2047">2047</a>     return true;</span>
+<span id="L2048"><a href="#L2048">2048</a> </span>
+<span id="L2049"><a href="#L2049">2049</a>   return false;</span>
+<span id="L2050"><a href="#L2050">2050</a> }</span>
+<span id="L2051"><a href="#L2051">2051</a> </span>
+<span id="L2052"><a href="#L2052">2052</a> //------------------------------</span>
+<span id="L2053"><a href="#L2053">2053</a> // タイトル依存</span>
+<span id="L2054"><a href="#L2054">2054</a> //------------------------------</span>
+<span id="L2055"><a href="#L2055">2055</a> // タイトルがフィーバロンかどうかを返す</span>
+<span id="L2056"><a href="#L2056">2056</a> function util_is_feveron()</span>
+<span id="L2057"><a href="#L2057">2057</a> {</span>
+<span id="L2058"><a href="#L2058">2058</a>   if (::get_package_dev_id() == 1000) return true;</span>
+<span id="L2059"><a href="#L2059">2059</a> </span>
+<span id="L2060"><a href="#L2060">2060</a>   return false;</span>
+<span id="L2061"><a href="#L2061">2061</a> }</span>
+<span id="L2062"><a href="#L2062">2062</a> </span>
+<span id="L2063"><a href="#L2063">2063</a> // タイトルがガレッガかどうかを返す</span>
+<span id="L2064"><a href="#L2064">2064</a> function util_is_garegga()</span>
+<span id="L2065"><a href="#L2065">2065</a> {</span>
+<span id="L2066"><a href="#L2066">2066</a>   if (::get_package_dev_id() == 2000) return true;</span>
+<span id="L2067"><a href="#L2067">2067</a> </span>
+<span id="L2068"><a href="#L2068">2068</a>   return false;</span>
+<span id="L2069"><a href="#L2069">2069</a> }</span>
+<span id="L2070"><a href="#L2070">2070</a> </span>
+<span id="L2071"><a href="#L2071">2071</a> // タイトルが魔法かどうかを返す</span>
+<span id="L2072"><a href="#L2072">2072</a> function util_is_mahodss()</span>
+<span id="L2073"><a href="#L2073">2073</a> {</span>
+<span id="L2074"><a href="#L2074">2074</a>   if (::get_package_dev_id() == 3000) return true;</span>
+<span id="L2075"><a href="#L2075">2075</a> </span>
+<span id="L2076"><a href="#L2076">2076</a>   return false;</span>
+<span id="L2077"><a href="#L2077">2077</a> }</span>
+<span id="L2078"><a href="#L2078">2078</a> </span>
+<span id="L2079"><a href="#L2079">2079</a> // タイトルがケツイかどうかを返す</span>
+<span id="L2080"><a href="#L2080">2080</a> function util_is_ketsui()</span>
+<span id="L2081"><a href="#L2081">2081</a> {</span>
+<span id="L2082"><a href="#L2082">2082</a>   if (::get_package_dev_id() == 5000) return true;</span>
+<span id="L2083"><a href="#L2083">2083</a> </span>
+<span id="L2084"><a href="#L2084">2084</a>   return false;</span>
+<span id="L2085"><a href="#L2085">2085</a> }</span>
+<span id="L2086"><a href="#L2086">2086</a> </span>
+<span id="L2087"><a href="#L2087">2087</a> // タイトルがエスプレイドかどうかを返す</span>
+<span id="L2088"><a href="#L2088">2088</a> function util_is_esprade()</span>
+<span id="L2089"><a href="#L2089">2089</a> {</span>
+<span id="L2090"><a href="#L2090">2090</a>   if (::get_package_dev_id() == 102) return true;</span>
+<span id="L2091"><a href="#L2091">2091</a> </span>
+<span id="L2092"><a href="#L2092">2092</a>   return false;</span>
+<span id="L2093"><a href="#L2093">2093</a> }</span>
+<span id="L2094"><a href="#L2094">2094</a> </span>
+<span id="L2095"><a href="#L2095">2095</a> //------------------------------</span>
+<span id="L2096"><a href="#L2096">2096</a> // ステート</span>
+<span id="L2097"><a href="#L2097">2097</a> //------------------------------</span>
+<span id="L2098"><a href="#L2098">2098</a> // セグメントIDを取得する（-1の場合はテーブル全体）</span>
+<span id="L2099"><a href="#L2099">2099</a> function get_state_segment(_id = -1) {</span>
+<span id="L2100"><a href="#L2100">2100</a>   local _seg_tbl = [</span>
+<span id="L2101"><a href="#L2101">2101</a>                      BackupSegmentTypes.EMU_STATE_PACK, </span>
+<span id="L2102"><a href="#L2102">2102</a>                      BackupSegmentTypes.EMU_STATE_PACK2, </span>
+<span id="L2103"><a href="#L2103">2103</a>                      BackupSegmentTypes.EMU_STATE_PACK3, </span>
+<span id="L2104"><a href="#L2104">2104</a>                      BackupSegmentTypes.EMU_STATE_PACK4, </span>
+<span id="L2105"><a href="#L2105">2105</a>                    ];</span>
+<span id="L2106"><a href="#L2106">2106</a> </span>
+<span id="L2107"><a href="#L2107">2107</a>   if (::util_is_ketsui())</span>
+<span id="L2108"><a href="#L2108">2108</a>     _seg_tbl = [</span>
+<span id="L2109"><a href="#L2109">2109</a>                      BackupSegmentTypes.EMU_STATE_PACK, </span>
+<span id="L2110"><a href="#L2110">2110</a>                      BackupSegmentTypes.EMU_STATE_PACK2, </span>
+<span id="L2111"><a href="#L2111">2111</a>                      BackupSegmentTypes.EMU_STATE_PACK3, </span>
+<span id="L2112"><a href="#L2112">2112</a>                      BackupSegmentTypes.EMU_STATE_PACK4, </span>
+<span id="L2113"><a href="#L2113">2113</a>                      BackupSegmentTypes.EMU_STATE_PACK5, </span>
+<span id="L2114"><a href="#L2114">2114</a>                      BackupSegmentTypes.EMU_STATE_PACK6, </span>
+<span id="L2115"><a href="#L2115">2115</a>                    ];</span>
+<span id="L2116"><a href="#L2116">2116</a> </span>
+<span id="L2117"><a href="#L2117">2117</a> //おさらい用ステートパックの使用</span>
+<span id="L2118"><a href="#L2118">2118</a>   local _title_prof = ::get_current_title_prof();</span>
+<span id="L2119"><a href="#L2119">2119</a>   if (&quot;use_osarai_struct_state_pack&quot; in _title_prof &amp;&amp; _title_prof.use_osarai_struct_state_pack) {</span>
+<span id="L2120"><a href="#L2120">2120</a>     _seg_tbl = [</span>
+<span id="L2121"><a href="#L2121">2121</a>                      BackupSegmentTypes.EMU_STATE_PACK, </span>
+<span id="L2122"><a href="#L2122">2122</a>                      BackupSegmentTypes.EMU_STATE_PACK2, </span>
+<span id="L2123"><a href="#L2123">2123</a>                      BackupSegmentTypes.EMU_STATE_PACK3, </span>
+<span id="L2124"><a href="#L2124">2124</a>                      BackupSegmentTypes.EMU_STATE_PACK4, </span>
+<span id="L2125"><a href="#L2125">2125</a>                      BackupSegmentTypes.EMU_STATE_PACK5, </span>
+<span id="L2126"><a href="#L2126">2126</a>                    ];</span>
+<span id="L2127"><a href="#L2127">2127</a>   }</span>
+<span id="L2128"><a href="#L2128">2128</a> </span>
+<span id="L2129"><a href="#L2129">2129</a>   if (_id &gt;= 0) return _seg_tbl[_id];</span>
+<span id="L2130"><a href="#L2130">2130</a>   return _seg_tbl;</span>
+<span id="L2131"><a href="#L2131">2131</a> }</span>
+<span id="L2132"><a href="#L2132">2132</a> </span>
+<span id="L2133"><a href="#L2133">2133</a> </span>
+<span id="L2134"><a href="#L2134">2134</a> // ガジェットを使うか？</span>
+<span id="L2135"><a href="#L2135">2135</a> function util_get_gadget_use()</span>
+<span id="L2136"><a href="#L2136">2136</a> {</span>
+<span id="L2137"><a href="#L2137">2137</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L2138"><a href="#L2138">2138</a>   if ( &quot;gadget_script&quot; in title_prof) {</span>
+<span id="L2139"><a href="#L2139">2139</a>     return true;</span>
+<span id="L2140"><a href="#L2140">2140</a>   }</span>
+<span id="L2141"><a href="#L2141">2141</a>   return false;</span>
+<span id="L2142"><a href="#L2142">2142</a> }</span>
+<span id="L2143"><a href="#L2143">2143</a> </span>
+<span id="L2144"><a href="#L2144">2144</a> // サウンドイコライザーのプリセット数</span>
+<span id="L2145"><a href="#L2145">2145</a> function util_get_kind_of_eq_preset()</span>
+<span id="L2146"><a href="#L2146">2146</a> {</span>
+<span id="L2147"><a href="#L2147">2147</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L2148"><a href="#L2148">2148</a>   if ( &quot;sound_eq_preset&quot; in title_prof) {</span>
+<span id="L2149"><a href="#L2149">2149</a>     local sound_eq_prof = title_prof.sound_eq_preset;</span>
+<span id="L2150"><a href="#L2150">2150</a>     return sound_eq_prof.len();</span>
+<span id="L2151"><a href="#L2151">2151</a>   }</span>
+<span id="L2152"><a href="#L2152">2152</a>   return 0;</span>
+<span id="L2153"><a href="#L2153">2153</a> }</span>
+<span id="L2154"><a href="#L2154">2154</a> // サウンドイコライザーのプリセット</span>
+<span id="L2155"><a href="#L2155">2155</a> function util_get_eq_preset(_index)</span>
+<span id="L2156"><a href="#L2156">2156</a> {</span>
+<span id="L2157"><a href="#L2157">2157</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L2158"><a href="#L2158">2158</a>   if ( &quot;sound_eq_preset&quot; in title_prof) {</span>
+<span id="L2159"><a href="#L2159">2159</a>     local sound_eq_prof = title_prof.sound_eq_preset;</span>
+<span id="L2160"><a href="#L2160">2160</a>     if (_index &lt; sound_eq_prof.len()) {</span>
+<span id="L2161"><a href="#L2161">2161</a>       return sound_eq_prof[_index];</span>
+<span id="L2162"><a href="#L2162">2162</a>     }</span>
+<span id="L2163"><a href="#L2163">2163</a>   }</span>
+<span id="L2164"><a href="#L2164">2164</a>   return [0,0,0,0,0];</span>
+<span id="L2165"><a href="#L2165">2165</a> }</span>
+<span id="L2166"><a href="#L2166">2166</a> </span>
+<span id="L2167"><a href="#L2167">2167</a> // リスタート処理、リスタートした場合trueを返す</span>
+<span id="L2168"><a href="#L2168">2168</a> function util_restart_game(_restart_point)</span>
+<span id="L2169"><a href="#L2169">2169</a> {</span>
+<span id="L2170"><a href="#L2170">2170</a>   local _point = _restart_point;</span>
+<span id="L2171"><a href="#L2171">2171</a>   if (_point == 0 &amp;&amp; g_state_struct_restart_captured[_point] == false) _point = 1;</span>
+<span id="L2172"><a href="#L2172">2172</a> </span>
+<span id="L2173"><a href="#L2173">2173</a>   if (g_state_struct_restart[_point] &amp;&amp; g_state_struct_restart_captured[_point]) {</span>
+<span id="L2174"><a href="#L2174">2174</a>     ::g_emu_task.getStandaloneControl().flushExramBattleHistoryWithNowScore();  // バトルヒストリー [補足] リスタート時にそこまでのbattleHistoryとscoreをflushする</span>
+<span id="L2175"><a href="#L2175">2175</a> </span>
+<span id="L2176"><a href="#L2176">2176</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L2177"><a href="#L2177">2177</a>     if ( &quot;quick_restart_state_no_compress&quot; in title_prof &amp;&amp; title_prof.quick_restart_state_no_compress)</span>
+<span id="L2178"><a href="#L2178">2178</a>       ::g_emu_task.ApplyStateDataStructNoCompress(g_state_struct_restart[_point], false);</span>
+<span id="L2179"><a href="#L2179">2179</a>     else</span>
+<span id="L2180"><a href="#L2180">2180</a>       ::g_emu_task.ApplyStateDataStruct(g_state_struct_restart[_point], false);</span>
+<span id="L2181"><a href="#L2181">2181</a> </span>
+<span id="L2182"><a href="#L2182">2182</a>     util_set_sound_attr();</span>
+<span id="L2183"><a href="#L2183">2183</a> </span>
+<span id="L2184"><a href="#L2184">2184</a>     ::g_state_struct_restart_loaded = true;</span>
+<span id="L2185"><a href="#L2185">2185</a>     ::g_emu_task.getStandaloneControl().is1PlayerPlay();  // 一人で1Pプレイ側のプレイかチェック</span>
+<span id="L2186"><a href="#L2186">2186</a> </span>
+<span id="L2187"><a href="#L2187">2187</a> //クイックロード後のリスタートではリプレイ再記録はしない</span>
+<span id="L2188"><a href="#L2188">2188</a>     if (!g_state_quick_loaded) {</span>
+<span id="L2189"><a href="#L2189">2189</a> // リプレイ記録の再開始</span>
+<span id="L2190"><a href="#L2190">2190</a>       if (::g_emu_task.replayMode != &quot;play&quot;) {</span>
+<span id="L2191"><a href="#L2191">2191</a>         if (::g_emu_task.replayMode == &quot;record&quot;) ::stop_replay();</span>
+<span id="L2192"><a href="#L2192">2192</a>         ::start_replay_record();</span>
+<span id="L2193"><a href="#L2193">2193</a>       }</span>
+<span id="L2194"><a href="#L2194">2194</a>     }</span>
+<span id="L2195"><a href="#L2195">2195</a> </span>
+<span id="L2196"><a href="#L2196">2196</a>     if ( &quot;gadget_use_clear_card&quot; in title_prof &amp;&amp; title_prof.gadget_use_clear_card) {</span>
+<span id="L2197"><a href="#L2197">2197</a> // クイックリスタートのために、カード類もここで初期化</span>
+<span id="L2198"><a href="#L2198">2198</a>       if (::g_title_gadget &amp;&amp; &quot;clearCard&quot; in ::g_title_gadget) ::g_title_gadget.clearCard();</span>
+<span id="L2199"><a href="#L2199">2199</a>     }</span>
+<span id="L2200"><a href="#L2200">2200</a> </span>
+<span id="L2201"><a href="#L2201">2201</a>     return true;</span>
+<span id="L2202"><a href="#L2202">2202</a>   }</span>
+<span id="L2203"><a href="#L2203">2203</a>   return false;</span>
+<span id="L2204"><a href="#L2204">2204</a> }</span>
+<span id="L2205"><a href="#L2205">2205</a> </span>
+<span id="L2206"><a href="#L2206">2206</a> function util_set_sound_attr()</span>
+<span id="L2207"><a href="#L2207">2207</a> {</span>
+<span id="L2208"><a href="#L2208">2208</a>   ::g_emu_task.setAttribute(&quot;s-bgm_vol&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;VolumeBGM&quot;));</span>
+<span id="L2209"><a href="#L2209">2209</a>   ::g_emu_task.setAttribute(&quot;s-se_vol&quot; , ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;VolumeSE&quot;));</span>
+<span id="L2210"><a href="#L2210">2210</a> //高音から並んでる</span>
+<span id="L2211"><a href="#L2211">2211</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq5&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_0() );</span>
+<span id="L2212"><a href="#L2212">2212</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq4&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_1() );</span>
+<span id="L2213"><a href="#L2213">2213</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq3&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_2() );</span>
+<span id="L2214"><a href="#L2214">2214</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq2&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_3() );</span>
+<span id="L2215"><a href="#L2215">2215</a>   ::g_emu_task.setAttribute(&quot;s-sound_eq1&quot;, ::g_systemdata.get_value(SystemDataValueIndex.SETTING_SOUND).get_eq_4() );</span>
+<span id="L2216"><a href="#L2216">2216</a> }</span>
+<span id="L2217"><a href="#L2217">2217</a> </span>
+<span id="L2218"><a href="#L2218">2218</a> //------------------------------</span>
+<span id="L2219"><a href="#L2219">2219</a> // アカウントID(PS4)を使用するか？</span>
+<span id="L2220"><a href="#L2220">2220</a> //------------------------------</span>
+<span id="L2221"><a href="#L2221">2221</a> function isUseAccountID() {</span>
+<span id="L2222"><a href="#L2222">2222</a>   local _title_prof = ::get_current_title_prof();</span>
+<span id="L2223"><a href="#L2223">2223</a> </span>
+<span id="L2224"><a href="#L2224">2224</a>   if (System.getSpec() == &quot;ps4&quot; &amp;&amp; &quot;use_acount_id&quot; in _title_prof) {</span>
+<span id="L2225"><a href="#L2225">2225</a>     return _title_prof.use_acount_id;</span>
+<span id="L2226"><a href="#L2226">2226</a>   }</span>
+<span id="L2227"><a href="#L2227">2227</a> </span>
+<span id="L2228"><a href="#L2228">2228</a>   return false;</span>
+<span id="L2229"><a href="#L2229">2229</a> }</span>
+<span id="L2230"><a href="#L2230">2230</a> </span>
+<span id="L2231"><a href="#L2231">2231</a> //------------------------------</span>
+<span id="L2232"><a href="#L2232">2232</a> // 国番号取得</span>
+<span id="L2233"><a href="#L2233">2233</a> //------------------------------</span>
+<span id="L2234"><a href="#L2234">2234</a> s_countrycode_ps4 &lt;- [</span>
+<span id="L2235"><a href="#L2235">2235</a>   &quot;jp&quot;, &quot;ae&quot;, &quot;ar&quot;, &quot;at&quot;, &quot;au&quot;, &quot;be&quot;, &quot;bg&quot;, &quot;bh&quot;, &quot;bo&quot;, &quot;br&quot;,</span>
+<span id="L2236"><a href="#L2236">2236</a>   &quot;ca&quot;, &quot;ch&quot;, &quot;cl&quot;, &quot;cn&quot;, &quot;co&quot;, &quot;cr&quot;, &quot;cy&quot;, &quot;cz&quot;, &quot;de&quot;, &quot;dk&quot;,</span>
+<span id="L2237"><a href="#L2237">2237</a>   &quot;ec&quot;, &quot;es&quot;, &quot;fi&quot;, &quot;fr&quot;, &quot;gb&quot;, &quot;gr&quot;, &quot;gt&quot;, &quot;hk&quot;, &quot;hn&quot;, &quot;hr&quot;,</span>
+<span id="L2238"><a href="#L2238">2238</a>   &quot;hu&quot;, &quot;id&quot;, &quot;ie&quot;, &quot;il&quot;, &quot;in&quot;, &quot;is&quot;, &quot;it&quot;, &quot;kr&quot;, &quot;kw&quot;, &quot;lb&quot;,</span>
+<span id="L2239"><a href="#L2239">2239</a>   &quot;lu&quot;, &quot;mt&quot;, &quot;mx&quot;, &quot;my&quot;, &quot;ni&quot;, &quot;nl&quot;, &quot;no&quot;, &quot;nz&quot;, &quot;om&quot;, &quot;pa&quot;,</span>
+<span id="L2240"><a href="#L2240">2240</a>   &quot;pe&quot;, &quot;pl&quot;, &quot;pt&quot;, &quot;py&quot;, &quot;qa&quot;, &quot;ro&quot;, &quot;ru&quot;, &quot;sa&quot;, &quot;se&quot;, &quot;sg&quot;,</span>
+<span id="L2241"><a href="#L2241">2241</a>   &quot;si&quot;, &quot;sk&quot;, &quot;sv&quot;, &quot;th&quot;, &quot;tr&quot;, &quot;tw&quot;, &quot;ua&quot;, &quot;us&quot;, &quot;uy&quot;, &quot;za&quot;,</span>
+<span id="L2242"><a href="#L2242">2242</a> ];</span>
+<span id="L2243"><a href="#L2243">2243</a> </span>
+<span id="L2244"><a href="#L2244">2244</a> function get_countrycode() {</span>
+<span id="L2245"><a href="#L2245">2245</a>   local _num = 0; // デフォルトは日本</span>
+<span id="L2246"><a href="#L2246">2246</a>   local spec = System.getSpec();</span>
+<span id="L2247"><a href="#L2247">2247</a> </span>
+<span id="L2248"><a href="#L2248">2248</a>   if (spec == &quot;ps4&quot;) {</span>
+<span id="L2249"><a href="#L2249">2249</a>     local _net = NetworkModule(null);</span>
+<span id="L2250"><a href="#L2250">2250</a>     local _code = _net.getCountryCode();</span>
+<span id="L2251"><a href="#L2251">2251</a>     foreach (_i, _id in s_countrycode_ps4) {</span>
+<span id="L2252"><a href="#L2252">2252</a>       if (_code == _id) {</span>
+<span id="L2253"><a href="#L2253">2253</a>         _num = _i;</span>
+<span id="L2254"><a href="#L2254">2254</a>         //printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; found contry code %s(%d)\n&quot;, _id, _i);</span>
+<span id="L2255"><a href="#L2255">2255</a>         break;</span>
+<span id="L2256"><a href="#L2256">2256</a>       }</span>
+<span id="L2257"><a href="#L2257">2257</a>     }</span>
+<span id="L2258"><a href="#L2258">2258</a>   }</span>
+<span id="L2259"><a href="#L2259">2259</a> </span>
+<span id="L2260"><a href="#L2260">2260</a>   return _num;</span>
+<span id="L2261"><a href="#L2261">2261</a> }</span>
+<span id="L2262"><a href="#L2262">2262</a> </span>
+<span id="L2263"><a href="#L2263">2263</a> //NX、コントローラタイプによるモーション表示変化、携帯、１P、2Pの順に接続されているもので決定</span>
+<span id="L2264"><a href="#L2264">2264</a> //_num = 2 にすれば １Pまでをチェック対象にできる</span>
+<span id="L2265"><a href="#L2265">2265</a> function util_update_button_motion( _motion , _num = 3) {</span>
+<span id="L2266"><a href="#L2266">2266</a>   if (System.getSpec() == &quot;nx&quot;) {</span>
+<span id="L2267"><a href="#L2267">2267</a>     local _controller_type = 0;</span>
+<span id="L2268"><a href="#L2268">2268</a> </span>
+<span id="L2269"><a href="#L2269">2269</a>     for (local _pad_id = 0;_pad_id &lt; _num;_pad_id++) {</span>
+<span id="L2270"><a href="#L2270">2270</a>       local input = ::g_inputHub.inputAt(_pad_id == 0 ? 9 : _pad_id);</span>
+<span id="L2271"><a href="#L2271">2271</a>       if (input.isConnected()) {</span>
+<span id="L2272"><a href="#L2272">2272</a>         if ( &quot;getAssignment&quot; in input ) {</span>
+<span id="L2273"><a href="#L2273">2273</a> //assignment_t::ASSIGNMENT_DUAL = 3 // styleのほうが適切か？</span>
+<span id="L2274"><a href="#L2274">2274</a>           if (_pad_id &gt; 0 &amp;&amp; 3 != input.getAssignment()) _controller_type = 1;</span>
+<span id="L2275"><a href="#L2275">2275</a>         }</span>
+<span id="L2276"><a href="#L2276">2276</a>         break;</span>
+<span id="L2277"><a href="#L2277">2277</a>       }</span>
+<span id="L2278"><a href="#L2278">2278</a>     }</span>
+<span id="L2279"><a href="#L2279">2279</a> </span>
+<span id="L2280"><a href="#L2280">2280</a>     _motion.setVariable(&quot;controller_type&quot;, _controller_type);</span>
+<span id="L2281"><a href="#L2281">2281</a>   }</span>
+<span id="L2282"><a href="#L2282">2282</a> }</span>
+<span id="L2283"><a href="#L2283">2283</a> function util_nx_get_button_osusowake( _index = 0 ) {</span>
+<span id="L2284"><a href="#L2284">2284</a>   if (System.getSpec() != &quot;nx&quot;) return false;</span>
+<span id="L2285"><a href="#L2285">2285</a> </span>
+<span id="L2286"><a href="#L2286">2286</a>   if (_index == 0) {</span>
+<span id="L2287"><a href="#L2287">2287</a>     local _input = g_inputHub.inputAt(9);</span>
+<span id="L2288"><a href="#L2288">2288</a>     if (_input.isConnected()) {</span>
+<span id="L2289"><a href="#L2289">2289</a>       return false;</span>
+<span id="L2290"><a href="#L2290">2290</a>     }</span>
+<span id="L2291"><a href="#L2291">2291</a>   }</span>
+<span id="L2292"><a href="#L2292">2292</a> </span>
+<span id="L2293"><a href="#L2293">2293</a>   local input = ::g_inputHub.inputAt(_index + 1);</span>
+<span id="L2294"><a href="#L2294">2294</a>   if (input.isConnected()) {</span>
+<span id="L2295"><a href="#L2295">2295</a>     if ( &quot;getAssignment&quot; in input ) {</span>
+<span id="L2296"><a href="#L2296">2296</a>       if (3 != input.getAssignment()) return true;</span>
+<span id="L2297"><a href="#L2297">2297</a>     }</span>
+<span id="L2298"><a href="#L2298">2298</a>   }</span>
+<span id="L2299"><a href="#L2299">2299</a>   return false;</span>
+<span id="L2300"><a href="#L2300">2300</a> }</span>
+<span id="L2301"><a href="#L2301">2301</a> </span>
+<span id="L2302"><a href="#L2302">2302</a> function util_nx_get_assignment( _index = 0 ) {</span>
+<span id="L2303"><a href="#L2303">2303</a>   if (System.getSpec() != &quot;nx&quot;) return -1;</span>
+<span id="L2304"><a href="#L2304">2304</a> </span>
+<span id="L2305"><a href="#L2305">2305</a>   if (_index == 0) {</span>
+<span id="L2306"><a href="#L2306">2306</a>     local _input = g_inputHub.inputAt(9);</span>
+<span id="L2307"><a href="#L2307">2307</a>     if (_input.isConnected()) {</span>
+<span id="L2308"><a href="#L2308">2308</a> //携帯モードは両手持ち扱い</span>
+<span id="L2309"><a href="#L2309">2309</a>       return 3;</span>
+<span id="L2310"><a href="#L2310">2310</a>     }</span>
+<span id="L2311"><a href="#L2311">2311</a>   }</span>
+<span id="L2312"><a href="#L2312">2312</a> </span>
+<span id="L2313"><a href="#L2313">2313</a>   local input = ::g_inputHub.inputAt(_index + 1);</span>
+<span id="L2314"><a href="#L2314">2314</a>   if (input.isConnected()) {</span>
+<span id="L2315"><a href="#L2315">2315</a>     if ( &quot;getAssignment&quot; in input ) {</span>
+<span id="L2316"><a href="#L2316">2316</a>       return input.getAssignment();</span>
+<span id="L2317"><a href="#L2317">2317</a>     }</span>
+<span id="L2318"><a href="#L2318">2318</a>   }</span>
+<span id="L2319"><a href="#L2319">2319</a>   return -1;</span>
+<span id="L2320"><a href="#L2320">2320</a> }</span>
+<span id="L2321"><a href="#L2321">2321</a> </span>
+</pre>

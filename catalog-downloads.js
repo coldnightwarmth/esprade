@@ -137,7 +137,18 @@ function show(item,lookup){
  // A single state needs no selection step, but retain progress and an actionable retry.
  if(states.length===1)submit.click();
 }
-function button(item,options={}){const b=document.createElement('button');b.className='download-button';b.type='button';b.title='Download';b.setAttribute('aria-label','Download '+(item.title||item.id));b.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>';b.onclick=()=>show(item,options.lookup);return b;}
-const api={statesFor,crc32,zip,frameBounds,exactPalette,frameDuration,enableDrag,button};
+async function mediaBlob(item,onProgress=()=>{}){
+ const parts=item.download_parts||[{file:item.download_file}],buffers=[];let completed=0;
+ for(const part of parts){
+  const response=await fetch(part.file);if(!response.ok)throw new Error('Asset request failed ('+response.status+')');
+  const bytes=await response.arrayBuffer();
+  if(part.bytes!==undefined&&bytes.byteLength!==part.bytes)throw new Error('Incomplete asset part');
+  if(part.sha256){const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');if(digest!==part.sha256)throw new Error('Asset checksum mismatch');}
+  buffers.push(bytes);completed+=bytes.byteLength;onProgress(completed,item.bytes);
+ }
+ return new Blob(buffers,{type:item.mime_type||'application/octet-stream'});
+}
+function button(item,options={}){const b=document.createElement('button');b.className='download-button';b.type='button';b.title='Download';b.setAttribute('aria-label','Download '+(item.title||item.id));b.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>';b.onclick=async()=>{if(item.psi_media){b.disabled=true;try{const a=document.createElement('a');const blob=await mediaBlob(item);a.href=URL.createObjectURL(blob);a.download=item.download_name||safeName(item.title||item.id)+'.'+(item.download_file?.split('.').pop()||'bin');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);}catch(error){b.title=error.message;}finally{b.disabled=false;}return;}show(item,options.lookup);};return b;}
+const api={statesFor,crc32,zip,frameBounds,exactPalette,frameDuration,enableDrag,mediaBlob,button};
 if(typeof module==='object'&&module.exports)module.exports=api;else root.CatalogDownloads=api;
 })(typeof globalThis==='object'?globalThis:this);

@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>_test_play_match.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>_test_play_match.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // MATCH PLAY （ダミー）</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> local mode = vargc &gt; 0 ? vargv[0] : null;</span>
+<span id="L5"><a href="#L5">5</a> </span>
+<span id="L6"><a href="#L6">6</a> //function play_match_dummy(mode)</span>
+<span id="L7"><a href="#L7">7</a> {</span>
+<span id="L8"><a href="#L8">8</a> 	if (::checkStartNetwork() != 0) {</span>
+<span id="L9"><a href="#L9">9</a> 		return;</span>
+<span id="L10"><a href="#L10">10</a> 	}</span>
+<span id="L11"><a href="#L11">11</a> 	local session = ::g_CommonSession;</span>
+<span id="L12"><a href="#L12">12</a> 	// クイックマッチ開始</span>
+<span id="L13"><a href="#L13">13</a> 	session.quick();</span>
+<span id="L14"><a href="#L14">14</a> 	// 待ちダイアログ（リザルトダイアログ付き）</span>
+<span id="L15"><a href="#L15">15</a> 	if (session.waiting_dialog(&quot;NoticeMsg__NET_SEQ_PARTNER_SEARCHING&quot;)) {</span>
+<span id="L16"><a href="#L16">16</a> 		// セッションを継続状態にする</span>
+<span id="L17"><a href="#L17">17</a> 		printf(&quot;wait done! session keeping\n&quot;);</span>
+<span id="L18"><a href="#L18">18</a> 		session.keep();</span>
+<span id="L19"><a href="#L19">19</a> 		system(conv_path(SCRIPT_PLAY_NETWORK_PATH));</span>
+<span id="L20"><a href="#L20">20</a> 		::play_match(session, null, ::g_emu_task);</span>
+<span id="L21"><a href="#L21">21</a> 	} else {</span>
+<span id="L22"><a href="#L22">22</a> 		printf(&quot;session start failed\n&quot;);</span>
+<span id="L23"><a href="#L23">23</a> 	}</span>
+<span id="L24"><a href="#L24">24</a> 	// セッション終了</span>
+<span id="L25"><a href="#L25">25</a> 	printf(&quot;matching done\n&quot;);</span>
+<span id="L26"><a href="#L26">26</a> 	session.done();</span>
+<span id="L27"><a href="#L27">27</a> }</span>
+<span id="L28"><a href="#L28">28</a> </span>
+</pre>

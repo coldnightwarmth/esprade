@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>title_region.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>title_region.nut</h1><p>Recovered original script. Encoding: cp932. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> </span>
+<span id="L2"><a href="#L2">2</a> //リージョンに合わせた年齢制限を返します</span>
+<span id="L3"><a href="#L3">3</a> function GetContentRestrictionRegion()</span>
+<span id="L4"><a href="#L4">4</a> {</span>
+<span id="L5"><a href="#L5">5</a>   return {</span>
+<span id="L6"><a href="#L6">6</a>     defaultAgeRestriction = 15,  // デフォルト年齢制限(歳) 15:C</span>
+<span id="L7"><a href="#L7">7</a>     ageRestriction = [          // (SceNpAgeRestriction)</span>
+<span id="L8"><a href="#L8">8</a>       { // 日本</span>
+<span id="L9"><a href="#L9">9</a>         countryCode = &quot;jp&quot;,     // 国・地域コード(ISO 3166-1 : 2byte)</span>
+<span id="L10"><a href="#L10">10</a>         age         = 15,        // 年齢制限(歳) 15:C</span>
+<span id="L11"><a href="#L11">11</a>       },</span>
+<span id="L12"><a href="#L12">12</a>     ],</span>
+<span id="L13"><a href="#L13">13</a>   };</span>
+<span id="L14"><a href="#L14">14</a> }</span>
+</pre>

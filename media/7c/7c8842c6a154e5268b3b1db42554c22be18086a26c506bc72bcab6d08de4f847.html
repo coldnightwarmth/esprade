@@ -1,0 +1,261 @@
+<!doctype html><meta charset="utf-8"><title>pause_materials.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>pause_materials.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> </span>
+<span id="L2"><a href="#L2">2</a> function pause_materials()</span>
+<span id="L3"><a href="#L3">3</a> {</span>
+<span id="L4"><a href="#L4">4</a>   local menu = MenuPauseMaterials();</span>
+<span id="L5"><a href="#L5">5</a>   return menu.exec();</span>
+<span id="L6"><a href="#L6">6</a> }</span>
+<span id="L7"><a href="#L7">7</a> </span>
+<span id="L8"><a href="#L8">8</a> // ----</span>
+<span id="L9"><a href="#L9">9</a> </span>
+<span id="L10"><a href="#L10">10</a> class MenuPauseMaterials extends MenuSettingBase {</span>
+<span id="L11"><a href="#L11">11</a>   m_bu_prio = null;</span>
+<span id="L12"><a href="#L12">12</a>   m_gadget_logo_disp = null;</span>
+<span id="L13"><a href="#L13">13</a>   m_gadget_demo_disp = null;</span>
+<span id="L14"><a href="#L14">14</a>   m_gadget_opening_disp = null;</span>
+<span id="L15"><a href="#L15">15</a>   m_gadget_ending_disp = null;</span>
+<span id="L16"><a href="#L16">16</a> </span>
+<span id="L17"><a href="#L17">17</a>   constructor() {</span>
+<span id="L18"><a href="#L18">18</a>     ::MenuSettingBase.constructor(null, null, true);</span>
+<span id="L19"><a href="#L19">19</a>   }</span>
+<span id="L20"><a href="#L20">20</a> </span>
+<span id="L21"><a href="#L21">21</a>   function init() {</span>
+<span id="L22"><a href="#L22">22</a>     if (!::g_replay_end_bypass) {</span>
+<span id="L23"><a href="#L23">23</a>       m_itemKey = ::getItemKey(&quot;pause_materials&quot;);                  // 開始itemKey（もしくはindex値)</span>
+<span id="L24"><a href="#L24">24</a>     } else {</span>
+<span id="L25"><a href="#L25">25</a>       // リプレイからのメニューバイパス</span>
+<span id="L26"><a href="#L26">26</a>       m_itemKey = ::getItemKey(&quot;pause_materials&quot;, &quot;ReplayTheater&quot;); // 開始itemKey（もしくはindex値)</span>
+<span id="L27"><a href="#L27">27</a>     }</span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a> //タイトル固有のマテリアル定義を使うか</span>
+<span id="L30"><a href="#L30">30</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L31"><a href="#L31">31</a>     if (&quot;material_title_param_use&quot; in title_prof &amp;&amp; title_prof.material_title_param_use) {</span>
+<span id="L32"><a href="#L32">32</a>       this.init_param(m_itemKey, conv_path(&quot;config/title_pause_materials.psb&quot;));</span>
+<span id="L33"><a href="#L33">33</a>     } else {</span>
+<span id="L34"><a href="#L34">34</a>       this.init_param(m_itemKey, &quot;config/pause_materials.psb&quot;);</span>
+<span id="L35"><a href="#L35">35</a>     }</span>
+<span id="L36"><a href="#L36">36</a> </span>
+<span id="L37"><a href="#L37">37</a>     this._init_menu();</span>
+<span id="L38"><a href="#L38">38</a> </span>
+<span id="L39"><a href="#L39">39</a>     m_menu_frame.set_motion_menu(conv_path(m_param[&quot;motion_path&quot;]),m_param[&quot;motion_chara&quot;],m_param[&quot;motion_play&quot;]);//menu_frame_base.nut</span>
+<span id="L40"><a href="#L40">40</a> </span>
+<span id="L41"><a href="#L41">41</a>     if (::g_replay_end_bypass) {</span>
+<span id="L42"><a href="#L42">42</a>       m_bypass_menu_frame = true;</span>
+<span id="L43"><a href="#L43">43</a>     }</span>
+<span id="L44"><a href="#L44">44</a>   }</span>
+<span id="L45"><a href="#L45">45</a> </span>
+<span id="L46"><a href="#L46">46</a>   function _init_menu() {</span>
+<span id="L47"><a href="#L47">47</a>   }</span>
+<span id="L48"><a href="#L48">48</a> </span>
+<span id="L49"><a href="#L49">49</a>   function mainloop_begin() {</span>
+<span id="L50"><a href="#L50">50</a>     ::g_wallpaper.set_mode(4);</span>
+<span id="L51"><a href="#L51">51</a> </span>
+<span id="L52"><a href="#L52">52</a>     local _open = ::g_replay_end_bypass ? false : true;</span>
+<span id="L53"><a href="#L53">53</a>     this.open(false, _open);</span>
+<span id="L54"><a href="#L54">54</a> </span>
+<span id="L55"><a href="#L55">55</a>     if (::g_title_gadget) {</span>
+<span id="L56"><a href="#L56">56</a>       ::g_title_gadget.allOffGadget();</span>
+<span id="L57"><a href="#L57">57</a>       ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L58"><a href="#L58">58</a>       m_gadget_logo_disp = ::g_title_gadget.m_logo_disp;</span>
+<span id="L59"><a href="#L59">59</a>       m_gadget_demo_disp = ::g_title_gadget.m_demo_disp;</span>
+<span id="L60"><a href="#L60">60</a>       if (&quot;m_opening_disp&quot; in ::g_title_gadget) m_gadget_opening_disp = ::g_title_gadget.m_opening_disp;</span>
+<span id="L61"><a href="#L61">61</a>       else                                      m_gadget_opening_disp = false;</span>
+<span id="L62"><a href="#L62">62</a>       if (&quot;m_ending_disp&quot;  in ::g_title_gadget) m_gadget_ending_disp  = ::g_title_gadget.m_ending_disp;</span>
+<span id="L63"><a href="#L63">63</a>       else                                      m_gadget_ending_disp  = false;</span>
+<span id="L64"><a href="#L64">64</a>       ::g_title_gadget.corpLogoGadgetOnOff(false);</span>
+<span id="L65"><a href="#L65">65</a>       ::g_title_gadget.playDemoGadgetOnOff(false);</span>
+<span id="L66"><a href="#L66">66</a>       ::g_title_gadget.movieGadgetOnOff(false);</span>
+<span id="L67"><a href="#L67">67</a>       if (&quot;openingGadgetDispOnOff&quot; in ::g_title_gadget) ::g_title_gadget.openingGadgetDispOnOff(false);</span>
+<span id="L68"><a href="#L68">68</a>       if (&quot;openingGadgetOnOff&quot;     in ::g_title_gadget) ::g_title_gadget.openingGadgetOnOff(false);</span>
+<span id="L69"><a href="#L69">69</a>       if (&quot;endingGadgetOnOff&quot;      in ::g_title_gadget) ::g_title_gadget.endingGadgetOnOff(false);</span>
+<span id="L70"><a href="#L70">70</a>     }</span>
+<span id="L71"><a href="#L71">71</a>   }</span>
+<span id="L72"><a href="#L72">72</a>   </span>
+<span id="L73"><a href="#L73">73</a>   function mainloop_end() {</span>
+<span id="L74"><a href="#L74">74</a>     local _logodemo_disp = function () {</span>
+<span id="L75"><a href="#L75">75</a>       if (m_gadget_logo_disp) ::g_title_gadget.corpLogoGadgetOnOff();</span>
+<span id="L76"><a href="#L76">76</a>       else                    ::g_title_gadget.corpLogoGadgetOnOff(false);</span>
+<span id="L77"><a href="#L77">77</a>       if (m_gadget_demo_disp) ::g_title_gadget.playDemoGadgetOnOff();</span>
+<span id="L78"><a href="#L78">78</a>       else                    ::g_title_gadget.playDemoGadgetOnOff(false);</span>
+<span id="L79"><a href="#L79">79</a>     }</span>
+<span id="L80"><a href="#L80">80</a> </span>
+<span id="L81"><a href="#L81">81</a>     if (::g_title_gadget) {</span>
+<span id="L82"><a href="#L82">82</a>       if (m_gadget_logo_disp || m_gadget_demo_disp) {</span>
+<span id="L83"><a href="#L83">83</a>         ::g_title_gadget.allOffGadget();</span>
+<span id="L84"><a href="#L84">84</a>         ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L85"><a href="#L85">85</a>         _logodemo_disp();</span>
+<span id="L86"><a href="#L86">86</a>       } else {</span>
+<span id="L87"><a href="#L87">87</a>         // 魔法は専用処理</span>
+<span id="L88"><a href="#L88">88</a>         if (::util_is_mahodss() == true) {</span>
+<span id="L89"><a href="#L89">89</a>           if (m_gadget_opening_disp == true) {</span>
+<span id="L90"><a href="#L90">90</a>             ::g_title_gadget.allOffGadget();</span>
+<span id="L91"><a href="#L91">91</a>             ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L92"><a href="#L92">92</a>             ::g_title_gadget.playDemoGadgetOnOff();</span>
+<span id="L93"><a href="#L93">93</a>             m_gadget_demo_disp = true;  // デモガジェットを表示していることにする</span>
+<span id="L94"><a href="#L94">94</a>           } else</span>
+<span id="L95"><a href="#L95">95</a>           if (m_gadget_ending_disp == true) {</span>
+<span id="L96"><a href="#L96">96</a>             ::g_title_gadget.endingGadgetOnOff(true);</span>
+<span id="L97"><a href="#L97">97</a>           } else</span>
+<span id="L98"><a href="#L98">98</a>           if (&quot;isGadgetPlay&quot; in ::g_title_gadget &amp;&amp; ::g_title_gadget.isGadgetPlay == true) {</span>
+<span id="L99"><a href="#L99">99</a>             ::g_title_gadget.onoffGadget();</span>
+<span id="L100"><a href="#L100">100</a>           }</span>
+<span id="L101"><a href="#L101">101</a>         } else</span>
+<span id="L102"><a href="#L102">102</a> //オープニングガジェット再生中はガジェット非表示にします</span>
+<span id="L103"><a href="#L103">103</a>         if (&quot;openingGadgetDispOnOff&quot; in ::g_title_gadget) {</span>
+<span id="L104"><a href="#L104">104</a>           if (m_gadget_opening_disp == true) {</span>
+<span id="L105"><a href="#L105">105</a>             ::g_title_gadget.allOffGadget();</span>
+<span id="L106"><a href="#L106">106</a>             ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L107"><a href="#L107">107</a>             ::g_title_gadget.openingGadgetDispOnOff();</span>
+<span id="L108"><a href="#L108">108</a>           } else {</span>
+<span id="L109"><a href="#L109">109</a>             if (m_gadget_logo_disp == false &amp;&amp; m_gadget_demo_disp == false) {</span>
+<span id="L110"><a href="#L110">110</a>               ::g_title_gadget.allOnGadget();</span>
+<span id="L111"><a href="#L111">111</a>               ::g_title_gadget.allSetOpacity(255);</span>
+<span id="L112"><a href="#L112">112</a> //セッティングガジェットの内容を再現させるようにしました</span>
+<span id="L113"><a href="#L113">113</a>               ::g_title_gadget.onoffGadget();</span>
+<span id="L114"><a href="#L114">114</a> //魔法だけ別処理にします</span>
+<span id="L115"><a href="#L115">115</a>               if (::util_is_mahodss() == true) {</span>
+<span id="L116"><a href="#L116">116</a> //プレイ中でない（メモリチェックなどの）場合はガジェットを消します</span>
+<span id="L117"><a href="#L117">117</a>                 local _ctrl = ::g_emu_task.getStandaloneControl();</span>
+<span id="L118"><a href="#L118">118</a>                 if (&quot;m_gadget_mode&quot; in _ctrl &amp;&amp; _ctrl.m_gadget_mode != GADGET_MODE_PLAY) {</span>
+<span id="L119"><a href="#L119">119</a>                   ::g_title_gadget.allOffGadget();</span>
+<span id="L120"><a href="#L120">120</a>                   ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L121"><a href="#L121">121</a>                 }</span>
+<span id="L122"><a href="#L122">122</a>               }</span>
+<span id="L123"><a href="#L123">123</a>             }</span>
+<span id="L124"><a href="#L124">124</a>             ::g_title_gadget.openingGadgetOnOff(false);</span>
+<span id="L125"><a href="#L125">125</a>           }</span>
+<span id="L126"><a href="#L126">126</a>           _logodemo_disp();</span>
+<span id="L127"><a href="#L127">127</a>         } else {</span>
+<span id="L128"><a href="#L128">128</a> //ムービー再生中はガジェット非表示にします</span>
+<span id="L129"><a href="#L129">129</a>           if (::g_movie_player) {</span>
+<span id="L130"><a href="#L130">130</a>             ::g_title_gadget.allOffGadget();</span>
+<span id="L131"><a href="#L131">131</a>             ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L132"><a href="#L132">132</a>           } else {</span>
+<span id="L133"><a href="#L133">133</a>             ::g_title_gadget.allOnGadget();</span>
+<span id="L134"><a href="#L134">134</a>             ::g_title_gadget.allSetOpacity(255);</span>
+<span id="L135"><a href="#L135">135</a> //セッティングガジェットの内容を再現させるようにしました</span>
+<span id="L136"><a href="#L136">136</a>             ::g_title_gadget.onoffGadget();</span>
+<span id="L137"><a href="#L137">137</a>           }</span>
+<span id="L138"><a href="#L138">138</a>           ::g_title_gadget.corpLogoGadgetOnOff(false);</span>
+<span id="L139"><a href="#L139">139</a>           ::g_title_gadget.playDemoGadgetOnOff(false);</span>
+<span id="L140"><a href="#L140">140</a>         }</span>
+<span id="L141"><a href="#L141">141</a>       }</span>
+<span id="L142"><a href="#L142">142</a>       ::g_title_gadget.movieGadgetOnOff(true);</span>
+<span id="L143"><a href="#L143">143</a>     }</span>
+<span id="L144"><a href="#L144">144</a> </span>
+<span id="L145"><a href="#L145">145</a>     this.close();</span>
+<span id="L146"><a href="#L146">146</a>     ::setItemKey(&quot;pause_materials&quot;, m_itemKey);</span>
+<span id="L147"><a href="#L147">147</a> </span>
+<span id="L148"><a href="#L148">148</a>     ::set_wallpaper();</span>
+<span id="L149"><a href="#L149">149</a>   }</span>
+<span id="L150"><a href="#L150">150</a> </span>
+<span id="L151"><a href="#L151">151</a>   function mainloop_action(_input) {</span>
+<span id="L152"><a href="#L152">152</a>     ::util_update_button_motion( m_menu_frame.m_motion );</span>
+<span id="L153"><a href="#L153">153</a> </span>
+<span id="L154"><a href="#L154">154</a>     return false;</span>
+<span id="L155"><a href="#L155">155</a>   }</span>
+<span id="L156"><a href="#L156">156</a> </span>
+<span id="L157"><a href="#L157">157</a>   function _exec_ReplayTheater() {</span>
+<span id="L158"><a href="#L158">158</a>     this.close();</span>
+<span id="L159"><a href="#L159">159</a> </span>
+<span id="L160"><a href="#L160">160</a> //意味がないコードっぽいがタイトルプロフに記述するようにしました</span>
+<span id="L161"><a href="#L161">161</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L162"><a href="#L162">162</a>     if (&quot;title_replay_before_allongadget&quot; in title_prof &amp;&amp; title_prof.title_replay_before_allongadget)</span>
+<span id="L163"><a href="#L163">163</a>       ::g_title_gadget.allOnGadget();</span>
+<span id="L164"><a href="#L164">164</a> </span>
+<span id="L165"><a href="#L165">165</a>     local _ret = true;</span>
+<span id="L166"><a href="#L166">166</a>     local _ctrl = ::g_emu_task.getStandaloneControl();</span>
+<span id="L167"><a href="#L167">167</a> </span>
+<span id="L168"><a href="#L168">168</a>     if (!::g_replay_end_bypass) {</span>
+<span id="L169"><a href="#L169">169</a>       if (_ctrl &amp;&amp; _ctrl.isPlaying()) {</span>
+<span id="L170"><a href="#L170">170</a>         if (!::motion_dialog_confirm(DIALOG_NORMAL_REPLAY_THEATER)) {</span>
+<span id="L171"><a href="#L171">171</a>           _ret = false;</span>
+<span id="L172"><a href="#L172">172</a>         } else {</span>
+<span id="L173"><a href="#L173">173</a>           ::stop_replay();</span>
+<span id="L174"><a href="#L174">174</a> </span>
+<span id="L175"><a href="#L175">175</a> //連続して決定されないように１フレウェイトを入れます</span>
+<span id="L176"><a href="#L176">176</a>           wait();</span>
+<span id="L177"><a href="#L177">177</a>         }</span>
+<span id="L178"><a href="#L178">178</a>       }</span>
+<span id="L179"><a href="#L179">179</a>     }</span>
+<span id="L180"><a href="#L180">180</a> </span>
+<span id="L181"><a href="#L181">181</a>     if (_ret) {</span>
+<span id="L182"><a href="#L182">182</a>       m_child_result = mode_replayviewer(ReplayViwerTypes.VIEWER);</span>
+<span id="L183"><a href="#L183">183</a>     }</span>
+<span id="L184"><a href="#L184">184</a> </span>
+<span id="L185"><a href="#L185">185</a>     if (::g_title_gadget) {</span>
+<span id="L186"><a href="#L186">186</a>       ::g_title_gadget.allOffGadget();</span>
+<span id="L187"><a href="#L187">187</a>       ::g_title_gadget.allSetOpacity(0);</span>
+<span id="L188"><a href="#L188">188</a>     }</span>
+<span id="L189"><a href="#L189">189</a>     this.open();</span>
+<span id="L190"><a href="#L190">190</a>   }</span>
+<span id="L191"><a href="#L191">191</a> </span>
+<span id="L192"><a href="#L192">192</a>   function _exec_VisualGallery() {</span>
+<span id="L193"><a href="#L193">193</a>     this.close(); // 閉じる</span>
+<span id="L194"><a href="#L194">194</a>     ::util_load_script( conv_path(SCRIPT_MODE_VISUAL_GALLERY_PATH) );</span>
+<span id="L195"><a href="#L195">195</a>     m_child_result = mode_visual_gallery();</span>
+<span id="L196"><a href="#L196">196</a>     this.open();</span>
+<span id="L197"><a href="#L197">197</a>   }</span>
+<span id="L198"><a href="#L198">198</a> </span>
+<span id="L199"><a href="#L199">199</a>   function _exec_CardGallery() {</span>
+<span id="L200"><a href="#L200">200</a>     this.close(); // 閉じる</span>
+<span id="L201"><a href="#L201">201</a>     ::util_load_script( conv_path(SCRIPT_TITLE_MODE_CARD_GALLERY_PATH) );</span>
+<span id="L202"><a href="#L202">202</a>     m_child_result = mode_card_gallery();</span>
+<span id="L203"><a href="#L203">203</a>     this.open();</span>
+<span id="L204"><a href="#L204">204</a>   }</span>
+<span id="L205"><a href="#L205">205</a> </span>
+<span id="L206"><a href="#L206">206</a>   function _exec_IllustGallery() {</span>
+<span id="L207"><a href="#L207">207</a>     this.close(); // 閉じる</span>
+<span id="L208"><a href="#L208">208</a>     ::util_load_script( conv_path(SCRIPT_TITLE_MODE_ILLUST_GALLERY_PATH) );</span>
+<span id="L209"><a href="#L209">209</a>     m_child_result = mode_illust_gallery();</span>
+<span id="L210"><a href="#L210">210</a>     this.open();</span>
+<span id="L211"><a href="#L211">211</a>   }</span>
+<span id="L212"><a href="#L212">212</a> </span>
+<span id="L213"><a href="#L213">213</a>   function _exec_SoundGallery() {</span>
+<span id="L214"><a href="#L214">214</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L215"><a href="#L215">215</a>     if (!(&quot;sound_gallery_material_menu_not_close&quot; in title_prof &amp;&amp; title_prof.sound_gallery_material_menu_not_close))</span>
+<span id="L216"><a href="#L216">216</a>       this.close(); // 閉じる</span>
+<span id="L217"><a href="#L217">217</a>     ::util_load_script( conv_path(SCRIPT_MODE_SOUND_GALLERY_PATH) );</span>
+<span id="L218"><a href="#L218">218</a>     ::util_load_script( conv_path(SCRIPT_TITLE_MODE_SOUND_GALLERY_PATH) );</span>
+<span id="L219"><a href="#L219">219</a>     m_child_result = mode_sound_gallery();</span>
+<span id="L220"><a href="#L220">220</a>     if (!(&quot;sound_gallery_material_menu_not_close&quot; in title_prof &amp;&amp; title_prof.sound_gallery_material_menu_not_close))</span>
+<span id="L221"><a href="#L221">221</a>       this.open();</span>
+<span id="L222"><a href="#L222">222</a>   }</span>
+<span id="L223"><a href="#L223">223</a> </span>
+<span id="L224"><a href="#L224">224</a>   function _exec_BattleHistory() {</span>
+<span id="L225"><a href="#L225">225</a>     this.close(); // 閉じる</span>
+<span id="L226"><a href="#L226">226</a> </span>
+<span id="L227"><a href="#L227">227</a>     ::util_load_script( conv_path(SCRIPT_MODE_HISTORY_PATH) );</span>
+<span id="L228"><a href="#L228">228</a>     m_child_result = mode_history();</span>
+<span id="L229"><a href="#L229">229</a> </span>
+<span id="L230"><a href="#L230">230</a>     this.open();</span>
+<span id="L231"><a href="#L231">231</a>   }</span>
+<span id="L232"><a href="#L232">232</a> </span>
+<span id="L233"><a href="#L233">233</a>   function _exec_StaffCredit() {</span>
+<span id="L234"><a href="#L234">234</a> // wipeのプライオリティをmenuより下げる</span>
+<span id="L235"><a href="#L235">235</a>     m_bu_prio = ::g_wipe.getPriority();</span>
+<span id="L236"><a href="#L236">236</a>     ::g_wipe.setPriority(-1);</span>
+<span id="L237"><a href="#L237">237</a>     ::g_wipe.open(false, 0, 0x00ff,4.0);</span>
+<span id="L238"><a href="#L238">238</a> </span>
+<span id="L239"><a href="#L239">239</a>     this.close(); // 閉じる</span>
+<span id="L240"><a href="#L240">240</a> </span>
+<span id="L241"><a href="#L241">241</a>     ::util_load_script( conv_path(SCRIPT_MODE_STAFF_PATH) );</span>
+<span id="L242"><a href="#L242">242</a>     m_child_result = mode_staff();</span>
+<span id="L243"><a href="#L243">243</a> </span>
+<span id="L244"><a href="#L244">244</a>     this.open();</span>
+<span id="L245"><a href="#L245">245</a> </span>
+<span id="L246"><a href="#L246">246</a> // wipeのプライオリティを元に戻す</span>
+<span id="L247"><a href="#L247">247</a>     ::g_wipe.close(false, 0, 0x0000);</span>
+<span id="L248"><a href="#L248">248</a>     ::g_wipe.setPriority(m_bu_prio);</span>
+<span id="L249"><a href="#L249">249</a>   }</span>
+<span id="L250"><a href="#L250">250</a> </span>
+<span id="L251"><a href="#L251">251</a> </span>
+<span id="L252"><a href="#L252">252</a> </span>
+<span id="L253"><a href="#L253">253</a>   function _exec_StageSelect() {</span>
+<span id="L254"><a href="#L254">254</a>     this.close(); // 閉じる</span>
+<span id="L255"><a href="#L255">255</a>     ::util_load_script( conv_path(&quot;script/title_mode_stage_select.nut&quot;) );</span>
+<span id="L256"><a href="#L256">256</a>     m_child_result = mode_stage_select();</span>
+<span id="L257"><a href="#L257">257</a>     this.open();</span>
+<span id="L258"><a href="#L258">258</a>   }</span>
+<span id="L259"><a href="#L259">259</a> </span>
+<span id="L260"><a href="#L260">260</a> };</span>
+</pre>

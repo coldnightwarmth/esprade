@@ -1,0 +1,407 @@
+<!doctype html><meta charset="utf-8"><title>title_standalone_battle_history.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>title_standalone_battle_history.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> </span>
+<span id="L2"><a href="#L2">2</a> // battleHistory_* : TitleStandAloneControl が所有する機能</span>
+<span id="L3"><a href="#L3">3</a> // class TitleStandAloneControl のメンバ関数</span>
+<span id="L4"><a href="#L4">4</a> // title_standalone.nut の末尾でロードされます</span>
+<span id="L5"><a href="#L5">5</a> </span>
+<span id="L6"><a href="#L6">6</a> // [補足] 関数名先頭に battleHistory_ をつけています。 後続タイトルに移植するとき楽なので。 また、 title_standalone.nut から呼び出す際に、 バトルヒストリー用の機能であることを明確にするため。仕様変更時の影響調査をしやすくするため。</span>
+<span id="L7"><a href="#L7">7</a> // [補足] 今村さんと相談し、この構成にしました。安全性のため。また、位置づけをわかりやすくするためです。</span>
+<span id="L8"><a href="#L8">8</a> //        ※フィーバロンのように「TitleStandAloneControlの派生クラス」にすると、位置づけがわかりづらく、複数インスタンスを持つことによるリスクがあるので。</span>
+<span id="L9"><a href="#L9">9</a> </span>
+<span id="L10"><a href="#L10">10</a> //EXRAM関係各関数、使用しないということでひとまず空にします</span>
+<span id="L11"><a href="#L11">11</a>   function TitleStandAloneControl::flushExramBattleHistory() {  }</span>
+<span id="L12"><a href="#L12">12</a>   function TitleStandAloneControl::flushExramBattleHistoryWithNowScore() {  }</span>
+<span id="L13"><a href="#L13">13</a>   function TitleStandAloneControl::battleHistory_flushExramBattleHistory() {  }</span>
+<span id="L14"><a href="#L14">14</a>   function TitleStandAloneControl::battleHistory_flushExramBattleHistoryWithNowScore() {  }</span>
+<span id="L15"><a href="#L15">15</a>   function TitleStandAloneControl::battleHistory_clearExramBattleHistory() {  }</span>
+<span id="L16"><a href="#L16">16</a> </span>
+<span id="L17"><a href="#L17">17</a>   function TitleStandAloneControl::battleHistory_isRecordableBattleHistory() {</span>
+<span id="L18"><a href="#L18">18</a>     if (!isNormalStyle()) return false;</span>
+<span id="L19"><a href="#L19">19</a> </span>
+<span id="L20"><a href="#L20">20</a> //二人同時プレイ開始でもコンティニュープレイ済み扱いとなります</span>
+<span id="L21"><a href="#L21">21</a>     if  (isContinuePlayed()) return false;</span>
+<span id="L22"><a href="#L22">22</a> </span>
+<span id="L23"><a href="#L23">23</a>     // リプレイ記録じゃない場合は登録しない</span>
+<span id="L24"><a href="#L24">24</a>     if (::g_emu_task.replayMode != &quot;record&quot;) return false;</span>
+<span id="L25"><a href="#L25">25</a> </span>
+<span id="L26"><a href="#L26">26</a>     // QUICK LOADした場合は登録しない</span>
+<span id="L27"><a href="#L27">27</a>     if (::g_state_quick_loaded) return false;</span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a>     // プレイ中全般</span>
+<span id="L30"><a href="#L30">30</a>     if (!g_emu_task.getRamValue(32, EXRAM_IS_PLAYING) || g_emu_task.replayMode == &quot;play&quot;) return false;</span>
+<span id="L31"><a href="#L31">31</a> </span>
+<span id="L32"><a href="#L32">32</a>     return true;</span>
+<span id="L33"><a href="#L33">33</a>   }</span>
+<span id="L34"><a href="#L34">34</a> </span>
+<span id="L35"><a href="#L35">35</a>   function TitleStandAloneControl::battleHistory_updateReachedScene() {</span>
+<span id="L36"><a href="#L36">36</a>     if (!isNormalStyle()) return false;</span>
+<span id="L37"><a href="#L37">37</a> </span>
+<span id="L38"><a href="#L38">38</a> //二人同時プレイ開始でもコンティニュープレイ済み扱いとなります</span>
+<span id="L39"><a href="#L39">39</a>     if  (isContinuePlayed()) return false;</span>
+<span id="L40"><a href="#L40">40</a> </span>
+<span id="L41"><a href="#L41">41</a>     // QUICK LOADした場合は登録しない</span>
+<span id="L42"><a href="#L42">42</a>     if (::g_state_quick_loaded) return false;</span>
+<span id="L43"><a href="#L43">43</a> </span>
+<span id="L44"><a href="#L44">44</a>     // ACワンコイン到達場面</span>
+<span id="L45"><a href="#L45">45</a>     if (getGameMode() != GAME_MODE_0_ARCADE) return;</span>
+<span id="L46"><a href="#L46">46</a> </span>
+<span id="L47"><a href="#L47">47</a>     local _scene = getReachedSceneMotionForHistory();</span>
+<span id="L48"><a href="#L48">48</a>     local _old = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.REACHED_SCENE_A);</span>
+<span id="L49"><a href="#L49">49</a>     if (_scene &gt; _old) ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).set_data(HISTORY.REACHED_SCENE_A, _scene);</span>
+<span id="L50"><a href="#L50">50</a>     printf((&quot;current _scene[%d] battleHistory[%d]\n&quot;), _scene, ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.REACHED_SCENE_A));</span>
+<span id="L51"><a href="#L51">51</a>   }</span>
+<span id="L52"><a href="#L52">52</a> </span>
+<span id="L53"><a href="#L53">53</a> </span>
+<span id="L54"><a href="#L54">54</a> //ヒストリー、プレイ中ポーリング</span>
+<span id="L55"><a href="#L55">55</a>   function TitleStandAloneControl::battleHistory_checkAtPoll() {</span>
+<span id="L56"><a href="#L56">56</a>     if (!battleHistory_isRecordableBattleHistory()) return;</span>
+<span id="L57"><a href="#L57">57</a> </span>
+<span id="L58"><a href="#L58">58</a>     // 撃破</span>
+<span id="L59"><a href="#L59">59</a>     if (g_emu_task.getRamValue(32, EXRAM_BATTLE_HISTORY_BOSS_DEFEAT_EVENT_STATUS) == EXRAM_EVENT_STATUS_FIRE) {</span>
+<span id="L60"><a href="#L60">60</a>       local _mode = getGameMode();</span>
+<span id="L61"><a href="#L61">61</a>       if (getSceneDetail() == SCENEDETAIL_STAGE5SECRET_BOSS) {</span>
+<span id="L62"><a href="#L62">62</a>         _mode--;</span>
+<span id="L63"><a href="#L63">63</a> </span>
+<span id="L64"><a href="#L64">64</a>         local _alice = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_S);</span>
+<span id="L65"><a href="#L65">65</a>         _alice += ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_P);</span>
+<span id="L66"><a href="#L66">66</a>         _alice += ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_C);</span>
+<span id="L67"><a href="#L67">67</a>         if (_alice == 0) m_unlock_alice = 1;</span>
+<span id="L68"><a href="#L68">68</a>       }</span>
+<span id="L69"><a href="#L69">69</a>       local _history_boss = HISTORY.BOSS_DEFEAT_1AM_A + getBossSceneForHistory() * 4 + _mode;</span>
+<span id="L70"><a href="#L70">70</a>       ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).add_data(_history_boss, 1);</span>
+<span id="L71"><a href="#L71">71</a> </span>
+<span id="L72"><a href="#L72">72</a> //ヒストリー、アーケードクリア回数</span>
+<span id="L73"><a href="#L73">73</a>     if (getGameMode() == GAME_MODE_0_ARCADE &amp;&amp; _history_boss == HISTORY.BOSS_DEFEAT_LB_A)</span>
+<span id="L74"><a href="#L74">74</a>       battleHistory_arcadeClearCountUp();</span>
+<span id="L75"><a href="#L75">75</a> </span>
+<span id="L76"><a href="#L76">76</a> //printf(&quot;EXRAM_BATTLE_HISTORY_BOSS_DEFEAT_EVENT_STATUS %d\n\n&quot;,_history_boss);</span>
+<span id="L77"><a href="#L77">77</a> </span>
+<span id="L78"><a href="#L78">78</a>       g_emu_task.setRamValue(32, EXRAM_BATTLE_HISTORY_BOSS_DEFEAT_EVENT_STATUS, EXRAM_EVENT_STATUS_DONE);</span>
+<span id="L79"><a href="#L79">79</a>     }</span>
+<span id="L80"><a href="#L80">80</a>   }</span>
+<span id="L81"><a href="#L81">81</a> </span>
+<span id="L82"><a href="#L82">82</a> // アーケードノーミスクリア各エリア</span>
+<span id="L83"><a href="#L83">83</a>   function TitleStandAloneControl::battleHistory_arcadeClearArea(_area) {</span>
+<span id="L84"><a href="#L84">84</a>     if (!battleHistory_isRecordableBattleHistory()) return;</span>
+<span id="L85"><a href="#L85">85</a> </span>
+<span id="L86"><a href="#L86">86</a>     if (getGameMode() != GAME_MODE_0_ARCADE) return;</span>
+<span id="L87"><a href="#L87">87</a> </span>
+<span id="L88"><a href="#L88">88</a>     ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).add_data(HISTORY.NOMISS_1A_1 + _area, 1);</span>
+<span id="L89"><a href="#L89">89</a>   }</span>
+<span id="L90"><a href="#L90">90</a> </span>
+<span id="L91"><a href="#L91">91</a> // アーケードオールクリア、ミス数別</span>
+<span id="L92"><a href="#L92">92</a>   function TitleStandAloneControl::battleHistory_arcadeClearCountUp() {</span>
+<span id="L93"><a href="#L93">93</a>     if (!battleHistory_isRecordableBattleHistory()) return;</span>
+<span id="L94"><a href="#L94">94</a> </span>
+<span id="L95"><a href="#L95">95</a>     if (getGameMode() != GAME_MODE_0_ARCADE) return;</span>
+<span id="L96"><a href="#L96">96</a> </span>
+<span id="L97"><a href="#L97">97</a>     local _miss_count = 0;</span>
+<span id="L98"><a href="#L98">98</a>     switch (getPlay1p2pType()) {</span>
+<span id="L99"><a href="#L99">99</a>     case PLAY_1P_2P_TYPE_1P_ONLY:</span>
+<span id="L100"><a href="#L100">100</a>       _miss_count = get1pMissCountForMedal();</span>
+<span id="L101"><a href="#L101">101</a>       break;</span>
+<span id="L102"><a href="#L102">102</a>     case PLAY_1P_2P_TYPE_2P_ONLY:</span>
+<span id="L103"><a href="#L103">103</a>       _miss_count = get2pMissCountForMedal();</span>
+<span id="L104"><a href="#L104">104</a>       break;</span>
+<span id="L105"><a href="#L105">105</a>     case PLAY_1P_2P_TYPE_LOCAL_COOP:</span>
+<span id="L106"><a href="#L106">106</a>       return;</span>
+<span id="L107"><a href="#L107">107</a>       break;</span>
+<span id="L108"><a href="#L108">108</a>     }</span>
+<span id="L109"><a href="#L109">109</a>     if (_miss_count &lt; 0 || _miss_count &gt; 4) _miss_count = 4;</span>
+<span id="L110"><a href="#L110">110</a> </span>
+<span id="L111"><a href="#L111">111</a>     ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).add_data(HISTORY.ARCADE_CLEAR_MISS_0 + _miss_count, 1);</span>
+<span id="L112"><a href="#L112">112</a>   }</span>
+<span id="L113"><a href="#L113">113</a> </span>
+<span id="L114"><a href="#L114">114</a> </span>
+<span id="L115"><a href="#L115">115</a> // クレジット制限</span>
+<span id="L116"><a href="#L116">116</a> // [補足] データとしてbattleHistoryを使っているので、title_standalone.nutよりは、当nutのほうが、置き場所としては妥当</span>
+<span id="L117"><a href="#L117">117</a>   function TitleStandAloneControl::battleHistory_writeExramCreditControlMax() {</span>
+<span id="L118"><a href="#L118">118</a>     local _credit = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.CREDIT);</span>
+<span id="L119"><a href="#L119">119</a>     g_emu_task.setRamValue(32, EXRAM_CREDIT_CONTROL_MAX, _credit);</span>
+<span id="L120"><a href="#L120">120</a>       // ↑ガレッガと違って32bitなので注意</span>
+<span id="L121"><a href="#L121">121</a> </span>
+<span id="L122"><a href="#L122">122</a>     local _alice = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_S);</span>
+<span id="L123"><a href="#L123">123</a>     _alice += ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_P);</span>
+<span id="L124"><a href="#L124">124</a>     _alice += ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.BOSS_DEFEAT_SB_C);</span>
+<span id="L125"><a href="#L125">125</a>     g_emu_task.setRamValue(32, EXRAM_ALICEP_IS_UNLOCKED, _alice ? 1 : 0);</span>
+<span id="L126"><a href="#L126">126</a>   }</span>
+<span id="L127"><a href="#L127">127</a>   function TitleStandAloneControl::battleHistory_getIsCreditUnlimited(_credit) {</span>
+<span id="L128"><a href="#L128">128</a>     if (_credit &gt;= CREDIT_STATUS_UNLIMITED) return true;</span>
+<span id="L129"><a href="#L129">129</a>     return false;</span>
+<span id="L130"><a href="#L130">130</a>   }</span>
+<span id="L131"><a href="#L131">131</a>   function TitleStandAloneControl::battleHistory_unlockCreditControlHistory() {</span>
+<span id="L132"><a href="#L132">132</a>     if (g_emu_task.getRamValue(32, EXRAM_DEV_SCENE_DETAIL_SELECT_SAVE_MODE)) return;  // ACチャレステートを保存するモードの場合、ダイアログを出さない</span>
+<span id="L133"><a href="#L133">133</a>     local _credit = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(HISTORY.CREDIT);</span>
+<span id="L134"><a href="#L134">134</a>     // [イメージ] HISTORY.CREDIT=0,1,2,3, 4,5,6,7, 8 : クレ制限2,3,4,5, 6,7,8,9, 無制限</span>
+<span id="L135"><a href="#L135">135</a>     if (battleHistory_getIsCreditUnlimited(_credit)) {</span>
+<span id="L136"><a href="#L136">136</a>       // もう無制限の場合、何もしない</span>
+<span id="L137"><a href="#L137">137</a>     } else {</span>
+<span id="L138"><a href="#L138">138</a>       // まだ無制限でない場合</span>
+<span id="L139"><a href="#L139">139</a>       // クレジット制限を1つアンロック</span>
+<span id="L140"><a href="#L140">140</a>       _credit++;</span>
+<span id="L141"><a href="#L141">141</a>       // 表示</span>
+<span id="L142"><a href="#L142">142</a>       if (!battleHistory_getIsCreditUnlimited(_credit)) {</span>
+<span id="L143"><a href="#L143">143</a>         // 増えた結果、まだ無制限でない場合</span>
+<span id="L144"><a href="#L144">144</a>         printf(&quot;投入できるクレジットが増えました。[%d]クレジットまで投入できます(%d)。\n&quot;, _credit + 2, DIALOG_NORMAL_INFO_CREDIT_03 + _credit - 1);</span>
+<span id="L145"><a href="#L145">145</a>         m_unlockCreditControlType = 1;</span>
+<span id="L146"><a href="#L146">146</a>         m_unlockCreditControlCredit = _credit;</span>
+<span id="L147"><a href="#L147">147</a>       } else {</span>
+<span id="L148"><a href="#L148">148</a>         // 増えた結果、無制限になった場合</span>
+<span id="L149"><a href="#L149">149</a>         printf(&quot;投入できるクレジットが無制限になりました。\nFREE PLAYが選択できるようになりました。(%d)\n&quot;, DIALOG_NORMAL_INFO_CREDIT_99);</span>
+<span id="L150"><a href="#L150">150</a>         m_unlockCreditControlType = 2;</span>
+<span id="L151"><a href="#L151">151</a>       }</span>
+<span id="L152"><a href="#L152">152</a>     }</span>
+<span id="L153"><a href="#L153">153</a>     ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).set_data(HISTORY.CREDIT, _credit);</span>
+<span id="L154"><a href="#L154">154</a>   }</span>
+<span id="L155"><a href="#L155">155</a>   function TitleStandAloneControl::battleHistory_writeExramCreditControlNow() {</span>
+<span id="L156"><a href="#L156">156</a>     // [補足] 更新タイミングは、「プレイ終了後」である。「プレイ終了後」のクレジット数が、「今投入済みのクレジット数」である。このタイミングで更新しないと、プレイ時に余分に入れたクレジットが、次のプレイで余分に使えてしまい、クレジット制限がゆるくなってしまう</span>
+<span id="L157"><a href="#L157">157</a>     local _creditNow = g_emu_task.getRamValue(16, 0x101226);  // エスプレイドのクレジットのアドレス</span>
+<span id="L158"><a href="#L158">158</a>     winPrintf(&quot;_creditNow[%d]\n&quot;, _creditNow);</span>
+<span id="L159"><a href="#L159">159</a>     g_emu_task.setRamValue(32, EXRAM_CREDIT_CONTROL_NOW, _creditNow);</span>
+<span id="L160"><a href="#L160">160</a>       // ↑ガレッガと違って32bitなので注意</span>
+<span id="L161"><a href="#L161">161</a>   }</span>
+<span id="L162"><a href="#L162">162</a>   function TitleStandAloneControl::battleHistory_showDialogCreditControl() {</span>
+<span id="L163"><a href="#L163">163</a>       // クレジット増加ダイアログ</span>
+<span id="L164"><a href="#L164">164</a>       if (m_unlockCreditControlType == 1) {</span>
+<span id="L165"><a href="#L165">165</a>         ::g_emu_task.pause = true;</span>
+<span id="L166"><a href="#L166">166</a>         ::motion_dialog_normal(DIALOG_NORMAL_INFO_CREDIT_03 + m_unlockCreditControlCredit - 1);</span>
+<span id="L167"><a href="#L167">167</a>         ::g_emu_task.pause = false;</span>
+<span id="L168"><a href="#L168">168</a>         m_unlockCreditControlType = 0;</span>
+<span id="L169"><a href="#L169">169</a>       } else if (m_unlockCreditControlType == 2) {</span>
+<span id="L170"><a href="#L170">170</a>         ::g_emu_task.pause = true;</span>
+<span id="L171"><a href="#L171">171</a>         ::motion_dialog_normal(DIALOG_NORMAL_INFO_CREDIT_99);</span>
+<span id="L172"><a href="#L172">172</a>         ::g_emu_task.pause = false;</span>
+<span id="L173"><a href="#L173">173</a>         m_unlockCreditControlType = 0;</span>
+<span id="L174"><a href="#L174">174</a>       }</span>
+<span id="L175"><a href="#L175">175</a> </span>
+<span id="L176"><a href="#L176">176</a>     if (m_unlock_alice == 1) {</span>
+<span id="L177"><a href="#L177">177</a>       ::g_emu_task.pause = true;</span>
+<span id="L178"><a href="#L178">178</a>       ::motion_dialog_normal(DIALOG_NORMAL_INFO_ALICE_UNLOCKED);</span>
+<span id="L179"><a href="#L179">179</a>       ::g_emu_task.pause = false;</span>
+<span id="L180"><a href="#L180">180</a>       m_unlock_alice = 0;</span>
+<span id="L181"><a href="#L181">181</a>     }</span>
+<span id="L182"><a href="#L182">182</a> </span>
+<span id="L183"><a href="#L183">183</a>   }</span>
+<span id="L184"><a href="#L184">184</a> // 以上、クレジット制限</span>
+<span id="L185"><a href="#L185">185</a> </span>
+<span id="L186"><a href="#L186">186</a> </span>
+<span id="L187"><a href="#L187">187</a> // アクセサ</span>
+<span id="L188"><a href="#L188">188</a> //EXRAM関係各関数、使用しないということでひとまず空にします</span>
+<span id="L189"><a href="#L189">189</a>   function TitleStandAloneControl::battleHistory_increaseExramBattleHistory(_index) {  }</span>
+<span id="L190"><a href="#L190">190</a>   function TitleStandAloneControl::battleHistory_readExramBattleHistory(_index) {  }</span>
+<span id="L191"><a href="#L191">191</a>   function TitleStandAloneControl::battleHistory_writeExramBattleHistory(_index, _value) {  }</span>
+<span id="L192"><a href="#L192">192</a> </span>
+<span id="L193"><a href="#L193">193</a>   // 直接 [用途] ACチャレンジと絆育成用。EXRAMはステートロードで消されてしまうし、ゲーム終了のフローが違っておりflush処理がないので。</span>
+<span id="L194"><a href="#L194">194</a>   // [補足] シンボル名に battleHistory を含めることでgrepしやすくしておく</span>
+<span id="L195"><a href="#L195">195</a>   function TitleStandAloneControl::battleHistory_add(_index, _value) {</span>
+<span id="L196"><a href="#L196">196</a>     // ログ [用途] motion実装前 &amp; motion用Squirrel実装前 のテスト用</span>
+<span id="L197"><a href="#L197">197</a>     winPrintf(&quot;■バトルヒストリー _index[%d] 加算_value[%d]\n&quot;, _index, _value);</span>
+<span id="L198"><a href="#L198">198</a> //    local _before = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(_index);</span>
+<span id="L199"><a href="#L199">199</a>     ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).add_data(_index, _value);</span>
+<span id="L200"><a href="#L200">200</a> //    local _after = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).get_data(_index);</span>
+<span id="L201"><a href="#L201">201</a> //    winPrintf(&quot;■バトルヒストリー _index[%d] before[%d] after[%d]\n&quot;, _index, _before, _after);</span>
+<span id="L202"><a href="#L202">202</a>   }</span>
+<span id="L203"><a href="#L203">203</a>   function TitleStandAloneControl::battleHistory_set(_index, _value) {</span>
+<span id="L204"><a href="#L204">204</a>     winPrintf(&quot;■バトルヒストリー _index[%d] 更新_value[%d]\n&quot;, _index, _value);</span>
+<span id="L205"><a href="#L205">205</a>     ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY).set_data(_index, _value);</span>
+<span id="L206"><a href="#L206">206</a>   }</span>
+<span id="L207"><a href="#L207">207</a> </span>
+<span id="L208"><a href="#L208">208</a> </span>
+<span id="L209"><a href="#L209">209</a> </span>
+<span id="L210"><a href="#L210">210</a> // アイテムドロップガジェット用</span>
+<span id="L211"><a href="#L211">211</a> // [注意] 福井のほうで実装予定です</span>
+<span id="L212"><a href="#L212">212</a> //        アクセサはケツイ専用に変更します（別件にも使いたいので）</span>
+<span id="L213"><a href="#L213">213</a> </span>
+<span id="L214"><a href="#L214">214</a>   // 開発用 単体テスト [使い方] title_standalone.nut の battleHistory_pushItemDrop() をコメントアウトしてそのかわりに battleHistory_testPushItemDrop() を書き、道中クリアのクイックロードをする</span>
+<span id="L215"><a href="#L215">215</a>   function battleHistory_testPushItemDrop(_type, _grade) {</span>
+<span id="L216"><a href="#L216">216</a>     // テストコード</span>
+<span id="L217"><a href="#L217">217</a>     // 5個用意</span>
+<span id="L218"><a href="#L218">218</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L219"><a href="#L219">219</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_SILVER);</span>
+<span id="L220"><a href="#L220">220</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_GOLD);</span>
+<span id="L221"><a href="#L221">221</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L222"><a href="#L222">222</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L223"><a href="#L223">223</a>     // 1段階進化 gsbbb -&gt; gssbb</span>
+<span id="L224"><a href="#L224">224</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L225"><a href="#L225">225</a>     // 進化しない gssbb -&gt; ggssb</span>
+<span id="L226"><a href="#L226">226</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_GOLD);</span>
+<span id="L227"><a href="#L227">227</a>     // 進化しない ggssb -&gt; ggsss</span>
+<span id="L228"><a href="#L228">228</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_SILVER);</span>
+<span id="L229"><a href="#L229">229</a>     // 2段階進化 ggsss -&gt; gggss -&gt; ggggs -&gt; ggggg</span>
+<span id="L230"><a href="#L230">230</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L231"><a href="#L231">231</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L232"><a href="#L232">232</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L233"><a href="#L233">233</a>     // それ以上進化しない ggggg -&gt; ggggg</span>
+<span id="L234"><a href="#L234">234</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_BRONZE);</span>
+<span id="L235"><a href="#L235">235</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_SILVER);</span>
+<span id="L236"><a href="#L236">236</a>     battleHistory_pushItemDrop(_type, ITEM_DROP_RANK_GOLD);</span>
+<span id="L237"><a href="#L237">237</a>     //テスト結果</span>
+<span id="L238"><a href="#L238">238</a>     //道中[銅空空空空]ボス[空空空空空]</span>
+<span id="L239"><a href="#L239">239</a>     //道中[銀銅空空空]ボス[空空空空空]</span>
+<span id="L240"><a href="#L240">240</a>     //道中[金銀銅空空]ボス[空空空空空]</span>
+<span id="L241"><a href="#L241">241</a>     //道中[金銀銅銅空]ボス[空空空空空]</span>
+<span id="L242"><a href="#L242">242</a>     //道中[金銀銅銅銅]ボス[空空空空空]</span>
+<span id="L243"><a href="#L243">243</a>     //道中[金銀銀銅銅]ボス[空空空空空]</span>
+<span id="L244"><a href="#L244">244</a>     //道中[金金銀銀銅]ボス[空空空空空]</span>
+<span id="L245"><a href="#L245">245</a>     //道中[金金銀銀銀]ボス[空空空空空]</span>
+<span id="L246"><a href="#L246">246</a>     //道中[金金金銀銀]ボス[空空空空空]</span>
+<span id="L247"><a href="#L247">247</a>     //道中[金金金金銀]ボス[空空空空空]</span>
+<span id="L248"><a href="#L248">248</a>     //道中[金金金金金]ボス[空空空空空]</span>
+<span id="L249"><a href="#L249">249</a>     //道中[金金金金金]ボス[空空空空空]</span>
+<span id="L250"><a href="#L250">250</a>     //道中[金金金金金]ボス[空空空空空]</span>
+<span id="L251"><a href="#L251">251</a>     //道中[金金金金金]ボス[空空空空空]</span>
+<span id="L252"><a href="#L252">252</a>   }</span>
+<span id="L253"><a href="#L253">253</a> </span>
+<span id="L254"><a href="#L254">254</a>   // アイテムドロップ メイン処理</span>
+<span id="L255"><a href="#L255">255</a>   function TitleStandAloneControl::battleHistory_pushItemDrop(_area, _grade) {</span>
+<span id="L256"><a href="#L256">256</a>     // [福井が担当する部分は、以下]</span>
+<span id="L257"><a href="#L257">257</a>     //    ガジェットscript（モーション制御script）へわたすデータを用意するところまで</span>
+<span id="L258"><a href="#L258">258</a>     //    [イメージ] 道中欄のゴールドのミヤモトのツボがドロップ、「今ドロップした欄」に表示</span>
+<span id="L259"><a href="#L259">259</a>     //    [イメージ] ドロップしたら、HISTORYを更新</span>
+<span id="L260"><a href="#L260">260</a>     //    [イメージ] 今の「道中アイテムリスト欄」は、ゴールドが3個、ブロンズが1個、空が1個 [補足] HISTORYの更新結果から単純に5個表示するだけ</span>
+<span id="L261"><a href="#L261">261</a> </span>
+<span id="L262"><a href="#L262">262</a>     if (!isPlaying()) return; // DEMO中はアイテムドロップしない</span>
+<span id="L263"><a href="#L263">263</a>     if (::g_emu_task.replayMode != &quot;record&quot;) return;  // 本番用 リプレイ記録中のみアイテムドロップする。クイックロード後はアイテムドロップしない。リプレイ再生中はアイテムドロップしない。</span>
+<span id="L264"><a href="#L264">264</a>     //if (::g_emu_task.replayMode == &quot;play&quot;) return;  // 開発用 リプレイ再生中はアイテムドロップしない。クイックロード後はアイテムドロップする。</span>
+<span id="L265"><a href="#L265">265</a> </span>
+<span id="L266"><a href="#L266">266</a>     winPrintf(&quot;■■■battleHistory_pushItemDrop■■■\n&quot;);</span>
+<span id="L267"><a href="#L267">267</a> </span>
+<span id="L268"><a href="#L268">268</a>     // gameMode等の取得</span>
+<span id="L269"><a href="#L269">269</a>     local _gameMode = getGameMode();</span>
+<span id="L270"><a href="#L270">270</a>     local _fighterType = getFighterTypeForRanking();</span>
+<span id="L271"><a href="#L271">271</a> </span>
+<span id="L272"><a href="#L272">272</a>     // アイテム追加</span>
+<span id="L273"><a href="#L273">273</a>     //  old配列作成</span>
+<span id="L274"><a href="#L274">274</a>     local _old = battleHistory_createOldItemList(_gameMode, _fighterType, _area);</span>
+<span id="L275"><a href="#L275">275</a>     //  new配列作成 [イメージ] &quot;金銀銅銅銅&quot; + &quot;銀&quot; -&gt; &quot;金銀銀銅銅&quot;</span>
+<span id="L276"><a href="#L276">276</a>     local _new = battleHistory_createNewItemList(_old, _grade);</span>
+<span id="L277"><a href="#L277">277</a>     // アイテム進化</span>
+<span id="L278"><a href="#L278">278</a>     //  new vs old</span>
+<span id="L279"><a href="#L279">279</a>     if (equalsArray(_new, _old) &amp;&amp; _grade &lt; ITEM_DROP_RANK_GOLD) {</span>
+<span id="L280"><a href="#L280">280</a>         // 配列の比較</span>
+<span id="L281"><a href="#L281">281</a>       // 新旧で変化ない場合 [イメージ] &quot;金銀銅銅銅&quot; + &quot;銅&quot; -&gt; &quot;金銀銅銅銅&quot; [補足] _gradeがgoldの場合はそれより上がないので、そのまま</span>
+<span id="L282"><a href="#L282">282</a>       _grade++;</span>
+<span id="L283"><a href="#L283">283</a>       _new = battleHistory_createNewItemList(_old, _grade);</span>
+<span id="L284"><a href="#L284">284</a>       if (equalsArray(_new, _old) &amp;&amp; _grade &lt; ITEM_DROP_RANK_GOLD) { </span>
+<span id="L285"><a href="#L285">285</a>         // 新旧で変化ない場合 [イメージ] &quot;金銀銀銀銀&quot; + &quot;銀&quot; -&gt; &quot;金銀銀銀銀&quot;</span>
+<span id="L286"><a href="#L286">286</a>         _grade++;</span>
+<span id="L287"><a href="#L287">287</a>         _new = battleHistory_createNewItemList(_old, _grade);</span>
+<span id="L288"><a href="#L288">288</a>         // [補足] 高速化(全部GOLDなら何もしない)は、あとで重たくなってからの考慮とする。処理のシンプルさを優先する</span>
+<span id="L289"><a href="#L289">289</a>       }</span>
+<span id="L290"><a href="#L290">290</a>     }</span>
+<span id="L291"><a href="#L291">291</a> </span>
+<span id="L292"><a href="#L292">292</a>     // アイテム一覧を更新</span>
+<span id="L293"><a href="#L293">293</a>     // _new to アイテム一覧 配列からそのままセットします</span>
+<span id="L294"><a href="#L294">294</a>     battleHistory_writeDroppedItemArray(_gameMode, _fighterType, _area, _new);</span>
+<span id="L295"><a href="#L295">295</a> </span>
+<span id="L296"><a href="#L296">296</a> </span>
+<span id="L297"><a href="#L297">297</a>     // TODO 「今のアイテム一覧は、これです」という情報をガジェットにわたし、ガジェット表示、という処理を書く</span>
+<span id="L298"><a href="#L298">298</a>     // [想定] ガジェットscriptのコールバックを呼び出して、_new をわたす</span>
+<span id="L299"><a href="#L299">299</a>     // TODO 「～がドロップしました」という情報をガジェットにわたし、ガジェット表示、という処理を書く</span>
+<span id="L300"><a href="#L300">300</a>     // [想定] ガジェットscriptのコールバックを呼び出して、_grade をわたす [補足] [仕様] 「加工後の値」をわたす。加工前では、実際のアイテム変化と乖離して、プレイヤーがわかりづらいので。</span>
+<span id="L301"><a href="#L301">301</a>   }</span>
+<span id="L302"><a href="#L302">302</a> </span>
+<span id="L303"><a href="#L303">303</a>   // 比較</span>
+<span id="L304"><a href="#L304">304</a>   function TitleStandAloneControl::equalsArray(_a, _b) {</span>
+<span id="L305"><a href="#L305">305</a>     // [注意] intのみ動作確認しているので、ほかで使う場合はバグ考慮をすること</span>
+<span id="L306"><a href="#L306">306</a>     if (_a.len() != _b.len()) return false;</span>
+<span id="L307"><a href="#L307">307</a>     local _i</span>
+<span id="L308"><a href="#L308">308</a>     for (_i = 0; _i &lt; _a.len(); _i++) {</span>
+<span id="L309"><a href="#L309">309</a>       if (_a[_i] != _b[_i]) return false;</span>
+<span id="L310"><a href="#L310">310</a>     }</span>
+<span id="L311"><a href="#L311">311</a>     return true;</span>
+<span id="L312"><a href="#L312">312</a>   }</span>
+<span id="L313"><a href="#L313">313</a> </span>
+<span id="L314"><a href="#L314">314</a>   // new配列作成(5要素、_oldの6要素目に_gradeを追加して、降順ソートし、末尾削除したもの)</span>
+<span id="L315"><a href="#L315">315</a>   function TitleStandAloneControl::battleHistory_createNewItemList(_old, _grade) {</span>
+<span id="L316"><a href="#L316">316</a>     local _new = clone _old;</span>
+<span id="L317"><a href="#L317">317</a>     // 6要素目に追加</span>
+<span id="L318"><a href="#L318">318</a>     _new.append(_grade);</span>
+<span id="L319"><a href="#L319">319</a>     // 降順ソート</span>
+<span id="L320"><a href="#L320">320</a>     _new.sort();</span>
+<span id="L321"><a href="#L321">321</a>     _new.reverse();</span>
+<span id="L322"><a href="#L322">322</a>     // 末尾を削除</span>
+<span id="L323"><a href="#L323">323</a>     _new.pop();</span>
+<span id="L324"><a href="#L324">324</a>     return _new;</span>
+<span id="L325"><a href="#L325">325</a>   }</span>
+<span id="L326"><a href="#L326">326</a> </span>
+<span id="L327"><a href="#L327">327</a>   // old配列作成(5要素、ソート済み)</span>
+<span id="L328"><a href="#L328">328</a>   function TitleStandAloneControl::battleHistory_createOldItemList(_gameMode, _fighterType, _area) {</span>
+<span id="L329"><a href="#L329">329</a>     local _i, _v;</span>
+<span id="L330"><a href="#L330">330</a>     local _old = [];</span>
+<span id="L331"><a href="#L331">331</a>     for (_i = 0; _i &lt; 5; _i++) {</span>
+<span id="L332"><a href="#L332">332</a>       _v = battleHistory_readDroppedItem(_gameMode, _fighterType, _area, _i);</span>
+<span id="L333"><a href="#L333">333</a>       _old.append(_v);</span>
+<span id="L334"><a href="#L334">334</a>     }</span>
+<span id="L335"><a href="#L335">335</a>     // 降順ソート</span>
+<span id="L336"><a href="#L336">336</a>     _old.sort();</span>
+<span id="L337"><a href="#L337">337</a>     _old.reverse();</span>
+<span id="L338"><a href="#L338">338</a>     return _old;</span>
+<span id="L339"><a href="#L339">339</a>   }</span>
+<span id="L340"><a href="#L340">340</a> </span>
+<span id="L341"><a href="#L341">341</a> </span>
+<span id="L342"><a href="#L342">342</a>   // アクセサ(droppedItem)</span>
+<span id="L343"><a href="#L343">343</a>   // [前提] 4 * 4 * 48( * 5 2bit*5でもつ）</span>
+<span id="L344"><a href="#L344">344</a>   // index算出 アクセサ用 gamemodeにはACチャレンジ用をあらかじめ持っています</span>
+<span id="L345"><a href="#L345">345</a>   function TitleStandAloneControl::battleHistory_calcDroppedItemArrayIndex(_gameMode, _fighterType, _area) {</span>
+<span id="L346"><a href="#L346">346</a>     local _i =    _gameMode    * ( HS_DROPPED_ITEM_TYPE * HS_DROPPED_ITEM_AREA )</span>
+<span id="L347"><a href="#L347">347</a>                 + _fighterType * (                        HS_DROPPED_ITEM_AREA )</span>
+<span id="L348"><a href="#L348">348</a>                 + _area;</span>
+<span id="L349"><a href="#L349">349</a> </span>
+<span id="L350"><a href="#L350">350</a> //    winPrintf(&quot;■■■battleHistory_calcDroppedItemArrayIndex [%d][%d][%d]:[%d]■■■\n&quot;, _gameMode, _fighterType, _area, _i);</span>
+<span id="L351"><a href="#L351">351</a>     return _i;</span>
+<span id="L352"><a href="#L352">352</a>   }</span>
+<span id="L353"><a href="#L353">353</a>   // setter</span>
+<span id="L354"><a href="#L354">354</a> //配列による一斉セットだけ</span>
+<span id="L355"><a href="#L355">355</a>   function TitleStandAloneControl::battleHistory_writeDroppedItemArray(_gameMode, _fighterType, _area, _array) {</span>
+<span id="L356"><a href="#L356">356</a>     local _i = battleHistory_calcDroppedItemArrayIndex(_gameMode, _fighterType, _area);</span>
+<span id="L357"><a href="#L357">357</a> </span>
+<span id="L358"><a href="#L358">358</a>     local _history = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY);</span>
+<span id="L359"><a href="#L359">359</a> </span>
+<span id="L360"><a href="#L360">360</a>     local _value = 0;</span>
+<span id="L361"><a href="#L361">361</a>     for (local i=0;i&lt;5;i++) {</span>
+<span id="L362"><a href="#L362">362</a>       _value = _value * 4 + _array[4-i];</span>
+<span id="L363"><a href="#L363">363</a>     }</span>
+<span id="L364"><a href="#L364">364</a> </span>
+<span id="L365"><a href="#L365">365</a>     _history.set_score_record(HISTORY_SCORE_OFFSET_DROPPED_ITEM + _i,_value);</span>
+<span id="L366"><a href="#L366">366</a>   }</span>
+<span id="L367"><a href="#L367">367</a> </span>
+<span id="L368"><a href="#L368">368</a>   // getter</span>
+<span id="L369"><a href="#L369">369</a>   function TitleStandAloneControl::battleHistory_readDroppedItem(_gameMode, _fighterType, _area, _idx) {</span>
+<span id="L370"><a href="#L370">370</a>     local _i = battleHistory_calcDroppedItemArrayIndex(_gameMode, _fighterType, _area);</span>
+<span id="L371"><a href="#L371">371</a>     local _history = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY);</span>
+<span id="L372"><a href="#L372">372</a>     local _v = _history.get_score_record(HISTORY_SCORE_OFFSET_DROPPED_ITEM + _i);</span>
+<span id="L373"><a href="#L373">373</a> </span>
+<span id="L374"><a href="#L374">374</a>     if (_v &lt; 0) _v = 0;</span>
+<span id="L375"><a href="#L375">375</a>     for (local i=0;i&lt;_idx;i++) _v /= 4;</span>
+<span id="L376"><a href="#L376">376</a> </span>
+<span id="L377"><a href="#L377">377</a>     return _v % 4;</span>
+<span id="L378"><a href="#L378">378</a>   }</span>
+<span id="L379"><a href="#L379">379</a> </span>
+<span id="L380"><a href="#L380">380</a>   // getter</span>
+<span id="L381"><a href="#L381">381</a>   function TitleStandAloneControl::battleHistory_readDroppedItemGradeNum(_gameMode, _fighterType, _area) {</span>
+<span id="L382"><a href="#L382">382</a>     local _index = battleHistory_calcDroppedItemArrayIndex(_gameMode, _fighterType, _area);</span>
+<span id="L383"><a href="#L383">383</a>     local _history = ::g_systemdata.get_value(SystemDataValueIndex.WORK_HISTORY);</span>
+<span id="L384"><a href="#L384">384</a>     local _v = _history.get_score_record(HISTORY_SCORE_OFFSET_DROPPED_ITEM + _index);</span>
+<span id="L385"><a href="#L385">385</a> </span>
+<span id="L386"><a href="#L386">386</a>     local _item = [ 0, 0, 0, 0 ];</span>
+<span id="L387"><a href="#L387">387</a>     if (_v &lt; 0) _v = 0;</span>
+<span id="L388"><a href="#L388">388</a>     for (local i = 0;i &lt; 5;i++) {</span>
+<span id="L389"><a href="#L389">389</a>       _item[_v % 4]++;</span>
+<span id="L390"><a href="#L390">390</a>       _v /= 4;</span>
+<span id="L391"><a href="#L391">391</a>     }</span>
+<span id="L392"><a href="#L392">392</a>     _item[ 0] = 0;</span>
+<span id="L393"><a href="#L393">393</a> </span>
+<span id="L394"><a href="#L394">394</a>     local _grade = 0;</span>
+<span id="L395"><a href="#L395">395</a>     local _num = 0;</span>
+<span id="L396"><a href="#L396">396</a>     foreach (i, n in _item) {</span>
+<span id="L397"><a href="#L397">397</a>       if (n &gt; 0) {</span>
+<span id="L398"><a href="#L398">398</a>         _grade = i;</span>
+<span id="L399"><a href="#L399">399</a>         _num = n;</span>
+<span id="L400"><a href="#L400">400</a>       }</span>
+<span id="L401"><a href="#L401">401</a>     }</span>
+<span id="L402"><a href="#L402">402</a>     return { grade = _grade, num = _num };</span>
+<span id="L403"><a href="#L403">403</a>   }</span>
+<span id="L404"><a href="#L404">404</a> </span>
+<span id="L405"><a href="#L405">405</a> // 以上、アイテムドロップガジェット用</span>
+<span id="L406"><a href="#L406">406</a> </span>
+</pre>

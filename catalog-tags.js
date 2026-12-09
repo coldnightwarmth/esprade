@@ -48,6 +48,7 @@ function build(data,grouped){
   if(Number.isInteger(item.stage)&&item.stage>=0&&item.stage<6)where.add(String(item.stage));
   const stageName=item.id.match(/(?:^|_)stage_(\d+)(?:_|$)/);if(stageName&&Number(stageName[1])<6)where.add(stageName[1]);
   if(!kind.size)kind.add('misc');
+  for(const type of item.browse_types||[])if(types[type])kind.add(type);
   if(!where.size){
    const shared=kind.has('player')||kind.has('menus')||/^(effect_|screen_(?:enemy_projectile|surface_effect|transient|attached|pickup|multiplier))/.test(item.id);
    where.add(shared?'shared':'unknown');

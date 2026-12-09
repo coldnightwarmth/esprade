@@ -1,0 +1,310 @@
+<!doctype html><meta charset="utf-8"><title>init.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>init.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // 初期化スクリプト</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> //----------------------------------------------------------------------</span>
+<span id="L6"><a href="#L6">6</a> // メインルーチン</span>
+<span id="L7"><a href="#L7">7</a> //----------------------------------------------------------------------</span>
+<span id="L8"><a href="#L8">8</a> // スクリプト開始</span>
+<span id="L9"><a href="#L9">9</a> print(&quot;スクリプティング開始\n&quot;);</span>
+<span id="L10"><a href="#L10">10</a> </span>
+<span id="L11"><a href="#L11">11</a> // XXX デバグ用</span>
+<span id="L12"><a href="#L12">12</a> ::notifyAllExceptions(1)</span>
+<span id="L13"><a href="#L13">13</a> </span>
+<span id="L14"><a href="#L14">14</a> //----------------------------------------------------------------------</span>
+<span id="L15"><a href="#L15">15</a> </span>
+<span id="L16"><a href="#L16">16</a> // グローバル変数</span>
+<span id="L17"><a href="#L17">17</a> g_bootup_flag &lt;- null;</span>
+<span id="L18"><a href="#L18">18</a> g_systemdata &lt;- null;</span>
+<span id="L19"><a href="#L19">19</a> g_inputHub &lt;- null;</span>
+<span id="L20"><a href="#L20">20</a> g_input &lt;- null;</span>
+<span id="L21"><a href="#L21">21</a> g_inputHub2P &lt;- null;</span>
+<span id="L22"><a href="#L22">22</a> g_controller_1p &lt;- null;</span>
+<span id="L23"><a href="#L23">23</a> g_CommonSession &lt;- null;</span>
+<span id="L24"><a href="#L24">24</a> g_TitleSession &lt;- null;</span>
+<span id="L25"><a href="#L25">25</a> g_NetworkIsEnable &lt;- null;</span>
+<span id="L26"><a href="#L26">26</a> g_Availability &lt;- null;</span>
+<span id="L27"><a href="#L27">27</a> g_AccountId_H &lt;- null;</span>
+<span id="L28"><a href="#L28">28</a> g_AccountId_L &lt;- null;</span>
+<span id="L29"><a href="#L29">29</a> g_emu_task &lt;- null;</span>
+<span id="L30"><a href="#L30">30</a> g_menu_sound &lt;- null;</span>
+<span id="L31"><a href="#L31">31</a> g_menu_guide_manager &lt;- null;</span>
+<span id="L32"><a href="#L32">32</a> g_menu_bg &lt;- null;</span>
+<span id="L33"><a href="#L33">33</a> g_menu_nowloading &lt;- null;</span>
+<span id="L34"><a href="#L34">34</a> g_menu_savedata_create &lt;- null;</span>
+<span id="L35"><a href="#L35">35</a> g_wipe &lt;- null;</span>
+<span id="L36"><a href="#L36">36</a> g_common_ui_rsc &lt;- null;</span>
+<span id="L37"><a href="#L37">37</a> g_replay_control &lt;- null;</span>
+<span id="L38"><a href="#L38">38</a> g_replay_loaded &lt;- null;</span>
+<span id="L39"><a href="#L39">39</a> g_replay_play &lt;- null;</span>
+<span id="L40"><a href="#L40">40</a> g_replay_is_start &lt;- null;</span>
+<span id="L41"><a href="#L41">41</a> g_replay_num &lt;- null;</span>
+<span id="L42"><a href="#L42">42</a> g_replay_gmode &lt;- null;</span>
+<span id="L43"><a href="#L43">43</a> g_replay_back_state &lt;- null;</span>
+<span id="L44"><a href="#L44">44</a> g_replay_back_menu &lt;- null;</span>
+<span id="L45"><a href="#L45">45</a> g_replay_end_bypass &lt;- null;</span>
+<span id="L46"><a href="#L46">46</a> g_replay_download &lt;- null;</span>
+<span id="L47"><a href="#L47">47</a> g_replay_backver &lt;- null;</span>
+<span id="L48"><a href="#L48">48</a> g_ranking_manager &lt;- null;</span>
+<span id="L49"><a href="#L49">49</a> g_ranking_ctrl &lt;- null;</span>
+<span id="L50"><a href="#L50">50</a> g_network_status &lt;- null;</span>
+<span id="L51"><a href="#L51">51</a> g_movie_player &lt;- null;</span>
+<span id="L52"><a href="#L52">52</a> g_title_gadget &lt;- null;</span>
+<span id="L53"><a href="#L53">53</a> g_mode_gadget &lt;- null;</span>
+<span id="L54"><a href="#L54">54</a> g_state_struct_restart &lt;- [null,null];</span>
+<span id="L55"><a href="#L55">55</a> g_state_struct_restart_captured &lt;- [null,null];</span>
+<span id="L56"><a href="#L56">56</a> g_state_struct_restart_loaded &lt;- null;</span>
+<span id="L57"><a href="#L57">57</a> g_state_struct_sound_gallery &lt;- null;</span>
+<span id="L58"><a href="#L58">58</a> g_rsc_cache_common &lt;- null;</span>
+<span id="L59"><a href="#L59">59</a> g_wallpaper &lt;- null;</span>
+<span id="L60"><a href="#L60">60</a> g_state_quick_loaded &lt;- null;</span>
+<span id="L61"><a href="#L61">61</a> g_current_overdrive &lt;- null;</span>
+<span id="L62"><a href="#L62">62</a> g_emuver_name &lt;- null;</span>
+<span id="L63"><a href="#L63">63</a> g_emuver_change &lt;- null;</span>
+<span id="L64"><a href="#L64">64</a> g_state_struct_rewind &lt;- null;</span>
+<span id="L65"><a href="#L65">65</a> g_ketsui_test_force_rewind &lt;- null;</span>
+<span id="L66"><a href="#L66">66</a> g_ketsui_test_dynamic_training &lt;- null;</span>
+<span id="L67"><a href="#L67">67</a> g_ketsui_test_osarai &lt;- null;</span>
+<span id="L68"><a href="#L68">68</a> g_ketsui_test_ac_challenge &lt;- null;</span>
+<span id="L69"><a href="#L69">69</a> </span>
+<span id="L70"><a href="#L70">70</a> const BGM_SWEEP_OK = 1;</span>
+<span id="L71"><a href="#L71">71</a> </span>
+<span id="L72"><a href="#L72">72</a> //----------------------------------------------------------------------</span>
+<span id="L73"><a href="#L73">73</a> </span>
+<span id="L74"><a href="#L74">74</a> //----------------------------------------------------------------------</span>
+<span id="L75"><a href="#L75">75</a> // System.getDebugBuild()の代替関数</span>
+<span id="L76"><a href="#L76">76</a> // debugビルドでもmaster動作を確認したい場合に、戻り値をfalseにすると良い。</span>
+<span id="L77"><a href="#L77">77</a> //----------------------------------------------------------------------</span>
+<span id="L78"><a href="#L78">78</a> function isDebugBuild()</span>
+<span id="L79"><a href="#L79">79</a> {</span>
+<span id="L80"><a href="#L80">80</a> // return false; // デバッグ版時強制master動作</span>
+<span id="L81"><a href="#L81">81</a> //  return System.getDebugBuild();</span>
+<span id="L82"><a href="#L82">82</a>   </span>
+<span id="L83"><a href="#L83">83</a>   return true;</span>
+<span id="L84"><a href="#L84">84</a> }</span>
+<span id="L85"><a href="#L85">85</a> </span>
+<span id="L86"><a href="#L86">86</a> // 製品版(MASTERバージョン)フラグ</span>
+<span id="L87"><a href="#L87">87</a> s_is_master_build &lt;- null;</span>
+<span id="L88"><a href="#L88">88</a> </span>
+<span id="L89"><a href="#L89">89</a> //デバッグビルドでも無理やりマスター動作できる</span>
+<span id="L90"><a href="#L90">90</a> //s_is_master_build &lt;- true;</span>
+<span id="L91"><a href="#L91">91</a> </span>
+<span id="L92"><a href="#L92">92</a> function isMasterBuild()</span>
+<span id="L93"><a href="#L93">93</a> {</span>
+<span id="L94"><a href="#L94">94</a>   if (s_is_master_build == null) {</span>
+<span id="L95"><a href="#L95">95</a>     local spec = System.getSpec();</span>
+<span id="L96"><a href="#L96">96</a>     if (spec != &quot;win&quot;) {</span>
+<span id="L97"><a href="#L97">97</a>       s_is_master_build = SystemEtc.getMasterBuild();</span>
+<span id="L98"><a href="#L98">98</a>     } else {</span>
+<span id="L99"><a href="#L99">99</a>       s_is_master_build = !::isDebugBuild() &amp;&amp; !::is_package_not_master_version_at_release_build();</span>
+<span id="L100"><a href="#L100">100</a>     }</span>
+<span id="L101"><a href="#L101">101</a>   }</span>
+<span id="L102"><a href="#L102">102</a>   return s_is_master_build;</span>
+<span id="L103"><a href="#L103">103</a> }</span>
+<span id="L104"><a href="#L104">104</a> </span>
+<span id="L105"><a href="#L105">105</a> function isShowDebugResourceMeter()</span>
+<span id="L106"><a href="#L106">106</a> {</span>
+<span id="L107"><a href="#L107">107</a>   local isShow = ::isDebugBuild();</span>
+<span id="L108"><a href="#L108">108</a> // isShow = true; // デバッグ版時強制表示</span>
+<span id="L109"><a href="#L109">109</a>   </span>
+<span id="L110"><a href="#L110">110</a>   if ( !System.getDebugBuild() )</span>
+<span id="L111"><a href="#L111">111</a>     isShow = false; // リリース版では必ず非表示</span>
+<span id="L112"><a href="#L112">112</a> </span>
+<span id="L113"><a href="#L113">113</a>   isShow = false; // ブートメニューで表示制御できるようにしてみました</span>
+<span id="L114"><a href="#L114">114</a>  </span>
+<span id="L115"><a href="#L115">115</a>   return isShow;</span>
+<span id="L116"><a href="#L116">116</a> } </span>
+<span id="L117"><a href="#L117">117</a> </span>
+<span id="L118"><a href="#L118">118</a> //----------------------------------------------------------------------</span>
+<span id="L119"><a href="#L119">119</a> // ロードしたscriptをキャッシュするためのラッパー</span>
+<span id="L120"><a href="#L120">120</a> s_loaded_script &lt;- {};</span>
+<span id="L121"><a href="#L121">121</a> </span>
+<span id="L122"><a href="#L122">122</a> function util_load_script(_path, _force_cache = false) </span>
+<span id="L123"><a href="#L123">123</a> {</span>
+<span id="L124"><a href="#L124">124</a>   local cache_enable = !::isDebugBuild() || _force_cache;</span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a>   if ( typeof _path == &quot;array&quot; ) {</span>
+<span id="L127"><a href="#L127">127</a>     ::_util_load_script_array(_path, cache_enable) ;</span>
+<span id="L128"><a href="#L128">128</a>   }</span>
+<span id="L129"><a href="#L129">129</a>   else {</span>
+<span id="L130"><a href="#L130">130</a>     local exec_load = true;</span>
+<span id="L131"><a href="#L131">131</a>     if ( cache_enable ) {</span>
+<span id="L132"><a href="#L132">132</a>       if (_path in s_loaded_script) {</span>
+<span id="L133"><a href="#L133">133</a>         // すでに一回ロードしていればもうしない</span>
+<span id="L134"><a href="#L134">134</a>         exec_load = false;</span>
+<span id="L135"><a href="#L135">135</a>       }</span>
+<span id="L136"><a href="#L136">136</a>       else {</span>
+<span id="L137"><a href="#L137">137</a>         s_loaded_script[_path] &lt;- true; // キャッシュする</span>
+<span id="L138"><a href="#L138">138</a>       }</span>
+<span id="L139"><a href="#L139">139</a>     }</span>
+<span id="L140"><a href="#L140">140</a> </span>
+<span id="L141"><a href="#L141">141</a>     if (exec_load) {</span>
+<span id="L142"><a href="#L142">142</a>       system(_path);</span>
+<span id="L143"><a href="#L143">143</a>     }</span>
+<span id="L144"><a href="#L144">144</a>   }</span>
+<span id="L145"><a href="#L145">145</a> }</span>
+<span id="L146"><a href="#L146">146</a> </span>
+<span id="L147"><a href="#L147">147</a> function _util_load_script_array(_path, _cache_enable)</span>
+<span id="L148"><a href="#L148">148</a> {</span>
+<span id="L149"><a href="#L149">149</a>   local rsc = Resource();</span>
+<span id="L150"><a href="#L150">150</a>   rsc.loadBinary(_path);</span>
+<span id="L151"><a href="#L151">151</a>   while (rsc.loading) {</span>
+<span id="L152"><a href="#L152">152</a>     wait(0);</span>
+<span id="L153"><a href="#L153">153</a>   }</span>
+<span id="L154"><a href="#L154">154</a>   for (local no = 0; no &lt; _path.len(); no++) {</span>
+<span id="L155"><a href="#L155">155</a>     local path = _path[no];</span>
+<span id="L156"><a href="#L156">156</a>     local exec_load = true;</span>
+<span id="L157"><a href="#L157">157</a>     if ( _cache_enable ) {</span>
+<span id="L158"><a href="#L158">158</a>       if ( path in s_loaded_script ) {</span>
+<span id="L159"><a href="#L159">159</a>         // すでに一回ロードしていればもうしない</span>
+<span id="L160"><a href="#L160">160</a>         exec_load = false;</span>
+<span id="L161"><a href="#L161">161</a>       }</span>
+<span id="L162"><a href="#L162">162</a>       else {</span>
+<span id="L163"><a href="#L163">163</a>         s_loaded_script[path] &lt;- true; // キャッシュする</span>
+<span id="L164"><a href="#L164">164</a>       }</span>
+<span id="L165"><a href="#L165">165</a>     }</span>
+<span id="L166"><a href="#L166">166</a> </span>
+<span id="L167"><a href="#L167">167</a>     if (exec_load) {</span>
+<span id="L168"><a href="#L168">168</a>       rsc.exec(path);</span>
+<span id="L169"><a href="#L169">169</a>     }</span>
+<span id="L170"><a href="#L170">170</a>   }</span>
+<span id="L171"><a href="#L171">171</a> }</span>
+<span id="L172"><a href="#L172">172</a> </span>
+<span id="L173"><a href="#L173">173</a> function exec_mode_normal()</span>
+<span id="L174"><a href="#L174">174</a> {</span>
+<span id="L175"><a href="#L175">175</a>   local _title_prof = ::get_current_title_prof();</span>
+<span id="L176"><a href="#L176">176</a>   if (&quot;use_title_mode_title&quot; in _title_prof &amp;&amp; _title_prof.use_title_mode_title) {</span>
+<span id="L177"><a href="#L177">177</a>     ::util_load_script( conv_path(&quot;script/title_mode_title.nut&quot;) ); // 各タイトルのタイトル</span>
+<span id="L178"><a href="#L178">178</a>     ::title_mode_title();</span>
+<span id="L179"><a href="#L179">179</a>   }</span>
+<span id="L180"><a href="#L180">180</a> </span>
+<span id="L181"><a href="#L181">181</a>   if (&quot;use_wallpaper&quot; in _title_prof &amp;&amp; _title_prof.use_wallpaper) {</span>
+<span id="L182"><a href="#L182">182</a>     ::g_menu_bg.open(true);</span>
+<span id="L183"><a href="#L183">183</a>   }</span>
+<span id="L184"><a href="#L184">184</a> </span>
+<span id="L185"><a href="#L185">185</a>   ::util_load_script( conv_path(&quot;system/script/mode_normal.nut&quot;) ); // 各タイトルを起動</span>
+<span id="L186"><a href="#L186">186</a>   local result = ::mode_normal(null);</span>
+<span id="L187"><a href="#L187">187</a> </span>
+<span id="L188"><a href="#L188">188</a>   if (&quot;use_wallpaper&quot; in _title_prof &amp;&amp; _title_prof.use_wallpaper) {</span>
+<span id="L189"><a href="#L189">189</a>     ::g_menu_bg.close();</span>
+<span id="L190"><a href="#L190">190</a>     ::g_menu_bg.pre_release();</span>
+<span id="L191"><a href="#L191">191</a>   }</span>
+<span id="L192"><a href="#L192">192</a> </span>
+<span id="L193"><a href="#L193">193</a> }</span>
+<span id="L194"><a href="#L194">194</a> </span>
+<span id="L195"><a href="#L195">195</a> //起動時間を加算していくスレッド、別の場所へ行く予定</span>
+<span id="L196"><a href="#L196">196</a> g_boot_time_thread &lt;- null;</span>
+<span id="L197"><a href="#L197">197</a> </span>
+<span id="L198"><a href="#L198">198</a> //----------------------------------------------------------------------</span>
+<span id="L199"><a href="#L199">199</a> //メイン処理</span>
+<span id="L200"><a href="#L200">200</a> //----------------------------------------------------------------------</span>
+<span id="L201"><a href="#L201">201</a> {</span>
+<span id="L202"><a href="#L202">202</a> /// XXX isshiki なんでもマルチスレッド化します</span>
+<span id="L203"><a href="#L203">203</a> //モーションマルチスレッド対応、個別に制御するようにします</span>
+<span id="L204"><a href="#L204">204</a> </span>
+<span id="L205"><a href="#L205">205</a> //NXひとまず、マルチスレッドを使わない方向で</span>
+<span id="L206"><a href="#L206">206</a> //  if (System.getSpec() == &quot;nx&quot;)</span>
+<span id="L207"><a href="#L207">207</a>     if (&quot;setDefaultMultiThread&quot; in Motion &amp;&amp; Motion.setDefaultMultiThread) Motion.setDefaultMultiThread(false);</span>
+<span id="L208"><a href="#L208">208</a> //ガジェット内のモーションだけマルチスレッド化</span>
+<span id="L209"><a href="#L209">209</a> </span>
+<span id="L210"><a href="#L210">210</a> //起動時は2Vだが、エミュの立ち上げ完了時に1Vになる</span>
+<span id="L211"><a href="#L211">211</a> /////  System.setDrawLatency( SystemDrawLatency.MODE_2V );</span>
+<span id="L212"><a href="#L212">212</a>   System.setDrawLatency( SystemDrawLatency.MODE_1V );</span>
+<span id="L213"><a href="#L213">213</a>   ::g_bootup_flag = true; 	                        // 起動直後フラグの初期化（Rootでのみ行う）</span>
+<span id="L214"><a href="#L214">214</a>   ::util_load_script( [</span>
+<span id="L215"><a href="#L215">215</a>                        &quot;system/script/const.nut&quot;,   // 定数を定義</span>
+<span id="L216"><a href="#L216">216</a>                        &quot;system/script/init_sub.nut&quot; // 初期化処理</span>
+<span id="L217"><a href="#L217">217</a>                        ] );</span>
+<span id="L218"><a href="#L218">218</a> </span>
+<span id="L219"><a href="#L219">219</a>   ::init_sub();</span>
+<span id="L220"><a href="#L220">220</a> </span>
+<span id="L221"><a href="#L221">221</a>   if (System.getSpec() == &quot;nx&quot;) {</span>
+<span id="L222"><a href="#L222">222</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L223"><a href="#L223">223</a>     if (&quot;nx_ranking_enable&quot; in title_prof &amp;&amp; title_prof.nx_ranking_enable)</span>
+<span id="L224"><a href="#L224">224</a>       g_NetworkIsEnable = true;</span>
+<span id="L225"><a href="#L225">225</a>     else</span>
+<span id="L226"><a href="#L226">226</a>       g_NetworkIsEnable = false;</span>
+<span id="L227"><a href="#L227">227</a>   } else {</span>
+<span id="L228"><a href="#L228">228</a>     g_NetworkIsEnable = true;</span>
+<span id="L229"><a href="#L229">229</a>   }</span>
+<span id="L230"><a href="#L230">230</a> </span>
+<span id="L231"><a href="#L231">231</a> //起動時間を加算していくスレッド、9999時間までの拡張に対応しました</span>
+<span id="L232"><a href="#L232">232</a>   local title_prof = ::get_current_title_prof();</span>
+<span id="L233"><a href="#L233">233</a>   if ( &quot;use_history_time_ex&quot; in title_prof &amp;&amp; title_prof.use_history_time_ex ) {</span>
+<span id="L234"><a href="#L234">234</a>     g_boot_time_thread = ::fork( _thread_func_boot_time_ex );</span>
+<span id="L235"><a href="#L235">235</a>   } else {</span>
+<span id="L236"><a href="#L236">236</a>     g_boot_time_thread = ::fork( _thread_func_boot_time );</span>
+<span id="L237"><a href="#L237">237</a>   }</span>
+<span id="L238"><a href="#L238">238</a> </span>
+<span id="L239"><a href="#L239">239</a> </span>
+<span id="L240"><a href="#L240">240</a>   if (isMasterBuild() || ! ::isDebugBuild()) {</span>
+<span id="L241"><a href="#L241">241</a> //    ::boot_menu(); // メニュー起動</span>
+<span id="L242"><a href="#L242">242</a> //直接ノーマルモードの起動、この前にオープニングガジェットを表示するのか</span>
+<span id="L243"><a href="#L243">243</a>     ::exec_mode_normal();</span>
+<span id="L244"><a href="#L244">244</a>   }</span>
+<span id="L245"><a href="#L245">245</a>   else {</span>
+<span id="L246"><a href="#L246">246</a> // デバッグテストメニュー起動</span>
+<span id="L247"><a href="#L247">247</a>     system(conv_path(&quot;system/script/_debug.nut&quot;));            // デバッグメニューを起動</span>
+<span id="L248"><a href="#L248">248</a>     system(conv_path(&quot;system/script/_bootup_test_menu.nut&quot;)); // 起動時テストメニューを起動</span>
+<span id="L249"><a href="#L249">249</a>   }</span>
+<span id="L250"><a href="#L250">250</a> }</span>
+<span id="L251"><a href="#L251">251</a> </span>
+<span id="L252"><a href="#L252">252</a> </span>
+<span id="L253"><a href="#L253">253</a> //----------------------------------------------------------------------</span>
+<span id="L254"><a href="#L254">254</a> //終了処理</span>
+<span id="L255"><a href="#L255">255</a> //----------------------------------------------------------------------</span>
+<span id="L256"><a href="#L256">256</a> g_ketsui_test_force_rewind = null;</span>
+<span id="L257"><a href="#L257">257</a> g_ketsui_test_dynamic_training = null;</span>
+<span id="L258"><a href="#L258">258</a> g_ketsui_test_osarai = null;</span>
+<span id="L259"><a href="#L259">259</a> g_ketsui_test_ac_challenge = null;</span>
+<span id="L260"><a href="#L260">260</a> g_state_struct_rewind = null;</span>
+<span id="L261"><a href="#L261">261</a> g_emuver_name = null;</span>
+<span id="L262"><a href="#L262">262</a> g_emuver_change = null;</span>
+<span id="L263"><a href="#L263">263</a> g_current_overdrive = null;</span>
+<span id="L264"><a href="#L264">264</a> g_state_quick_loaded = null;</span>
+<span id="L265"><a href="#L265">265</a> g_wallpaper = null;</span>
+<span id="L266"><a href="#L266">266</a> g_rsc_cache_common = null;</span>
+<span id="L267"><a href="#L267">267</a> g_state_struct_sound_gallery = null;</span>
+<span id="L268"><a href="#L268">268</a> g_state_struct_restart_loaded = null;</span>
+<span id="L269"><a href="#L269">269</a> g_state_struct_restart_captured = [null,null];</span>
+<span id="L270"><a href="#L270">270</a> g_state_struct_restart = [null,null];</span>
+<span id="L271"><a href="#L271">271</a> g_mode_gadget = null;</span>
+<span id="L272"><a href="#L272">272</a> g_title_gadget = null;</span>
+<span id="L273"><a href="#L273">273</a> g_movie_player = null;</span>
+<span id="L274"><a href="#L274">274</a> g_network_status = null;</span>
+<span id="L275"><a href="#L275">275</a> g_ranking_ctrl = null;</span>
+<span id="L276"><a href="#L276">276</a> g_ranking_manager = null;</span>
+<span id="L277"><a href="#L277">277</a> g_replay_backver = null;</span>
+<span id="L278"><a href="#L278">278</a> g_replay_download = null;</span>
+<span id="L279"><a href="#L279">279</a> g_replay_end_bypass = null;</span>
+<span id="L280"><a href="#L280">280</a> g_replay_back_menu = null;</span>
+<span id="L281"><a href="#L281">281</a> g_replay_back_state = null;</span>
+<span id="L282"><a href="#L282">282</a> g_replay_gmode = null;</span>
+<span id="L283"><a href="#L283">283</a> g_replay_num = null;</span>
+<span id="L284"><a href="#L284">284</a> g_replay_is_start = null;</span>
+<span id="L285"><a href="#L285">285</a> g_replay_play = null;</span>
+<span id="L286"><a href="#L286">286</a> g_replay_loaded = null;</span>
+<span id="L287"><a href="#L287">287</a> g_common_ui_rsc = null;</span>
+<span id="L288"><a href="#L288">288</a> g_replay_control = null;</span>
+<span id="L289"><a href="#L289">289</a> g_wipe = null;</span>
+<span id="L290"><a href="#L290">290</a> g_menu_savedata_create = null;</span>
+<span id="L291"><a href="#L291">291</a> g_menu_nowloading = null;</span>
+<span id="L292"><a href="#L292">292</a> g_menu_bg = null;</span>
+<span id="L293"><a href="#L293">293</a> g_menu_guide_manager = null;</span>
+<span id="L294"><a href="#L294">294</a> g_menu_sound = null;</span>
+<span id="L295"><a href="#L295">295</a> g_emu_task = null;</span>
+<span id="L296"><a href="#L296">296</a> g_AccountId_L = null;</span>
+<span id="L297"><a href="#L297">297</a> g_AccountId_H = null;</span>
+<span id="L298"><a href="#L298">298</a> g_Availability = null;</span>
+<span id="L299"><a href="#L299">299</a> g_NetworkIsEnable = null;</span>
+<span id="L300"><a href="#L300">300</a> g_TitleSession = null;</span>
+<span id="L301"><a href="#L301">301</a> g_CommonSession = null;</span>
+<span id="L302"><a href="#L302">302</a> g_controller_1p = null;</span>
+<span id="L303"><a href="#L303">303</a> g_inputHub2P = null;</span>
+<span id="L304"><a href="#L304">304</a> g_input = null;</span>
+<span id="L305"><a href="#L305">305</a> g_inputHub = null;</span>
+<span id="L306"><a href="#L306">306</a> g_systemdata = null;</span>
+<span id="L307"><a href="#L307">307</a> g_bootup_flag = null;</span>
+<span id="L308"><a href="#L308">308</a> </span>
+<span id="L309"><a href="#L309">309</a> //----------------------------------------------------------------------</span>
+</pre>

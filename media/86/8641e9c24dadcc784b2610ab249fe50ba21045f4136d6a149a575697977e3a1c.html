@@ -1,0 +1,381 @@
+<!doctype html><meta charset="utf-8"><title>_test_pause_par.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>_test_pause_par.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // pasue（par）</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> function pause_par(_session)</span>
+<span id="L6"><a href="#L6">6</a> {</span>
+<span id="L7"><a href="#L7">7</a>   local itemKey = 0;</span>
+<span id="L8"><a href="#L8">8</a>   if (null != ::g_debug_menu_par &amp;&amp; null != ::g_debug_menu_par.m_itemKey) {</span>
+<span id="L9"><a href="#L9">9</a>     itemKey = ::g_debug_menu_par.m_itemKey;</span>
+<span id="L10"><a href="#L10">10</a>   }</span>
+<span id="L11"><a href="#L11">11</a>   if (null == ::g_debug_menu_par) {</span>
+<span id="L12"><a href="#L12">12</a>     local path = conv_path(&quot;system/config/_test_pause_par.psb&quot;);</span>
+<span id="L13"><a href="#L13">13</a>     // 必要なリソースをロード</span>
+<span id="L14"><a href="#L14">14</a>     local rsc = Resource();</span>
+<span id="L15"><a href="#L15">15</a>     rsc.load(path);</span>
+<span id="L16"><a href="#L16">16</a>     while (rsc.loading)</span>
+<span id="L17"><a href="#L17">17</a>       wait(0);</span>
+<span id="L18"><a href="#L18">18</a> 	</span>
+<span id="L19"><a href="#L19">19</a>     // 定義jsonのparamから、書き換え可能なコピーを生成する</span>
+<span id="L20"><a href="#L20">20</a>     local param = copy_PSBValue(rsc.find(path).root.param);</span>
+<span id="L21"><a href="#L21">21</a> </span>
+<span id="L22"><a href="#L22">22</a>     printf(&quot;MenuPar generated\n&quot;);</span>
+<span id="L23"><a href="#L23">23</a>     ::g_debug_menu_par            = MenuPar();</span>
+<span id="L24"><a href="#L24">24</a>     ::g_debug_menu_par_menu_frame = SettingMenuFrame();</span>
+<span id="L25"><a href="#L25">25</a>     local end_offset = ::g_debug_menu_par.get_ram_size() - 1;</span>
+<span id="L26"><a href="#L26">26</a>     param.EndAddress.subitem.index     = end_offset;</span>
+<span id="L27"><a href="#L27">27</a>     param.EndAddress.subitem.form[1]   = end_offset;</span>
+<span id="L28"><a href="#L28">28</a>     param.StartAddress.subitem.form[1] = end_offset;</span>
+<span id="L29"><a href="#L29">29</a>     ::g_debug_menu_par_menu_frame.init(itemKey, param);</span>
+<span id="L30"><a href="#L30">30</a>   }</span>
+<span id="L31"><a href="#L31">31</a>   // メニューフレームを生成</span>
+<span id="L32"><a href="#L32">32</a>   local menu_frame = ::g_debug_menu_par_menu_frame;</span>
+<span id="L33"><a href="#L33">33</a>   menu_frame.open(); // 開く</span>
+<span id="L34"><a href="#L34">34</a>   itemKey = menu_frame.get_current_itemKey();</span>
+<span id="L35"><a href="#L35">35</a> </span>
+<span id="L36"><a href="#L36">36</a>   local loop_exit = false;</span>
+<span id="L37"><a href="#L37">37</a>   local input     = ::g_input;</span>
+<span id="L38"><a href="#L38">38</a>   while (!loop_exit) {</span>
+<span id="L39"><a href="#L39">39</a>     if (input.keyPressed(KEY.B) || input.keyPressed(KEY.SELECT)) {</span>
+<span id="L40"><a href="#L40">40</a>       // 終了</span>
+<span id="L41"><a href="#L41">41</a>       loop_exit = true;</span>
+<span id="L42"><a href="#L42">42</a>     }</span>
+<span id="L43"><a href="#L43">43</a>     else if (menu_frame.poll()) {</span>
+<span id="L44"><a href="#L44">44</a>       // なんか変化あり</span>
+<span id="L45"><a href="#L45">45</a>       if (itemKey == menu_frame.get_current_itemKey()) {</span>
+<span id="L46"><a href="#L46">46</a>         ::g_debug_menu_par.m_itemKey = itemKey;</span>
+<span id="L47"><a href="#L47">47</a>         // 決定ボタンが押された</span>
+<span id="L48"><a href="#L48">48</a>         loop_exit = true;</span>
+<span id="L49"><a href="#L49">49</a>         switch (itemKey) {</span>
+<span id="L50"><a href="#L50">50</a>         case &quot;Mode&quot;:</span>
+<span id="L51"><a href="#L51">51</a>           local mode = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L52"><a href="#L52">52</a>           ::g_debug_menu_par.SetMode(mode);</span>
+<span id="L53"><a href="#L53">53</a>           menu_frame.update_itemstate(&quot;Endian&quot;,      mode == 0 ? MenuItemStatus.GRAYOUT : MenuItemStatus.ENABLE);</span>
+<span id="L54"><a href="#L54">54</a>           menu_frame.update_itemstate(&quot;EqualValue1&quot;, mode == 0 ? MenuItemStatus.GRAYOUT : MenuItemStatus.ENABLE);</span>
+<span id="L55"><a href="#L55">55</a>           menu_frame.update_itemstate(&quot;EqualValue2&quot;, mode &lt;= 1 ? MenuItemStatus.GRAYOUT : MenuItemStatus.ENABLE);</span>
+<span id="L56"><a href="#L56">56</a>           menu_frame.update_itemstate(&quot;EqualValue3&quot;, mode &lt;= 1 ? MenuItemStatus.GRAYOUT : MenuItemStatus.ENABLE);</span>
+<span id="L57"><a href="#L57">57</a>           loop_exit = false;</span>
+<span id="L58"><a href="#L58">58</a>           break;</span>
+<span id="L59"><a href="#L59">59</a> </span>
+<span id="L60"><a href="#L60">60</a>         case &quot;Endian&quot;:</span>
+<span id="L61"><a href="#L61">61</a>           ::g_debug_menu_par.SetLittleEndian(menu_frame.get_subitem_work(itemKey).index);</span>
+<span id="L62"><a href="#L62">62</a>           loop_exit = false;</span>
+<span id="L63"><a href="#L63">63</a>           break;</span>
+<span id="L64"><a href="#L64">64</a> </span>
+<span id="L65"><a href="#L65">65</a>         case &quot;Initialize&quot;:</span>
+<span id="L66"><a href="#L66">66</a>         case &quot;Store&quot;:</span>
+<span id="L67"><a href="#L67">67</a>         case &quot;Unchanged&quot;:</span>
+<span id="L68"><a href="#L68">68</a>         case &quot;Changed&quot;:</span>
+<span id="L69"><a href="#L69">69</a>           ::g_debug_menu_par[itemKey]();</span>
+<span id="L70"><a href="#L70">70</a>           break;</span>
+<span id="L71"><a href="#L71">71</a> </span>
+<span id="L72"><a href="#L72">72</a>         case &quot;Increased&quot;:</span>
+<span id="L73"><a href="#L73">73</a>         case &quot;Decreased&quot;:</span>
+<span id="L74"><a href="#L74">74</a>           if (input.keyPressed(KEY.A)) {</span>
+<span id="L75"><a href="#L75">75</a>             local value = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L76"><a href="#L76">76</a>             ::g_debug_menu_par[itemKey](value);</span>
+<span id="L77"><a href="#L77">77</a>           }</span>
+<span id="L78"><a href="#L78">78</a>           else {</span>
+<span id="L79"><a href="#L79">79</a>             loop_exit = false;</span>
+<span id="L80"><a href="#L80">80</a>           }</span>
+<span id="L81"><a href="#L81">81</a>           break;</span>
+<span id="L82"><a href="#L82">82</a> </span>
+<span id="L83"><a href="#L83">83</a>         case &quot;About&quot;:</span>
+<span id="L84"><a href="#L84">84</a>           if (input.keyPressed(KEY.A)) {</span>
+<span id="L85"><a href="#L85">85</a>             local subitem_index = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L86"><a href="#L86">86</a>             local subitem_value = menu_frame.get_subitem_param(itemKey).form[subitem_index];</span>
+<span id="L87"><a href="#L87">87</a>             ::g_debug_menu_par[itemKey](subitem_value.tofloat());</span>
+<span id="L88"><a href="#L88">88</a>           }</span>
+<span id="L89"><a href="#L89">89</a>           else {</span>
+<span id="L90"><a href="#L90">90</a>             loop_exit = false;</span>
+<span id="L91"><a href="#L91">91</a>           }</span>
+<span id="L92"><a href="#L92">92</a>           break;</span>
+<span id="L93"><a href="#L93">93</a> </span>
+<span id="L94"><a href="#L94">94</a>         case &quot;EqualValue0&quot;:</span>
+<span id="L95"><a href="#L95">95</a>         case &quot;EqualValue1&quot;:</span>
+<span id="L96"><a href="#L96">96</a>         case &quot;EqualValue2&quot;:</span>
+<span id="L97"><a href="#L97">97</a>         case &quot;EqualValue3&quot;:</span>
+<span id="L98"><a href="#L98">98</a>           if (input.keyPressed(KEY.A)) {</span>
+<span id="L99"><a href="#L99">99</a>             local value = [];</span>
+<span id="L100"><a href="#L100">100</a>             value.append(menu_frame.get_subitem_work(&quot;EqualValue0&quot;).index);</span>
+<span id="L101"><a href="#L101">101</a>             value.append(menu_frame.get_subitem_work(&quot;EqualValue1&quot;).index);</span>
+<span id="L102"><a href="#L102">102</a>             value.append(menu_frame.get_subitem_work(&quot;EqualValue2&quot;).index);</span>
+<span id="L103"><a href="#L103">103</a>             value.append(menu_frame.get_subitem_work(&quot;EqualValue3&quot;).index);</span>
+<span id="L104"><a href="#L104">104</a>             ::g_debug_menu_par.EqualValue(value);</span>
+<span id="L105"><a href="#L105">105</a>           }</span>
+<span id="L106"><a href="#L106">106</a>           else {</span>
+<span id="L107"><a href="#L107">107</a>             loop_exit = false;</span>
+<span id="L108"><a href="#L108">108</a>           }</span>
+<span id="L109"><a href="#L109">109</a>           break;</span>
+<span id="L110"><a href="#L110">110</a> </span>
+<span id="L111"><a href="#L111">111</a>         case &quot;Cheat0&quot;:</span>
+<span id="L112"><a href="#L112">112</a>         case &quot;Cheat1&quot;:</span>
+<span id="L113"><a href="#L113">113</a>           local enable = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L114"><a href="#L114">114</a>           ::g_debug_menu_par.SetCheatEnable((itemKey.slice(5,6)).tointeger(), enable);</span>
+<span id="L115"><a href="#L115">115</a>           menu_frame.update_itemstate(itemKey + &quot;Address&quot;, enable ? MenuItemStatus.ENABLE : MenuItemStatus.GRAYOUT);</span>
+<span id="L116"><a href="#L116">116</a>           menu_frame.update_itemstate(itemKey + &quot;Value&quot;,   enable ? MenuItemStatus.ENABLE : MenuItemStatus.GRAYOUT);</span>
+<span id="L117"><a href="#L117">117</a>           loop_exit = false;</span>
+<span id="L118"><a href="#L118">118</a>           break;</span>
+<span id="L119"><a href="#L119">119</a> </span>
+<span id="L120"><a href="#L120">120</a>         case &quot;Cheat0Address&quot;:</span>
+<span id="L121"><a href="#L121">121</a>         case &quot;Cheat1Address&quot;:</span>
+<span id="L122"><a href="#L122">122</a>           local address = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L123"><a href="#L123">123</a>           ::g_debug_menu_par.SetCheatAddress( (itemKey.slice(5,6)).tointeger(), address );</span>
+<span id="L124"><a href="#L124">124</a>           loop_exit = false;</span>
+<span id="L125"><a href="#L125">125</a>           break;</span>
+<span id="L126"><a href="#L126">126</a> </span>
+<span id="L127"><a href="#L127">127</a>         case &quot;Cheat0Value&quot;:</span>
+<span id="L128"><a href="#L128">128</a>         case &quot;Cheat1Value&quot;:</span>
+<span id="L129"><a href="#L129">129</a>           local value = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L130"><a href="#L130">130</a>           ::g_debug_menu_par.SetCheatValue( (itemKey.slice(5,6)).tointeger(), value );</span>
+<span id="L131"><a href="#L131">131</a>           loop_exit = false;</span>
+<span id="L132"><a href="#L132">132</a>           break;</span>
+<span id="L133"><a href="#L133">133</a> </span>
+<span id="L134"><a href="#L134">134</a>         case &quot;StartAddress&quot;:</span>
+<span id="L135"><a href="#L135">135</a>         case &quot;EndAddress&quot;:</span>
+<span id="L136"><a href="#L136">136</a>           local address = menu_frame.get_subitem_work(itemKey).index;</span>
+<span id="L137"><a href="#L137">137</a>           ::g_debug_menu_par[&quot;Set&quot; + itemKey]( address );</span>
+<span id="L138"><a href="#L138">138</a>           loop_exit = false;</span>
+<span id="L139"><a href="#L139">139</a>           break;</span>
+<span id="L140"><a href="#L140">140</a> </span>
+<span id="L141"><a href="#L141">141</a>         default:</span>
+<span id="L142"><a href="#L142">142</a>           loop_exit = false;</span>
+<span id="L143"><a href="#L143">143</a>           break;</span>
+<span id="L144"><a href="#L144">144</a>         }</span>
+<span id="L145"><a href="#L145">145</a>       }</span>
+<span id="L146"><a href="#L146">146</a>       else {</span>
+<span id="L147"><a href="#L147">147</a>         itemKey = menu_frame.get_current_itemKey();  // メニューアイテム変更</span>
+<span id="L148"><a href="#L148">148</a>       }</span>
+<span id="L149"><a href="#L149">149</a>     }</span>
+<span id="L150"><a href="#L150">150</a> </span>
+<span id="L151"><a href="#L151">151</a>     // 1フレーム休む</span>
+<span id="L152"><a href="#L152">152</a>     wait(0);</span>
+<span id="L153"><a href="#L153">153</a>   }</span>
+<span id="L154"><a href="#L154">154</a> </span>
+<span id="L155"><a href="#L155">155</a>   menu_frame.close(); // 閉じる</span>
+<span id="L156"><a href="#L156">156</a> </span>
+<span id="L157"><a href="#L157">157</a>   // ゲーム終了かを返す</span>
+<span id="L158"><a href="#L158">158</a>   return false;</span>
+<span id="L159"><a href="#L159">159</a> }</span>
+<span id="L160"><a href="#L160">160</a> </span>
+<span id="L161"><a href="#L161">161</a> // ----</span>
+<span id="L162"><a href="#L162">162</a> </span>
+<span id="L163"><a href="#L163">163</a> class MenuPar {</span>
+<span id="L164"><a href="#L164">164</a>   static m_cheat_num = 2;</span>
+<span id="L165"><a href="#L165">165</a> </span>
+<span id="L166"><a href="#L166">166</a>   m_ram_size      = 0;</span>
+<span id="L167"><a href="#L167">167</a>   m_ram_buffer    = null;</span>
+<span id="L168"><a href="#L168">168</a>   m_work_buffer   = null;</span>
+<span id="L169"><a href="#L169">169</a>   m_itemKey       = null;</span>
+<span id="L170"><a href="#L170">170</a>   m_little_endian = 0;</span>
+<span id="L171"><a href="#L171">171</a>   m_add           = 1 &lt;&lt; 0;</span>
+<span id="L172"><a href="#L172">172</a>   m_bit_width     = 8;</span>
+<span id="L173"><a href="#L173">173</a>   m_cheat_table   = null;</span>
+<span id="L174"><a href="#L174">174</a>   m_start_address = null;</span>
+<span id="L175"><a href="#L175">175</a>   m_end_address   = null;</span>
+<span id="L176"><a href="#L176">176</a> </span>
+<span id="L177"><a href="#L177">177</a>   constructor() {</span>
+<span id="L178"><a href="#L178">178</a>     m_ram_size    = this.get_ram_size();</span>
+<span id="L179"><a href="#L179">179</a>     m_ram_buffer  = [];</span>
+<span id="L180"><a href="#L180">180</a>     m_work_buffer = [];</span>
+<span id="L181"><a href="#L181">181</a>     for (local no = 0; no &lt; m_ram_size; no++) {</span>
+<span id="L182"><a href="#L182">182</a>       m_ram_buffer.append(0);</span>
+<span id="L183"><a href="#L183">183</a>       m_work_buffer.append(0);</span>
+<span id="L184"><a href="#L184">184</a>     }</span>
+<span id="L185"><a href="#L185">185</a>     m_cheat_table = [];</span>
+<span id="L186"><a href="#L186">186</a>     for (local no = 0; no &lt; m_cheat_num; no++) {</span>
+<span id="L187"><a href="#L187">187</a>       local table = {enable = false address = 0 value = 0};</span>
+<span id="L188"><a href="#L188">188</a>       m_cheat_table.append(table);</span>
+<span id="L189"><a href="#L189">189</a>     }</span>
+<span id="L190"><a href="#L190">190</a>     m_start_address = 0;</span>
+<span id="L191"><a href="#L191">191</a>     m_end_address   = m_ram_size - 1;</span>
+<span id="L192"><a href="#L192">192</a>   }</span>
+<span id="L193"><a href="#L193">193</a> </span>
+<span id="L194"><a href="#L194">194</a>   function Poll() {</span>
+<span id="L195"><a href="#L195">195</a>     for (local no = 0; no &lt; m_cheat_num; no++) {</span>
+<span id="L196"><a href="#L196">196</a>       if ( m_cheat_table[no].enable ) {</span>
+<span id="L197"><a href="#L197">197</a>         this._set_ram(8, m_cheat_table[no].address, m_cheat_table[no].value);</span>
+<span id="L198"><a href="#L198">198</a>       }</span>
+<span id="L199"><a href="#L199">199</a>     }</span>
+<span id="L200"><a href="#L200">200</a>   }</span>
+<span id="L201"><a href="#L201">201</a> </span>
+<span id="L202"><a href="#L202">202</a>   function SetMode(_shift) {</span>
+<span id="L203"><a href="#L203">203</a>     m_add         = 1 &lt;&lt; _shift;</span>
+<span id="L204"><a href="#L204">204</a>     m_bit_width   = 8 * m_add;</span>
+<span id="L205"><a href="#L205">205</a>   }</span>
+<span id="L206"><a href="#L206">206</a> </span>
+<span id="L207"><a href="#L207">207</a>   function SetLittleMode(_littleEndian) {</span>
+<span id="L208"><a href="#L208">208</a>     m_little_endian = _littleEndian;</span>
+<span id="L209"><a href="#L209">209</a>   }</span>
+<span id="L210"><a href="#L210">210</a> </span>
+<span id="L211"><a href="#L211">211</a>   function Initialize() {</span>
+<span id="L212"><a href="#L212">212</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L213"><a href="#L213">213</a>       m_work_buffer[no] = 0;</span>
+<span id="L214"><a href="#L214">214</a>     }</span>
+<span id="L215"><a href="#L215">215</a>     this.Store();</span>
+<span id="L216"><a href="#L216">216</a>   }</span>
+<span id="L217"><a href="#L217">217</a> </span>
+<span id="L218"><a href="#L218">218</a>   function Store() {</span>
+<span id="L219"><a href="#L219">219</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L220"><a href="#L220">220</a>       m_ram_buffer[no] = this._get_ram(no);</span>
+<span id="L221"><a href="#L221">221</a>     }</span>
+<span id="L222"><a href="#L222">222</a>   }</span>
+<span id="L223"><a href="#L223">223</a> </span>
+<span id="L224"><a href="#L224">224</a>   function EqualValue(_value) {</span>
+<span id="L225"><a href="#L225">225</a>     local value = this._calc_value(_value);</span>
+<span id="L226"><a href="#L226">226</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L227"><a href="#L227">227</a>       if (!(m_work_buffer[no]) &amp;&amp; !(value == this._get_ram(no)) ) {</span>
+<span id="L228"><a href="#L228">228</a>         m_work_buffer[no] = true;</span>
+<span id="L229"><a href="#L229">229</a>       }</span>
+<span id="L230"><a href="#L230">230</a>     }</span>
+<span id="L231"><a href="#L231">231</a>     this._show();</span>
+<span id="L232"><a href="#L232">232</a>     this.Store();</span>
+<span id="L233"><a href="#L233">233</a>   }</span>
+<span id="L234"><a href="#L234">234</a> </span>
+<span id="L235"><a href="#L235">235</a>   function Unchanged() {</span>
+<span id="L236"><a href="#L236">236</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L237"><a href="#L237">237</a>       if (!(m_work_buffer[no]) &amp;&amp; !(m_ram_buffer[no] == this._get_ram(no)) ) {</span>
+<span id="L238"><a href="#L238">238</a>         m_work_buffer[no] = true;</span>
+<span id="L239"><a href="#L239">239</a>       }</span>
+<span id="L240"><a href="#L240">240</a>     }</span>
+<span id="L241"><a href="#L241">241</a>     this._show();</span>
+<span id="L242"><a href="#L242">242</a>     this.Store();</span>
+<span id="L243"><a href="#L243">243</a>   }</span>
+<span id="L244"><a href="#L244">244</a> </span>
+<span id="L245"><a href="#L245">245</a>   function Changed() {</span>
+<span id="L246"><a href="#L246">246</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L247"><a href="#L247">247</a>       if (!(m_work_buffer[no]) &amp;&amp; !(m_ram_buffer[no] != this._get_ram(no)) ) {</span>
+<span id="L248"><a href="#L248">248</a>         m_work_buffer[no] = true;</span>
+<span id="L249"><a href="#L249">249</a>       }</span>
+<span id="L250"><a href="#L250">250</a>     }</span>
+<span id="L251"><a href="#L251">251</a>     this._show();</span>
+<span id="L252"><a href="#L252">252</a>     this.Store();</span>
+<span id="L253"><a href="#L253">253</a>   }</span>
+<span id="L254"><a href="#L254">254</a> </span>
+<span id="L255"><a href="#L255">255</a>   function Increased(_value) {</span>
+<span id="L256"><a href="#L256">256</a>     printf(&quot;_value=%s\n&quot;, _value);</span>
+<span id="L257"><a href="#L257">257</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L258"><a href="#L258">258</a>       if (!(m_work_buffer[no]) &amp;&amp; !(</span>
+<span id="L259"><a href="#L259">259</a>                                     (0 == _value &amp;&amp; m_ram_buffer[no]           &lt; this._get_ram(no)) ||</span>
+<span id="L260"><a href="#L260">260</a>                                     (0 != _value &amp;&amp; m_ram_buffer[no] + _value == this._get_ram(no))</span>
+<span id="L261"><a href="#L261">261</a>                                     ) ) {</span>
+<span id="L262"><a href="#L262">262</a>         m_work_buffer[no] = true;</span>
+<span id="L263"><a href="#L263">263</a>       }</span>
+<span id="L264"><a href="#L264">264</a>     }</span>
+<span id="L265"><a href="#L265">265</a>     this._show();</span>
+<span id="L266"><a href="#L266">266</a>     this.Store();</span>
+<span id="L267"><a href="#L267">267</a>   }</span>
+<span id="L268"><a href="#L268">268</a> </span>
+<span id="L269"><a href="#L269">269</a>   function Decreased(_value) {</span>
+<span id="L270"><a href="#L270">270</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L271"><a href="#L271">271</a>       if (!(m_work_buffer[no]) &amp;&amp; !(</span>
+<span id="L272"><a href="#L272">272</a>                                     (0 == _value &amp;&amp; m_ram_buffer[no]           &gt; this._get_ram(no)) ||</span>
+<span id="L273"><a href="#L273">273</a>                                     (0 != _value &amp;&amp; m_ram_buffer[no] - _value == this._get_ram(no))</span>
+<span id="L274"><a href="#L274">274</a>                                     ) ) {</span>
+<span id="L275"><a href="#L275">275</a>         m_work_buffer[no] = true;</span>
+<span id="L276"><a href="#L276">276</a>       }</span>
+<span id="L277"><a href="#L277">277</a>     }</span>
+<span id="L278"><a href="#L278">278</a>     this._show();</span>
+<span id="L279"><a href="#L279">279</a>     this.Store();</span>
+<span id="L280"><a href="#L280">280</a>   }</span>
+<span id="L281"><a href="#L281">281</a> </span>
+<span id="L282"><a href="#L282">282</a>   function About(_rate) {</span>
+<span id="L283"><a href="#L283">283</a>     for (local no = 0; no &lt; m_ram_size; no += m_add) {</span>
+<span id="L284"><a href="#L284">284</a>       if (!m_work_buffer[no]) {</span>
+<span id="L285"><a href="#L285">285</a>         local val_work    = m_ram_buffer[no];</span>
+<span id="L286"><a href="#L286">286</a>         local val_current = this._get_ram(no);</span>
+<span id="L287"><a href="#L287">287</a>         if ( val_work == 0 || !(val_work*_rate*0.8 &lt;= val_current &amp;&amp; val_current &lt;= val_work*_rate/0.8) ) {</span>
+<span id="L288"><a href="#L288">288</a>           m_work_buffer[no] = true;</span>
+<span id="L289"><a href="#L289">289</a>         }</span>
+<span id="L290"><a href="#L290">290</a>       }</span>
+<span id="L291"><a href="#L291">291</a>     }</span>
+<span id="L292"><a href="#L292">292</a>     this._show();</span>
+<span id="L293"><a href="#L293">293</a>     this.Store();</span>
+<span id="L294"><a href="#L294">294</a>   }</span>
+<span id="L295"><a href="#L295">295</a> </span>
+<span id="L296"><a href="#L296">296</a>   function SetCheatEnable(_no, _enable) {</span>
+<span id="L297"><a href="#L297">297</a>     m_cheat_table[_no].enable = _enable;</span>
+<span id="L298"><a href="#L298">298</a>   }</span>
+<span id="L299"><a href="#L299">299</a> </span>
+<span id="L300"><a href="#L300">300</a>   function SetCheatAddress(_no, _address) {</span>
+<span id="L301"><a href="#L301">301</a>     m_cheat_table[_no].address = _address;</span>
+<span id="L302"><a href="#L302">302</a>   }</span>
+<span id="L303"><a href="#L303">303</a> </span>
+<span id="L304"><a href="#L304">304</a>   function SetCheatValue(_no, _value) {</span>
+<span id="L305"><a href="#L305">305</a>     m_cheat_table[_no].value = _value;</span>
+<span id="L306"><a href="#L306">306</a>   }</span>
+<span id="L307"><a href="#L307">307</a> </span>
+<span id="L308"><a href="#L308">308</a>   function SetStartAddress(_address) {</span>
+<span id="L309"><a href="#L309">309</a>     m_start_address = _address;</span>
+<span id="L310"><a href="#L310">310</a>   }</span>
+<span id="L311"><a href="#L311">311</a> </span>
+<span id="L312"><a href="#L312">312</a>   function SetEndAddress(_address) {</span>
+<span id="L313"><a href="#L313">313</a>     m_end_address = _address;</span>
+<span id="L314"><a href="#L314">314</a>   }</span>
+<span id="L315"><a href="#L315">315</a> </span>
+<span id="L316"><a href="#L316">316</a>   function _show() {</span>
+<span id="L317"><a href="#L317">317</a>     local num = 0;</span>
+<span id="L318"><a href="#L318">318</a>     local all_string = &quot;&quot;;</span>
+<span id="L319"><a href="#L319">319</a>     for (local no = m_start_address; no &lt;= m_end_address; no += m_add) {</span>
+<span id="L320"><a href="#L320">320</a>       if ( !m_work_buffer[no] ) {</span>
+<span id="L321"><a href="#L321">321</a>         local val_work    = m_ram_buffer[no];</span>
+<span id="L322"><a href="#L322">322</a>         local val_current = this._get_ram(no);</span>
+<span id="L323"><a href="#L323">323</a>         local put_string  = &quot;&quot;;</span>
+<span id="L324"><a href="#L324">324</a>         switch (m_bit_width) {</span>
+<span id="L325"><a href="#L325">325</a>         case  8: put_string = format(&quot;0x%06X: 0x%02X -&gt; 0x%02X\n&quot;, no, val_work, val_current); break;</span>
+<span id="L326"><a href="#L326">326</a>         case 16: put_string = format(&quot;0x%06X: 0x%04X -&gt; 0x%04X\n&quot;, no, val_work, val_current); break;</span>
+<span id="L327"><a href="#L327">327</a>         case 32: put_string = format(&quot;0x%06X: 0x%08X -&gt; 0x%08X\n&quot;, no, val_work, val_current); break;</span>
+<span id="L328"><a href="#L328">328</a>         }</span>
+<span id="L329"><a href="#L329">329</a>         print(put_string);</span>
+<span id="L330"><a href="#L330">330</a>         num++;</span>
+<span id="L331"><a href="#L331">331</a>         const print_num_max = 9;</span>
+<span id="L332"><a href="#L332">332</a>         if (num &lt;= print_num_max) {</span>
+<span id="L333"><a href="#L333">333</a>           all_string += put_string;</span>
+<span id="L334"><a href="#L334">334</a>           if (num == print_num_max) {</span>
+<span id="L335"><a href="#L335">335</a>             all_string += &quot;... &quot;;</span>
+<span id="L336"><a href="#L336">336</a>           }</span>
+<span id="L337"><a href="#L337">337</a>         }</span>
+<span id="L338"><a href="#L338">338</a>       }</span>
+<span id="L339"><a href="#L339">339</a>     }</span>
+<span id="L340"><a href="#L340">340</a>     local put_string = format(&quot;num=%d\n&quot;, num);</span>
+<span id="L341"><a href="#L341">341</a>     print(put_string);</span>
+<span id="L342"><a href="#L342">342</a>     all_string += put_string;</span>
+<span id="L343"><a href="#L343">343</a>     </span>
+<span id="L344"><a href="#L344">344</a>     local dialog = NoticeDialog();</span>
+<span id="L345"><a href="#L345">345</a>     dialog.init();</span>
+<span id="L346"><a href="#L346">346</a>     dialog.open_by_string(all_string, null);</span>
+<span id="L347"><a href="#L347">347</a> 	while (true) {</span>
+<span id="L348"><a href="#L348">348</a>       if (::g_input.keyPressed(KEY.A|KEY.B))</span>
+<span id="L349"><a href="#L349">349</a>         break;</span>
+<span id="L350"><a href="#L350">350</a>       wait(0);</span>
+<span id="L351"><a href="#L351">351</a> 	}</span>
+<span id="L352"><a href="#L352">352</a>     dialog.close();</span>
+<span id="L353"><a href="#L353">353</a>   }</span>
+<span id="L354"><a href="#L354">354</a> </span>
+<span id="L355"><a href="#L355">355</a>   function _calc_value(_value) {</span>
+<span id="L356"><a href="#L356">356</a>     local value = 0;</span>
+<span id="L357"><a href="#L357">357</a>     switch (m_bit_width) {</span>
+<span id="L358"><a href="#L358">358</a>     case 32:</span>
+<span id="L359"><a href="#L359">359</a>       value = value | (_value[2] &lt;&lt; 16) | (_value[3] &lt;&lt; 24);</span>
+<span id="L360"><a href="#L360">360</a>     case 16:</span>
+<span id="L361"><a href="#L361">361</a>       value = value | (_value[1] &lt;&lt; 8);</span>
+<span id="L362"><a href="#L362">362</a>     case 8:</span>
+<span id="L363"><a href="#L363">363</a>       value = value | _value[0];</span>
+<span id="L364"><a href="#L364">364</a>       break;</span>
+<span id="L365"><a href="#L365">365</a>     }</span>
+<span id="L366"><a href="#L366">366</a>     return value;</span>
+<span id="L367"><a href="#L367">367</a>   }</span>
+<span id="L368"><a href="#L368">368</a> </span>
+<span id="L369"><a href="#L369">369</a>   function get_ram_size() {</span>
+<span id="L370"><a href="#L370">370</a>     return ::g_emu_task.getRamSize();</span>
+<span id="L371"><a href="#L371">371</a>   }</span>
+<span id="L372"><a href="#L372">372</a> </span>
+<span id="L373"><a href="#L373">373</a>   function _get_ram(_offset) {</span>
+<span id="L374"><a href="#L374">374</a>     return ::g_emu_task.getRamValue(m_bit_width, _offset);</span>
+<span id="L375"><a href="#L375">375</a>   }</span>
+<span id="L376"><a href="#L376">376</a> </span>
+<span id="L377"><a href="#L377">377</a>   function _set_ram(_bit_width, _offset, _value) {</span>
+<span id="L378"><a href="#L378">378</a>     return ::g_emu_task.setRamValue(_bit_width, _offset, _value);</span>
+<span id="L379"><a href="#L379">379</a>   }</span>
+<span id="L380"><a href="#L380">380</a> };</span>
+</pre>

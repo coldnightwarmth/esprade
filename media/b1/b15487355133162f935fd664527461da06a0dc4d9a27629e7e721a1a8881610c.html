@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><title>mode_normal.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>mode_normal.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // モードメニュー（ノーマル）</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> function mode_normal(info_frame)</span>
+<span id="L6"><a href="#L6">6</a> {</span>
+<span id="L7"><a href="#L7">7</a>   local game_exit = false;</span>
+<span id="L8"><a href="#L8">8</a>   local presence = MedalSystemPresenceRegion(&quot;PRESENCE_PLAY_TEMPLATE&quot;, &quot;CONTEXT_TYPE_PLAYMODE&quot;, &quot;PLAYMODE_LOCAL_MODE&quot;);</span>
+<span id="L9"><a href="#L9">9</a> </span>
+<span id="L10"><a href="#L10">10</a>   if (info_frame) {</span>
+<span id="L11"><a href="#L11">11</a>     info_frame.close(); // （あるなら）閉じる</span>
+<span id="L12"><a href="#L12">12</a>   }</span>
+<span id="L13"><a href="#L13">13</a> </span>
+<span id="L14"><a href="#L14">14</a>   ::g_systemdata.get_value(SystemDataValueIndex.BACKUP_FLAGS).set_last_play_mode( LastPlayMode.NORMAL_MODE ); // 「最後に遊んだゲームモード」として設定</span>
+<span id="L15"><a href="#L15">15</a> </span>
+<span id="L16"><a href="#L16">16</a>   local segment_lists = [BackupSegmentTypes.EMU_STATE];</span>
+<span id="L17"><a href="#L17">17</a>   if ( ::g_systemdata.get_data_setting_savedata__record_replay() ) </span>
+<span id="L18"><a href="#L18">18</a>     segment_lists.append(BackupSegmentTypes.EMU_REPLAY1);</span>
+<span id="L19"><a href="#L19">19</a>   ::is_backup_free_space_ok(segment_lists); // specによってはセーブに必要な容量があるかチェックして警告</span>
+<span id="L20"><a href="#L20">20</a> </span>
+<span id="L21"><a href="#L21">21</a>   ::request_re_init_emulator(); // emulator 再初期化 リクエスト登録（引数無し：systemセーブデータを使用）</span>
+<span id="L22"><a href="#L22">22</a> </span>
+<span id="L23"><a href="#L23">23</a>   // ノーマルモード開始</span>
+<span id="L24"><a href="#L24">24</a>   ::util_load_script( conv_path(SCRIPT_PLAY_STANDALONE_PATH) );</span>
+<span id="L25"><a href="#L25">25</a>   {</span>
+<span id="L26"><a href="#L26">26</a>     local bgm = MenuSoundLockBgmRegion(::g_menu_sound);</span>
+<span id="L27"><a href="#L27">27</a>     game_exit = ::play_standalone(false);</span>
+<span id="L28"><a href="#L28">28</a>   }</span>
+<span id="L29"><a href="#L29">29</a> </span>
+<span id="L30"><a href="#L30">30</a>   hookEmulateOriginalBug(); // Original Bug Emulate フック解除</span>
+<span id="L31"><a href="#L31">31</a> </span>
+<span id="L32"><a href="#L32">32</a>   ::g_systemdata.CheckValueChangeAutosave(); // SystemDataに変化があればオートセーブ発動(SRAMやFlagsが変化の可能性あり)</span>
+<span id="L33"><a href="#L33">33</a>   ::g_systemdata.TryAutosave();              // AUTOセーブを試みる（これまでのAUTOセーブ要求はクリアされる）</span>
+<span id="L34"><a href="#L34">34</a> </span>
+<span id="L35"><a href="#L35">35</a>   return game_exit;</span>
+<span id="L36"><a href="#L36">36</a> }</span>
+</pre>

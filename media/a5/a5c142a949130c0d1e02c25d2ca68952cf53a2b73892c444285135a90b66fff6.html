@@ -1,0 +1,922 @@
+<!doctype html><meta charset="utf-8"><title>title_const.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>title_const.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // タイトル個別定義</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> // リリース時キャッシュするリソース</span>
+<span id="L6"><a href="#L6">6</a> s_rsc_title_gadget_motion &lt;- ResourceCache();</span>
+<span id="L7"><a href="#L7">7</a> </span>
+<span id="L8"><a href="#L8">8</a> // セーブデータ構造体のフォーマットバージョン</span>
+<span id="L9"><a href="#L9">9</a> enum BackupStructVersion {</span>
+<span id="L10"><a href="#L10">10</a>   // system</span>
+<span id="L11"><a href="#L11">11</a>   SYSTEM_DATA           = 0x00010015,</span>
+<span id="L12"><a href="#L12">12</a>   SYSTEM_ARCHIVE        = 0x00010000,</span>
+<span id="L13"><a href="#L13">13</a>   SOUND_PLAY_LIST       = 0x00010000,</span>
+<span id="L14"><a href="#L14">14</a> </span>
+<span id="L15"><a href="#L15">15</a>   // title</span>
+<span id="L16"><a href="#L16">16</a>   TITLE_DATA            = 0x00010015,</span>
+<span id="L17"><a href="#L17">17</a>   TITLE_SOUND_PLAY_LIST = 0x00010000,</span>
+<span id="L18"><a href="#L18">18</a>   EMU_STATE             = 0x00010020,</span>
+<span id="L19"><a href="#L19">19</a>   EMU_REPLAY            = 0x00010019,</span>
+<span id="L20"><a href="#L20">20</a>   EMU_STATE_PACK        = 0x00010020,</span>
+<span id="L21"><a href="#L21">21</a> };</span>
+<span id="L22"><a href="#L22">22</a> </span>
+<span id="L23"><a href="#L23">23</a> // ランキング種別</span>
+<span id="L24"><a href="#L24">24</a> const LEADERBOARD_TYPE_FILTER_ALL   = &quot;all&quot;;</span>
+<span id="L25"><a href="#L25">25</a> const LEADERBOARD_TYPE_FILTER_SHIP1 = &quot;ship1&quot;;	// YUSUKE</span>
+<span id="L26"><a href="#L26">26</a> const LEADERBOARD_TYPE_FILTER_SHIP2 = &quot;ship2&quot;;	// JB</span>
+<span id="L27"><a href="#L27">27</a> const LEADERBOARD_TYPE_FILTER_SHIP3 = &quot;ship3&quot;;	// IRORI</span>
+<span id="L28"><a href="#L28">28</a> const LEADERBOARD_TYPE_FILTER_SHIP4 = &quot;ship4&quot;;	// ALICE</span>
+<span id="L29"><a href="#L29">29</a> </span>
+<span id="L30"><a href="#L30">30</a> const LEADERBOARD_MODE_ARCADE  = &quot;scoreattack_arcade&quot;;</span>
+<span id="L31"><a href="#L31">31</a> const LEADERBOARD_MODE_SEASY   = &quot;scoreattack_seasy&quot;;</span>
+<span id="L32"><a href="#L32">32</a> const LEADERBOARD_MODE_PREMIUM = &quot;scoreattack_premium&quot;;</span>
+<span id="L33"><a href="#L33">33</a> const LEADERBOARD_MODE_CUSTOM  = &quot;scoreattack_custom&quot;;</span>
+<span id="L34"><a href="#L34">34</a> </span>
+<span id="L35"><a href="#L35">35</a> const LEADERBOARD_ENUM_ARCADE  = 0;</span>
+<span id="L36"><a href="#L36">36</a> const LEADERBOARD_ENUM_SEASY   = 1;</span>
+<span id="L37"><a href="#L37">37</a> const LEADERBOARD_ENUM_PREMIUM = 2;</span>
+<span id="L38"><a href="#L38">38</a> const LEADERBOARD_ENUM_CUSTOM  = 3;</span>
+<span id="L39"><a href="#L39">39</a> </span>
+<span id="L40"><a href="#L40">40</a> </span>
+<span id="L41"><a href="#L41">41</a> </span>
+<span id="L42"><a href="#L42">42</a> </span>
+<span id="L43"><a href="#L43">43</a> const RANKING_TAB_NET    = 0;</span>
+<span id="L44"><a href="#L44">44</a> const RANKING_TAB_FRIEND = 1;</span>
+<span id="L45"><a href="#L45">45</a> const RANKING_TAB_LOCALL = 2;</span>
+<span id="L46"><a href="#L46">46</a> const RANKING_TAB_MAX    = 3;</span>
+<span id="L47"><a href="#L47">47</a> </span>
+<span id="L48"><a href="#L48">48</a> const RANKING_LEVEL_FILTER = 0;</span>
+<span id="L49"><a href="#L49">49</a> const RANKING_LEVEL_LIST   = 2;</span>
+<span id="L50"><a href="#L50">50</a> const RANKING_LEVEL_DETAIL = 4;</span>
+<span id="L51"><a href="#L51">51</a> </span>
+<span id="L52"><a href="#L52">52</a> const RANKING_LIST_MAX = 10;</span>
+<span id="L53"><a href="#L53">53</a> </span>
+<span id="L54"><a href="#L54">54</a> const RANKING_MODE_ARCADE  = 0;</span>
+<span id="L55"><a href="#L55">55</a> const RANKING_MODE_SEASY   = 1;</span>
+<span id="L56"><a href="#L56">56</a> const RANKING_MODE_PREMIUM = 2;</span>
+<span id="L57"><a href="#L57">57</a> const RANKING_MODE_CUSTOM  = 3;</span>
+<span id="L58"><a href="#L58">58</a> const RANKING_MODE_EVENT  = 4;//モード追加</span>
+<span id="L59"><a href="#L59">59</a> </span>
+<span id="L60"><a href="#L60">60</a> const RANKING_MODE_ARCADE_2  = 5;</span>
+<span id="L61"><a href="#L61">61</a> const RANKING_MODE_ARCADE_SP  = 6;</span>
+<span id="L62"><a href="#L62">62</a> </span>
+<span id="L63"><a href="#L63">63</a> </span>
+<span id="L64"><a href="#L64">64</a> const RANKING_MODE_NONE    = 30;</span>
+<span id="L65"><a href="#L65">65</a> </span>
+<span id="L66"><a href="#L66">66</a> const RANKING_FILTER_ARCADE  = 0;</span>
+<span id="L67"><a href="#L67">67</a> const RANKING_FILTER_SEASY   = 1;</span>
+<span id="L68"><a href="#L68">68</a> const RANKING_FILTER_PREMIUM = 2;</span>
+<span id="L69"><a href="#L69">69</a> const RANKING_FILTER_CUSTOM  = 3;</span>
+<span id="L70"><a href="#L70">70</a> const RANKING_FILTER_EVENT  = 4;//モード追加</span>
+<span id="L71"><a href="#L71">71</a> </span>
+<span id="L72"><a href="#L72">72</a> const RANKING_FILTER_ARCADE_2  = 5;</span>
+<span id="L73"><a href="#L73">73</a> const RANKING_FILTER_ARCADE_SP  = 6;</span>
+<span id="L74"><a href="#L74">74</a> </span>
+<span id="L75"><a href="#L75">75</a> </span>
+<span id="L76"><a href="#L76">76</a> const RANKING_STAGE_NONE = 30;</span>
+<span id="L77"><a href="#L77">77</a> </span>
+<span id="L78"><a href="#L78">78</a> const RANKING_NUM_GRAY = 10;</span>
+<span id="L79"><a href="#L79">79</a> const RANKING_NUM_NONE = 11;</span>
+<span id="L80"><a href="#L80">80</a> </span>
+<span id="L81"><a href="#L81">81</a> const RANKING_PAGE_L2R2 = 0;</span>
+<span id="L82"><a href="#L82">82</a> const RANKING_PAGE_R2   = 1;</span>
+<span id="L83"><a href="#L83">83</a> const RANKING_PAGE_L2   = 2;</span>
+<span id="L84"><a href="#L84">84</a> const RANKING_PAGE_NONE = 3;</span>
+<span id="L85"><a href="#L85">85</a> </span>
+<span id="L86"><a href="#L86">86</a> const RANKING_PAGE_UP   = 0x01;</span>
+<span id="L87"><a href="#L87">87</a> const RANKING_PAGE_DOWN = 0x02;</span>
+<span id="L88"><a href="#L88">88</a> </span>
+<span id="L89"><a href="#L89">89</a> const RANKING_SHIP_ALL  = 0;</span>
+<span id="L90"><a href="#L90">90</a> const RANKING_SHIP_GAIN = 1;</span>
+<span id="L91"><a href="#L91">91</a> const RANKING_SHIP_CHIT = 2;</span>
+<span id="L92"><a href="#L92">92</a> const RANKING_SHIP_MIYA = 3;</span>
+<span id="L93"><a href="#L93">93</a> const RANKING_SHIP_BORN = 4;</span>
+<span id="L94"><a href="#L94">94</a> const RANKING_SHIP_NONE = 5;</span>
+<span id="L95"><a href="#L95">95</a> const RANKING_SHIP_MAX  = 5;//現状大丈夫</span>
+<span id="L96"><a href="#L96">96</a> </span>
+<span id="L97"><a href="#L97">97</a> </span>
+<span id="L98"><a href="#L98">98</a> const RANKING_STAGE_ALL = 0;</span>
+<span id="L99"><a href="#L99">99</a> </span>
+<span id="L100"><a href="#L100">100</a> const RANKING_CURSOR_MAX = 11;</span>
+<span id="L101"><a href="#L101">101</a> </span>
+<span id="L102"><a href="#L102">102</a> const RANKING_FILTER_NONE   = 0;</span>
+<span id="L103"><a href="#L103">103</a> const RANKING_FILTER_TARGET = 1;</span>
+<span id="L104"><a href="#L104">104</a> const RANKING_FILTER_MODE   = 2;</span>
+<span id="L105"><a href="#L105">105</a> const RANKING_FILTER_SHIP   = 3;</span>
+<span id="L106"><a href="#L106">106</a> const RANKING_FILTER_MAX    = 4;</span>
+<span id="L107"><a href="#L107">107</a> </span>
+<span id="L108"><a href="#L108">108</a> const RANKING_FILTER_START_TAB   = 1;</span>
+<span id="L109"><a href="#L109">109</a> </span>
+<span id="L110"><a href="#L110">110</a> const RANKING_FILTER_START_MODE  = 20;</span>
+<span id="L111"><a href="#L111">111</a> const RANKING_FILTER_START_SHIP  = 40;</span>
+<span id="L112"><a href="#L112">112</a> const RANKING_FILTER_START_STAGE = 60;</span>
+<span id="L113"><a href="#L113">113</a> const RANKING_FILTER_START_SCORE = 80;</span>
+<span id="L114"><a href="#L114">114</a> </span>
+<span id="L115"><a href="#L115">115</a> const RANKING_FILTER_MAX_TAB     = 2;</span>
+<span id="L116"><a href="#L116">116</a> </span>
+<span id="L117"><a href="#L117">117</a> const RANKING_FILTER_MAX_MODE    = 23;</span>
+<span id="L118"><a href="#L118">118</a> const RANKING_FILTER_MAX_SHIP    = 43;</span>
+<span id="L119"><a href="#L119">119</a> const RANKING_FILTER_MAX_STAGE   = 66;</span>
+<span id="L120"><a href="#L120">120</a> const RANKING_FILTER_MAX_SCORE   = 82;</span>
+<span id="L121"><a href="#L121">121</a> </span>
+<span id="L122"><a href="#L122">122</a> const RANKING_DELETE_MAX_TIME    = 60;</span>
+<span id="L123"><a href="#L123">123</a> </span>
+<span id="L124"><a href="#L124">124</a> </span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a> // リプレイ関連</span>
+<span id="L127"><a href="#L127">127</a> const REPLAY_FILTER_GAME_ALL     = 0;</span>
+<span id="L128"><a href="#L128">128</a> const REPLAY_FILTER_GAME_ARCADE  = 1;</span>
+<span id="L129"><a href="#L129">129</a> const REPLAY_FILTER_GAME_SEASY   = 2;</span>
+<span id="L130"><a href="#L130">130</a> const REPLAY_FILTER_GAME_PREMIUM = 3;</span>
+<span id="L131"><a href="#L131">131</a> const REPLAY_FILTER_GAME_CUSTOM  = 4;</span>
+<span id="L132"><a href="#L132">132</a> </span>
+<span id="L133"><a href="#L133">133</a> const REPLAY_FILTER_SHIP_ALL     = 0;</span>
+<span id="L134"><a href="#L134">134</a> const REPLAY_FILTER_SHIP_YUSUKE  = 1;</span>
+<span id="L135"><a href="#L135">135</a> const REPLAY_FILTER_SHIP_JB      = 2;</span>
+<span id="L136"><a href="#L136">136</a> const REPLAY_FILTER_SHIP_IRORI   = 3;</span>
+<span id="L137"><a href="#L137">137</a> const REPLAY_FILTER_SHIP_ALICE   = 4;</span>
+<span id="L138"><a href="#L138">138</a> </span>
+<span id="L139"><a href="#L139">139</a> const REPLAY_FILTER_TYPE_LOCK    = 0;</span>
+<span id="L140"><a href="#L140">140</a> const REPLAY_FILTER_TYPE_UNLOCK  = 1;</span>
+<span id="L141"><a href="#L141">141</a> const REPLAY_FILTER_TYPE_ALL     = 2;</span>
+<span id="L142"><a href="#L142">142</a> //現状のモーション とおもわせてモーションが変化していたらしい モーションは＋２</span>
+<span id="L143"><a href="#L143">143</a> </span>
+<span id="L144"><a href="#L144">144</a> </span>
+<span id="L145"><a href="#L145">145</a> const REPLAY_FILTER_START_TAB  = 1;</span>
+<span id="L146"><a href="#L146">146</a> const REPLAY_FILTER_START_GAME = 20;</span>
+<span id="L147"><a href="#L147">147</a> const REPLAY_FILTER_START_SHIP = 40;</span>
+<span id="L148"><a href="#L148">148</a> const REPLAY_FILTER_START_TYPE = 62;</span>
+<span id="L149"><a href="#L149">149</a> const REPLAY_FILTER_START_SORT = 80;</span>
+<span id="L150"><a href="#L150">150</a> </span>
+<span id="L151"><a href="#L151">151</a> const REPLAY_FILTER_MAX_TAB  = 2;</span>
+<span id="L152"><a href="#L152">152</a> const REPLAY_FILTER_MAX_GAME = 24;</span>
+<span id="L153"><a href="#L153">153</a> const REPLAY_FILTER_MAX_SHIP = 44;</span>
+<span id="L154"><a href="#L154">154</a> const REPLAY_FILTER_MAX_TYPE = 64;</span>
+<span id="L155"><a href="#L155">155</a> const REPLAY_FILTER_MAX_SORT = 81;</span>
+<span id="L156"><a href="#L156">156</a> </span>
+<span id="L157"><a href="#L157">157</a> </span>
+<span id="L158"><a href="#L158">158</a> enum REPLAY_FILTER {</span>
+<span id="L159"><a href="#L159">159</a>  TAB  = 1,</span>
+<span id="L160"><a href="#L160">160</a>  GAME = 2,</span>
+<span id="L161"><a href="#L161">161</a>  SHIP = 3,</span>
+<span id="L162"><a href="#L162">162</a>  TYPE = 4,</span>
+<span id="L163"><a href="#L163">163</a>  SORT = 5,</span>
+<span id="L164"><a href="#L164">164</a> };</span>
+<span id="L165"><a href="#L165">165</a> </span>
+<span id="L166"><a href="#L166">166</a> const REPLAY_RECORD_ARCADE    = 0;</span>
+<span id="L167"><a href="#L167">167</a> const REPLAY_RECORD_SEASY     = 1;</span>
+<span id="L168"><a href="#L168">168</a> const REPLAY_RECORD_FEVER     = 2;</span>
+<span id="L169"><a href="#L169">169</a> const REPLAY_RECORD_CUSTOM    = 3;</span>
+<span id="L170"><a href="#L170">170</a> const REPLAY_RECORD_ARCADE_TA = 4;</span>
+<span id="L171"><a href="#L171">171</a> const REPLAY_RECORD_SEASY_TA  = 5;</span>
+<span id="L172"><a href="#L172">172</a> const REPLAY_RECORD_FEVER_TA  = 6;</span>
+<span id="L173"><a href="#L173">173</a> const REPLAY_RECORD_CUSTOM_TA = 7;</span>
+<span id="L174"><a href="#L174">174</a> </span>
+<span id="L175"><a href="#L175">175</a> const REPLAY_DELETE_MIN_TIME = 10;</span>
+<span id="L176"><a href="#L176">176</a> const REPLAY_DELETE_MAX_TIME = 60;</span>
+<span id="L177"><a href="#L177">177</a> </span>
+<span id="L178"><a href="#L178">178</a> const REPLAY_LOCK_EXISTS_REPLAY = 1;  // 1&lt;&lt;0 : 対象リプレイが存在するか</span>
+<span id="L179"><a href="#L179">179</a> const REPLAY_LOCK_IS_CHANGED_LOCK = 2; // 1&lt;&lt;1 : 対象リプレイを更新したか</span>
+<span id="L180"><a href="#L180">180</a> </span>
+<span id="L181"><a href="#L181">181</a> const REPLAY_STAGE_1_TRIP = 0;</span>
+<span id="L182"><a href="#L182">182</a> const REPLAY_STAGE_2_TRIP = 1;</span>
+<span id="L183"><a href="#L183">183</a> const REPLAY_STAGE_3_TRIP = 2;</span>
+<span id="L184"><a href="#L184">184</a> const REPLAY_STAGE_4_TRIP = 3;</span>
+<span id="L185"><a href="#L185">185</a> const REPLAY_STAGE_5_TRIP = 4;</span>
+<span id="L186"><a href="#L186">186</a> const REPLAY_STAGE_ENDING = 10;</span>
+<span id="L187"><a href="#L187">187</a> const REPLAY_STAGE_1_BOSS = 12;</span>
+<span id="L188"><a href="#L188">188</a> const REPLAY_STAGE_2_BOSS = 13;</span>
+<span id="L189"><a href="#L189">189</a> const REPLAY_STAGE_3_BOSS = 14;</span>
+<span id="L190"><a href="#L190">190</a> const REPLAY_STAGE_4_BOSS = 15;</span>
+<span id="L191"><a href="#L191">191</a> const REPLAY_STAGE_5_BOSS = 16;</span>
+<span id="L192"><a href="#L192">192</a> const REPLAY_STAGE_5_LAST = 17;</span>
+<span id="L193"><a href="#L193">193</a> const REPLAY_STAGE_5_TRUE = 18;</span>
+<span id="L194"><a href="#L194">194</a> const REPLAY_STAGE_NONE   = 30;</span>
+<span id="L195"><a href="#L195">195</a> </span>
+<span id="L196"><a href="#L196">196</a> const ESPRADE_CHARA_NUM = 4;</span>
+<span id="L197"><a href="#L197">197</a> </span>
+<span id="L198"><a href="#L198">198</a> // ローカルランキング関連</span>
+<span id="L199"><a href="#L199">199</a> enum LOCALRANK {</span>
+<span id="L200"><a href="#L200">200</a>   ENTRY_MAX   = 10,</span>
+<span id="L201"><a href="#L201">201</a>   CHARA_MAX   = 4,</span>
+<span id="L202"><a href="#L202">202</a>   MODE_OFFSET = 40,</span>
+<span id="L203"><a href="#L203">203</a> };</span>
+<span id="L204"><a href="#L204">204</a> </span>
+<span id="L205"><a href="#L205">205</a> </span>
+<span id="L206"><a href="#L206">206</a> const SCRIPT_TITLE_MODE_ROOM_PATH  = &quot;script/title_mode_room.nut&quot;;</span>
+<span id="L207"><a href="#L207">207</a> const SCRIPT_TITLE_MODE_ROOM_SUB_PATH  = &quot;script/title_mode_room_sub.nut&quot;;</span>
+<span id="L208"><a href="#L208">208</a> </span>
+<span id="L209"><a href="#L209">209</a> enum MENU_RESULT {</span>
+<span id="L210"><a href="#L210">210</a>   NONE = 0,</span>
+<span id="L211"><a href="#L211">211</a>   START = 1,</span>
+<span id="L212"><a href="#L212">212</a>   EXIT = 2,</span>
+<span id="L213"><a href="#L213">213</a>   NEED_RESET = 3,</span>
+<span id="L214"><a href="#L214">214</a> };</span>
+<span id="L215"><a href="#L215">215</a> </span>
+<span id="L216"><a href="#L216">216</a> </span>
+<span id="L217"><a href="#L217">217</a> // ガジェット各パネルのID</span>
+<span id="L218"><a href="#L218">218</a> // ※ &quot;title_gadget.json&quot; の param.layout リストの順番に合わせること</span>
+<span id="L219"><a href="#L219">219</a> //</span>
+<span id="L220"><a href="#L220">220</a> const GADGET_PANEL_SCREEN                    = 0;   // &quot;screen&quot;,</span>
+<span id="L221"><a href="#L221">221</a> const GADGET_PANEL_PRE01_SCORE_COUNTER_SMALL = 1;   // &quot;score_counter_small&quot;,</span>
+<span id="L222"><a href="#L222">222</a> </span>
+<span id="L223"><a href="#L223">223</a> </span>
+<span id="L224"><a href="#L224">224</a> const GADGET_PANEL_PRE01_REPLAY_INFO         = 13;  // &quot;replay_info&quot;,</span>
+<span id="L225"><a href="#L225">225</a> </span>
+<span id="L226"><a href="#L226">226</a> const GADGET_PANEL_PRE01_MEMCHECK            = 18;  // &quot;memcheck&quot;,</span>
+<span id="L227"><a href="#L227">227</a> const GADGET_PANEL_PRE01_DENO_INST_L         = 19;  // &quot;wallpaper&quot;,</span>
+<span id="L228"><a href="#L228">228</a> const GADGET_PANEL_PRE01_DENO_INST_R         = 20;  // &quot;wallpaper&quot;,</span>
+<span id="L229"><a href="#L229">229</a> const GADGET_PANEL_PRE01_DENO_LOGO_L         = 21;  // &quot;demogadget_l&quot;,</span>
+<span id="L230"><a href="#L230">230</a> const GADGET_PANEL_PRE01_DENO_LOGO_R         = 22;  // &quot;demogadget_r&quot;,</span>
+<span id="L231"><a href="#L231">231</a> </span>
+<span id="L232"><a href="#L232">232</a> const GADGET_PANEL_PRE02_SCORE_COUNTER_SMALL = 2;   // &quot;score_counter_small&quot;,</span>
+<span id="L233"><a href="#L233">233</a> const GADGET_PANEL_PRE02_REMAIN              = 3;   // &quot;remain&quot;,</span>
+<span id="L234"><a href="#L234">234</a> const GADGET_PANEL_PRE02_SP_WEAPONS          = 4;   // &quot;sp_weapons&quot;,</span>
+<span id="L235"><a href="#L235">235</a> const GADGET_PANEL_PRE02_MUSIC               = 5;  // &quot;music&quot;,</span>
+<span id="L236"><a href="#L236">236</a> const GADGET_PANEL_PRE02_NEXT_ITEM           = 6;   // &quot;next_item&quot;,</span>
+<span id="L237"><a href="#L237">237</a> const GADGET_PANEL_PRE02_RAPID_COUNT         = 7;   // &quot;rapid_count&quot;,</span>
+<span id="L238"><a href="#L238">238</a> const GADGET_PANEL_PRE02_WALLPAPER_L         = 8;   // &quot;wallpaper&quot;,</span>
+<span id="L239"><a href="#L239">239</a> const GADGET_PANEL_PRE02_WALLPAPER_R         = 9;   // &quot;wallpaper&quot;,</span>
+<span id="L240"><a href="#L240">240</a> </span>
+<span id="L241"><a href="#L241">241</a> const GADGET_PANEL_PRE03_SCORE_COUNTER_SMALL = 2;   // &quot;score_counter_small&quot;,</span>
+<span id="L242"><a href="#L242">242</a> const GADGET_PANEL_PRE03_REMAIN              = 3;   // &quot;remain&quot;,</span>
+<span id="L243"><a href="#L243">243</a> const GADGET_PANEL_PRE03_SP_WEAPONS          = 4;   // &quot;sp_weapons&quot;,</span>
+<span id="L244"><a href="#L244">244</a> const GADGET_PANEL_PRE03_MUSIC               = 5;  // &quot;music&quot;,</span>
+<span id="L245"><a href="#L245">245</a> const GADGET_PANEL_PRE03_NEXT_ITEM           = 6;   // &quot;next_item&quot;,</span>
+<span id="L246"><a href="#L246">246</a> const GADGET_PANEL_PRE03_RAPID_COUNT         = 7;   // &quot;rapid_count&quot;,</span>
+<span id="L247"><a href="#L247">247</a> const GADGET_PANEL_PRE03_WALLPAPER_L         = 8;   // &quot;wallpaper&quot;,</span>
+<span id="L248"><a href="#L248">248</a> const GADGET_PANEL_PRE03_WALLPAPER_R         = 9;   // &quot;wallpaper&quot;,</span>
+<span id="L249"><a href="#L249">249</a> </span>
+<span id="L250"><a href="#L250">250</a> const GADGET_PANEL_PRE04_SCORE_COUNTER_SMALL = 2;   // &quot;score_counter_small&quot;,</span>
+<span id="L251"><a href="#L251">251</a> const GADGET_PANEL_PRE04_REMAIN              = 3;   // &quot;remain&quot;,</span>
+<span id="L252"><a href="#L252">252</a> const GADGET_PANEL_PRE04_SP_WEAPONS          = 4;   // &quot;sp_weapons&quot;,</span>
+<span id="L253"><a href="#L253">253</a> const GADGET_PANEL_PRE04_MUSIC               = 5;  // &quot;music&quot;,</span>
+<span id="L254"><a href="#L254">254</a> const GADGET_PANEL_PRE04_NEXT_ITEM           = 6;   // &quot;next_item&quot;,</span>
+<span id="L255"><a href="#L255">255</a> const GADGET_PANEL_PRE04_RAPID_COUNT         = 7;   // &quot;rapid_count&quot;,</span>
+<span id="L256"><a href="#L256">256</a> const GADGET_PANEL_PRE04_WALLPAPER_L         = 8;   // &quot;wallpaper&quot;,</span>
+<span id="L257"><a href="#L257">257</a> const GADGET_PANEL_PRE04_WALLPAPER_R         = 9;   // &quot;wallpaper&quot;,</span>
+<span id="L258"><a href="#L258">258</a> </span>
+<span id="L259"><a href="#L259">259</a> const GADGET_PANEL_PRE05_WALLPAPER_L         = 2;   // &quot;wallpaper&quot;,</span>
+<span id="L260"><a href="#L260">260</a> const GADGET_PANEL_PRE05_WALLPAPER_R         = 3;   // &quot;wallpaper&quot;,</span>
+<span id="L261"><a href="#L261">261</a> const GADGET_PANEL_PRE05_MEMCHECK            = 4;   // &quot;memcheck&quot;,</span>
+<span id="L262"><a href="#L262">262</a> const GADGET_PANEL_PRE05_DENO_INST_L         = 5;   // &quot;wallpaper&quot;,</span>
+<span id="L263"><a href="#L263">263</a> const GADGET_PANEL_PRE05_DENO_INST_R         = 6;   // &quot;wallpaper&quot;,</span>
+<span id="L264"><a href="#L264">264</a> const GADGET_PANEL_PRE05_DENO_LOGO_L         = 7;   // &quot;demogadget_l&quot;,</span>
+<span id="L265"><a href="#L265">265</a> const GADGET_PANEL_PRE05_DENO_LOGO_R         = 8;   // &quot;demogadget_r&quot;,</span>
+<span id="L266"><a href="#L266">266</a> </span>
+<span id="L267"><a href="#L267">267</a> const GADGET_PANEL_PRE06_WALLPAPER_L         = 2;   // &quot;wallpaper&quot;,</span>
+<span id="L268"><a href="#L268">268</a> const GADGET_PANEL_PRE06_WALLPAPER_R         = 3;   // &quot;wallpaper&quot;,</span>
+<span id="L269"><a href="#L269">269</a> const GADGET_PANEL_PRE06_MEMCHECK            = 4;   // &quot;memcheck&quot;,</span>
+<span id="L270"><a href="#L270">270</a> const GADGET_PANEL_PRE06_DENO_INST_L         = 5;   // &quot;wallpaper&quot;,</span>
+<span id="L271"><a href="#L271">271</a> const GADGET_PANEL_PRE06_DENO_INST_R         = 6;   // &quot;wallpaper&quot;,</span>
+<span id="L272"><a href="#L272">272</a> const GADGET_PANEL_PRE06_DENO_LOGO_L         = 7;   // &quot;demogadget_l&quot;,</span>
+<span id="L273"><a href="#L273">273</a> const GADGET_PANEL_PRE06_DENO_LOGO_R         = 8;   // &quot;demogadget_r&quot;,</span>
+<span id="L274"><a href="#L274">274</a> </span>
+<span id="L275"><a href="#L275">275</a> const GADGET_PANEL_PRE07_WALLPAPER_L         = 2;   // &quot;wallpaper&quot;,</span>
+<span id="L276"><a href="#L276">276</a> const GADGET_PANEL_PRE07_WALLPAPER_R         = 3;   // &quot;wallpaper&quot;,</span>
+<span id="L277"><a href="#L277">277</a> const GADGET_PANEL_PRE07_MEMCHECK            = 4;   // &quot;memcheck&quot;,</span>
+<span id="L278"><a href="#L278">278</a> const GADGET_PANEL_PRE07_DENO_INST_L         = 5;   // &quot;wallpaper&quot;,</span>
+<span id="L279"><a href="#L279">279</a> const GADGET_PANEL_PRE07_DENO_INST_R         = 6;   // &quot;wallpaper&quot;,</span>
+<span id="L280"><a href="#L280">280</a> const GADGET_PANEL_PRE07_DENO_LOGO_L         = 7;   // &quot;demogadget_l&quot;,</span>
+<span id="L281"><a href="#L281">281</a> const GADGET_PANEL_PRE07_DENO_LOGO_R         = 8;   // &quot;demogadget_r&quot;,</span>
+<span id="L282"><a href="#L282">282</a> </span>
+<span id="L283"><a href="#L283">283</a> </span>
+<span id="L284"><a href="#L284">284</a> const GADGET_PANEL_PRE08_SCORE_COUNTER_SMALL = 1;   // &quot;score_counter_small&quot;,</span>
+<span id="L285"><a href="#L285">285</a> const GADGET_PANEL_PRE08_BOSS_HP             = 2;   // &quot;boss_timer&quot;,</span>
+<span id="L286"><a href="#L286">286</a> </span>
+<span id="L287"><a href="#L287">287</a> const GADGET_PANEL_PRE08_REPLAY_INFO         = 3;  // &quot;replay_info&quot;,</span>
+<span id="L288"><a href="#L288">288</a> </span>
+<span id="L289"><a href="#L289">289</a> /*</span>
+<span id="L290"><a href="#L290">290</a> const GADGET_PANEL_PRE08_REPLAY_INPUT        = 4;//8 -4;   // &quot;replay_input&quot;,</span>
+<span id="L291"><a href="#L291">291</a> const GADGET_PANEL_PRE08_REPLAY_CTRL_A       = 5;//9 -4;   // &quot;replay_ctrl_a&quot;,</span>
+<span id="L292"><a href="#L292">292</a> const GADGET_PANEL_PRE08_REPLAY_CTRL_B       = 6;//10 -4;  // &quot;replay_ctrl_b&quot;,</span>
+<span id="L293"><a href="#L293">293</a> const GADGET_PANEL_PRE08_DENO_LOGO_L         = 7;//11 -4;  // &quot;demogadget_l&quot;,</span>
+<span id="L294"><a href="#L294">294</a> const GADGET_PANEL_PRE08_DENO_LOGO_R         = 8;//12 -4;  // &quot;demogadget_r&quot;,</span>
+<span id="L295"><a href="#L295">295</a> */</span>
+<span id="L296"><a href="#L296">296</a> </span>
+<span id="L297"><a href="#L297">297</a> const GADGET_PANEL_PRE09_NEXT_ITEM           = 2;   // &quot;next_item&quot;,</span>
+<span id="L298"><a href="#L298">298</a> const GADGET_PANEL_PRE09_BOSS_TIMER          = 3;   // &quot;boss_timer&quot;,</span>
+<span id="L299"><a href="#L299">299</a> const GADGET_PANEL_PRE09_BOSS_HP             = 4;   // &quot;boss_hp&quot;,</span>
+<span id="L300"><a href="#L300">300</a> const GADGET_PANEL_PRE09_RAPID_COUNT         = 5;   // &quot;rapid_count&quot;,</span>
+<span id="L301"><a href="#L301">301</a> const GADGET_PANEL_PRE09_SCORE_COUNTER       = 6;   // &quot;score_counter&quot;,</span>
+<span id="L302"><a href="#L302">302</a> const GADGET_PANEL_PRE09_REPLAY_INFO         = 7;   // &quot;replay_info&quot;,</span>
+<span id="L303"><a href="#L303">303</a> const GADGET_PANEL_PRE09_REPLAY_INPUT        = 8;   // &quot;replay_input&quot;,</span>
+<span id="L304"><a href="#L304">304</a> const GADGET_PANEL_PRE09_REPLAY_CTRL_A       = 9;   // &quot;replay_ctrl_a&quot;,</span>
+<span id="L305"><a href="#L305">305</a> const GADGET_PANEL_PRE09_REPLAY_CTRL_B       = 10;  // &quot;replay_ctrl_b&quot;,</span>
+<span id="L306"><a href="#L306">306</a> const GADGET_PANEL_PRE09_DENO_LOGO_L         = 11;  // &quot;demogadget_l&quot;,</span>
+<span id="L307"><a href="#L307">307</a> const GADGET_PANEL_PRE09_DENO_LOGO_R         = 12;  // &quot;demogadget_r&quot;,</span>
+<span id="L308"><a href="#L308">308</a> </span>
+<span id="L309"><a href="#L309">309</a> </span>
+<span id="L310"><a href="#L310">310</a> const GADGET_PANEL_PRE10_NEXT_ITEM           = 2;   // &quot;next_item&quot;,</span>
+<span id="L311"><a href="#L311">311</a> const GADGET_PANEL_PRE10_BOSS_TIMER          = 3;   // &quot;boss_timer&quot;,</span>
+<span id="L312"><a href="#L312">312</a> const GADGET_PANEL_PRE10_BOSS_HP             = 4;   // &quot;boss_hp&quot;,</span>
+<span id="L313"><a href="#L313">313</a> const GADGET_PANEL_PRE10_FORMATION_INFO      = 5;   // &quot;formation_small&quot;,</span>
+<span id="L314"><a href="#L314">314</a> const GADGET_PANEL_PRE10_SCORE_COUNTER       = 6;   // &quot;score_counter&quot;,</span>
+<span id="L315"><a href="#L315">315</a> const GADGET_PANEL_PRE10_RANK_SMALL          = 7;   // &quot;remain&quot;,</span>
+<span id="L316"><a href="#L316">316</a> const GADGET_PANEL_PRE10_RAPID_COUNT         = 8;   // &quot;rapid_count&quot;,</span>
+<span id="L317"><a href="#L317">317</a> </span>
+<span id="L318"><a href="#L318">318</a> const GADGET_PANEL_PRE10_REPLAY_INFO         = 9;   // &quot;replay_info&quot;,</span>
+<span id="L319"><a href="#L319">319</a> const GADGET_PANEL_PRE10_REPLAY_INPUT        = 10;   // &quot;replay_input&quot;,</span>
+<span id="L320"><a href="#L320">320</a> const GADGET_PANEL_PRE10_REPLAY_CTRL_A       = 11;   // &quot;replay_ctrl_a&quot;,</span>
+<span id="L321"><a href="#L321">321</a> const GADGET_PANEL_PRE10_REPLAY_CTRL_B       = 12;  // &quot;replay_ctrl_b&quot;,</span>
+<span id="L322"><a href="#L322">322</a> const GADGET_PANEL_PRE10_DENO_LOGO_L         = 13;  // &quot;demogadget_l&quot;,</span>
+<span id="L323"><a href="#L323">323</a> const GADGET_PANEL_PRE10_DENO_LOGO_R         = 14;  // &quot;demogadget_r&quot;,</span>
+<span id="L324"><a href="#L324">324</a> </span>
+<span id="L325"><a href="#L325">325</a> </span>
+<span id="L326"><a href="#L326">326</a> const GADGET_PANEL_PRE11_NEXT_ITEM           = 2;   // &quot;next_item&quot;,</span>
+<span id="L327"><a href="#L327">327</a> const GADGET_PANEL_PRE11_BOSS_TIMER          = 3;   // &quot;boss_timer&quot;,</span>
+<span id="L328"><a href="#L328">328</a> const GADGET_PANEL_PRE11_BOSS_HP             = 4;   // &quot;boss_hp&quot;,</span>
+<span id="L329"><a href="#L329">329</a> const GADGET_PANEL_PRE11_RANK_SMALL          = 5;   // &quot;remain&quot;,</span>
+<span id="L330"><a href="#L330">330</a> const GADGET_PANEL_PRE11_SCORE_COUNTER       = 6;   // &quot;score_counter&quot;,</span>
+<span id="L331"><a href="#L331">331</a> const GADGET_PANEL_PRE11_RAPID_COUNT         = 7;   // &quot;rapid_count&quot;,</span>
+<span id="L332"><a href="#L332">332</a> const GADGET_PANEL_PRE11_REMAIN              = 8;   // &quot;remain&quot;,</span>
+<span id="L333"><a href="#L333">333</a> </span>
+<span id="L334"><a href="#L334">334</a> const GADGET_PANEL_PRE11_REPLAY_INFO         = 9;   // &quot;replay_info&quot;,</span>
+<span id="L335"><a href="#L335">335</a> const GADGET_PANEL_PRE11_REPLAY_INPUT        = 10;   // &quot;replay_input&quot;,</span>
+<span id="L336"><a href="#L336">336</a> const GADGET_PANEL_PRE11_REPLAY_CTRL_A       = 11;   // &quot;replay_ctrl_a&quot;,</span>
+<span id="L337"><a href="#L337">337</a> const GADGET_PANEL_PRE11_REPLAY_CTRL_B       = 12;  // &quot;replay_ctrl_b&quot;,</span>
+<span id="L338"><a href="#L338">338</a> const GADGET_PANEL_PRE11_DENO_LOGO_L         = 13;  // &quot;demogadget_l&quot;,</span>
+<span id="L339"><a href="#L339">339</a> const GADGET_PANEL_PRE11_DENO_LOGO_R         = 14;  // &quot;demogadget_r&quot;,</span>
+<span id="L340"><a href="#L340">340</a> </span>
+<span id="L341"><a href="#L341">341</a> const GADGET_MODE_NONE    = 0;</span>
+<span id="L342"><a href="#L342">342</a> const GADGET_MODE_PLAY    = 1;</span>
+<span id="L343"><a href="#L343">343</a> const GADGET_MODE_LOGO    = 2;</span>
+<span id="L344"><a href="#L344">344</a> const GADGET_MODE_DEMO    = 3;</span>
+<span id="L345"><a href="#L345">345</a> const GADGET_MODE_OPENING = 4;</span>
+<span id="L346"><a href="#L346">346</a> const GADGET_MODE_ENDING  = 5;</span>
+<span id="L347"><a href="#L347">347</a> const GADGET_MODE_SELECT  = 6;</span>
+<span id="L348"><a href="#L348">348</a> </span>
+<span id="L349"><a href="#L349">349</a> //const GADGET_UPDATE_FRAME = 9;          // ガジェット更新の周期単位</span>
+<span id="L350"><a href="#L350">350</a> </span>
+<span id="L351"><a href="#L351">351</a> const GADGET_MY_SHIP_NOT_PICKED = 32;   // 自機未選択状態のモーション変数値</span>
+<span id="L352"><a href="#L352">352</a> </span>
+<span id="L353"><a href="#L353">353</a> const GADGET_GRAPH_MAX = 60;            // ランクグラフの折れ線分割数（ランク履歴数）</span>
+<span id="L354"><a href="#L354">354</a> const GADGET_RANK_FLASH_MAX = 1.0;      // ランク警告灯の最大値</span>
+<span id="L355"><a href="#L355">355</a> const GADGET_STAGE_MAX = 7;             // 最大ステージ数</span>
+<span id="L356"><a href="#L356">356</a> </span>
+<span id="L357"><a href="#L357">357</a> const GADGET_PAD_NONE      = 0;</span>
+<span id="L358"><a href="#L358">358</a> const GADGET_PAD_SHOT      = 1;</span>
+<span id="L359"><a href="#L359">359</a> const GADGET_PAD_WEAPON    = 2;</span>
+<span id="L360"><a href="#L360">360</a> const GADGET_PAD_FORMATION = 3;</span>
+<span id="L361"><a href="#L361">361</a> const GADGET_PAD_START     = 4;</span>
+<span id="L362"><a href="#L362">362</a> const GADGET_PAD_COIN      = 5;</span>
+<span id="L363"><a href="#L363">363</a> const GADGET_PAD_PAUSE     = 6;</span>
+<span id="L364"><a href="#L364">364</a> const GADGET_PAD_RESTART   = 7;</span>
+<span id="L365"><a href="#L365">365</a> const GADGET_PAD_RAPID     = 8;</span>
+<span id="L366"><a href="#L366">366</a> const GADGET_PAD_RAPCHG    = 9;</span>
+<span id="L367"><a href="#L367">367</a> const GADGET_PAD_ABC       = 10;</span>
+<span id="L368"><a href="#L368">368</a> </span>
+<span id="L369"><a href="#L369">369</a> const GADGET_PAD_1P = 0;</span>
+<span id="L370"><a href="#L370">370</a> const GADGET_PAD_2P = 1;</span>
+<span id="L371"><a href="#L371">371</a> const GADGET_PAD_3P = 2;</span>
+<span id="L372"><a href="#L372">372</a> const GADGET_PAD_4P = 3;</span>
+<span id="L373"><a href="#L373">373</a> </span>
+<span id="L374"><a href="#L374">374</a> const GADGET_PAD_BUTTON_CIRCLE   = 0;</span>
+<span id="L375"><a href="#L375">375</a> const GADGET_PAD_BUTTON_CROSS    = 1;</span>
+<span id="L376"><a href="#L376">376</a> const GADGET_PAD_BUTTON_TRIANGLE = 2;</span>
+<span id="L377"><a href="#L377">377</a> const GADGET_PAD_BUTTON_SQUARE   = 3;</span>
+<span id="L378"><a href="#L378">378</a> const GADGET_PAD_BUTTON_R1       = 4;</span>
+<span id="L379"><a href="#L379">379</a> const GADGET_PAD_BUTTON_R2       = 5;</span>
+<span id="L380"><a href="#L380">380</a> const GADGET_PAD_BUTTON_R3       = 6;</span>
+<span id="L381"><a href="#L381">381</a> const GADGET_PAD_BUTTON_L1       = 7;</span>
+<span id="L382"><a href="#L382">382</a> const GADGET_PAD_BUTTON_L2       = 8;</span>
+<span id="L383"><a href="#L383">383</a> const GADGET_PAD_BUTTON_L3       = 9;</span>
+<span id="L384"><a href="#L384">384</a> const GADGET_PAD_BUTTON_SELECT   = 10;</span>
+<span id="L385"><a href="#L385">385</a> const GADGET_PAD_BUTTON_START    = 11;</span>
+<span id="L386"><a href="#L386">386</a> const GADGET_PAD_BUTTON_MAX      = 12;</span>
+<span id="L387"><a href="#L387">387</a> </span>
+<span id="L388"><a href="#L388">388</a> const GADGET_RANKLINE_COLOR = 0xffff0080; // YELLOW</span>
+<span id="L389"><a href="#L389">389</a> const GADGET_RANKLINE_NONE  = 0x00000000;</span>
+<span id="L390"><a href="#L390">390</a> </span>
+<span id="L391"><a href="#L391">391</a> const CREDIT_STATUS_UNLIMITED = 8; // [イメージ] HISTORY.CREDIT=0,1,2,3, 4,5,6,7, 8 : クレ制限2,3,4,5, 6,7,8,9, 無制限</span>
+<span id="L392"><a href="#L392">392</a> </span>
+<span id="L393"><a href="#L393">393</a> const MODE_DETAIL_DISP_ROW_COUNT = 10;  // MODE DETAIL 見た目の表示行数。motionに依存する</span>
+<span id="L394"><a href="#L394">394</a> </span>
+<span id="L395"><a href="#L395">395</a> const ESPRADE_VSYNC_HZ = 57.4424;</span>
+<span id="L396"><a href="#L396">396</a> </span>
+<span id="L397"><a href="#L397">397</a> const OSARAI_STATEPACK = 4;//おさらいの記録に使われるステートID</span>
+<span id="L398"><a href="#L398">398</a> </span>
+<span id="L399"><a href="#L399">399</a> //ACチャレンジ、トレーニングに使うスロット</span>
+<span id="L400"><a href="#L400">400</a> const AC_CHALLENGE_TRAINING_SLOT = 35;</span>
+<span id="L401"><a href="#L401">401</a> </span>
+<span id="L402"><a href="#L402">402</a> //ACチャレンジ、リワインドに使うスロットオフセット</span>
+<span id="L403"><a href="#L403">403</a> const AC_CHALLENGE_REWIND_SLOT_OFFSET = 36;</span>
+<span id="L404"><a href="#L404">404</a> const AC_CHALLENGE_REWIND_SLOT_NUM = 600;</span>
+<span id="L405"><a href="#L405">405</a> </span>
+<span id="L406"><a href="#L406">406</a> const AC_CHALLENGE_REWIND_INTERVAL = 10;</span>
+<span id="L407"><a href="#L407">407</a> const AC_CHALLENGE_REWIND_SLOT_NUM_USE = 69;//トレーニング終了ぎりぎりでミスした場合11秒必要、少し予備（３）を加えます</span>
+<span id="L408"><a href="#L408">408</a> </span>
+<span id="L409"><a href="#L409">409</a> //HISTORY SCOREの領域を利用、最大4096</span>
+<span id="L410"><a href="#L410">410</a>   // ↓ACチャレンジ成績。AC Challenge Records。</span>
+<span id="L411"><a href="#L411">411</a> const AC_CHALLENGE_R_SIZE = 16; // リザーブ込</span>
+<span id="L412"><a href="#L412">412</a> const AC_CHALLENGE_R_NUM = 45;  // acChallengeRecIdx と1:1対応。ACチャレンジ画面で選べる場面と1:1対応。注意としては「1面通し」などがある</span>
+<span id="L413"><a href="#L413">413</a> const AC_CHALLENGE_R_FT = 3;  // FighterType が３つあることを明示する用。祐介 / JB / いろり</span>
+<span id="L414"><a href="#L414">414</a>   //    ACチャレンジTOP画面用</span>
+<span id="L415"><a href="#L415">415</a> const AC_CHALLENGE_R_MAX_PERFECT_CLEAR_LEVEL =  0; // MAX完全クリアレベル</span>
+<span id="L416"><a href="#L416">416</a>   //    ACチャレンジDifficulty画面用</span>
+<span id="L417"><a href="#L417">417</a> const AC_CHALLENGE_R_MIN_BOMB_COUNT     =  1; // (実装済)最小使用ボム数</span>
+<span id="L418"><a href="#L418">418</a> const AC_CHALLENGE_R_MIN_RETRY_COUNT    =  2; // (実装済)最小リトライ数</span>
+<span id="L419"><a href="#L419">419</a> const AC_CHALLENGE_R_GOLD_COUNT         =  3; // (実装済)クリアグレード「金」回数</span>
+<span id="L420"><a href="#L420">420</a> const AC_CHALLENGE_R_SILVER_COUNT       =  4; // (実装済)クリアグレード「銀」回数</span>
+<span id="L421"><a href="#L421">421</a> const AC_CHALLENGE_R_BRONZE_COUNT       =  5; // (実装済)クリアグレード「銅」回数</span>
+<span id="L422"><a href="#L422">422</a> const AC_CHALLENGE_R_OSUSUME_DIFFICULTY =  6; // (実装済)オススメレベル : ACチャレンジ、場面ごと、おすすめ難度。初期値0、更新タイミングはクリア時</span>
+<span id="L423"><a href="#L423">423</a> const AC_CHALLENGE_R_CONDITION_METER    =  7; //  (実装中)チョーシメーター（仮称）</span>
+<span id="L424"><a href="#L424">424</a> const AC_CHALLENGE_R_IS_UNLOCKED        =  8; // (実装済)(TOP用) 0がロック</span>
+<span id="L425"><a href="#L425">425</a> const AC_CHALLENGE_R_PLAY_COUNT         =  9; // (実装済)(TOP用) プレイ回数。開始時に+1。なので開始して中断は+1</span>
+<span id="L426"><a href="#L426">426</a> const AC_CHALLENGE_R_DIFFICULTY         = 10; //無意味、9（難易度10）で固定されている   (実装済)(おまかせ用) 選択難度。最後にプレイした難度。おすすめと独立。更新タイミングはプレイ開始時</span>
+<span id="L427"><a href="#L427">427</a> const AC_CHALLENGE_R_CLEAR_COUNT        = 11; // (実装済)(おまかせ用) クリア回数。ミスありボムあり補習あり可。LEVEL1～9可</span>
+<span id="L428"><a href="#L428">428</a> const AC_CHALLENGE_R_HISCORE_RETRY      = 12; // (実装済) 未使用だったここに記録、クリア時スコアの最大(リトライあり時はこちらだけ更新)</span>
+<span id="L429"><a href="#L429">429</a> const AC_CHALLENGE_R_MAX_REACH_PERCENT  = 13; // (実装済)エリア内到達率。単位はパーセント</span>
+<span id="L430"><a href="#L430">430</a> const AC_CHALLENGE_R_HISCORE            = 14; // (実装済)クリア時スコアの最大</span>
+<span id="L431"><a href="#L431">431</a> const AC_CHALLENGE_R_HISCORE_SPARTA     = 15; // (実装済)クリア時スコアの最大(スパルタトレーニングでリトライなし)</span>
+<span id="L432"><a href="#L432">432</a> </span>
+<span id="L433"><a href="#L433">433</a>   //    クリアグレード（ACチャレンジ専用）  ※モーション変数値に一致</span>
+<span id="L434"><a href="#L434">434</a> const AC_CHALLENGE_CLEAR_GRADE_PLAYED = 4;</span>
+<span id="L435"><a href="#L435">435</a> const AC_CHALLENGE_CLEAR_GRADE_BRONZE = 1;</span>
+<span id="L436"><a href="#L436">436</a> const AC_CHALLENGE_CLEAR_GRADE_SILVER = 2;</span>
+<span id="L437"><a href="#L437">437</a> const AC_CHALLENGE_CLEAR_GRADE_GOLD   = 3;</span>
+<span id="L438"><a href="#L438">438</a> const AC_CHALLENGE_CLEAR_GRADE_NO     = 0;</span>
+<span id="L439"><a href="#L439">439</a> </span>
+<span id="L440"><a href="#L440">440</a> const AC_CHALLENGE_R_MIN_BOMB_RETRY_INIT     =  99999; // 最小使用ボム数 最小リトライ数の初クリア時にセットされる初期値</span>
+<span id="L441"><a href="#L441">441</a> </span>
+<span id="L442"><a href="#L442">442</a> const AC_CHALLENGE_CONDITION_METER_POINT_GOLD   = 40000; // JIGOKUレート　金色となるポイント</span>
+<span id="L443"><a href="#L443">443</a> const AC_CHALLENGE_CONDITION_METER_POINT_SILVER = 20000; // JIGOKUレート　銀色となるポイント</span>
+<span id="L444"><a href="#L444">444</a> </span>
+<span id="L445"><a href="#L445">445</a> </span>
+<span id="L446"><a href="#L446">446</a> </span>
+<span id="L447"><a href="#L447">447</a>   // ↓各種</span>
+<span id="L448"><a href="#L448">448</a> const HS_ETC_NUM = 16;  // リザーブ込</span>
+<span id="L449"><a href="#L449">449</a> const HS_ETC_0_OMAKASE_IDX = 0;         // ACチャレンジ おまかせ時の場面idx TYPE-A用。初期値0。名前は追々置換するかも</span>
+<span id="L450"><a href="#L450">450</a> const HS_ETC_1_KIZUNA_POINT = 1;        // 絆ポイント累計</span>
+<span id="L451"><a href="#L451">451</a> const HS_ETC_2_OMAKASE_IDX_TYPE_B = 2;  // ACチャレンジ おまかせ時の場面idx TYPE-B用。初期値0。</span>
+<span id="L452"><a href="#L452">452</a> const HS_ETC_3_OSARAI_OMAKASE_IDX = 3;  // 絆育成 おまかせ時の場面idx。初期値0。</span>
+<span id="L453"><a href="#L453">453</a> const HS_ETC_4_OMAKASE_IDX_TABLE = 4;         // ACチャレンジ おまかせ時の場面idx </span>
+<span id="L454"><a href="#L454">454</a> const HS_ETC_5_OMAKASE_IDX_TABLE_2 = 5;         // ACチャレンジ おまかせ時の場面idx </span>
+<span id="L455"><a href="#L455">455</a> const HS_ETC_6_OMAKASE_IDX_TABLE_3 = 6;         // ACチャレンジ おまかせ時の場面idx </span>
+<span id="L456"><a href="#L456">456</a> const HS_ETC_7_OMAKASE_IDX_TABLE_4 = 7;         // ACチャレンジ おまかせ時の場面idx </span>
+<span id="L457"><a href="#L457">457</a> </span>
+<span id="L458"><a href="#L458">458</a>   // ↓ガジェットMAP用</span>
+<span id="L459"><a href="#L459">459</a> const HS_MISS_NUM = 384;          // HS_MISS_MOTION_NUM * HS_MISS_1_MOTION_SIZE = 384</span>
+<span id="L460"><a href="#L460">460</a> const HS_MISS_MOTION_NUM = 32;    // リザーブ込  モーション番号に紐付く かなり多め</span>
+<span id="L461"><a href="#L461">461</a> const HS_MISS_1_MOTION_SIZE = 12; // HS_MISS_R_FIFO_NUM * HS_MISS_R_SIZE = 12</span>
+<span id="L462"><a href="#L462">462</a> const HS_MISS_R_FIFO_NUM = 3;     // 1場面で、直近3レコードをFIFO記録 ※FIFOポインタを持たず、毎回3要素を順番に入れ替える（構造シンプルさ優先）</span>
+<span id="L463"><a href="#L463">463</a> const HS_MISS_R_SIZE = 4;         // 1レコードの要素数</span>
+<span id="L464"><a href="#L464">464</a> const HS_MISS_R_SCROLL_X = 0;</span>
+<span id="L465"><a href="#L465">465</a> const HS_MISS_R_SCROLL_Y = 1;</span>
+<span id="L466"><a href="#L466">466</a> const HS_MISS_R_PLAYER_X = 2;</span>
+<span id="L467"><a href="#L467">467</a> const HS_MISS_R_PLAYER_Y = 3;</span>
+<span id="L468"><a href="#L468">468</a> </span>
+<span id="L469"><a href="#L469">469</a> </span>
+<span id="L470"><a href="#L470">470</a>   // ↓ドロップアイテム用</span>
+<span id="L471"><a href="#L471">471</a> const HS_DROPPED_ITEM_NUM = 768;  // HS_DROPPED_ITEM_MODE * HS_DROPPED_ITEM_TYPE * HS_DROPPED_ITEM_AREA</span>
+<span id="L472"><a href="#L472">472</a> const HS_DROPPED_ITEM_MODE = 4;</span>
+<span id="L473"><a href="#L473">473</a> const HS_DROPPED_ITEM_TYPE = 4;</span>
+<span id="L474"><a href="#L474">474</a> const HS_DROPPED_ITEM_AREA = 48;</span>
+<span id="L475"><a href="#L475">475</a> </span>
+<span id="L476"><a href="#L476">476</a> </span>
+<span id="L477"><a href="#L477">477</a> </span>
+<span id="L478"><a href="#L478">478</a> const ROOM_PET_SUPPORT_A    = 0; //ペットの能力 Aショット</span>
+<span id="L479"><a href="#L479">479</a> const ROOM_PET_SUPPORT_B    = 1; //ペットの能力 Bショット</span>
+<span id="L480"><a href="#L480">480</a> const ROOM_PET_SUPPORT_C_P  = 2; //ペットの能力 Cショット火力</span>
+<span id="L481"><a href="#L481">481</a> const ROOM_PET_SUPPORT_C_RT = 3; //ペットの能力 Cショット回復までの時間</span>
+<span id="L482"><a href="#L482">482</a> const ROOM_PET_SUPPORT_C_RS = 4; //ペットの能力 Cショット回復スピード</span>
+<span id="L483"><a href="#L483">483</a> const ROOM_PET_SUPPORT_COL  = 5; //ペットの能力 当たり判定判定</span>
+<span id="L484"><a href="#L484">484</a> </span>
+<span id="L485"><a href="#L485">485</a> </span>
+<span id="L486"><a href="#L486">486</a> const HS_ROOM_FEED_GRADE_GOLD   = 0;      // いろりの部屋 餌金</span>
+<span id="L487"><a href="#L487">487</a> const HS_ROOM_FEED_GRADE_SILVER = 1;      // いろりの部屋 餌銀</span>
+<span id="L488"><a href="#L488">488</a> const HS_ROOM_FEED_GRADE_BRONZE = 2;      // いろりの部屋 餌銅</span>
+<span id="L489"><a href="#L489">489</a> </span>
+<span id="L490"><a href="#L490">490</a> const HS_ROOM_CHARA = 0;            // いろりの部屋 現在のキャラ</span>
+<span id="L491"><a href="#L491">491</a> const HS_ROOM_EXP = 1;              // いろりの部屋 キャラ別EXP</span>
+<span id="L492"><a href="#L492">492</a> const HS_ROOM_GACHA_TICKET = 5;     // いろりの部屋 ガチャチケット</span>
+<span id="L493"><a href="#L493">493</a> const HS_ROOM_FEED_GOLD = 6;        // いろりの部屋 餌金</span>
+<span id="L494"><a href="#L494">494</a> const HS_ROOM_FEED_SILVER = 7;      // いろりの部屋 餌銀</span>
+<span id="L495"><a href="#L495">495</a> const HS_ROOM_FEED_BRONZE = 8;      // いろりの部屋 餌銅</span>
+<span id="L496"><a href="#L496">496</a> const HS_ROOM_JUDGE_MONEY = 9;      // いろりの部屋 マネー</span>
+<span id="L497"><a href="#L497">497</a> //キャラ別なのでLAYOUTへ //const HS_ROOM_PET_EXP = 10;         // いろりの部屋 ペット別EXP</span>
+<span id="L498"><a href="#L498">498</a> const HS_ROOM_ALICE_OPENED = 14;    // いろりの部屋 アリス開放</span>
+<span id="L499"><a href="#L499">499</a> const HS_ROOM_NEXT_TICKET_MONEY = 15; // いろりの部屋 次の福引取得マネー</span>
+<span id="L500"><a href="#L500">500</a> </span>
+<span id="L501"><a href="#L501">501</a> //未使用 部屋別を使用するようになった</span>
+<span id="L502"><a href="#L502">502</a> //const HS_ROOM_PET_KIND_DOG = 16;         // いろりの部屋 ペット種類</span>
+<span id="L503"><a href="#L503">503</a> //const HS_ROOM_PET_KIND_CAT = 17;         // いろりの部屋 ペット種類</span>
+<span id="L504"><a href="#L504">504</a> //const HS_ROOM_PET_KIND_BIRD = 18;        // いろりの部屋 ペット種類</span>
+<span id="L505"><a href="#L505">505</a> //const HS_ROOM_PET_KIND_HAM = 19;         // いろりの部屋 ペット種類</span>
+<span id="L506"><a href="#L506">506</a> //基本20 予備20</span>
+<span id="L507"><a href="#L507">507</a> </span>
+<span id="L508"><a href="#L508">508</a> const HS_ROOM_LAYOUT_OFFSET = 40;    // いろりの部屋 配置 4人分のオフセット</span>
+<span id="L509"><a href="#L509">509</a> </span>
+<span id="L510"><a href="#L510">510</a> const HS_ROOM_LAYOUT_EMOTE = 0;         // いろりの部屋 emote配置</span>
+<span id="L511"><a href="#L511">511</a> const HS_ROOM_LAYOUT_FLOOR = 1;         // いろりの部屋 床配置</span>
+<span id="L512"><a href="#L512">512</a> const HS_ROOM_LAYOUT_WALL = 2;          // いろりの部屋 壁配置</span>
+<span id="L513"><a href="#L513">513</a> const HS_ROOM_LAYOUT_WALL_F = 3;        // いろりの部屋 壁前面配置</span>
+<span id="L514"><a href="#L514">514</a> const HS_ROOM_LAYOUT_WALL_S = 4;        // いろりの部屋 壁側面配置</span>
+<span id="L515"><a href="#L515">515</a> const HS_ROOM_LAYOUT_CEILLING = 5;       // いろりの部屋 つり配置</span>
+<span id="L516"><a href="#L516">516</a> const HS_ROOM_LAYOUT_FURNITURE = 6;     // いろりの部屋 家具配置</span>
+<span id="L517"><a href="#L517">517</a> const HS_ROOM_LAYOUT_FURNITURE_END = 40;// いろりの部屋 配置おわり</span>
+<span id="L518"><a href="#L518">518</a> </span>
+<span id="L519"><a href="#L519">519</a> const HS_ROOM_LAYOUT_FRAME = 41;        // いろりの部屋 枠</span>
+<span id="L520"><a href="#L520">520</a> const HS_ROOM_LAYOUT_FLOOR_TYPE = 42;   // いろりの部屋 床敷物</span>
+<span id="L521"><a href="#L521">521</a> </span>
+<span id="L522"><a href="#L522">522</a> const HS_ROOM_LAYOUT_PET_1 = 43;// いろりの部屋 ペット位置</span>
+<span id="L523"><a href="#L523">523</a> const HS_ROOM_LAYOUT_PET_2 = 44;// いろりの部屋 ペット位置</span>
+<span id="L524"><a href="#L524">524</a> const HS_ROOM_LAYOUT_PET_3 = 45;// いろりの部屋 ペット位置</span>
+<span id="L525"><a href="#L525">525</a> const HS_ROOM_LAYOUT_PET_4 = 46;// いろりの部屋 ペット位置</span>
+<span id="L526"><a href="#L526">526</a> </span>
+<span id="L527"><a href="#L527">527</a> const HS_ROOM_LAYOUT_ACCESSORY_1 = 47;// いろりの部屋 アクセサリー</span>
+<span id="L528"><a href="#L528">528</a> const HS_ROOM_LAYOUT_ACCESSORY_2 = 48;// いろりの部屋 アクセサリー</span>
+<span id="L529"><a href="#L529">529</a> const HS_ROOM_LAYOUT_ACCESSORY_3 = 49;// いろりの部屋 アクセサリー</span>
+<span id="L530"><a href="#L530">530</a> const HS_ROOM_LAYOUT_ACCESSORY_4 = 50;// いろりの部屋 アクセサリー</span>
+<span id="L531"><a href="#L531">531</a> const HS_ROOM_LAYOUT_ACCESSORY_5 = 51;// いろりの部屋 アクセサリー</span>
+<span id="L532"><a href="#L532">532</a> const HS_ROOM_LAYOUT_ACCESSORY_6 = 52;// いろりの部屋 アクセサリー</span>
+<span id="L533"><a href="#L533">533</a> const HS_ROOM_LAYOUT_ACCESSORY_7 = 53;// いろりの部屋 アクセサリー</span>
+<span id="L534"><a href="#L534">534</a> const HS_ROOM_LAYOUT_ACCESSORY_8 = 54;// いろりの部屋 アクセサリー</span>
+<span id="L535"><a href="#L535">535</a> const HS_ROOM_LAYOUT_ACCESSORY_9 = 55;// いろりの部屋 アクセサリー</span>
+<span id="L536"><a href="#L536">536</a> </span>
+<span id="L537"><a href="#L537">537</a> const HS_ROOM_LAYOUT_ACCESSORY_NUM = 9;</span>
+<span id="L538"><a href="#L538">538</a> const HS_ROOM_LAYOUT_ACCESSORY_MAX = 9;</span>
+<span id="L539"><a href="#L539">539</a> </span>
+<span id="L540"><a href="#L540">540</a> const HS_ROOM_LAYOUT_WALL_F_T = 56;        // いろりの部屋 壁前面配置 TYPE</span>
+<span id="L541"><a href="#L541">541</a> </span>
+<span id="L542"><a href="#L542">542</a> const HS_ROOM_LAYOUT_PET_TYPE_1 = 57;// いろりの部屋 ペット種類</span>
+<span id="L543"><a href="#L543">543</a> const HS_ROOM_LAYOUT_PET_TYPE_2 = 58;// いろりの部屋 ペット種類</span>
+<span id="L544"><a href="#L544">544</a> const HS_ROOM_LAYOUT_PET_TYPE_3 = 59;// いろりの部屋 ペット種類</span>
+<span id="L545"><a href="#L545">545</a> const HS_ROOM_LAYOUT_PET_TYPE_4 = 60;// いろりの部屋 ペット種類</span>
+<span id="L546"><a href="#L546">546</a> </span>
+<span id="L547"><a href="#L547">547</a> const HS_ROOM_LAYOUT_PET_EXP_1 = 61;// いろりの部屋 ペットEXP</span>
+<span id="L548"><a href="#L548">548</a> const HS_ROOM_LAYOUT_PET_EXP_2 = 62;// いろりの部屋 ペットEXP</span>
+<span id="L549"><a href="#L549">549</a> const HS_ROOM_LAYOUT_PET_EXP_3 = 63;// いろりの部屋 ペットEXP</span>
+<span id="L550"><a href="#L550">550</a> const HS_ROOM_LAYOUT_PET_EXP_4 = 64;// いろりの部屋 ペットEXP</span>
+<span id="L551"><a href="#L551">551</a> </span>
+<span id="L552"><a href="#L552">552</a> //const HS_ROOM_LAYOUT_SIZE = 100;</span>
+<span id="L553"><a href="#L553">553</a> const HS_ROOM_LAYOUT_SIZE = 80;</span>
+<span id="L554"><a href="#L554">554</a> </span>
+<span id="L555"><a href="#L555">555</a> const HS_ROOM_LAYOUT_FURNITURE_WIDTH = 7;     // いろりの部屋 家具配置 幅</span>
+<span id="L556"><a href="#L556">556</a> const HS_ROOM_LAYOUT_FURNITURE_HEIGHT = 5;    // いろりの部屋 家具配置 高さ</span>
+<span id="L557"><a href="#L557">557</a> </span>
+<span id="L558"><a href="#L558">558</a> </span>
+<span id="L559"><a href="#L559">559</a> const CHARA_LEVEL_MAX = 99;</span>
+<span id="L560"><a href="#L560">560</a> const PET_LEVEL_MAX = 99;</span>
+<span id="L561"><a href="#L561">561</a> </span>
+<span id="L562"><a href="#L562">562</a> const HS_ROOM_ITEM_LEVEL_OFFSET = 360; // いろりの部屋 家具開放状況</span>
+<span id="L563"><a href="#L563">563</a> </span>
+<span id="L564"><a href="#L564">564</a> const HS_ROOM_ITEM_LEVEL_1 = 0;   // いろりの部屋 家具開放状況</span>
+<span id="L565"><a href="#L565">565</a> const HS_ROOM_ITEM_LEVEL_2 = 30;  // いろりの部屋 家具開放状況</span>
+<span id="L566"><a href="#L566">566</a> const HS_ROOM_ITEM_LEVEL_3 = 60;  // いろりの部屋 家具開放状況</span>
+<span id="L567"><a href="#L567">567</a> const HS_ROOM_ITEM_LEVEL_4 = 90;  // いろりの部屋 家具開放状況</span>
+<span id="L568"><a href="#L568">568</a> const HS_ROOM_ITEM_LEVEL_5 = 120; // いろりの部屋 家具開放状況</span>
+<span id="L569"><a href="#L569">569</a> const HS_ROOM_ITEM_LEVEL_6 = 150; // いろりの部屋 家具開放状況</span>
+<span id="L570"><a href="#L570">570</a> const HS_ROOM_ITEM_LEVEL_7 = 180; // いろりの部屋 家具開放状況</span>
+<span id="L571"><a href="#L571">571</a> const HS_ROOM_ITEM_LEVEL_8 = 370; // いろりの部屋 家具開放状況</span>
+<span id="L572"><a href="#L572">572</a> </span>
+<span id="L573"><a href="#L573">573</a> //家具の数、基本の定義、title_room title_standalone_tuning などで利用される</span>
+<span id="L574"><a href="#L574">574</a> </span>
+<span id="L575"><a href="#L575">575</a> const HS_ROOM_ITEM_NUM_1 = 3;  // 30 いろりの部屋 家具 種類 額縁</span>
+<span id="L576"><a href="#L576">576</a> const HS_ROOM_ITEM_NUM_2 = 5;  // 30 いろりの部屋 家具 種類 壁</span>
+<span id="L577"><a href="#L577">577</a> const HS_ROOM_ITEM_NUM_3 = 5;  // 30 いろりの部屋 家具 種類 壁奥</span>
+<span id="L578"><a href="#L578">578</a> const HS_ROOM_ITEM_NUM_4 = 6;  // 30 いろりの部屋 家具 種類 壁横</span>
+<span id="L579"><a href="#L579">579</a> const HS_ROOM_ITEM_NUM_5 = 5;  // 30 いろりの部屋 家具 種類 床</span>
+<span id="L580"><a href="#L580">580</a> const HS_ROOM_ITEM_NUM_6 = 3;  // 30 いろりの部屋 家具 種類 敷物</span>
+<span id="L581"><a href="#L581">581</a> const HS_ROOM_ITEM_NUM_7 = 71; //190 いろりの部屋 家具 種類</span>
+<span id="L582"><a href="#L582">582</a> const HS_ROOM_ITEM_NUM_8 = 4;  // 30 いろりの部屋 家具 種類 吊</span>
+<span id="L583"><a href="#L583">583</a> </span>
+<span id="L584"><a href="#L584">584</a> const HS_ROOM_ITEM_LEVEL_NUM = 400;</span>
+<span id="L585"><a href="#L585">585</a> </span>
+<span id="L586"><a href="#L586">586</a> const HS_ROOM_PET_NUM = 4;//ペットの種類</span>
+<span id="L587"><a href="#L587">587</a> </span>
+<span id="L588"><a href="#L588">588</a> const HS_ROOM_PET_GRADE_OFFSET = 760; // いろりの部屋 ペット開放状況</span>
+<span id="L589"><a href="#L589">589</a> const HS_ROOM_PET_TYPE_NUM = 10;</span>
+<span id="L590"><a href="#L590">590</a> const HS_ROOM_PET_LEVEL_NUM = 40;// ペット開放状況 記録数</span>
+<span id="L591"><a href="#L591">591</a> </span>
+<span id="L592"><a href="#L592">592</a> const HS_ROOM_MISSION_OFFSET = 800; // いろりの部屋 ミッション状況</span>
+<span id="L593"><a href="#L593">593</a> </span>
+<span id="L594"><a href="#L594">594</a> const HS_ROOM_MISSION_NUM = 100; // いろりの部屋 ミッション数</span>
+<span id="L595"><a href="#L595">595</a> const HS_ROOM_MISSION_SIZE = 8; // いろりの部屋 ミッション状況 サイズ</span>
+<span id="L596"><a href="#L596">596</a> </span>
+<span id="L597"><a href="#L597">597</a> const HS_ROOM_MISSION_PLAYED  = 0; // いろりの部屋 ミッション状況 出撃回数</span>
+<span id="L598"><a href="#L598">598</a> const HS_ROOM_MISSION_SUPPORT = 1; // いろりの部屋 ミッション状況 前回選択サポート</span>
+<span id="L599"><a href="#L599">599</a> const HS_ROOM_MISSION_CLEAR   = 2; // いろりの部屋 ミッション状況 成功回数</span>
+<span id="L600"><a href="#L600">600</a> const HS_ROOM_MISSION_FAIL    = 3; // いろりの部屋 ミッション状況 失敗回数</span>
+<span id="L601"><a href="#L601">601</a> const HS_ROOM_MISSION_SKILL   = 4; // いろりの部屋 ミッション状況 成功失敗によるうまさ</span>
+<span id="L602"><a href="#L602">602</a> const HS_ROOM_MISSION_STAR    = 5; // いろりの部屋 ミッション状況 攻略成績</span>
+<span id="L603"><a href="#L603">603</a> const HS_ROOM_MISSION_ETC_6   = 6; // いろりの部屋 ミッション状況 予備</span>
+<span id="L604"><a href="#L604">604</a> const HS_ROOM_MISSION_ETC_7   = 7; // いろりの部屋 ミッション状況 予備</span>
+<span id="L605"><a href="#L605">605</a> </span>
+<span id="L606"><a href="#L606">606</a> const HS_ROOM_MISSION_CAT_NUM = 5; // いろりの部屋 ミッション カテゴリー数 実際の値</span>
+<span id="L607"><a href="#L607">607</a> </span>
+<span id="L608"><a href="#L608">608</a> </span>
+<span id="L609"><a href="#L609">609</a> const HS_ROOM_ACC_LEVEL_OFFSET = 4000; // いろりの部屋 アクセサリー開放状況</span>
+<span id="L610"><a href="#L610">610</a> const HS_ROOM_ACC_PART_NUM = 5;  //部位</span>
+<span id="L611"><a href="#L611">611</a> const HS_ROOM_ACC_TYPE_NUM = 40; //種類、減らせるようにする</span>
+<span id="L612"><a href="#L612">612</a> const HS_ROOM_ACC_LEVEL_NUM = 800; //4 * 5 * 40</span>
+<span id="L613"><a href="#L613">613</a> </span>
+<span id="L614"><a href="#L614">614</a> // 4800まで使っている</span>
+<span id="L615"><a href="#L615">615</a> const HS_ROOM_NUM = 4800; //4096から8192へ拡張済み</span>
+<span id="L616"><a href="#L616">616</a> </span>
+<span id="L617"><a href="#L617">617</a> enum ROOM_PET {</span>
+<span id="L618"><a href="#L618">618</a>   DOG = 0,</span>
+<span id="L619"><a href="#L619">619</a>   CAT = 1,</span>
+<span id="L620"><a href="#L620">620</a>   BIRD = 2,</span>
+<span id="L621"><a href="#L621">621</a>   HAM = 3</span>
+<span id="L622"><a href="#L622">622</a> };</span>
+<span id="L623"><a href="#L623">623</a> </span>
+<span id="L624"><a href="#L624">624</a>   // ↓offset。上記より算出</span>
+<span id="L625"><a href="#L625">625</a> const HISTORY_SCORE_OFFSET_AC_CHALLENGE_R = 0;  // [補足] Squirrelは定数定義の右辺に式を書けない</span>
+<span id="L626"><a href="#L626">626</a> const HISTORY_SCORE_OFFSET_ETC = 2160;  // AC_CHALLENGE_R_SIZE * AC_CHALLENGE_R_NUM * AC_CHALLENGE_R_FT = 16 * 45 * 3</span>
+<span id="L627"><a href="#L627">627</a> const HISTORY_SCORE_OFFSET_MISS = 2176;  // HISTORY_SCORE_OFFSET_ETC + HS_ETC_NUM = 2160 + 16</span>
+<span id="L628"><a href="#L628">628</a> const HISTORY_SCORE_OFFSET_DROPPED_ITEM = 2560;// HISTORY_SCORE_OFFSET_MISS + HS_MISS_NUM = 2176 + 384</span>
+<span id="L629"><a href="#L629">629</a> const HISTORY_SCORE_OFFSET_ROOM = 3328; // HISTORY_SCORE_OFFSET_DROPPED_ITEM + HS_DROPPED_ITEM_NUM 2560 + 768</span>
+<span id="L630"><a href="#L630">630</a> //HISTORY_SCORE_OFFSET_ROOM + HS_ROOM_NUM = 3328 + 4800 = 8128</span>
+<span id="L631"><a href="#L631">631</a> </span>
+<span id="L632"><a href="#L632">632</a> //const HISTORY_SCORE_OFFSET_ETC = 2112;  // AC_CHALLENGE_R_SIZE * AC_CHALLENGE_R_NUM * AC_CHALLENGE_R_FT = 16 * 44 * 3</span>
+<span id="L633"><a href="#L633">633</a> //const HISTORY_SCORE_OFFSET_MISS = 2128;  // HISTORY_SCORE_OFFSET_ETC + HS_ETC_NUM = 2112 + 16</span>
+<span id="L634"><a href="#L634">634</a> //const HISTORY_SCORE_OFFSET_DROPPED_ITEM = 2512;// HISTORY_SCORE_OFFSET_MISS + HS_MISS_NUM = 2128 + 384</span>
+<span id="L635"><a href="#L635">635</a> //const HISTORY_SCORE_OFFSET_ROOM = 3280; // HISTORY_SCORE_OFFSET_DROPPED_ITEM + HS_DROPPED_ITEM_NUM 2512 + 768</span>
+<span id="L636"><a href="#L636">636</a> //HISTORY_SCORE_OFFSET_ROOM + HS_ROOM_NUM = 3280 + 4800 = 8080</span>
+<span id="L637"><a href="#L637">637</a> </span>
+<span id="L638"><a href="#L638">638</a> </span>
+<span id="L639"><a href="#L639">639</a> ///TODO round と branch は使用されない</span>
+<span id="L640"><a href="#L640">640</a> const SDSS_0_ROUND = 0;  // ACチャレンジ場面構造体。場面ロードほか、場面の特定に使用する。なお m_acChallengeIdx とは位置づけが違う。m_acChallengeIdxは1面通しなどもありえて、m_sdss2_acChallengeStartToEndと同値である。</span>
+<span id="L641"><a href="#L641">641</a> const SDSS_1_STAGE = 1;</span>
+<span id="L642"><a href="#L642">642</a> const SDSS_2_DETAIL = 2;</span>
+<span id="L643"><a href="#L643">643</a> const SDSS_3_BRANCH = 3;</span>
+<span id="L644"><a href="#L644">644</a> const SDSS_NUM = 4;  // 個数 最大+1</span>
+<span id="L645"><a href="#L645">645</a> </span>
+<span id="L646"><a href="#L646">646</a> </span>
+<span id="L647"><a href="#L647">647</a> // おさらいheadデータ。おさらいセーブステートに書き込まれる。絆のかけら付帯情報。 ※「絆のかけら」は、grep向けに、必ず、全ソースで同じ名称に寄せること。</span>
+<span id="L648"><a href="#L648">648</a> const OSARAI_HEAD_SIZE = 16; // リザーブ込 ※セーブステートに書き込む方式にしたので、64まで拡張可</span>
+<span id="L649"><a href="#L649">649</a> const OSARAI_HEAD_NUM = 25;  // [仕様] 25個 → old → [補足] 100から30に減らした。 [理由] 100では古いものへのアクセス時プレイヤーが手間なのと、実装時ストレージのセーブデータスロットの扱いで工数がかかるので。</span>
+<span id="L650"><a href="#L650">650</a> const OSARAI_HEAD_0_IS_USED             =  0;  // bool ※古いものから上書き</span>
+<span id="L651"><a href="#L651">651</a> const OSARAI_HEAD_1_SAVE                =  1;  // timestamp ※かけら取得timestamp</span>
+<span id="L652"><a href="#L652">652</a> const OSARAI_HEAD_2_CLEAR_COUNT         =  2;  // 無条件クリア回数 クリアグレード用</span>
+<span id="L653"><a href="#L653">653</a> const OSARAI_HEAD_3_START               =  3;  // (廃止の予定)timestamp ※プレイ開始timestamp</span>
+<span id="L654"><a href="#L654">654</a> const OSARAI_HEAD_4_NO_BOMB_CLEAR_COUNT =  4;  // ノーボムクリア回数 クリアグレード用</span>
+<span id="L655"><a href="#L655">655</a> const OSARAI_HEAD_5_PLAY_COUNT          =  5;  // プレイ開始時に増やす。途中で抜けても1がカウントされる [目的] new表示管理用</span>
+<span id="L656"><a href="#L656">656</a> const OSARAI_HEAD_6_AREA                =  6;  // TODO テストする  エリア番号（仮称）</span>
+<span id="L657"><a href="#L657">657</a> const OSARAI_HEAD_7_FIGHTER_AND_COLOR   =  7;  // TODO テストする  自機タイプ &amp; カラー4色ずつ</span>
+<span id="L658"><a href="#L658">658</a> const OSARAI_HEAD_8_PLAY_SIDE           =  8;  // TODO テストする  PLAY SIDE</span>
+<span id="L659"><a href="#L659">659</a> const OSARAI_HEAD_9_CLEAR_GRADE         =  9;  // (廃止)クリアグレード。導出項目なので保存不要</span>
+<span id="L660"><a href="#L660">660</a> const OSARAI_HEAD_A_STOCK               = 10;  // TODO テストする  残機</span>
+<span id="L661"><a href="#L661">661</a> const OSARAI_HEAD_B_BOMB                = 11;  // 残ボム</span>
+<span id="L662"><a href="#L662">662</a> const OSARAI_HEAD_C_SCORE               = 12;  // スコア</span>
+<span id="L663"><a href="#L663">663</a> </span>
+<span id="L664"><a href="#L664">664</a> </span>
+<span id="L665"><a href="#L665">665</a> </span>
+<span id="L666"><a href="#L666">666</a> </span>
+<span id="L667"><a href="#L667">667</a> </span>
+<span id="L668"><a href="#L668">668</a> // emu層とのインターフェイス用定数（emu層のmakeでソース自動生成）</span>
+<span id="L669"><a href="#L669">669</a> system(conv_path(&quot;script/title_emu_const.nut&quot;));</span>
+<span id="L670"><a href="#L670">670</a> </span>
+<span id="L671"><a href="#L671">671</a> // TODO 実装する。魔法大作戦を参照のこと</span>
+<span id="L672"><a href="#L672">672</a> // WORK_HISTORY用</span>
+<span id="L673"><a href="#L673">673</a> enum HISTORY {</span>
+<span id="L674"><a href="#L674">674</a>   TOTAL_MEMORY = 0,</span>
+<span id="L675"><a href="#L675">675</a>   BOSS_DEFEAT_1AM_A = 1,</span>
+<span id="L676"><a href="#L676">676</a>   BOSS_DEFEAT_1AM_S = 2,</span>
+<span id="L677"><a href="#L677">677</a>   BOSS_DEFEAT_1AM_P = 3,</span>
+<span id="L678"><a href="#L678">678</a>   BOSS_DEFEAT_1AM_C = 4,</span>
+<span id="L679"><a href="#L679">679</a>   BOSS_DEFEAT_1AB_A = 5,</span>
+<span id="L680"><a href="#L680">680</a>   BOSS_DEFEAT_1AB_S = 6,</span>
+<span id="L681"><a href="#L681">681</a>   BOSS_DEFEAT_1AB_P = 7,</span>
+<span id="L682"><a href="#L682">682</a>   BOSS_DEFEAT_1AB_C = 8,</span>
+<span id="L683"><a href="#L683">683</a>   BOSS_DEFEAT_1BM_A = 9,</span>
+<span id="L684"><a href="#L684">684</a>   BOSS_DEFEAT_1BM_S = 10,</span>
+<span id="L685"><a href="#L685">685</a>   BOSS_DEFEAT_1BM_P = 11,</span>
+<span id="L686"><a href="#L686">686</a>   BOSS_DEFEAT_1BM_C = 12,</span>
+<span id="L687"><a href="#L687">687</a>   BOSS_DEFEAT_1BB_A = 13,</span>
+<span id="L688"><a href="#L688">688</a>   BOSS_DEFEAT_1BB_S = 14,</span>
+<span id="L689"><a href="#L689">689</a>   BOSS_DEFEAT_1BB_P = 15,</span>
+<span id="L690"><a href="#L690">690</a>   BOSS_DEFEAT_1BB_C = 16,</span>
+<span id="L691"><a href="#L691">691</a>   BOSS_DEFEAT_1CM_A = 17,</span>
+<span id="L692"><a href="#L692">692</a>   BOSS_DEFEAT_1CM_S = 18,</span>
+<span id="L693"><a href="#L693">693</a>   BOSS_DEFEAT_1CM_P = 19,</span>
+<span id="L694"><a href="#L694">694</a>   BOSS_DEFEAT_1CM_C = 20,</span>
+<span id="L695"><a href="#L695">695</a>   BOSS_DEFEAT_1CB_A = 21,</span>
+<span id="L696"><a href="#L696">696</a>   BOSS_DEFEAT_1CB_S = 22,</span>
+<span id="L697"><a href="#L697">697</a>   BOSS_DEFEAT_1CB_P = 23,</span>
+<span id="L698"><a href="#L698">698</a>   BOSS_DEFEAT_1CB_C = 24,</span>
+<span id="L699"><a href="#L699">699</a>   BOSS_DEFEAT_2AM_A = 25,</span>
+<span id="L700"><a href="#L700">700</a>   BOSS_DEFEAT_2AM_S = 26,</span>
+<span id="L701"><a href="#L701">701</a>   BOSS_DEFEAT_2AM_P = 27,</span>
+<span id="L702"><a href="#L702">702</a>   BOSS_DEFEAT_2AM_C = 28,</span>
+<span id="L703"><a href="#L703">703</a>   BOSS_DEFEAT_2AB_A = 29,</span>
+<span id="L704"><a href="#L704">704</a>   BOSS_DEFEAT_2AB_S = 30,</span>
+<span id="L705"><a href="#L705">705</a>   BOSS_DEFEAT_2AB_P = 31,</span>
+<span id="L706"><a href="#L706">706</a>   BOSS_DEFEAT_2AB_C = 32,</span>
+<span id="L707"><a href="#L707">707</a>   BOSS_DEFEAT_2BM_A = 33,</span>
+<span id="L708"><a href="#L708">708</a>   BOSS_DEFEAT_2BM_S = 34,</span>
+<span id="L709"><a href="#L709">709</a>   BOSS_DEFEAT_2BM_P = 35,</span>
+<span id="L710"><a href="#L710">710</a>   BOSS_DEFEAT_2BM_C = 36,</span>
+<span id="L711"><a href="#L711">711</a>   BOSS_DEFEAT_2BB_A = 37,</span>
+<span id="L712"><a href="#L712">712</a>   BOSS_DEFEAT_2BB_S = 38,</span>
+<span id="L713"><a href="#L713">713</a>   BOSS_DEFEAT_2BB_P = 39,</span>
+<span id="L714"><a href="#L714">714</a>   BOSS_DEFEAT_2BB_C = 40,</span>
+<span id="L715"><a href="#L715">715</a>   BOSS_DEFEAT_2CM_A = 41,</span>
+<span id="L716"><a href="#L716">716</a>   BOSS_DEFEAT_2CM_S = 42,</span>
+<span id="L717"><a href="#L717">717</a>   BOSS_DEFEAT_2CM_P = 43,</span>
+<span id="L718"><a href="#L718">718</a>   BOSS_DEFEAT_2CM_C = 44,</span>
+<span id="L719"><a href="#L719">719</a>   BOSS_DEFEAT_2CB_A = 45,</span>
+<span id="L720"><a href="#L720">720</a>   BOSS_DEFEAT_2CB_S = 46,</span>
+<span id="L721"><a href="#L721">721</a>   BOSS_DEFEAT_2CB_P = 47,</span>
+<span id="L722"><a href="#L722">722</a>   BOSS_DEFEAT_2CB_C = 48,</span>
+<span id="L723"><a href="#L723">723</a>   BOSS_DEFEAT_3AM_A = 49,</span>
+<span id="L724"><a href="#L724">724</a>   BOSS_DEFEAT_3AM_S = 50,</span>
+<span id="L725"><a href="#L725">725</a>   BOSS_DEFEAT_3AM_P = 51,</span>
+<span id="L726"><a href="#L726">726</a>   BOSS_DEFEAT_3AM_C = 52,</span>
+<span id="L727"><a href="#L727">727</a>   BOSS_DEFEAT_3AB_A = 53,</span>
+<span id="L728"><a href="#L728">728</a>   BOSS_DEFEAT_3AB_S = 54,</span>
+<span id="L729"><a href="#L729">729</a>   BOSS_DEFEAT_3AB_P = 55,</span>
+<span id="L730"><a href="#L730">730</a>   BOSS_DEFEAT_3AB_C = 56,</span>
+<span id="L731"><a href="#L731">731</a>   BOSS_DEFEAT_3BM_A = 57,</span>
+<span id="L732"><a href="#L732">732</a>   BOSS_DEFEAT_3BM_S = 58,</span>
+<span id="L733"><a href="#L733">733</a>   BOSS_DEFEAT_3BM_P = 59,</span>
+<span id="L734"><a href="#L734">734</a>   BOSS_DEFEAT_3BM_C = 60,</span>
+<span id="L735"><a href="#L735">735</a>   BOSS_DEFEAT_3BB_A = 61,</span>
+<span id="L736"><a href="#L736">736</a>   BOSS_DEFEAT_3BB_S = 62,</span>
+<span id="L737"><a href="#L737">737</a>   BOSS_DEFEAT_3BB_P = 63,</span>
+<span id="L738"><a href="#L738">738</a>   BOSS_DEFEAT_3BB_C = 64,</span>
+<span id="L739"><a href="#L739">739</a>   BOSS_DEFEAT_3CM_A = 65,</span>
+<span id="L740"><a href="#L740">740</a>   BOSS_DEFEAT_3CM_S = 66,</span>
+<span id="L741"><a href="#L741">741</a>   BOSS_DEFEAT_3CM_P = 67,</span>
+<span id="L742"><a href="#L742">742</a>   BOSS_DEFEAT_3CM_C = 68,</span>
+<span id="L743"><a href="#L743">743</a>   BOSS_DEFEAT_3CB_A = 69,</span>
+<span id="L744"><a href="#L744">744</a>   BOSS_DEFEAT_3CB_S = 70,</span>
+<span id="L745"><a href="#L745">745</a>   BOSS_DEFEAT_3CB_P = 71,</span>
+<span id="L746"><a href="#L746">746</a>   BOSS_DEFEAT_3CB_C = 72,</span>
+<span id="L747"><a href="#L747">747</a>   BOSS_DEFEAT_4M_A = 73,</span>
+<span id="L748"><a href="#L748">748</a>   BOSS_DEFEAT_4M_S = 74,</span>
+<span id="L749"><a href="#L749">749</a>   BOSS_DEFEAT_4M_P = 75,</span>
+<span id="L750"><a href="#L750">750</a>   BOSS_DEFEAT_4M_C = 76,</span>
+<span id="L751"><a href="#L751">751</a>   BOSS_DEFEAT_4B_A = 77,</span>
+<span id="L752"><a href="#L752">752</a>   BOSS_DEFEAT_4B_S = 78,</span>
+<span id="L753"><a href="#L753">753</a>   BOSS_DEFEAT_4B_P = 79,</span>
+<span id="L754"><a href="#L754">754</a>   BOSS_DEFEAT_4B_C = 80,</span>
+<span id="L755"><a href="#L755">755</a> </span>
+<span id="L756"><a href="#L756">756</a>   BOSS_DEFEAT_5M_A = 81,</span>
+<span id="L757"><a href="#L757">757</a>   BOSS_DEFEAT_5M_S = 82,</span>
+<span id="L758"><a href="#L758">758</a>   BOSS_DEFEAT_5M_P = 83,</span>
+<span id="L759"><a href="#L759">759</a>   BOSS_DEFEAT_5M_C = 84,</span>
+<span id="L760"><a href="#L760">760</a> </span>
+<span id="L761"><a href="#L761">761</a>   BOSS_DEFEAT_5B_A = 85,</span>
+<span id="L762"><a href="#L762">762</a>   BOSS_DEFEAT_5B_S = 86,</span>
+<span id="L763"><a href="#L763">763</a>   BOSS_DEFEAT_5B_P = 87,</span>
+<span id="L764"><a href="#L764">764</a>   BOSS_DEFEAT_5B_C = 88,</span>
+<span id="L765"><a href="#L765">765</a> </span>
+<span id="L766"><a href="#L766">766</a>   BOSS_DEFEAT_LB_A = 89,</span>
+<span id="L767"><a href="#L767">767</a>   BOSS_DEFEAT_LB_S = 90,</span>
+<span id="L768"><a href="#L768">768</a>   BOSS_DEFEAT_LB_P = 91,</span>
+<span id="L769"><a href="#L769">769</a>   BOSS_DEFEAT_LB_C = 92,</span>
+<span id="L770"><a href="#L770">770</a> </span>
+<span id="L771"><a href="#L771">771</a>   BOSS_DEFEAT_SB_S = 93,</span>
+<span id="L772"><a href="#L772">772</a>   BOSS_DEFEAT_SB_P = 94,</span>
+<span id="L773"><a href="#L773">773</a>   BOSS_DEFEAT_SB_C = 95,</span>
+<span id="L774"><a href="#L774">774</a> </span>
+<span id="L775"><a href="#L775">775</a>   NOMISS_1A_1 = 96,</span>
+<span id="L776"><a href="#L776">776</a>   NOMISS_1A_M = 97,</span>
+<span id="L777"><a href="#L777">777</a>   NOMISS_1A_2 = 98,</span>
+<span id="L778"><a href="#L778">778</a>   NOMISS_1A_B = 99,</span>
+<span id="L779"><a href="#L779">779</a>   NOMISS_1B_1 = 100,</span>
+<span id="L780"><a href="#L780">780</a>   NOMISS_1B_M = 101,</span>
+<span id="L781"><a href="#L781">781</a>   NOMISS_1B_2 = 102,</span>
+<span id="L782"><a href="#L782">782</a>   NOMISS_1B_B = 103,</span>
+<span id="L783"><a href="#L783">783</a>   NOMISS_1C_1 = 104,</span>
+<span id="L784"><a href="#L784">784</a>   NOMISS_1C_M = 105,</span>
+<span id="L785"><a href="#L785">785</a>   NOMISS_1C_2 = 106,</span>
+<span id="L786"><a href="#L786">786</a>   NOMISS_1C_B = 107,</span>
+<span id="L787"><a href="#L787">787</a> </span>
+<span id="L788"><a href="#L788">788</a>   NOMISS_2A_1 = 108,</span>
+<span id="L789"><a href="#L789">789</a>   NOMISS_2A_M = 109,</span>
+<span id="L790"><a href="#L790">790</a>   NOMISS_2A_2 = 110,</span>
+<span id="L791"><a href="#L791">791</a>   NOMISS_2A_B = 111,</span>
+<span id="L792"><a href="#L792">792</a>   NOMISS_2B_1 = 112,</span>
+<span id="L793"><a href="#L793">793</a>   NOMISS_2B_M = 113,</span>
+<span id="L794"><a href="#L794">794</a>   NOMISS_2B_2 = 114,</span>
+<span id="L795"><a href="#L795">795</a>   NOMISS_2B_B = 115,</span>
+<span id="L796"><a href="#L796">796</a>   NOMISS_2C_1 = 116,</span>
+<span id="L797"><a href="#L797">797</a>   NOMISS_2C_M = 117,</span>
+<span id="L798"><a href="#L798">798</a>   NOMISS_2C_2 = 118,</span>
+<span id="L799"><a href="#L799">799</a>   NOMISS_2C_B = 119,</span>
+<span id="L800"><a href="#L800">800</a> </span>
+<span id="L801"><a href="#L801">801</a>   NOMISS_3A_1 = 120,</span>
+<span id="L802"><a href="#L802">802</a>   NOMISS_3A_M = 121,</span>
+<span id="L803"><a href="#L803">803</a>   NOMISS_3A_2 = 122,</span>
+<span id="L804"><a href="#L804">804</a>   NOMISS_3A_B = 123,</span>
+<span id="L805"><a href="#L805">805</a>   NOMISS_3B_1 = 124,</span>
+<span id="L806"><a href="#L806">806</a>   NOMISS_3B_M = 125,</span>
+<span id="L807"><a href="#L807">807</a>   NOMISS_3B_2 = 126,</span>
+<span id="L808"><a href="#L808">808</a>   NOMISS_3B_B = 127,</span>
+<span id="L809"><a href="#L809">809</a>   NOMISS_3C_1 = 128,</span>
+<span id="L810"><a href="#L810">810</a>   NOMISS_3C_M = 129,</span>
+<span id="L811"><a href="#L811">811</a>   NOMISS_3C_2 = 130,</span>
+<span id="L812"><a href="#L812">812</a>   NOMISS_3C_B = 131,</span>
+<span id="L813"><a href="#L813">813</a> </span>
+<span id="L814"><a href="#L814">814</a>   NOMISS_4_1 = 132,</span>
+<span id="L815"><a href="#L815">815</a>   NOMISS_4_M = 133,</span>
+<span id="L816"><a href="#L816">816</a>   NOMISS_4_2 = 134,</span>
+<span id="L817"><a href="#L817">817</a>   NOMISS_4_B = 135,</span>
+<span id="L818"><a href="#L818">818</a> </span>
+<span id="L819"><a href="#L819">819</a>   NOMISS_5_1 = 136,</span>
+<span id="L820"><a href="#L820">820</a>   NOMISS_5_2 = 137,</span>
+<span id="L821"><a href="#L821">821</a>   NOMISS_5_3 = 138,</span>
+<span id="L822"><a href="#L822">822</a>   NOMISS_5_M = 139,</span>
+<span id="L823"><a href="#L823">823</a>   NOMISS_5_4 = 140,</span>
+<span id="L824"><a href="#L824">824</a>   NOMISS_5_B = 141,</span>
+<span id="L825"><a href="#L825">825</a>   NOMISS_LB = 142,</span>
+<span id="L826"><a href="#L826">826</a> </span>
+<span id="L827"><a href="#L827">827</a>   REACHED_SCENE_A = 143,</span>
+<span id="L828"><a href="#L828">828</a> </span>
+<span id="L829"><a href="#L829">829</a>   ARCADE_CLEAR_MISS_0 = 144,</span>
+<span id="L830"><a href="#L830">830</a>   ARCADE_CLEAR_MISS_1 = 145,</span>
+<span id="L831"><a href="#L831">831</a>   ARCADE_CLEAR_MISS_2 = 146,</span>
+<span id="L832"><a href="#L832">832</a>   ARCADE_CLEAR_MISS_3 = 147,</span>
+<span id="L833"><a href="#L833">833</a>   ARCADE_CLEAR_MISS_4 = 148,</span>
+<span id="L834"><a href="#L834">834</a> </span>
+<span id="L835"><a href="#L835">835</a>   CREDIT = 149,</span>
+<span id="L836"><a href="#L836">836</a> };</span>
+<span id="L837"><a href="#L837">837</a> </span>
+<span id="L838"><a href="#L838">838</a> </span>
+<span id="L839"><a href="#L839">839</a> //----------------------------------------------------------------------</span>
+<span id="L840"><a href="#L840">840</a> // 画面フェード用</span>
+<span id="L841"><a href="#L841">841</a> //----------------------------------------------------------------------</span>
+<span id="L842"><a href="#L842">842</a> class TitleWipeFrame</span>
+<span id="L843"><a href="#L843">843</a> {</span>
+<span id="L844"><a href="#L844">844</a>   m_layer = null;</span>
+<span id="L845"><a href="#L845">845</a>   motion = null;</span>
+<span id="L846"><a href="#L846">846</a>   m_open = null;</span>
+<span id="L847"><a href="#L847">847</a> </span>
+<span id="L848"><a href="#L848">848</a> // コンストラクタ</span>
+<span id="L849"><a href="#L849">849</a>   constructor() 	{</span>
+<span id="L850"><a href="#L850">850</a>     init();</span>
+<span id="L851"><a href="#L851">851</a>     m_open = false;</span>
+<span id="L852"><a href="#L852">852</a>   }</span>
+<span id="L853"><a href="#L853">853</a> </span>
+<span id="L854"><a href="#L854">854</a> //------------------------------</span>
+<span id="L855"><a href="#L855">855</a> // 初期化</span>
+<span id="L856"><a href="#L856">856</a> //------------------------------</span>
+<span id="L857"><a href="#L857">857</a>   function init() {</span>
+<span id="L858"><a href="#L858">858</a> // 必要なリソースをロード</span>
+<span id="L859"><a href="#L859">859</a>     local wipe_motion_path = [</span>
+<span id="L860"><a href="#L860">860</a>       conv_path(&quot;motion/title_cutin_screen_01.psb&quot;),</span>
+<span id="L861"><a href="#L861">861</a>       conv_path(&quot;motion/title_cutin_screen_02.psb&quot;),</span>
+<span id="L862"><a href="#L862">862</a>       conv_path(&quot;motion/title_cutin_screen_03.psb&quot;),</span>
+<span id="L863"><a href="#L863">863</a>       conv_path(&quot;motion/title_cutin_screen_04.psb&quot;),</span>
+<span id="L864"><a href="#L864">864</a>       conv_path(&quot;motion/title_cutin_screen_05.psb&quot;)</span>
+<span id="L865"><a href="#L865">865</a>       conv_path(&quot;motion/title_cutin_screen_06.psb&quot;)</span>
+<span id="L866"><a href="#L866">866</a>     ];</span>
+<span id="L867"><a href="#L867">867</a>     local rsc = Resource();</span>
+<span id="L868"><a href="#L868">868</a>     rsc.load( wipe_motion_path );</span>
+<span id="L869"><a href="#L869">869</a>     while (rsc.loading) wait(0);</span>
+<span id="L870"><a href="#L870">870</a> </span>
+<span id="L871"><a href="#L871">871</a> // レイヤを作成</span>
+<span id="L872"><a href="#L872">872</a>     m_layer = ScaledLayer(util_get_backup_control_layerFolder());</span>
+<span id="L873"><a href="#L873">873</a>     local layer_scale = &quot;getFitScale&quot; in m_layer ? m_layer.getFitScale() : 1.0;</span>
+<span id="L874"><a href="#L874">874</a>     m_layer.setZoom(layer_scale);</span>
+<span id="L875"><a href="#L875">875</a>     m_layer.smoothing = true; // レイヤスムージング</span>
+<span id="L876"><a href="#L876">876</a>     foreach(_path in wipe_motion_path) m_layer.registerMotionResource(rsc.find(_path)); // レイヤにモーションリソースを登録</span>
+<span id="L877"><a href="#L877">877</a> </span>
+<span id="L878"><a href="#L878">878</a>     m_layer.visible = false;</span>
+<span id="L879"><a href="#L879">879</a> </span>
+<span id="L880"><a href="#L880">880</a> // モーションを作成</span>
+<span id="L881"><a href="#L881">881</a>     motion = Motion(m_layer);</span>
+<span id="L882"><a href="#L882">882</a>   }</span>
+<span id="L883"><a href="#L883">883</a> </span>
+<span id="L884"><a href="#L884">884</a> // 開く</span>
+<span id="L885"><a href="#L885">885</a>   function open(is_wait=true, frame=30, opacity=255) </span>
+<span id="L886"><a href="#L886">886</a>   {</span>
+<span id="L887"><a href="#L887">887</a>     if (!motion) return;</span>
+<span id="L888"><a href="#L888">888</a> </span>
+<span id="L889"><a href="#L889">889</a>     local _no = (rand() % 6) + 1;</span>
+<span id="L890"><a href="#L890">890</a>     motion.chara = format(&quot;Cutin_BG_%02d&quot;,_no);</span>
+<span id="L891"><a href="#L891">891</a>     motion.play(&quot;stand&quot;, 0);</span>
+<span id="L892"><a href="#L892">892</a>     motion.opacity = 0;</span>
+<span id="L893"><a href="#L893">893</a>     motion.visible = true;</span>
+<span id="L894"><a href="#L894">894</a> </span>
+<span id="L895"><a href="#L895">895</a>     m_layer.visible = true;</span>
+<span id="L896"><a href="#L896">896</a>     motion.animateOpacity(opacity, frame, 0);</span>
+<span id="L897"><a href="#L897">897</a>     while (is_wait &amp;&amp; motion.animating) wait(0);</span>
+<span id="L898"><a href="#L898">898</a> </span>
+<span id="L899"><a href="#L899">899</a>     m_open = true;</span>
+<span id="L900"><a href="#L900">900</a>   }</span>
+<span id="L901"><a href="#L901">901</a> </span>
+<span id="L902"><a href="#L902">902</a> // 閉じる</span>
+<span id="L903"><a href="#L903">903</a>   function close(is_wait=true, frame=60, opacity=0) {</span>
+<span id="L904"><a href="#L904">904</a>     if (!motion) return;</span>
+<span id="L905"><a href="#L905">905</a> </span>
+<span id="L906"><a href="#L906">906</a>     if (m_open) {</span>
+<span id="L907"><a href="#L907">907</a>       motion.animateOpacity(opacity, frame, 0);</span>
+<span id="L908"><a href="#L908">908</a>       while (is_wait &amp;&amp; motion.animating) wait(0);</span>
+<span id="L909"><a href="#L909">909</a>     }</span>
+<span id="L910"><a href="#L910">910</a>     if (is_wait) m_layer.visible = false;</span>
+<span id="L911"><a href="#L911">911</a>     m_open = false;</span>
+<span id="L912"><a href="#L912">912</a>   }</span>
+<span id="L913"><a href="#L913">913</a> </span>
+<span id="L914"><a href="#L914">914</a>   function getOpen() {</span>
+<span id="L915"><a href="#L915">915</a>     return m_open;</span>
+<span id="L916"><a href="#L916">916</a>   }</span>
+<span id="L917"><a href="#L917">917</a> };</span>
+<span id="L918"><a href="#L918">918</a> </span>
+<span id="L919"><a href="#L919">919</a> // 画面フェードを生成</span>
+<span id="L920"><a href="#L920">920</a> g_title_wipe &lt;- TitleWipeFrame();</span>
+<span id="L921"><a href="#L921">921</a> </span>
+</pre>

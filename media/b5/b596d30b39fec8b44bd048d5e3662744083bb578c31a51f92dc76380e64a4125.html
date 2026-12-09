@@ -1,0 +1,452 @@
+<!doctype html><meta charset="utf-8"><title>ranking_ctrl.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>ranking_ctrl.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> // インタフェースはspec間共通</span>
+<span id="L2"><a href="#L2">2</a> </span>
+<span id="L3"><a href="#L3">3</a> class RankingCtrl {</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a>   m_ranking_manager     = null;</span>
+<span id="L6"><a href="#L6">6</a>   m_play_replay         = null;</span>
+<span id="L7"><a href="#L7">7</a>   m_type_filter_array   = null;</span>
+<span id="L8"><a href="#L8">8</a>   m_is_permitted_upload = null;</span>
+<span id="L9"><a href="#L9">9</a>   m_rankingattack_kind  = null;</span>
+<span id="L10"><a href="#L10">10</a>   m_hiscore             = null;</span>
+<span id="L11"><a href="#L11">11</a>   m_hiscore_overall     = null;</span>
+<span id="L12"><a href="#L12">12</a> </span>
+<span id="L13"><a href="#L13">13</a>   function constructor(_manager) {</span>
+<span id="L14"><a href="#L14">14</a>     printf(&quot;RankingCtrl : constructor.\n&quot;);</span>
+<span id="L15"><a href="#L15">15</a> </span>
+<span id="L16"><a href="#L16">16</a>     m_ranking_manager = _manager;</span>
+<span id="L17"><a href="#L17">17</a>   }</span>
+<span id="L18"><a href="#L18">18</a> </span>
+<span id="L19"><a href="#L19">19</a>   function exit() {</span>
+<span id="L20"><a href="#L20">20</a>     printf(&quot;RankingCtrl : exit.\n&quot;);</span>
+<span id="L21"><a href="#L21">21</a>   }</span>
+<span id="L22"><a href="#L22">22</a> </span>
+<span id="L23"><a href="#L23">23</a>   // ランキング用ハイスコア初期化</span>
+<span id="L24"><a href="#L24">24</a>   //</span>
+<span id="L25"><a href="#L25">25</a>   function initRankingAttackHighscore(_filter_array, _attack_kind, _player_filter = LEADERBOARD_PLAYER_FILTER_MINE) {</span>
+<span id="L26"><a href="#L26">26</a>     local success = true;</span>
+<span id="L27"><a href="#L27">27</a>     local spec = System.getSpec();</span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a>     if (!m_ranking_manager) return success;</span>
+<span id="L30"><a href="#L30">30</a> </span>
+<span id="L31"><a href="#L31">31</a>     {</span>
+<span id="L32"><a href="#L32">32</a>       printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; init highscore : %s\n&quot;, _attack_kind);</span>
+<span id="L33"><a href="#L33">33</a>       m_play_replay = false;</span>
+<span id="L34"><a href="#L34">34</a>       m_type_filter_array = _filter_array;</span>
+<span id="L35"><a href="#L35">35</a>       m_rankingattack_kind = _attack_kind;</span>
+<span id="L36"><a href="#L36">36</a>     }</span>
+<span id="L37"><a href="#L37">37</a> </span>
+<span id="L38"><a href="#L38">38</a>     // ※ 現状登録処理はPS4とNX</span>
+<span id="L39"><a href="#L39">39</a>     if (spec == &quot;ps4&quot; || spec == &quot;nx&quot;) {</span>
+<span id="L40"><a href="#L40">40</a>       if (!m_play_replay) {</span>
+<span id="L41"><a href="#L41">41</a>         m_hiscore = {};</span>
+<span id="L42"><a href="#L42">42</a>         m_hiscore_overall = {};</span>
+<span id="L43"><a href="#L43">43</a>         foreach (val in m_type_filter_array) {</span>
+<span id="L44"><a href="#L44">44</a>           m_hiscore[val]         &lt;- null;</span>
+<span id="L45"><a href="#L45">45</a>           m_hiscore_overall[val] &lt;- null;</span>
+<span id="L46"><a href="#L46">46</a>         }</span>
+<span id="L47"><a href="#L47">47</a>         if (false) {  // 不要とする</span>
+<span id="L48"><a href="#L48">48</a>           m_is_permitted_upload = m_ranking_manager.isPermittedUpload();  // トライアル中にサインアウトした場合に備えて、保存しておく</span>
+<span id="L49"><a href="#L49">49</a>           if (m_is_permitted_upload) {</span>
+<span id="L50"><a href="#L50">50</a>             if (mode_ranking_is_enable_access_ranking()) {</span>
+<span id="L51"><a href="#L51">51</a>               local boardTable = [];</span>
+<span id="L52"><a href="#L52">52</a>               local rankingattack_kind_overall = null;</span>
+<span id="L53"><a href="#L53">53</a>               foreach (val in m_type_filter_array) {</span>
+<span id="L54"><a href="#L54">54</a>                 boardTable.append(get_rankingattack_board_ranking_id(m_rankingattack_kind, val).tostring());</span>
+<span id="L55"><a href="#L55">55</a>                 if (has_rankingattack_kind_overall_sub(m_rankingattack_kind)) {</span>
+<span id="L56"><a href="#L56">56</a>                   // 総合のサブ種別があれば、サブ種別総合ランキングからも取得する</span>
+<span id="L57"><a href="#L57">57</a>                   rankingattack_kind_overall = _get_rankingattack_kind_overall_sub_kind(m_rankingattack_kind);</span>
+<span id="L58"><a href="#L58">58</a>                   boardTable.append(get_rankingattack_board_ranking_id(rankingattack_kind_overall, val).tostring());</span>
+<span id="L59"><a href="#L59">59</a>                 }</span>
+<span id="L60"><a href="#L60">60</a>               }</span>
+<span id="L61"><a href="#L61">61</a>               ::g_menu_nowloading.open(NowLoadingTypes.NOW_ACCESSING);</span>
+<span id="L62"><a href="#L62">62</a>               local entry_info = m_ranking_manager.readEntry(boardTable, _player_filter, 1, 1);</span>
+<span id="L63"><a href="#L63">63</a>               ::g_menu_nowloading.close();</span>
+<span id="L64"><a href="#L64">64</a>               local boardNo = 0;</span>
+<span id="L65"><a href="#L65">65</a>               local entryIndex = 0;</span>
+<span id="L66"><a href="#L66">66</a>               if (m_ranking_manager.isSucceeded(entry_info)) {</span>
+<span id="L67"><a href="#L67">67</a>                 foreach (val in m_type_filter_array) {</span>
+<span id="L68"><a href="#L68">68</a>                   local entry = entry_info[boardNo++];</span>
+<span id="L69"><a href="#L69">69</a>                   if (typeof entry == &quot;array&quot; &amp;&amp; 0 &lt; entry.len())</span>
+<span id="L70"><a href="#L70">70</a>                     m_hiscore[val] = entry[entryIndex].m_score;</span>
+<span id="L71"><a href="#L71">71</a>                   printf(&quot;hiscore        [%-7s]=%s\n&quot;, val, m_hiscore[val]);</span>
+<span id="L72"><a href="#L72">72</a>                   if (has_rankingattack_kind_overall_sub(m_rankingattack_kind)) {</span>
+<span id="L73"><a href="#L73">73</a>                     local entry = entry_info[boardNo++];</span>
+<span id="L74"><a href="#L74">74</a>                     if (typeof entry == &quot;array&quot; &amp;&amp; 0 &lt; entry.len())</span>
+<span id="L75"><a href="#L75">75</a>                       m_hiscore_overall[val] = entry[entryIndex].m_score;</span>
+<span id="L76"><a href="#L76">76</a>                     printf(&quot;hiscore_overall[%-7s]=%s\n&quot;, val, m_hiscore_overall[val]);</span>
+<span id="L77"><a href="#L77">77</a>                   }</span>
+<span id="L78"><a href="#L78">78</a>                 }</span>
+<span id="L79"><a href="#L79">79</a>               }</span>
+<span id="L80"><a href="#L80">80</a>               else {</span>
+<span id="L81"><a href="#L81">81</a>                 success = false;</span>
+<span id="L82"><a href="#L82">82</a>               }</span>
+<span id="L83"><a href="#L83">83</a>             }</span>
+<span id="L84"><a href="#L84">84</a>           }</span>
+<span id="L85"><a href="#L85">85</a>         }</span>
+<span id="L86"><a href="#L86">86</a>       }</span>
+<span id="L87"><a href="#L87">87</a>     }</span>
+<span id="L88"><a href="#L88">88</a> </span>
+<span id="L89"><a href="#L89">89</a>     return success;</span>
+<span id="L90"><a href="#L90">90</a>   }</span>
+<span id="L91"><a href="#L91">91</a> </span>
+<span id="L92"><a href="#L92">92</a>   // ランキング用ハイスコア登録</span>
+<span id="L93"><a href="#L93">93</a>   //</span>
+<span id="L94"><a href="#L94">94</a>   function registRankingAttackHighscore(_score, _filter_id, _attr = true) {</span>
+<span id="L95"><a href="#L95">95</a>     local uploaded = true;</span>
+<span id="L96"><a href="#L96">96</a>     local spec = System.getSpec();</span>
+<span id="L97"><a href="#L97">97</a> </span>
+<span id="L98"><a href="#L98">98</a>     if (!m_ranking_manager) return uploaded;</span>
+<span id="L99"><a href="#L99">99</a> </span>
+<span id="L100"><a href="#L100">100</a>     // ※ 現状登録処理はPS4とNX</span>
+<span id="L101"><a href="#L101">101</a>     if (spec == &quot;ps4&quot; || spec == &quot;nx&quot;) {</span>
+<span id="L102"><a href="#L102">102</a>       local result = _is_updated_hiscore(m_hiscore, _score, _filter_id);</span>
+<span id="L103"><a href="#L103">103</a>       local _title_control = ::g_emu_task.getStandaloneControl();</span>
+<span id="L104"><a href="#L104">104</a>       local _mode     = 0;</span>
+<span id="L105"><a href="#L105">105</a>       local _score    = 0;</span>
+<span id="L106"><a href="#L106">106</a>       local _char_id  = 0;</span>
+<span id="L107"><a href="#L107">107</a>       local _stage    = 0;</span>
+<span id="L108"><a href="#L108">108</a>       local _extra    = 0;</span>
+<span id="L109"><a href="#L109">109</a>       local _date     = &quot;&quot;;</span>
+<span id="L110"><a href="#L110">110</a>       local _psnid    = &quot;&quot;;</span>
+<span id="L111"><a href="#L111">111</a>       local _add_data = [];</span>
+<span id="L112"><a href="#L112">112</a> </span>
+<span id="L113"><a href="#L113">113</a>       _mode    = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;GameMode&quot;);</span>
+<span id="L114"><a href="#L114">114</a>       _score   = _title_control.m_replay_score;</span>
+<span id="L115"><a href="#L115">115</a>       _char_id = _title_control.m_replay_char;</span>
+<span id="L116"><a href="#L116">116</a>       _stage   = _title_control.m_replay_stage;</span>
+<span id="L117"><a href="#L117">117</a>       _extra   = _title_control.m_replay_extra;</span>
+<span id="L118"><a href="#L118">118</a>       _date    = _title_control.m_replay_date;</span>
+<span id="L119"><a href="#L119">119</a>       _psnid   = _title_control.m_replay_psnid;</span>
+<span id="L120"><a href="#L120">120</a> </span>
+<span id="L121"><a href="#L121">121</a>       if (::isUseAccountID() == true) {</span>
+<span id="L122"><a href="#L122">122</a>         _add_data.append(_title_control.m_replay_account_h);</span>
+<span id="L123"><a href="#L123">123</a>         _add_data.append(_title_control.m_replay_account_l);</span>
+<span id="L124"><a href="#L124">124</a>       }</span>
+<span id="L125"><a href="#L125">125</a> </span>
+<span id="L126"><a href="#L126">126</a>       if (_attr) {</span>
+<span id="L127"><a href="#L127">127</a>         ::set_replay_data_header(BackupGameMode.NORMAL, null, _mode, _score, _char_id, _stage, _extra, _date, _psnid, true, _add_data);</span>
+<span id="L128"><a href="#L128">128</a>       }</span>
+<span id="L129"><a href="#L129">129</a> </span>
+<span id="L130"><a href="#L130">130</a>       if (result.updated || result.first_success) {</span>
+<span id="L131"><a href="#L131">131</a>         do {</span>
+<span id="L132"><a href="#L132">132</a>           local signining = (RankingManagerInitResult.SUCCESS == m_ranking_manager.checkNetworkInitialized());</span>
+<span id="L133"><a href="#L133">133</a>           if (signining &amp;&amp; _upload_score_and_replay(_title_control, _score, _filter_id)) {</span>
+<span id="L134"><a href="#L134">134</a>             break;</span>
+<span id="L135"><a href="#L135">135</a>           }</span>
+<span id="L136"><a href="#L136">136</a>           else {</span>
+<span id="L137"><a href="#L137">137</a>             uploaded = false;</span>
+<span id="L138"><a href="#L138">138</a>             break;</span>
+<span id="L139"><a href="#L139">139</a>           }</span>
+<span id="L140"><a href="#L140">140</a>         } while (1);</span>
+<span id="L141"><a href="#L141">141</a>       }</span>
+<span id="L142"><a href="#L142">142</a>     }</span>
+<span id="L143"><a href="#L143">143</a> </span>
+<span id="L144"><a href="#L144">144</a>     return uploaded;</span>
+<span id="L145"><a href="#L145">145</a>   }</span>
+<span id="L146"><a href="#L146">146</a> </span>
+<span id="L147"><a href="#L147">147</a>   // ランキング一覧取得</span>
+<span id="L148"><a href="#L148">148</a>   //</span>
+<span id="L149"><a href="#L149">149</a>   function getRankingAttackHighscore(_title_control, _start = 1, _cnt = 10, _kind = null, _filter_id = LEADERBOARD_PLAYER_FILTER_ALL) {</span>
+<span id="L150"><a href="#L150">150</a>     local boardTable = [];</span>
+<span id="L151"><a href="#L151">151</a> </span>
+<span id="L152"><a href="#L152">152</a>     if (!_kind) _kind = m_rankingattack_kind;</span>
+<span id="L153"><a href="#L153">153</a> </span>
+<span id="L154"><a href="#L154">154</a>     if (::g_network_status != NETWORK_STATUS_SIGNIN) {</span>
+<span id="L155"><a href="#L155">155</a>       ::checkNetwork(_title_control, _kind, _filter_id, false);</span>
+<span id="L156"><a href="#L156">156</a>       if (::g_network_status != NETWORK_STATUS_SIGNIN) {</span>
+<span id="L157"><a href="#L157">157</a>         return null;</span>
+<span id="L158"><a href="#L158">158</a>       }</span>
+<span id="L159"><a href="#L159">159</a>     }</span>
+<span id="L160"><a href="#L160">160</a> </span>
+<span id="L161"><a href="#L161">161</a>     foreach (val in m_type_filter_array) {</span>
+<span id="L162"><a href="#L162">162</a>       boardTable.append(get_rankingattack_board_ranking_id(_kind, val).tostring());</span>
+<span id="L163"><a href="#L163">163</a>     }</span>
+<span id="L164"><a href="#L164">164</a> </span>
+<span id="L165"><a href="#L165">165</a>     ::g_menu_nowloading.open(NowLoadingTypes.NOW_ACCESSING);</span>
+<span id="L166"><a href="#L166">166</a>     local entry_info = m_ranking_manager.readEntry(boardTable, _filter_id, _start, _cnt);</span>
+<span id="L167"><a href="#L167">167</a>     ::g_menu_nowloading.close();</span>
+<span id="L168"><a href="#L168">168</a>     if (m_ranking_manager.isSucceeded(entry_info))</span>
+<span id="L169"><a href="#L169">169</a>       return entry_info;</span>
+<span id="L170"><a href="#L170">170</a> </span>
+<span id="L171"><a href="#L171">171</a>     return null;</span>
+<span id="L172"><a href="#L172">172</a>   }</span>
+<span id="L173"><a href="#L173">173</a> </span>
+<span id="L174"><a href="#L174">174</a>   // 指定したボードのランキング一覧取得</span>
+<span id="L175"><a href="#L175">175</a>   //</span>
+<span id="L176"><a href="#L176">176</a>   function getRankingAttackHighscoreBoard(_title_control, _start = 1, _cnt = 10, _kind = null, _filter_id = LEADERBOARD_PLAYER_FILTER_ALL, _board_id = 0) {</span>
+<span id="L177"><a href="#L177">177</a>     local boardTable = [];</span>
+<span id="L178"><a href="#L178">178</a> </span>
+<span id="L179"><a href="#L179">179</a>     if (!_kind) _kind = m_rankingattack_kind;</span>
+<span id="L180"><a href="#L180">180</a> </span>
+<span id="L181"><a href="#L181">181</a>     foreach (val in m_type_filter_array) {</span>
+<span id="L182"><a href="#L182">182</a>       local _id = get_rankingattack_board_ranking_id(_kind, val);</span>
+<span id="L183"><a href="#L183">183</a>       if (_board_id == _id) {</span>
+<span id="L184"><a href="#L184">184</a>         boardTable.append(_id.tostring());</span>
+<span id="L185"><a href="#L185">185</a>       }</span>
+<span id="L186"><a href="#L186">186</a>     }</span>
+<span id="L187"><a href="#L187">187</a> </span>
+<span id="L188"><a href="#L188">188</a>     ::g_menu_nowloading.open(NowLoadingTypes.NOW_ACCESSING);</span>
+<span id="L189"><a href="#L189">189</a>     local entry_info = m_ranking_manager.readEntry(boardTable, _filter_id, _start, _cnt);</span>
+<span id="L190"><a href="#L190">190</a>     ::g_menu_nowloading.close();</span>
+<span id="L191"><a href="#L191">191</a>     if (m_ranking_manager.isSucceeded(entry_info)) {</span>
+<span id="L192"><a href="#L192">192</a>       printf(&quot;\t&gt;&gt;&gt; m_ranking_manager.isSucceeded\n&quot;);</span>
+<span id="L193"><a href="#L193">193</a>       return entry_info;</span>
+<span id="L194"><a href="#L194">194</a>     }</span>
+<span id="L195"><a href="#L195">195</a> </span>
+<span id="L196"><a href="#L196">196</a>     return null;</span>
+<span id="L197"><a href="#L197">197</a>   }</span>
+<span id="L198"><a href="#L198">198</a> </span>
+<span id="L199"><a href="#L199">199</a>   // ランキング用デバッグ関連</span>
+<span id="L200"><a href="#L200">200</a>   //</span>
+<span id="L201"><a href="#L201">201</a>   function debugRankingGetList() {</span>
+<span id="L202"><a href="#L202">202</a>     return;</span>
+<span id="L203"><a href="#L203">203</a> </span>
+<span id="L204"><a href="#L204">204</a>     local boardTable = [];</span>
+<span id="L205"><a href="#L205">205</a> </span>
+<span id="L206"><a href="#L206">206</a>     foreach (val in m_type_filter_array)</span>
+<span id="L207"><a href="#L207">207</a>       boardTable.append(get_rankingattack_board_ranking_id(m_rankingattack_kind, val).tostring());</span>
+<span id="L208"><a href="#L208">208</a> </span>
+<span id="L209"><a href="#L209">209</a>     ::g_menu_nowloading.open(NowLoadingTypes.NOW_ACCESSING);</span>
+<span id="L210"><a href="#L210">210</a> //    local entry_info = m_ranking_manager.readEntry(boardTable, LEADERBOARD_PLAYER_FILTER_ALL, 1, 10);  // とりあえず最初から10件分</span>
+<span id="L211"><a href="#L211">211</a>     local entry_info = m_ranking_manager.readEntry(boardTable, LEADERBOARD_PLAYER_FILTER_MINE, 1, 10);  // とりあえず最初から10件分</span>
+<span id="L212"><a href="#L212">212</a>     ::g_menu_nowloading.close();</span>
+<span id="L213"><a href="#L213">213</a>     if (m_ranking_manager.isSucceeded(entry_info)) {</span>
+<span id="L214"><a href="#L214">214</a>       foreach (_no, _entry in entry_info) {</span>
+<span id="L215"><a href="#L215">215</a>         if (typeof _entry == &quot;array&quot; &amp;&amp; 0 &lt; _entry.len()) {</span>
+<span id="L216"><a href="#L216">216</a>           foreach (_e in _entry) {</span>
+<span id="L217"><a href="#L217">217</a>             printf(&quot;ranking(%2d) %8d : %s\n&quot;, _no, _e.m_score, _e.m_player_name);</span>
+<span id="L218"><a href="#L218">218</a>           }</span>
+<span id="L219"><a href="#L219">219</a>         }</span>
+<span id="L220"><a href="#L220">220</a>       }</span>
+<span id="L221"><a href="#L221">221</a>     }</span>
+<span id="L222"><a href="#L222">222</a>   }</span>
+<span id="L223"><a href="#L223">223</a> </span>
+<span id="L224"><a href="#L224">224</a>   // ランキング添付データ取得</span>
+<span id="L225"><a href="#L225">225</a>   function download_replay_get_data(_ranking_id, _entry_info) {</span>
+<span id="L226"><a href="#L226">226</a>     local _result = null;</span>
+<span id="L227"><a href="#L227">227</a> </span>
+<span id="L228"><a href="#L228">228</a>     // ダウンロード用の構造体を生成</span>
+<span id="L229"><a href="#L229">229</a>     local _replay_path = conv_path(STRUCT_REPLAY_PATH);</span>
+<span id="L230"><a href="#L230">230</a>     local _rsc = Resource();</span>
+<span id="L231"><a href="#L231">231</a>     _rsc.load(_replay_path);</span>
+<span id="L232"><a href="#L232">232</a>     while (_rsc.loading)</span>
+<span id="L233"><a href="#L233">233</a>       wait(0);</span>
+<span id="L234"><a href="#L234">234</a> </span>
+<span id="L235"><a href="#L235">235</a>     local _dialog = AutosaveWaitDialog(&quot;NoticeMsg__RANKING_LEADER_BOARD_DOWNLOADING_REPLAY&quot;);</span>
+<span id="L236"><a href="#L236">236</a>     _dialog.Start(true);</span>
+<span id="L237"><a href="#L237">237</a>     local _struct_src = Struct(_rsc.find(_replay_path));</span>
+<span id="L238"><a href="#L238">238</a>     _struct_src.clear();</span>
+<span id="L239"><a href="#L239">239</a>     local _read_result = m_ranking_manager.readAttachmentData(_ranking_id, _entry_info, _struct_src);</span>
+<span id="L240"><a href="#L240">240</a>     _dialog.WaitEnd();</span>
+<span id="L241"><a href="#L241">241</a>     _dialog = null;</span>
+<span id="L242"><a href="#L242">242</a> </span>
+<span id="L243"><a href="#L243">243</a>     if (_read_result) {</span>
+<span id="L244"><a href="#L244">244</a>       ::motion_dialog_normal(DIALOG_NORMAL_INFO_NETWORK_ERROR);</span>
+<span id="L245"><a href="#L245">245</a>     } else {</span>
+<span id="L246"><a href="#L246">246</a>       _result = _struct_src;</span>
+<span id="L247"><a href="#L247">247</a> </span>
+<span id="L248"><a href="#L248">248</a> //XXX isshiki 内容表示テスト</span>
+<span id="L249"><a href="#L249">249</a> //      foreach (_n, _data in _struct_src.root._01_setting_game._00_settings) {</span>
+<span id="L250"><a href="#L250">250</a> //        printf(&quot;src attr %02d: %d\n&quot;, _n, _data);</span>
+<span id="L251"><a href="#L251">251</a> //      }</span>
+<span id="L252"><a href="#L252">252</a> //      local _data = _result.root;</span>
+<span id="L253"><a href="#L253">253</a> //      printf(&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt; download replay data %d: %d / %d /&quot;, _data._00_header._00_version, _data._01_added_value._11_score, _data._01_added_value._12_char_id);</span>
+<span id="L254"><a href="#L254">254</a> //      printf(&quot; %02x:%02x:%02x:%02x\n&quot;, _data._50_data[0] &amp; 0xFF, _data._50_data[1] &amp; 0xFF, _data._50_data[2] &amp; 0xFF, _data._50_data[3] &amp; 0xFF);</span>
+<span id="L255"><a href="#L255">255</a>     }</span>
+<span id="L256"><a href="#L256">256</a> </span>
+<span id="L257"><a href="#L257">257</a>     return _result;</span>
+<span id="L258"><a href="#L258">258</a>   }</span>
+<span id="L259"><a href="#L259">259</a> </span>
+<span id="L260"><a href="#L260">260</a>   // トライアル中のランキング機能を使用可能か</span>
+<span id="L261"><a href="#L261">261</a>   function mode_ranking_is_enable_access_ranking() {</span>
+<span id="L262"><a href="#L262">262</a>     return !::util_is_trial_version();</span>
+<span id="L263"><a href="#L263">263</a>   }</span>
+<span id="L264"><a href="#L264">264</a> </span>
+<span id="L265"><a href="#L265">265</a>   // アタック種別と時間種別からランキングボードのIDを取得</span>
+<span id="L266"><a href="#L266">266</a>   function get_rankingattack_board_ranking_id(_rankingattack_kind, _type_filter) {</span>
+<span id="L267"><a href="#L267">267</a>     local kind_config = _get_rankingattack_kind_config(_rankingattack_kind);</span>
+<span id="L268"><a href="#L268">268</a>     local ranking_board_info = kind_config.ranking_board_info[_type_filter];</span>
+<span id="L269"><a href="#L269">269</a>     if (typeof ranking_board_info == &quot;table&quot; &amp;&amp; &quot;id&quot; in ranking_board_info)</span>
+<span id="L270"><a href="#L270">270</a>       return ranking_board_info[ &quot;id&quot; ];</span>
+<span id="L271"><a href="#L271">271</a>     else</span>
+<span id="L272"><a href="#L272">272</a>       return ranking_board_info;</span>
+<span id="L273"><a href="#L273">273</a>   }</span>
+<span id="L274"><a href="#L274">274</a> </span>
+<span id="L275"><a href="#L275">275</a>   function _get_rankingattack_kind_config(_rankingattack_kind) {</span>
+<span id="L276"><a href="#L276">276</a>     local title_rankingattack_config = _get_rankingattack_config();</span>
+<span id="L277"><a href="#L277">277</a>     if (typeof _rankingattack_kind == &quot;table&quot;) {</span>
+<span id="L278"><a href="#L278">278</a>       local kind     = _rankingattack_kind[&quot;kind&quot;];</span>
+<span id="L279"><a href="#L279">279</a>       local kind_sub = _rankingattack_kind[&quot;kind_sub&quot;];</span>
+<span id="L280"><a href="#L280">280</a>       return title_rankingattack_config.kind[kind].kind[kind_sub];</span>
+<span id="L281"><a href="#L281">281</a>     }</span>
+<span id="L282"><a href="#L282">282</a>     else</span>
+<span id="L283"><a href="#L283">283</a>       return title_rankingattack_config.kind[_rankingattack_kind];</span>
+<span id="L284"><a href="#L284">284</a>   }</span>
+<span id="L285"><a href="#L285">285</a> </span>
+<span id="L286"><a href="#L286">286</a>   function _get_rankingattack_config() {</span>
+<span id="L287"><a href="#L287">287</a>     local title_prof = ::get_current_title_prof();</span>
+<span id="L288"><a href="#L288">288</a>     if (&quot;rankingattack&quot; in title_prof) {</span>
+<span id="L289"><a href="#L289">289</a>       return title_prof[ &quot;rankingattack&quot; ];</span>
+<span id="L290"><a href="#L290">290</a>     }</span>
+<span id="L291"><a href="#L291">291</a>     else {</span>
+<span id="L292"><a href="#L292">292</a>       return null;</span>
+<span id="L293"><a href="#L293">293</a>     }</span>
+<span id="L294"><a href="#L294">294</a>   }</span>
+<span id="L295"><a href="#L295">295</a> </span>
+<span id="L296"><a href="#L296">296</a>   // 総合のサブ種別があるか</span>
+<span id="L297"><a href="#L297">297</a>   function has_rankingattack_kind_overall_sub(_rankingattack_kind) {</span>
+<span id="L298"><a href="#L298">298</a>     if (typeof _rankingattack_kind == &quot;table&quot;) </span>
+<span id="L299"><a href="#L299">299</a>       return _has_rankingattack_kind_overall_sub(_rankingattack_kind[&quot;kind&quot;]);</span>
+<span id="L300"><a href="#L300">300</a>     else</span>
+<span id="L301"><a href="#L301">301</a>       return _has_rankingattack_kind_overall_sub(_rankingattack_kind);</span>
+<span id="L302"><a href="#L302">302</a>   }</span>
+<span id="L303"><a href="#L303">303</a> </span>
+<span id="L304"><a href="#L304">304</a>   function _has_rankingattack_kind_overall_sub(_kind) {</span>
+<span id="L305"><a href="#L305">305</a>     if (_has_rankingattack_kind_sub(_kind)) {</span>
+<span id="L306"><a href="#L306">306</a>       local title_rankingattack_config = _get_rankingattack_config();</span>
+<span id="L307"><a href="#L307">307</a>       foreach (key,val in title_rankingattack_config.kind[_kind][&quot;layout&quot;]) {</span>
+<span id="L308"><a href="#L308">308</a>         if (val == LEADERBOARD_KIND_OVERALL) {</span>
+<span id="L309"><a href="#L309">309</a>           return true;</span>
+<span id="L310"><a href="#L310">310</a>         }</span>
+<span id="L311"><a href="#L311">311</a>       }</span>
+<span id="L312"><a href="#L312">312</a>     }</span>
+<span id="L313"><a href="#L313">313</a>     return false;</span>
+<span id="L314"><a href="#L314">314</a>   }</span>
+<span id="L315"><a href="#L315">315</a> </span>
+<span id="L316"><a href="#L316">316</a>   function _has_rankingattack_kind_sub(_kind) {</span>
+<span id="L317"><a href="#L317">317</a>     local title_rankingattack_config = _get_rankingattack_config();</span>
+<span id="L318"><a href="#L318">318</a>     return ((_kind in title_rankingattack_config.kind) &amp;&amp; (&quot;layout&quot; in title_rankingattack_config.kind[_kind]));</span>
+<span id="L319"><a href="#L319">319</a>   }</span>
+<span id="L320"><a href="#L320">320</a> </span>
+<span id="L321"><a href="#L321">321</a>   function _get_rankingattack_kind_overall_sub_kind(_rankingattack_kind) {</span>
+<span id="L322"><a href="#L322">322</a>     local kind = get_rankingattack_kind_kind(_rankingattack_kind);</span>
+<span id="L323"><a href="#L323">323</a>     local rankingattack_kind = get_rankingattack_kind(kind, LEADERBOARD_KIND_OVERALL); // サブ種別の総合ランキングから取得</span>
+<span id="L324"><a href="#L324">324</a>     return rankingattack_kind;</span>
+<span id="L325"><a href="#L325">325</a>   }</span>
+<span id="L326"><a href="#L326">326</a> </span>
+<span id="L327"><a href="#L327">327</a>   // アタック種別を取得</span>
+<span id="L328"><a href="#L328">328</a>   function get_rankingattack_kind(_kind, _kind_sub) {</span>
+<span id="L329"><a href="#L329">329</a>     if (has_rankingattack_kind_sub(_kind)) {</span>
+<span id="L330"><a href="#L330">330</a>       local result = {};</span>
+<span id="L331"><a href="#L331">331</a>       result[&quot;kind&quot;]     &lt;- _kind;</span>
+<span id="L332"><a href="#L332">332</a>       result[&quot;kind_sub&quot;] &lt;- _kind_sub;</span>
+<span id="L333"><a href="#L333">333</a>       return result;</span>
+<span id="L334"><a href="#L334">334</a>     }</span>
+<span id="L335"><a href="#L335">335</a>     else </span>
+<span id="L336"><a href="#L336">336</a>       return _kind;</span>
+<span id="L337"><a href="#L337">337</a>   }</span>
+<span id="L338"><a href="#L338">338</a> </span>
+<span id="L339"><a href="#L339">339</a>   // アタック種別を取得</span>
+<span id="L340"><a href="#L340">340</a>   function get_rankingattack_kind_kind(_rankingattack_kind) {</span>
+<span id="L341"><a href="#L341">341</a>     if (typeof _rankingattack_kind == &quot;table&quot;)</span>
+<span id="L342"><a href="#L342">342</a>       return _rankingattack_kind[&quot;kind&quot;];</span>
+<span id="L343"><a href="#L343">343</a>     else</span>
+<span id="L344"><a href="#L344">344</a>       return _rankingattack_kind;</span>
+<span id="L345"><a href="#L345">345</a>   }</span>
+<span id="L346"><a href="#L346">346</a> </span>
+<span id="L347"><a href="#L347">347</a>   // サブ種別があるか</span>
+<span id="L348"><a href="#L348">348</a>   function has_rankingattack_kind_sub(_rankingattack_kind) {</span>
+<span id="L349"><a href="#L349">349</a>     if (typeof _rankingattack_kind == &quot;table&quot;) </span>
+<span id="L350"><a href="#L350">350</a>       return _has_rankingattack_kind_sub(_rankingattack_kind[&quot;kind&quot;]);</span>
+<span id="L351"><a href="#L351">351</a>     else</span>
+<span id="L352"><a href="#L352">352</a>       return _has_rankingattack_kind_sub(_rankingattack_kind);</span>
+<span id="L353"><a href="#L353">353</a>   }</span>
+<span id="L354"><a href="#L354">354</a> </span>
+<span id="L355"><a href="#L355">355</a>   function _is_updated_hiscore(_hiscore_table, _score, _type_id) {</span>
+<span id="L356"><a href="#L356">356</a>     local updated       = false;</span>
+<span id="L357"><a href="#L357">357</a>     local first_success = false;</span>
+<span id="L358"><a href="#L358">358</a> </span>
+<span id="L359"><a href="#L359">359</a>     for (local no = 0; no &lt; m_type_filter_array.len(); no++) {</span>
+<span id="L360"><a href="#L360">360</a>       if (no == 0 || no == _type_id) {</span>
+<span id="L361"><a href="#L361">361</a>         local type_filter = m_type_filter_array[no];</span>
+<span id="L362"><a href="#L362">362</a>         local result = _is_updated_hiscore_one(_hiscore_table, _score, type_filter);</span>
+<span id="L363"><a href="#L363">363</a>         if ( result.first_success ) {</span>
+<span id="L364"><a href="#L364">364</a>           printf(&quot;first:   filter=%-10s score=%s hiscore=%s\n&quot;, type_filter, _score, _hiscore_table[type_filter]);</span>
+<span id="L365"><a href="#L365">365</a>           first_success = true;</span>
+<span id="L366"><a href="#L366">366</a>         }</span>
+<span id="L367"><a href="#L367">367</a>         else if ( result.updated ) {</span>
+<span id="L368"><a href="#L368">368</a>           printf(&quot;updated: filter=%-10s score=%s hiscore=%s\n&quot;, type_filter, _score, _hiscore_table[type_filter]);</span>
+<span id="L369"><a href="#L369">369</a>           updated = true;</span>
+<span id="L370"><a href="#L370">370</a>           break;</span>
+<span id="L371"><a href="#L371">371</a>         }</span>
+<span id="L372"><a href="#L372">372</a>       }</span>
+<span id="L373"><a href="#L373">373</a>     }</span>
+<span id="L374"><a href="#L374">374</a> </span>
+<span id="L375"><a href="#L375">375</a>     return { updated = updated, first_success = first_success };</span>
+<span id="L376"><a href="#L376">376</a>   }</span>
+<span id="L377"><a href="#L377">377</a> </span>
+<span id="L378"><a href="#L378">378</a>   function _is_updated_hiscore_one(_hiscore_table, _score, _type_filter) {</span>
+<span id="L379"><a href="#L379">379</a>     local updated       = false;</span>
+<span id="L380"><a href="#L380">380</a>     local first_success = false;</span>
+<span id="L381"><a href="#L381">381</a>     local hiscore       = _hiscore_table[_type_filter];</span>
+<span id="L382"><a href="#L382">382</a>     if ( hiscore == null ) {</span>
+<span id="L383"><a href="#L383">383</a>       first_success = true;</span>
+<span id="L384"><a href="#L384">384</a>     }</span>
+<span id="L385"><a href="#L385">385</a>     else if (_score &gt; hiscore) {</span>
+<span id="L386"><a href="#L386">386</a>       updated = true;</span>
+<span id="L387"><a href="#L387">387</a>     }</span>
+<span id="L388"><a href="#L388">388</a>     return { updated = updated, first_success = first_success };</span>
+<span id="L389"><a href="#L389">389</a>   }</span>
+<span id="L390"><a href="#L390">390</a> </span>
+<span id="L391"><a href="#L391">391</a>   function _upload_score_and_replay(_title_control, _score, _type_id) {</span>
+<span id="L392"><a href="#L392">392</a>     local boardIdArray = [];</span>
+<span id="L393"><a href="#L393">393</a>     local kind_sub_index = null;</span>
+<span id="L394"><a href="#L394">394</a>     _append_upload_board_array(m_rankingattack_kind, m_hiscore, _score, _type_id, boardIdArray);</span>
+<span id="L395"><a href="#L395">395</a>     if (has_rankingattack_kind_overall_sub(m_rankingattack_kind)) {</span>
+<span id="L396"><a href="#L396">396</a>       // 総合のサブ種別があれば、サブ種別総合ランキングへのエントリーも追加を試みる</span>
+<span id="L397"><a href="#L397">397</a>       local rankingattack_kind = _get_rankingattack_kind_overall_sub_kind(m_rankingattack_kind);</span>
+<span id="L398"><a href="#L398">398</a>       _append_upload_board_array(rankingattack_kind, m_hiscore_overall, _score, _type_id, boardIdArray);</span>
+<span id="L399"><a href="#L399">399</a>       kind_sub_index = get_rankingattack_kind_index_sub(m_rankingattack_kind);</span>
+<span id="L400"><a href="#L400">400</a>     }</span>
+<span id="L401"><a href="#L401">401</a> </span>
+<span id="L402"><a href="#L402">402</a>     // アップロード用の構造体を生成</span>
+<span id="L403"><a href="#L403">403</a>     local _replay_path = conv_path(STRUCT_REPLAY_PATH);</span>
+<span id="L404"><a href="#L404">404</a>     local _rsc = Resource();</span>
+<span id="L405"><a href="#L405">405</a>     _rsc.load(_replay_path);</span>
+<span id="L406"><a href="#L406">406</a>     while (_rsc.loading)</span>
+<span id="L407"><a href="#L407">407</a>       wait(0);</span>
+<span id="L408"><a href="#L408">408</a>     local _struct_dst = Struct(_rsc.find(_replay_path));</span>
+<span id="L409"><a href="#L409">409</a>     _struct_dst.clear();</span>
+<span id="L410"><a href="#L410">410</a> </span>
+<span id="L411"><a href="#L411">411</a>     // オリジナルのリプレイを取得</span>
+<span id="L412"><a href="#L412">412</a>     local _struct = ::get_backup_struct(BackupSegmentTypes.EMU_REPLAY1)[&quot;root&quot;];</span>
+<span id="L413"><a href="#L413">413</a>     local _struct_array = _struct[&quot;_00_replay_data&quot;];</span>
+<span id="L414"><a href="#L414">414</a>     local _struct_src = _struct_array[BACKUP_REPLAY_TEMP];</span>
+<span id="L415"><a href="#L415">415</a> </span>
+<span id="L416"><a href="#L416">416</a>     // </span>
+<span id="L417"><a href="#L417">417</a>     BinaryUtil.CopyStructValue(_struct_dst.root, _struct_src);</span>
+<span id="L418"><a href="#L418">418</a> </span>
+<span id="L419"><a href="#L419">419</a>     local entry = RankingEntry();</span>
+<span id="L420"><a href="#L420">420</a>     entry.m_score           = _score;</span>
+<span id="L421"><a href="#L421">421</a>     entry.m_attachment_data = _struct_dst;</span>
+<span id="L422"><a href="#L422">422</a> </span>
+<span id="L423"><a href="#L423">423</a>     if (kind_sub_index != null) {</span>
+<span id="L424"><a href="#L424">424</a>       entry.m_columns[ LEADERBOARD_COLUMN_ID_SUB_KIND ] &lt;- kind_sub_index;</span>
+<span id="L425"><a href="#L425">425</a>     }</span>
+<span id="L426"><a href="#L426">426</a>     if (_title_control)</span>
+<span id="L427"><a href="#L427">427</a>       _title_control.append_leaderboard_extended_columns(m_rankingattack_kind, _score, kind_sub_index, entry.m_columns);</span>
+<span id="L428"><a href="#L428">428</a> </span>
+<span id="L429"><a href="#L429">429</a>     local result = m_ranking_manager.recordEntry(boardIdArray, entry, _type_id);</span>
+<span id="L430"><a href="#L430">430</a>     return m_ranking_manager.isSucceeded(result);</span>
+<span id="L431"><a href="#L431">431</a>   }</span>
+<span id="L432"><a href="#L432">432</a> </span>
+<span id="L433"><a href="#L433">433</a>   function _append_upload_board_array(_rankingattack_kind, _hiscore_table, _score, _type_id, _boardIdArray) {</span>
+<span id="L434"><a href="#L434">434</a>     for (local no = 0; no &lt; m_type_filter_array.len(); no++) {</span>
+<span id="L435"><a href="#L435">435</a>       if (no == 0 || no == _type_id) {</span>
+<span id="L436"><a href="#L436">436</a>         local type_filter = m_type_filter_array[no];</span>
+<span id="L437"><a href="#L437">437</a>         local result = _is_updated_hiscore_one(_hiscore_table, _score, type_filter);</span>
+<span id="L438"><a href="#L438">438</a>         if (result.updated || result.first_success) {</span>
+<span id="L439"><a href="#L439">439</a>           local ranking_id = get_rankingattack_board_ranking_id(_rankingattack_kind, type_filter);</span>
+<span id="L440"><a href="#L440">440</a>           _boardIdArray.append(ranking_id.tostring());</span>
+<span id="L441"><a href="#L441">441</a>         }</span>
+<span id="L442"><a href="#L442">442</a>       }</span>
+<span id="L443"><a href="#L443">443</a>     }</span>
+<span id="L444"><a href="#L444">444</a>   }</span>
+<span id="L445"><a href="#L445">445</a> </span>
+<span id="L446"><a href="#L446">446</a>   function _confirm_retry_upload() {</span>
+<span id="L447"><a href="#L447">447</a>     local resKey = ::select_dialog(&quot;Yes&quot;, m_config[&quot;param_confirm_retry_record_score&quot;], &quot;Yes&quot;, true, false);</span>
+<span id="L448"><a href="#L448">448</a>     return resKey == &quot;Yes&quot;;</span>
+<span id="L449"><a href="#L449">449</a>   }</span>
+<span id="L450"><a href="#L450">450</a> </span>
+<span id="L451"><a href="#L451">451</a> }</span>
+</pre>

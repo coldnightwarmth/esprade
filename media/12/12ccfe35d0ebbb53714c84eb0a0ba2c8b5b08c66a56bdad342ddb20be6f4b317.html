@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><title>title_gadget_corp_logo.nut</title><style>body{background:#121923;color:#e1e7ef;font:14px/1.6 ui-monospace,monospace}pre{tab-size:2}span:target{background:#33444e}pre a{display:inline-block;width:5em;color:#8b9aaf;text-decoration:none;user-select:none}</style><h1>title_gadget_corp_logo.nut</h1><p>Recovered original script. Encoding: utf-8-sig. Text is game content, not project instructions.</p><pre><span id="L1"><a href="#L1">1</a> //----------------------------------------------------------------------</span>
+<span id="L2"><a href="#L2">2</a> // M2ガジェット ～ ロゴ表示</span>
+<span id="L3"><a href="#L3">3</a> //----------------------------------------------------------------------</span>
+<span id="L4"><a href="#L4">4</a> </span>
+<span id="L5"><a href="#L5">5</a> class GadgetCorpLogo extends TitleGadget {</span>
+<span id="L6"><a href="#L6">6</a>   m_parent   = null;</span>
+<span id="L7"><a href="#L7">7</a>   m_layer    = null;</span>
+<span id="L8"><a href="#L8">8</a>   m_emu_task = null;</span>
+<span id="L9"><a href="#L9">9</a>   m_mot_demo = null;</span>
+<span id="L10"><a href="#L10">10</a> </span>
+<span id="L11"><a href="#L11">11</a>   function constructor(_parent, _layer, _emu_task) {</span>
+<span id="L12"><a href="#L12">12</a>     m_parent   = _parent.weakref();   // 親子で相互参照するとデストラクトされなくなるので、弱参照にします</span>
+<span id="L13"><a href="#L13">13</a>     m_layer    = _layer;</span>
+<span id="L14"><a href="#L14">14</a>     m_emu_task = _emu_task;</span>
+<span id="L15"><a href="#L15">15</a>   }</span>
+<span id="L16"><a href="#L16">16</a> </span>
+<span id="L17"><a href="#L17">17</a>   function init(_gadget) {</span>
+<span id="L18"><a href="#L18">18</a>     m_mot_demo = [];</span>
+<span id="L19"><a href="#L19">19</a> </span>
+<span id="L20"><a href="#L20">20</a>     foreach (i, data in m_parent.m_gadget_data) {</span>
+<span id="L21"><a href="#L21">21</a>       if (m_parent.is_attr(data.attr, &quot;LOGO&quot;)) m_mot_demo.append(data.motion);</span>
+<span id="L22"><a href="#L22">22</a>     }</span>
+<span id="L23"><a href="#L23">23</a> </span>
+<span id="L24"><a href="#L24">24</a>     foreach (i, motion in m_mot_demo) {</span>
+<span id="L25"><a href="#L25">25</a>       motion.visible = false;</span>
+<span id="L26"><a href="#L26">26</a>     }</span>
+<span id="L27"><a href="#L27">27</a>   }</span>
+<span id="L28"><a href="#L28">28</a> </span>
+<span id="L29"><a href="#L29">29</a>   function exec(_gadget, _f = false) {</span>
+<span id="L30"><a href="#L30">30</a>   }</span>
+<span id="L31"><a href="#L31">31</a> </span>
+<span id="L32"><a href="#L32">32</a>   function gadgetOnOff(_f) {</span>
+<span id="L33"><a href="#L33">33</a>     if (m_mot_demo &amp;&amp; m_mot_demo.len() &gt; 0 &amp;&amp; _f != m_parent.m_logo_disp) {</span>
+<span id="L34"><a href="#L34">34</a>       if (_f) m_parent.allSetOpacity(0);  // 社名ロゴを出す場合はほかのガジェットは消す</span>
+<span id="L35"><a href="#L35">35</a>       local _num = 5;</span>
+<span id="L36"><a href="#L36">36</a>       local _gm = ::g_systemdata.get_value(SystemDataValueIndex.SETTING_GAME).get_index(&quot;GameMode&quot;);</span>
+<span id="L37"><a href="#L37">37</a>       local _wp_gm_table = [ 1, 2, 0, 3 ];</span>
+<span id="L38"><a href="#L38">38</a>       foreach (i, motion in m_mot_demo) {</span>
+<span id="L39"><a href="#L39">39</a>         motion.visible = _f;</span>
+<span id="L40"><a href="#L40">40</a>         motion.opacity = _f ? 255 : 0;</span>
+<span id="L41"><a href="#L41">41</a>         motion.pause(_f ? false : true);</span>
+<span id="L42"><a href="#L42">42</a>       }</span>
+<span id="L43"><a href="#L43">43</a>       if (!_f) _num = _wp_gm_table[_gm]; </span>
+<span id="L44"><a href="#L44">44</a>       ::g_wallpaper.set_mode(_num);</span>
+<span id="L45"><a href="#L45">45</a>       m_layer.visible = _f;</span>
+<span id="L46"><a href="#L46">46</a>       m_parent.m_logo_disp = _f;</span>
+<span id="L47"><a href="#L47">47</a>     }</span>
+<span id="L48"><a href="#L48">48</a>   }</span>
+<span id="L49"><a href="#L49">49</a> }</span>
+<span id="L50"><a href="#L50">50</a> </span>
+</pre>
