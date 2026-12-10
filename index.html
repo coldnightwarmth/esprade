@@ -61,7 +61,7 @@ html{scrollbar-gutter:stable}
 <script>
 async function startCatalog() {
 document.querySelector('#summary').textContent='Loading catalog…';
-const response=await fetch('catalog-data-8e70e7dabf47765e.bin');
+const response=await fetch('catalog-data-a0d84e2642d55359.bin');
 if(!response.ok) throw new Error('Catalog request failed ('+response.status+')');
 const payload=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
 const groupedData=(function unpackCatalog(payload){
