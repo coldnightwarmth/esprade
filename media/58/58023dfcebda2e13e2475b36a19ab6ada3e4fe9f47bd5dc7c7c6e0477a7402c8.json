@@ -1,0 +1,99 @@
+{
+  "param": {
+    "AutoSave": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__AUTO_SAVE",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_AUTOSAVE"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "MemoryCard": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__MEMORY_CARD",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_MEMORY_CARD"
+    },
+    "RecordReplay": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__RECORD_REPLAY",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_RECORD_REPLAY"
+    },
+    "ReplayRecordTime": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__REPLAY_RECORD_TIME",
+      "subitem": {
+        "form": [
+          "MenuItemText__OPTIONS_SAVEDATA_RECORD_TIME_NORECORD",
+          "MenuItemText__COMMON_MINUITES"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_RECORD_TIME"
+    },
+    "ResetSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "SramClear": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__CLEAR_SRAM",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_CLEAR_SRAM"
+    },
+    "SystemdataLoad": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SYSTEM_DATA_LOAD",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_LOAD_SETTINGS"
+    },
+    "SystemdataSave": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SYSTEM_DATA_SAVE",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_SAVE_SETTINGS"
+    },
+    "caption": "MenuItemText__OPTIONS_SAVEDATA",
+    "layout": [
+      "AutoSave",
+      "SystemdataSave",
+      "SystemdataLoad",
+      null,
+      "SramClear",
+      null,
+      "RecordReplay",
+      null,
+      null,
+      null,
+      null,
+      "ResetSettings",
+      null,
+      "Exit"
+    ],
+    "multi_bytes": true
+  }
+}

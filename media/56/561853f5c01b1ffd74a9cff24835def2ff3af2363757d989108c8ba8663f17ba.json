@@ -1,0 +1,29 @@
+{
+  "param": {
+    "ChallengeSelect": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "ChallengeSelect"
+    },
+    "Next": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Next"
+    },
+    "Repeat": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Repeat"
+    },
+    "caption": "",
+    "layout": [
+      "Next",
+      "Repeat",
+      "ChallengeSelect"
+    ],
+    "motion_chara": "ac_cleared_dialog",
+    "motion_path": "motion/title_rewind_dialog.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

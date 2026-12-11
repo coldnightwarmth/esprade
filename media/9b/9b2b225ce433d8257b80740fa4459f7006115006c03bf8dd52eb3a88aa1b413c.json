@@ -1,0 +1,35 @@
+{
+  "param": {
+    "OsaraiSelect": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "OsaraiSelect"
+    },
+    "Restart": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Restart"
+    },
+    "Resume": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Resume"
+    },
+    "Setting": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Setting"
+    },
+    "caption": "",
+    "layout": [
+      "Resume",
+      "Restart",
+      "Setting",
+      "OsaraiSelect"
+    ],
+    "motion_chara": "pause_menu_small",
+    "motion_path": "motion/title_ui_direct_esp_ac.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

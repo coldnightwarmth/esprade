@@ -1,0 +1,38 @@
+{
+  "param": {
+    "BattleHistory": {
+      "text": "MenuItemText__OPTIONS_SCREEN"
+    },
+    "OnlineManual": {
+      "text": "MenuItemText__OPTIONS_OTHER"
+    },
+    "ReplayTheater": {
+      "text": "MenuItemText__HELPANDOPTIONS_INSTRUCTIONS"
+    },
+    "SoundGallery": {
+      "text": "MenuItemText__OPTIONS_GAME_SETTINGS"
+    },
+    "StaffCredit": {
+      "text": "MenuItemText__INFORMATION_CREDITS"
+    },
+    "Trophy": {
+      "text": "MenuItemText__OPTIONS_SCREEN"
+    },
+    "VisualGallery": {
+      "text": "MenuItemText__HELPANDOPTIONS_MANUAL"
+    },
+    "caption": " ",
+    "layout": [
+      null,
+      "ReplayTheater",
+      "VisualGallery",
+      "SoundGallery",
+      "BattleHistory",
+      "StaffCredit"
+    ],
+    "motion_chara": "materials_room",
+    "motion_path": "motion/title_ui_materials.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

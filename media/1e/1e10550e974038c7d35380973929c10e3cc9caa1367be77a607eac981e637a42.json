@@ -1,0 +1,50 @@
+{
+  "param": {
+    "CharaSelect": {
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          3,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "CharaSelect"
+    },
+    "ModeSelect": {
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          1,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "ModeSelect"
+    },
+    "StageSelect": {
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          26,
+          "%2d"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "StageSelect"
+    },
+    "caption": "",
+    "layout": [
+      "ModeSelect",
+      "CharaSelect",
+      "StageSelect"
+    ],
+    "multi_bytes": true
+  }
+}

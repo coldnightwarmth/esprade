@@ -1,0 +1,271 @@
+{
+  "param": {
+    "Acircle": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "Bcross": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "L1": {
+      "motion_offset": 45,
+      "state": 0,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "L2": {
+      "motion_offset": 45,
+      "state": 0,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "L3": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "Preset": {
+      "motion_offset": 41,
+      "motion_var": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "subitem": {
+        "form": [
+          {
+            "enable": true,
+            "string": "Preset0",
+            "value": 0
+          },
+          {
+            "enable": true,
+            "string": "Preset1",
+            "value": 1
+          },
+          {
+            "enable": false,
+            "string": "Preset2",
+            "value": 2
+          },
+          {
+            "enable": true,
+            "string": "Custom",
+            "value": 3
+          }
+        ],
+        "index": 3,
+        "move_lock": false,
+        "types": 1
+      },
+      "text": "Preset"
+    },
+    "R1": {
+      "motion_offset": 45,
+      "state": 0,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "R2": {
+      "motion_offset": 45,
+      "state": 0,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "R3": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 9,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "Xtriangle": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 2,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "Ysquare": {
+      "motion_offset": 45,
+      "subitem": {
+        "decide_btn_square": false,
+        "form": [
+          "shot",
+          "weapon",
+          "option",
+          "start",
+          "credit",
+          "pause",
+          "restart",
+          "rapid",
+          "3buttons",
+          "noassign"
+        ],
+        "index": 4,
+        "types": 1
+      },
+      "text": "O"
+    },
+    "caption": " ",
+    "layout": [
+      null,
+      "Preset",
+      "Acircle",
+      "Bcross",
+      "Xtriangle",
+      "Ysquare",
+      "R1",
+      "R2",
+      "L1",
+      "L2"
+    ],
+    "motion_chara": "controller",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "state"
+  }
+}

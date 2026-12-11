@@ -1,0 +1,31 @@
+{
+  "id": "sound_archive",
+  "spec": "nx",
+  "version": 1.0199999809265137,
+  "voice": {
+    "bgm_esprade_bgm_vol_preview": {
+      "channelList": [
+        {
+          "archData": {
+            "body": {
+              "data": {
+                "$resource": 0
+              },
+              "sampleCount": 588706
+            },
+            "channelCount": 1,
+            "ext": ".opus",
+            "loop": true,
+            "samprate": 48000
+          }
+        }
+      ],
+      "device": 1,
+      "file": "bgm_esprade_bgm_vol_preview.wav",
+      "loop": 1,
+      "loopstr": "all",
+      "quality": 2,
+      "type": 1
+    }
+  }
+}

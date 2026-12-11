@@ -1,0 +1,162 @@
+{
+  "param": {
+    "AutoSave": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__AUTO_SAVE",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_AUTOSAVE"
+    },
+    "Channel": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__CHANNEL",
+      "subitem": {
+        "form": [
+          "MenuItemText__OPTIONS_SOUND_CHANNEL_MONO",
+          "MenuItemText__OPTIONS_SOUND_CHANNEL_STEREO"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_CHANNEL"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "GameRegion": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__GAME_REGION",
+      "subitem": {
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__REGION"
+    },
+    "MasterVolume": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__MASTER_VOLUME",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "MemoryCard": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__MEMORY_CARD",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_MEMORY_CARD"
+    },
+    "MenuBypass": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__MENU_BYPASS",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_OTHER_QUICK_START"
+    },
+    "NoseyNormalMode": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__NOSEY_NORMAL_MODE",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__NOSEY_NORMAL_MODE"
+    },
+    "OriginalBug": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__ORIGINAL_BUG_EMULATION",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_OTHER_ORIGINAL_BUG"
+    },
+    "RecordReplay": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__RECORD_REPLAY",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_SAVEDATA_RECORD_REPLAY"
+    },
+    "ResetSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "SramClear": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__CLEAR_SRAM",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_CLEAR_SRAM"
+    },
+    "SystemdataLoad": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SYSTEM_DATA_LOAD",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_LOAD_SETTINGS"
+    },
+    "SystemdataSave": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SYSTEM_DATA_SAVE",
+      "text": "MenuItemText__OPTIONS_SAVEDATA_SAVE_SETTINGS"
+    },
+    "caption": "MenuItemText__OPTIONS_OTHER",
+    "layout": [
+      "AutoSave",
+      "SystemdataSave",
+      "SystemdataLoad",
+      "RecordReplay",
+      "SramClear",
+      null,
+      "NoseyNormalMode",
+      "MenuBypass",
+      null,
+      "MasterVolume",
+      "Channel",
+      null,
+      "ResetSettings",
+      null,
+      "Exit"
+    ],
+    "multi_bytes": true
+  }
+}

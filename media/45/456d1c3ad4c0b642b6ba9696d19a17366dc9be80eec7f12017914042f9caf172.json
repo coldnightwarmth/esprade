@@ -1,0 +1,23 @@
+{
+  "param": {
+    "Decide": {
+      "guideKey": "GuideBody__MENU_CHANGE_TITLE",
+      "motion_label": "decide",
+      "motion_layer": "decide",
+      "msgKey": "MenuInfoMsg__CHANGE_TITLE",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_CHANGE_TITLE",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__CHANGE_TITLE",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "game_select": true,
+    "layout": [
+      "Decide"
+    ],
+    "motion_chara": "menu_changetitle"
+  }
+}

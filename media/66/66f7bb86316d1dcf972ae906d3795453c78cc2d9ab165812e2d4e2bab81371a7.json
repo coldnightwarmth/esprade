@@ -1,0 +1,46 @@
+{
+  "param": {
+    "CommandList": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_layer": "command_list",
+      "msgKey": "MenuInfoMsg__COMMAND_LIST",
+      "text": "MenuItemText__INFORMATION_COMMAND_LIST"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "exit",
+      "motion_layer": "exit",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "Manual": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "manual",
+      "motion_layer": "manual",
+      "msgKey": "MenuInfoMsg__MANUAL",
+      "text": "MenuItemText__INFORMATION_SOFTWARE_MANUAL"
+    },
+    "SoundPlayer": {
+      "disable_on_trial_version": true,
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "soundplayer",
+      "motion_layer": "sound_player",
+      "msgKey": "MenuInfoMsg__SOUND_PLAYER",
+      "text": "MenuItemText__INFORMATION_JUKEBOX"
+    },
+    "StaffCredit": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "motion_label": "credit",
+      "motion_layer": "staff_credit",
+      "msgKey": "MenuInfoMsg__STAFF_CREDIT",
+      "text": "MenuItemText__INFORMATION_CREDITS"
+    },
+    "layout": [
+      "Manual",
+      "SoundPlayer",
+      "StaffCredit",
+      "Exit"
+    ],
+    "motion_chara": "menu_information"
+  }
+}

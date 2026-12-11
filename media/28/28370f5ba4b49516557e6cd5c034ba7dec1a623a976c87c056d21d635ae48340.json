@@ -1,0 +1,87 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_NETWORK_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "MemberDisplay": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__OPTION_NETWORK_PLAYING_MEMBER_DISPLAY",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_NETWORK_PLAYER_INFORMATION"
+    },
+    "ResetSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "VCMicMute": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_MIC_MUTE",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_NETWORK_MUTE_MIC"
+    },
+    "VCSpeakerMute": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_SPK_MUTE",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__OPTIONS_NETWORK_MUTE_VOICE_CHAT"
+    },
+    "VCSpeakerVolume": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__OPTION_NETWORK_VOICE_CHAT_SPK_VOLUME",
+      "subitem": {
+        "form": [
+          0,
+          500,
+          "%3d%%",
+          10
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_NETWORK_VOLUME_VOICE_CHAT"
+    },
+    "caption": "MenuItemText__NETWORK_OPTIONS",
+    "layout": [
+      "VCSpeakerMute",
+      "VCSpeakerVolume",
+      null,
+      "VCMicMute",
+      null,
+      null,
+      "MemberDisplay",
+      null,
+      null,
+      null,
+      null,
+      null,
+      "ResetSettings",
+      null,
+      "Exit"
+    ],
+    "multi_bytes": true
+  }
+}

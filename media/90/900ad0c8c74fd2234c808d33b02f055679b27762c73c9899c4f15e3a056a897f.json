@@ -1,0 +1,138 @@
+{
+  "param": {
+    "BGMSet": {
+      "subitem": {
+        "form": [
+          0,
+          3,
+          "%3d%%"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "BGMSet"
+    },
+    "EQ_0": {
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_0"
+    },
+    "EQ_1": {
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_1"
+    },
+    "EQ_2": {
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_2"
+    },
+    "EQ_3": {
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_3"
+    },
+    "EQ_4": {
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_4"
+    },
+    "Preset": {
+      "motion_var": [
+        79,
+        80,
+        81,
+        82,
+        78
+      ],
+      "subitem": {
+        "form": [
+          "default",
+          "Preset0",
+          "Preset1",
+          "Preset2",
+          "Custom"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Preset"
+    },
+    "VolumeBGM": {
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 70,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "VolumeSE": {
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 70,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "caption": " ",
+    "layout": [
+      "BGMSet",
+      "Preset",
+      "VolumeBGM",
+      "VolumeSE",
+      null,
+      "EQ_0",
+      "EQ_1",
+      "EQ_2",
+      "EQ_3",
+      "EQ_4"
+    ],
+    "motion_chara": "sound",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "state",
+    "multi_bytes": true
+  }
+}

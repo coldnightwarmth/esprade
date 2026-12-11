@@ -1,0 +1,132 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "PlayerFilter": {
+      "guideKey": "GuideBody__LEADERBOARDS_TABLE",
+      "subitem": {
+        "decide_btn": true,
+        "filter": [
+          "all",
+          "friend",
+          "mine"
+        ],
+        "form": [
+          "MenuItemText__LEADERBOARDS_PLAYER_FILTER_ALL",
+          "MenuItemText__LEADERBOARDS_PLAYER_FILTER_FRIEND",
+          "MenuItemText__LEADERBOARDS_PLAYER_FILTER_MINE"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__LEADERBOARDS_PLAYER_FILTER"
+    },
+    "RankingMode": {
+      "guideKey": "GuideBody__LEADERBOARDS_TABLE",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          "TYPE-1",
+          "TYPE-2",
+          "TYPE-3"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__LEADERBOARDS_MODE"
+    },
+    "RankingModeSub": {
+      "guideKey": "GuideBody__LEADERBOARDS_TABLE",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          "TYPE-1",
+          "TYPE-2",
+          "TYPE-3"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__TITLE_LEADERBOARDS_MODE_SUB"
+    },
+    "TimeFilter": {
+      "guideKey": "GuideBody__LEADERBOARDS_TABLE",
+      "subitem": {
+        "decide_btn": true,
+        "filter": [
+          "all",
+          "monthly",
+          "weekly"
+        ],
+        "form": [
+          {
+            "string": "MenuItemText__LEADERBOARDS_TIME_FILTER_ALL",
+            "value": 0
+          },
+          {
+            "string": "MenuItemText__LEADERBOARDS_TIME_FILTER_MONTHLY",
+            "value": 1
+          },
+          {
+            "string": "MenuItemText__LEADERBOARDS_TIME_FILTER_WEEKLY",
+            "value": 2
+          }
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "MenuItemText__LEADERBOARDS_TIME_FILTER"
+    },
+    "caption": "MenuItemText__RANKING_LEADERBOARDS",
+    "detail_motion_chara": "dialog2",
+    "detail_motion_label": "stand",
+    "layout": [
+      "RankingMode",
+      "RankingModeSub",
+      "TimeFilter",
+      "PlayerFilter",
+      "Exit"
+    ],
+    "list_item": [
+      {
+        "align": "center",
+        "font_color_mine": 4294967295,
+        "text": "MenuItemText__LEADERBOARDS_ITEM_HAS_REPLAY",
+        "width": 40
+      },
+      {
+        "align": "center",
+        "text": "MenuItemText__LEADERBOARDS_ITEM_RANKING_NO",
+        "width": 200
+      },
+      {
+        "align": "left",
+        "text": "MenuItemText__LEADERBOARDS_ITEM_SCORE",
+        "width": 220
+      },
+      {
+        "align": "center",
+        "font_color_mine": 4294967295,
+        "text": "MenuItemText__LEADERBOARDS_ITEM_SUB_KIND",
+        "width": 80
+      },
+      {
+        "align": "center",
+        "text": "MenuItemText__LEADERBOARDS_ITEM_PLAYER_NAME",
+        "width": 400
+      }
+    ],
+    "list_motion_chara": "dialog2",
+    "list_motion_label": "stand",
+    "list_show_item_name": false,
+    "list_show_location_bar": true,
+    "list_width": 1216,
+    "mode_frame_x": 0,
+    "mode_frame_y": -226,
+    "multi_bytes": true,
+    "page_caption": "MenuItemText__LEADERBOARDS_PAGE",
+    "total_entries_caption": "MenuItemText__LEADERBOARDS_TOTAL_ENTRIES"
+  }
+}

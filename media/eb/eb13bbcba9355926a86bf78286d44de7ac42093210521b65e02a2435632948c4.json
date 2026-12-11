@@ -1,0 +1,32 @@
+{
+  "param": {
+    "BattleHistory": {
+      "text": "BattleHistory"
+    },
+    "ReplayTheater": {
+      "text": "ReplayTheater"
+    },
+    "SoundGallery": {
+      "text": "SoundGallery"
+    },
+    "StaffCredit": {
+      "text": "StaffCredit"
+    },
+    "VisualGallery": {
+      "text": "VisualGallery"
+    },
+    "caption": " ",
+    "layout": [
+      null,
+      "ReplayTheater",
+      "VisualGallery",
+      "SoundGallery",
+      "BattleHistory",
+      "StaffCredit"
+    ],
+    "motion_chara": "materials_room",
+    "motion_path": "motion/title_ui_materials.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

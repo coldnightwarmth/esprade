@@ -1,0 +1,279 @@
+{
+  "param": {
+    "About": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          "0.25",
+          "0.5",
+          "0.75",
+          "2.0"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "約指定倍になった場所で絞込"
+    },
+    "Changed": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "text": "変化した場所で絞込"
+    },
+    "Cheat0": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "チート1有効"
+    },
+    "Cheat0Address": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "state": 2,
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "チートアドレス1"
+    },
+    "Cheat0Value": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "state": 2,
+      "subitem": {
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "チートアドレス1に書き込むデータ"
+    },
+    "Cheat1": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "チート2有効"
+    },
+    "Cheat1Address": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "state": 2,
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "チートアドレス2"
+    },
+    "Cheat1Value": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "state": 2,
+      "subitem": {
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "チートアドレス2に書き込むデータ"
+    },
+    "Decreased": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "減少した場所で絞込(非0時その値だけ減少した場所)"
+    },
+    "EndAddress": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "表示終了アドレス"
+    },
+    "Endian": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "state": 2,
+      "subitem": {
+        "form": [
+          "Big",
+          "Little"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Endian"
+    },
+    "EqualValue0": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "現在の内容が値と一致する場所で絞込"
+    },
+    "EqualValue1": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "現在の内容が値と一致する場所で絞込1"
+    },
+    "EqualValue2": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "現在の内容が値と一致する場所で絞込2"
+    },
+    "EqualValue3": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "state": 2,
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "現在の内容が値と一致する場所で絞込3"
+    },
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_OPTION_MENU",
+      "text": "MenuItemText__COMMON_BACK"
+    },
+    "Increased": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "decide_btn": true,
+        "form": [
+          0,
+          255,
+          "0x%02XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "増加した場所で絞込(非0時その値だけ増加した場所)"
+    },
+    "Initialize": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "text": "絞込を初期化する"
+    },
+    "Mode": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          "8bit",
+          "16bit",
+          "32bit"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "ビット幅"
+    },
+    "StartAddress": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "subitem": {
+        "form": [
+          0,
+          16777215,
+          "0x%06XH"
+        ],
+        "index": 0,
+        "types": 0
+      },
+      "text": "表示開始アドレス"
+    },
+    "Unchanged": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "text": "変化しなかった場所で絞込"
+    },
+    "caption": "PAR",
+    "layout": [
+      "Initialize",
+      "Mode",
+      "EqualValue0",
+      "EqualValue1",
+      "EqualValue2",
+      "EqualValue3",
+      "Unchanged",
+      "Changed",
+      "Increased",
+      "Decreased",
+      "About",
+      null,
+      "Cheat0",
+      "Cheat0Address",
+      "Cheat0Value",
+      "Cheat1",
+      "Cheat1Address",
+      "Cheat1Value",
+      "StartAddress",
+      "EndAddress"
+    ],
+    "multi_bytes": true
+  }
+}

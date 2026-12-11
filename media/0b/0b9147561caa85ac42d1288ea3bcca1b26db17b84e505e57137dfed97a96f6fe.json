@@ -1,0 +1,29 @@
+{
+  "param": {
+    "Next": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Next"
+    },
+    "OsaraiSelect": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "OsaraiSelect"
+    },
+    "Repeat": {
+      "guideKey": "",
+      "msgKey": "",
+      "text": "Repeat"
+    },
+    "caption": "",
+    "layout": [
+      "Next",
+      "Repeat",
+      "OsaraiSelect"
+    ],
+    "motion_chara": "kizuna_cleared_dialog",
+    "motion_path": "motion/title_rewind_dialog.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

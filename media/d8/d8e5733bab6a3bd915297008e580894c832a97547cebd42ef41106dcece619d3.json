@@ -1,0 +1,37 @@
+{
+  "auto_scroll_add": 1.8599999999999999,
+  "auto_scroll_end_interval": 300,
+  "bottom_center": "bottom_marker",
+  "fade_in": 0,
+  "fade_out": 30,
+  "init_pos": 0,
+  "manual_scroll_add": {
+    "analog": 96.0,
+    "digital": 24
+  },
+  "manual_scroll_icon": {
+    "chara": "anime_icon",
+    "on_auto_scroll_end": true,
+    "play": "stand"
+  },
+  "manual_scroll_input": {
+    "invert": false
+  },
+  "motion": {
+    "basename": {
+      "asia": "staff_credits_wld",
+      "europe": "staff_credits_wld",
+      "japan": "staff_credits",
+      "usa": "staff_credits_wld"
+    },
+    "chara": "staff_credits",
+    "label": "roll"
+  },
+  "text": {
+    "centering": true,
+    "file": "config/mode_staff_text.psb",
+    "font": "font/title_m2shot_font.psb",
+    "space_y": 8,
+    "width": 1200
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "param": {
+    "Manual": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__MANUAL",
+      "text": "MenuItemText__INFORMATION_SOFTWARE_MANUAL"
+    },
+    "PlayReplay_Another": {
+      "guideKey": "GuideBody__MENU_PAUSE_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_GAME"
+    },
+    "Ranking": {
+      "disable_on_trial_version": true,
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__RANKING",
+      "text": "MenuItemText__RANKING_LEADERBOARDS"
+    },
+    "Reset": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__RESET_GAME",
+      "text": "MenuItemText__PAUSE_REPLAY_RETRY"
+    },
+    "ResetPlayReplay": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__RESET_PLAY_REPLAY",
+      "text": "MenuItemText__RESET_PLAY_REPLAY"
+    },
+    "Resume": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_GAME"
+    },
+    "ResumeOnReplay": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_GAME",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_PLAY"
+    },
+    "ReturnTo_Leaderboards": {
+      "confirmMsg": "NoticeMsg__GAME_EXIT_LEADERBOARDS",
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__RETURN_TO_LEADERBOARDS",
+      "text": "MenuItemText__PAUSE_RANKING_RETURN_TO_LEADERBOARDS"
+    },
+    "ReturnTo_MainMenu": {
+      "confirmMsg": "NoticeMsg__GAME_EXIT",
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_MAIN_MENU"
+    },
+    "ReturnTo_MainMenuOnReplay": {
+      "confirmMsg": "NoticeMsg__GAME_EXIT_PLAY_REPLAY_RETURN_TO_MAIN_MENU",
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_MAIN_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_MAIN_MENU"
+    },
+    "ReturnTo_ReplayMenu": {
+      "confirmMsg": "NoticeMsg__GAME_EXIT_PLAY_REPLAY",
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__RETURN_TO_REPLAY_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_REPLAY_MENU"
+    },
+    "SetMovieAnchor": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__PAUSE_COMMON_SET_MOVIE_ANCHOR",
+      "text": "MenuItemText__PAUSE_COMMON_SET_MOVIE_ANCHOR"
+    },
+    "Setting": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__OPTIONS",
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "Trophy": {
+      "disable_on_trial_version": true,
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__TROPHY",
+      "text": "MenuItemText__TROPHY"
+    },
+    "UploadMovie": {
+      "guideKey": "GuideBody__SELECT_DECIDE",
+      "msgKey": "MenuInfoMsg__PAUSE_COMMON_UPLOAD_MOVIE",
+      "text": "MenuItemText__PAUSE_COMMON_UPLOAD_MOVIE"
+    },
+    "caption": "MenuItemText__PAUSE_MAIN_CAPTION",
+    "layout": [
+      "Setting",
+      "Manual",
+      null,
+      "Ranking",
+      null,
+      "Reset",
+      "ReturnTo_MainMenu",
+      "Resume"
+    ],
+    "multi_bytes": true,
+    "param_confirm_exit_game": {
+      "No": {
+        "noticeKey": "NoticeMsg__COMMON_SL_NO"
+      },
+      "Yes": {
+        "noticeKey": "NoticeMsg__COMMON_SL_YES"
+      },
+      "guideKey": "GuideBody__SELECT_DECIDE_CANCEL",
+      "layout": [
+        "Yes",
+        "No"
+      ],
+      "noticeKey": "NoticeMsg__GAME_EXIT"
+    },
+    "param_confirm_restart": {
+      "No": {
+        "noticeKey": "NoticeMsg__COMMON_SL_NO"
+      },
+      "Yes": {
+        "noticeKey": "NoticeMsg__COMMON_SL_YES"
+      },
+      "guideKey": "GuideBody__SELECT_DECIDE_CANCEL",
+      "layout": [
+        "Yes",
+        "No"
+      ],
+      "noticeKey": "NoticeMsg__GAME_RESET"
+    }
+  }
+}

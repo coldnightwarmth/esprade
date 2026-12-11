@@ -1,0 +1,1103 @@
+{
+  "param": {
+    "battle_achievement": {
+      "anime": "stand",
+      "attr": [
+        "GAME",
+        "REPLAY_OFF"
+      ],
+      "chara": "battle_achievement",
+      "h": 2,
+      "w": 2
+    },
+    "battle_achievement_small": {
+      "anime": "stand",
+      "attr": [
+        "GAME",
+        "REPLAY_OFF"
+      ],
+      "chara": "battle_achievement_small",
+      "h": 1,
+      "w": 2
+    },
+    "bullet_counter": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "bullet_counter",
+      "h": 1,
+      "w": 1
+    },
+    "chara_sel": {
+      "anime": "stand",
+      "attr": [
+        "SELECT_ON"
+      ],
+      "chara": "chara_sel",
+      "h": 8,
+      "w": 14
+    },
+    "damage_effect": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "damage_effect",
+      "h": 1,
+      "w": 1
+    },
+    "demoinst": {
+      "anime": "stand",
+      "attr": [
+        "DEMO"
+      ],
+      "chara": "wallpaper",
+      "h": 6,
+      "w": 4
+    },
+    "dummy": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "dummy",
+      "h": 1,
+      "w": 1
+    },
+    "ending": {
+      "anime": "stand",
+      "attr": [
+        "ENDING"
+      ],
+      "chara": "esp_credit",
+      "h": 8,
+      "w": 14
+    },
+    "enemy_info": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "enemy_info",
+      "h": 1,
+      "w": 4
+    },
+    "enemy_info_tate": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "enemy_info",
+      "h": 1,
+      "w": 4
+    },
+    "item_counter": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "item_counter",
+      "h": 1,
+      "w": 2
+    },
+    "layout": [
+      [
+        "screen",
+        "score_counter",
+        "player_info",
+        "shotpower_rate",
+        "enemy_info",
+        "item_counter",
+        "bullet_counter",
+        "damage_effect",
+        "battle_achievement",
+        "power_yen",
+        "yen_get_count",
+        "stage_map",
+        "music",
+        "replay_controll_left",
+        "replay_controll_right",
+        "demoinst",
+        "demoinst",
+        "ending",
+        "chara_sel",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        null
+      ],
+      [
+        "screen",
+        "score_counter_small",
+        "enemy_info",
+        "battle_achievement_small",
+        "power_yen",
+        "shotpower_rate_small",
+        "bullet_counter",
+        "damage_effect",
+        "replay_controll_left",
+        "replay_controll_right",
+        "demogadget_l",
+        "demogadget_r",
+        null
+      ],
+      [
+        "screen",
+        "dummy",
+        "next_item",
+        "boss_timer",
+        "boss_hp",
+        "rapid_small",
+        "score_counter",
+        "replay_info",
+        "replay_input",
+        "replay_ctrl_a",
+        "replay_ctrl_b",
+        "demogadget_l",
+        "demogadget_r",
+        null
+      ],
+      [
+        "screen",
+        "dummy",
+        "next_item",
+        "boss_timer",
+        "boss_hp",
+        "formation_small",
+        "score_counter_small",
+        "rankgraph_small",
+        "rapid_small",
+        "replay_info",
+        "replay_input",
+        "replay_ctrl_a",
+        "replay_ctrl_b",
+        "demogadget_l",
+        "demogadget_r",
+        null
+      ],
+      [
+        "screen",
+        "dummy",
+        "next_item",
+        "boss_timer",
+        "boss_hp",
+        "rankgraph_small",
+        "score_counter_small",
+        "rapid_small",
+        "remain",
+        "replay_info",
+        "replay_input",
+        "replay_ctrl_a",
+        "replay_ctrl_b",
+        "demogadget_l",
+        "demogadget_r",
+        null
+      ]
+    ],
+    "music": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "music_info",
+      "h": 1,
+      "w": 4
+    },
+    "player_info": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "player_info",
+      "h": 2,
+      "w": 2
+    },
+    "power_yen": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "power_yen",
+      "h": 1,
+      "w": 2
+    },
+    "rank_info": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "rank_info",
+      "h": 1,
+      "w": 2
+    },
+    "replay_controll_left": {
+      "anime": "stand",
+      "attr": [
+        "GAME",
+        "REPLAY_ON"
+      ],
+      "chara": "replay_controll_left",
+      "h": 1,
+      "w": 2
+    },
+    "replay_controll_right": {
+      "anime": "stand",
+      "attr": [
+        "GAME",
+        "REPLAY_ON"
+      ],
+      "chara": "replay_controll_right",
+      "h": 1,
+      "w": 2
+    },
+    "score_counter": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "score_counter",
+      "h": 2,
+      "w": 4
+    },
+    "score_counter_small": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "score_counter_tate",
+      "h": 1,
+      "w": 4
+    },
+    "screen": {
+      "anime": "",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "",
+      "h": 8,
+      "w": 6
+    },
+    "shotpower_rate": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "shotpower_rate",
+      "h": 2,
+      "w": 2
+    },
+    "shotpower_rate_small": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "rate_timer",
+      "h": 1,
+      "w": 2
+    },
+    "stage_map": {
+      "anime": "stand",
+      "attr": [
+        "GAME",
+        "SELECT_OFF"
+      ],
+      "chara": "map_gadget",
+      "h": 7,
+      "w": 4
+    },
+    "wallpaper": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "wallpaper",
+      "h": 6,
+      "w": 4
+    },
+    "x16counter": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "x16counter",
+      "h": 1,
+      "w": 2
+    },
+    "yen_get_count": {
+      "anime": "stand",
+      "attr": [
+        "GAME"
+      ],
+      "chara": "yen_get_count",
+      "h": 1,
+      "w": 2
+    }
+  },
+  "setting_param": {
+    "change_gadget_rotate_none": 0,
+    "change_gadget_rotate_right_angle": 7,
+    "preset_convert": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "preset_num": 11,
+    "preset_sankaku": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3
+    ],
+    "preset_use": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "setting_gadget_id_list_array": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    ],
+    "setting_gadget_item_enable": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "setting_gadget_item_name": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        0,
+        5,
+        6,
+        12,
+        9,
+        10
+      ],
+      [
+        0,
+        5,
+        6,
+        12,
+        9,
+        10
+      ],
+      [
+        0,
+        5,
+        6,
+        12,
+        9,
+        10
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        0,
+        3,
+        13,
+        8,
+        12,
+        5,
+        6
+      ],
+      [
+        9,
+        7,
+        8,
+        18,
+        1
+      ],
+      [
+        9,
+        7,
+        8,
+        19,
+        0,
+        17,
+        18
+      ],
+      [
+        9,
+        7,
+        8,
+        17,
+        0,
+        18,
+        5
+      ]
+    ],
+    "setting_gadget_item_num": 12,
+    "setting_gadget_item_num_tate": 7,
+    "setting_gadget_item_option_text": [
+      [
+        102,
+        105,
+        103,
+        113,
+        114,
+        111,
+        110,
+        109,
+        106,
+        112,
+        108,
+        104
+      ],
+      [
+        102,
+        107,
+        108,
+        114,
+        111,
+        112
+      ],
+      [
+        102,
+        107,
+        108,
+        114,
+        111,
+        112
+      ],
+      [
+        102,
+        107,
+        108,
+        114,
+        111,
+        112
+      ],
+      [
+        115,
+        116
+      ],
+      [
+        122,
+        123
+      ],
+      [
+        117,
+        118
+      ],
+      [
+        102,
+        113,
+        109,
+        106,
+        115,
+        111,
+        110
+      ],
+      [
+        111,
+        109,
+        110,
+        120,
+        103
+      ],
+      [
+        111,
+        109,
+        110,
+        121,
+        102,
+        119,
+        120
+      ],
+      [
+        111,
+        109,
+        110,
+        119,
+        102,
+        120,
+        107
+      ]
+    ],
+    "setting_gadget_item_size_h": [
+      [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        7,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "setting_gadget_item_size_w": [
+      [
+        4,
+        2,
+        2,
+        4,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      [
+        4,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        8
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2
+      ]
+    ],
+    "setting_gadget_item_space": 200,
+    "setting_preset_subitem_form": [
+      [
+        0,
+        0
+      ],
+      [
+        7,
+        7
+      ]
+    ]
+  }
+}

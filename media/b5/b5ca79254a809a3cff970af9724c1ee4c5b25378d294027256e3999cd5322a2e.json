@@ -1,0 +1,60 @@
+{
+  "param": {
+    "Exit": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__EXIT__GOTO_PAUSE_MENU",
+      "text": "MenuItemText__PAUSE_COMMON_RETURN_TO_PAUSE_MENU"
+    },
+    "RestAllSettings": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__RESET_SETTINGS_ALL",
+      "text": "MenuItemText__COMMON_RESET_TO_DEFAULT"
+    },
+    "Setting_Controller": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__CONTROLLER",
+      "text": "MenuItemText__OPTIONS_CONTROLLER"
+    },
+    "Setting_Etc": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__ETC",
+      "text": "MenuItemText__OPTIONS_OTHER"
+    },
+    "Setting_GameSettings": {
+      "guideKey": "GuideBody__MENU_GENERAL_1",
+      "msgKey": "MenuInfoMsg__GAME_SETTINGS",
+      "text": "MenuItemText__OPTIONS_GAME_SETTINGS"
+    },
+    "Setting_Savedata": {
+      "disable_on_trial_version": true,
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SAVEDATA",
+      "text": "MenuItemText__OPTIONS_SAVEDATA"
+    },
+    "Setting_Screen": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SCREEN",
+      "text": "MenuItemText__OPTIONS_SCREEN"
+    },
+    "Setting_Sound": {
+      "guideKey": "GuideBody__MENU_SETTING_0",
+      "msgKey": "MenuInfoMsg__SOUND",
+      "text": "MenuItemText__OPTIONS_SOUND"
+    },
+    "caption": "",
+    "layout": [
+      "Setting_GameSettings",
+      "Setting_Controller",
+      "Setting_Screen",
+      "Setting_Sound",
+      "Setting_Savedata",
+      "Setting_Etc",
+      null,
+      "Exit"
+    ],
+    "motion_chara": "bg",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "stand",
+    "multi_bytes": true
+  }
+}

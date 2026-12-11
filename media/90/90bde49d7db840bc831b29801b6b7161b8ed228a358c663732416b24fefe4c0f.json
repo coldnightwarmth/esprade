@@ -1,0 +1,134 @@
+{
+  "param": {
+    "Test_CommandList": {
+      "text": "メニュー(コマンドリスト) テスト"
+    },
+    "Test_CreateMatch": {
+      "text": "ネット(CREATE MATCH) テスト"
+    },
+    "Test_CustomSearch": {
+      "text": "ネット(CUSTOM MATCH) テスト"
+    },
+    "Test_DeleteSavedata": {
+      "text": "セーブデータ削除"
+    },
+    "Test_FontIcon": {
+      "text": "FONTアイコン テスト"
+    },
+    "Test_GameStart": {
+      "text": "タイトル起動"
+    },
+    "Test_Information": {
+      "text": "メニュー(インフォメーション) テスト"
+    },
+    "Test_InputDelayCheck": {
+      "text": "入力遅延 検証"
+    },
+    "Test_IntegratedInput": {
+      "text": "メニュー用Input テスト"
+    },
+    "Test_InviteCheck": {
+      "text": "ネット(INVITE CHECK) テスト"
+    },
+    "Test_MatchPlay": {
+      "text": "MATCH PLAY (dummy) テスト"
+    },
+    "Test_MenuInfoMsg": {
+      "text": "メニュー説明メッセージ テスト"
+    },
+    "Test_ModeLogo": {
+      "text": "起動ロゴ テスト"
+    },
+    "Test_ModeMain": {
+      "text": "メニュー(メイン) テスト"
+    },
+    "Test_ModeMain_AcChallenge": {
+      "text": "タイトル起動(Windows専用ACチャレンジ&おまかせ&ダイナミックトレーニング)"
+    },
+    "Test_ModeMain_DynamicTraining": {
+      "text": "タイトル起動(Windows専用ダイナミックトレーニング)"
+    },
+    "Test_ModeMain_Osarai": {
+      "text": "タイトル起動(Windows専用おさらい)"
+    },
+    "Test_ModeMain_Rewind": {
+      "text": "タイトル起動(強制リワインド)"
+    },
+    "Test_ModeManual": {
+      "text": "メニュー(マニュアル) テスト"
+    },
+    "Test_ModeNetwork": {
+      "text": "メニュー(ネットワーク) テスト"
+    },
+    "Test_ModeNetwork_Adhoc": {
+      "text": "メニュー（Adhoc通信プレイ） テスト"
+    },
+    "Test_ModeNormal": {
+      "text": "NORMAL MODE テスト"
+    },
+    "Test_ModeReplay": {
+      "text": "メニュー(リプレイ) テスト"
+    },
+    "Test_ModeSetting": {
+      "text": "メニュー(設定) テスト"
+    },
+    "Test_NormalPlay": {
+      "text": "NORMAL PLAY (standalone) テスト"
+    },
+    "Test_NoticeMsg": {
+      "text": "通知メッセージ テスト"
+    },
+    "Test_Opening": {
+      "text": "OPENING テスト"
+    },
+    "Test_OutputEmuSRAM": {
+      "text": "SRAMイメージ ファイル出力"
+    },
+    "Test_OutputEmuStateData": {
+      "text": "StateDataイメージ ファイル出力"
+    },
+    "Test_PlayOtherGames": {
+      "text": "PLAY OTHER GAMES テスト"
+    },
+    "Test_QuickMatch": {
+      "text": "ネット(QUICK MATCH PLAY) テスト"
+    },
+    "Test_ResourceMeter": {
+      "text": "リソースメーター"
+    },
+    "Test_ScriptTerminate": {
+      "text": "== アプリ終了？=="
+    },
+    "Test_SettingController": {
+      "text": "設定(コントローラ) テスト"
+    },
+    "Test_SettingEtc": {
+      "text": "設定(その他) テスト"
+    },
+    "Test_SettingSavedata": {
+      "text": "設定(セーブデータ) テスト"
+    },
+    "Test_SettingScreen": {
+      "text": "設定(スクリーン) テスト"
+    },
+    "Test_SettingSound": {
+      "text": "設定(サウンド) テスト"
+    },
+    "Test_SoundPlayer": {
+      "text": "SOUND PLAYER テスト"
+    },
+    "Test_StreamingBGM": {
+      "text": "BGMテスト"
+    },
+    "Test_TimeAttackPlay": {
+      "text": "TIME ATTACK (dummy) テスト"
+    },
+    "caption": "Revision: 18183:19/10/18-22:19",
+    "layout": [
+      "Test_GameStart",
+      "Test_FontIcon",
+      "Test_ResourceMeter"
+    ],
+    "multi_bytes": true
+  }
+}

@@ -1,0 +1,1032 @@
+{
+  "param": {
+    "ABFullAuto": {
+      "attrName": "x-abfullauto",
+      "motion_koumoku": 100,
+      "motion_offset": 11,
+      "option_text": 27,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "[DIP]パワーショットフルオート設定"
+    },
+    "Alice": {
+      "attrName": "x-alice",
+      "default_setting": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "motion_koumoku": 8,
+      "motion_offset": 11,
+      "option_text": 8,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "ψセット"
+    },
+    "AutoBarrier": {
+      "attrName": "x-autobarrier",
+      "default_setting": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "motion_koumoku": 4,
+      "motion_var": [
+        11,
+        131
+      ],
+      "option_text": 4,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON(1/4)"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "オートバリア機能"
+    },
+    "BalanceM2PCM": {
+      "attrName": "x-balance_m2pcm",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "BalanceM2PCM"
+    },
+    "BalancePCM": {
+      "attrName": "x-balance_pcm",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 26,
+        "types": 0
+      },
+      "text": "BalancePCM"
+    },
+    "BossFormChg": {
+      "attrName": "x-bossformchg",
+      "motion_koumoku": 107,
+      "motion_offset": 11,
+      "option_text": 31,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "ボス体力の形態変化ポイント表示"
+    },
+    "ClearSelect": {
+      "attrName": "x-clearselect",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ステージクリア後"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 面セレをステージクリア後にする(バグ対策)"
+    },
+    "Collision": {
+      "attrName": "x-collision",
+      "default_setting": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "motion_koumoku": 5,
+      "motion_offset": 125,
+      "option_text": 5,
+      "subitem": {
+        "form": [
+          "ARCADE / ARCADE PLUS",
+          "わずかに縮小",
+          "縮小",
+          "大幅に縮小"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "当たり判定の縮小"
+    },
+    "ContinuePlay": {
+      "attrName": "x-continue",
+      "motion_koumoku": 102,
+      "motion_offset": 11,
+      "option_text": 24,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "[DIP]コンティニュー設定"
+    },
+    "DemoSound": {
+      "attrName": "x-demosound",
+      "motion_koumoku": 101,
+      "motion_offset": 11,
+      "option_text": 23,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "[DIP]デモ中の効果音設定"
+    },
+    "DetailAlice": {
+      "attrName": "x-detailalice",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141,
+        141,
+        141,
+        141,
+        141,
+        141,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "0_ON_ON_ON",
+          "1_ON_ON_OF",
+          "2_ON_OF_ON",
+          "3_ON_OF_OF",
+          "4_OF_ON_ON",
+          "5_OF_ON_OF",
+          "6_OF_OF_ON",
+          "7_OF_OF_OF"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 new大顔 自機アリス ボスアリス"
+    },
+    "DevBgmAlice": {
+      "attrName": "x-devbgmalice",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 BGMボスアリスマスター どのボスでも鳴らす"
+    },
+    "DevNoBullet": {
+      "attrName": "x-devnobullet",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 敵弾なし"
+    },
+    "DevRoomJitan": {
+      "attrName": "x-roomjitan",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141,
+        141,
+        141,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "クリア報酬1000000アップ",
+          "ミッション全アンロック",
+          "ふくびき家具だけ出現",
+          "ふくびきペットだけ出現"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "いろりの部屋時短モード 報酬アップなど"
+    },
+    "Difficulty": {
+      "attrName": "x-difficulty",
+      "default_setting": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "motion_koumoku": 1,
+      "motion_offset": 13,
+      "option_text": 1,
+      "subitem": {
+        "form": [
+          "EASY",
+          "NORMAL",
+          "HARD",
+          "VERYHARD",
+          "SUPEREASY"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "[DIP]ゲーム難易度設定"
+    },
+    "DispPlayerCollision": {
+      "attrName": "x-plcllsn",
+      "motion_koumoku": 110,
+      "motion_offset": 11,
+      "option_text": 34,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "プレイヤーの当たり判定表示"
+    },
+    "DispSlowdown": {
+      "attrName": "x-dispslowdown",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "処理落ち表示"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 処理落ち表示"
+    },
+    "EQ_0": {
+      "attrName": "s-sound_eq1",
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_0"
+    },
+    "EQ_1": {
+      "attrName": "s-sound_eq2",
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_1"
+    },
+    "EQ_2": {
+      "attrName": "s-sound_eq3",
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_2"
+    },
+    "EQ_3": {
+      "attrName": "s-sound_eq4",
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_3"
+    },
+    "EQ_4": {
+      "attrName": "s-sound_eq5",
+      "subitem": {
+        "form": [
+          0,
+          24,
+          "%2d%%"
+        ],
+        "index": 12,
+        "types": 0
+      },
+      "text": "EQ_4"
+    },
+    "EndingSkip": {
+      "attrName": "x-endingskip",
+      "motion_koumoku": 104,
+      "motion_offset": 11,
+      "option_text": 29,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "エンディングのスキップ設定"
+    },
+    "ExtendPlay": {
+      "attrName": "x-extend",
+      "default_setting": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "motion_koumoku": 2,
+      "motion_var": [
+        18,
+        39,
+        19,
+        20,
+        21,
+        22
+      ],
+      "option_text": 2,
+      "subitem": {
+        "form": [
+          "4,000,000 and 8,000,000",
+          "2,000,000 and 5,000,000",
+          "2,000,000 EVERY",
+          "NO EXTEND",
+          "1,000,000 EVERY",
+          "500,000 EVERY"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "[DIP]エクステンド設定"
+    },
+    "FreePlay": {
+      "attrName": "x-freeplay",
+      "motion_koumoku": 112,
+      "motion_offset": 11,
+      "option_text": 26,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "FREE PLAY設定"
+    },
+    "GameMode": {
+      "attrName": "x-gamemode",
+      "subitem": {
+        "decide_btn": false,
+        "form": [
+          "ARCADE",
+          "SUPEREASY",
+          "PREMIUM",
+          "CUSTOM"
+        ],
+        "index": 0,
+        "move_lock": false,
+        "types": 1
+      },
+      "text": "MenuItemText__MAIN_OPTIONS"
+    },
+    "InitPlayer": {
+      "attrName": "x-numplayers",
+      "default_setting": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "motion_koumoku": 3,
+      "motion_var": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "option_text": 3,
+      "subitem": {
+        "form": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "index": 2,
+        "types": 1
+      },
+      "text": "[DIP]プレイヤー数設定"
+    },
+    "Invincible": {
+      "attrName": "x-invincible",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "無敵"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 無敵"
+    },
+    "MasterVolume": {
+      "guideKey": "GuideBody__MENU_SETTING_1",
+      "msgKey": "MenuInfoMsg__MASTER_VOLUME",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 100,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "OverDrive": {
+      "attrName": "x-overdrive",
+      "motion_koumoku": 202,
+      "motion_offset": 11,
+      "option_text": 20,
+      "subitem": {
+        "form": [
+          "OFF",
+          "1"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "オーバードライブ"
+    },
+    "QuickRestart": {
+      "motion_koumoku": 106,
+      "motion_offset": 25,
+      "option_text": 25,
+      "subitem": {
+        "form": [
+          "0",
+          "1"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "QuickRestart"
+    },
+    "RateCounter": {
+      "attrName": "x-ratecounter",
+      "motion_koumoku": 105,
+      "motion_offset": 136,
+      "option_text": 30,
+      "subitem": {
+        "form": [
+          "ARCADE",
+          "常時ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "倍率カウンター表示"
+    },
+    "Rewind": {
+      "attrName": "x-rewind",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "1秒ごとファイルセーブ"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 リワインド(プロトタイプ)用 実装中"
+    },
+    "RouteSelect": {
+      "attrName": "x-routeselect",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 7,
+      "motion_var": [
+        136,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "option_text": 7,
+      "subitem": {
+        "form": [
+          "ARCADE",
+          "高校モール公園",
+          "高校公園モール",
+          "モール公園高校",
+          "モール高校公園",
+          "公園高校モール",
+          "公園モール高校"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "ルート選択"
+    },
+    "SelectTime": {
+      "attrName": "x-selecttime",
+      "motion_koumoku": 109,
+      "motion_offset": 148,
+      "option_text": 33,
+      "subitem": {
+        "form": [
+          "9秒",
+          "99秒"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "プレイヤーセレクト時の制限時間"
+    },
+    "SkipWarning": {
+      "attrName": "x-skip_warning",
+      "motion_koumoku": 103,
+      "motion_offset": 11,
+      "option_text": 28,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "起動時表記の自動スキップ"
+    },
+    "StageABC123fix": {
+      "attrName": "x-stageabc123fix",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141,
+        142,
+        143
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "ARCADE",
+          "1面固定",
+          "2面固定",
+          "3面固定"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "仮仕様 ABC面の難度をすべて1面固定～3面固定"
+    },
+    "StageSelIiz": {
+      "attrName": "x-stageseliiz",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用ステージセレクト(飯塚さん方式)レバー上下"
+    },
+    "StageSelect": {
+      "attrName": "x-stageselect",
+      "default_setting": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141,
+        141,
+        141,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "ステージ1",
+          "ステージ2",
+          "ステージ3",
+          "ステージ4(バグります)",
+          "ステージ5"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 ステージセレクト"
+    },
+    "Style": {
+      "attrName": "x-style",
+      "motion_koumoku": 24,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "ノーマル",
+          "ACチャレンジ",
+          "おさらい"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "スタイル"
+    },
+    "SystemVoice": {
+      "attrName": "x-systemvoice",
+      "motion_koumoku": 111,
+      "motion_offset": 138,
+      "option_text": 35,
+      "subitem": {
+        "form": [
+          "AUTO",
+          "システムボイス（男性）",
+          "システムボイス（女性）",
+          "相模祐介",
+          "J-B 5th",
+          "美作いろり",
+          "アリスマスター",
+          "近江覚",
+          "ガラ婦人"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "Ψセット システムボイス設定"
+    },
+    "TestMode": {
+      "attrName": "x-testmode",
+      "motion_offset": 11,
+      "subitem": {
+        "form": [
+          "MenuItemText__COMMON_OFF",
+          "MenuItemText__COMMON_ON"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "TEST MODE"
+    },
+    "Voice2019": {
+      "attrName": "x-voice2019",
+      "motion_koumoku": 112,
+      "motion_offset": 11,
+      "motion_var": [
+        140,
+        141
+      ],
+      "option_text": 40,
+      "subitem": {
+        "form": [
+          "ARCADE",
+          "2019"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "新録ボイス"
+    },
+    "Voice2019Vol": {
+      "attrName": "x-voice2019vol",
+      "motion_koumoku": 114,
+      "motion_var": [
+        161,
+        160,
+        159,
+        158
+      ],
+      "option_text": 39,
+      "subitem": {
+        "form": [
+          "音量 小",
+          "音量 中",
+          "音量 大",
+          "音量 特大"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "Ψセットボイス音量"
+    },
+    "VolumeBGM": {
+      "attrName": "s-bgm_vol",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 70,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "VolumeSE": {
+      "attrName": "s-se_vol",
+      "subitem": {
+        "form": [
+          0,
+          100,
+          "%3d%%"
+        ],
+        "index": 70,
+        "types": 0
+      },
+      "text": "MenuItemText__OPTIONS_SOUND_VOLUME"
+    },
+    "YenMax": {
+      "attrName": "x-yenmax",
+      "default_setting": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "motion_koumoku": 6,
+      "motion_offset": 132,
+      "option_text": 6,
+      "subitem": {
+        "form": [
+          "初期値200、増分100",
+          "初期値100、増分50",
+          "初期値50、増分0"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "円MAXの設定"
+    },
+    "bgmMode": {
+      "attrName": "x-bgm",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "BGMモード"
+    },
+    "caption": "",
+    "dev1pStartLever": {
+      "attrName": "x-dev1psttlvr",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON(処理落ちパラメータ調整)"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "開発用 1Pスタート + レバー上下"
+    },
+    "devBackdropCol": {
+      "attrName": "x-dev_bkdrp_col",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "黒",
+          "水色",
+          "黄緑",
+          "緑",
+          "ピンク"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "背景色（開発用）"
+    },
+    "devDrawPlane": {
+      "attrName": "x-dev_draw_mode",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "OFF",
+          "BG+SPRITE",
+          "BG+TEXT(ダミー)",
+          "BG",
+          "SPRITE+TEXT(ダミー)",
+          "SPRITE",
+          "TEXT(ダミー)"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "描画を指定プレーンだけにする（開発用）"
+    },
+    "layout": [
+      "ABFullAuto",
+      "DemoSound",
+      "ContinuePlay",
+      "SkipWarning",
+      "EndingSkip",
+      "RateCounter",
+      "QuickRestart",
+      "BossFormChg",
+      "soundLPF",
+      "SelectTime",
+      "DispPlayerCollision",
+      "SystemVoice",
+      "Voice2019Vol"
+    ],
+    "motion_chara": "game_mode_other_setting",
+    "motion_path": "motion/title_ui_option.psb",
+    "motion_play": "state",
+    "multi_bytes": true,
+    "roundSelect": {
+      "attrName": "x-roundselect",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "1周目",
+          "表2周目",
+          "裏2周目"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "2周目セレクト"
+    },
+    "soundLPF": {
+      "attrName": "x-soundLPF",
+      "motion_koumoku": 108,
+      "motion_offset": 11,
+      "option_text": 32,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON"
+        ],
+        "index": 1,
+        "types": 1
+      },
+      "text": "アーケード基板のサウンド再現"
+    },
+    "soundProtect": {
+      "attrName": "x-soundprotect",
+      "motion_offset": 1,
+      "subitem": {
+        "form": [
+          "OFF",
+          "ON(時間制限撤廃)"
+        ],
+        "index": 0,
+        "types": 1
+      },
+      "text": "サウンドテスト時間制限撤廃"
+    }
+  }
+}
